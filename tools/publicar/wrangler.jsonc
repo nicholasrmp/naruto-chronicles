@@ -1,0 +1,12 @@
+// Site do jogo na Cloudflare (Workers com arquivos estáticos).
+// 1) python tools/publicar/montar_site.py      -> monta _site/
+// 2) npx wrangler deploy -c tools/publicar/wrangler.jsonc
+// O servidor de salas do multiplayer é outro projeto: servidor/wrangler.toml.
+{
+  "name": "naruto-chronicles",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "../../_site",
+    "not_found_handling": "404-page"
+  }
+}
