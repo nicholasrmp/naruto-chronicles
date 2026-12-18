@@ -12,4 +12,4 @@ tag = "v1"
 new_sqlite_classes = ["Sala"]
 
 [vars]
-ORIGEM = "*"   # depois de publicar o jogo, trocar pelo endereço dele
+ORIGEM = "https://naruto-chronicles.sdz-games.workers.dev"   # só o site publicado do jogo pode chamar ("*" libera qualquer página)

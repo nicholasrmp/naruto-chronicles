@@ -1,0 +1,5 @@
+{
+  "_sobre": "Multiplayer no site publicado. tools/publicar/montar_site.py copia este arquivo para _site/data/ui/rede.json. servidor = Worker das salas (servidor/); ice = serviço que descobre o endereço público de cada jogador para a ligação direta.",
+  "servidor": "https://nc-salas.sdz-games.workers.dev",
+  "ice": [{ "urls": "stun:stun.cloudflare.com:3478" }]
+}

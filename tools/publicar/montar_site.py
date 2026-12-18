@@ -54,6 +54,13 @@ def main() -> int:
         if tam > LIMITE_BYTES:
             grandes.append(c)
 
+    # Multiplayer: no site publicado o jogo usa o servidor de salas da internet.
+    # O data/ui/rede.json do projeto fica como está (servidor vazio = rede local).
+    rede = Path(__file__).with_name("rede_publicado.json")
+    if rede.is_file():
+        shutil.copyfile(rede, DESTINO / "data" / "ui" / "rede.json")
+        print("data/ui/rede.json: trocado pelo tools/publicar/rede_publicado.json")
+
     print(f"_site/: {len(arquivos)} arquivos, {total / 1048576:.0f} MB")
     ok = True
     if len(arquivos) > LIMITE_ARQUIVOS:
