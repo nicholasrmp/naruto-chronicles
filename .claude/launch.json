@@ -18,6 +18,18 @@
         "8093"
       ],
       "port": 8093
+    },
+    {
+      "name": "site-publicar",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8096",
+        "--directory",
+        "_site"
+      ],
+      "port": 8096
     }
   ]
 }
