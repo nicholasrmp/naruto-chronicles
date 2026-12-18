@@ -1,6 +1,9 @@
 """Monta a pasta _site/ com só o que o jogo carrega, para publicar (Cloudflare).
 
-Uso, na raiz do projeto:  python tools/publicar/montar_site.py
+Uso, na raiz do projeto:  python tools/publicar/montar_site.py [--local]
+
+--local inclui também os arquivos ainda não versionados (para testar no PC com `wrangler dev`);
+sem ele, só entra o que o git já registrou, que é o que vale para publicar.
 
 Copia index.html, vendor/, src/, data/ e assets/ a partir da lista do git
 (então _antigo/ e o resto do .gitignore já ficam de fora) e tira as pastas de
@@ -34,8 +37,9 @@ def entra(caminho: str) -> bool:
 
 
 def main() -> int:
+    extra = ["--others", "--exclude-standard"] if "--local" in sys.argv else []
     lista = subprocess.run(
-        ["git", "-c", "core.quotepath=false", "ls-files", "-z"],
+        ["git", "-c", "core.quotepath=false", "ls-files", "-z", "--cached", *extra],
         cwd=RAIZ, capture_output=True, check=True,
     ).stdout.decode("utf-8").split("\0")
     arquivos = [c for c in lista if c and entra(c) and (RAIZ / c).is_file()]
@@ -54,7 +58,7 @@ def main() -> int:
         if tam > LIMITE_BYTES:
             grandes.append(c)
 
-    # Multiplayer: no site publicado o jogo usa o servidor de salas da internet.
+    # Multiplayer e contas: no site publicado o jogo usa o mesmo endereço (Worker único, servidor/index.js).
     # O data/ui/rede.json do projeto fica como está (servidor vazio = rede local).
     rede = Path(__file__).with_name("rede_publicado.json")
     if rede.is_file():

@@ -1,9 +1,10 @@
-// Servidor de salas para a INTERNET: Cloudflare Worker + Durable Object (um objeto por código de sala).
+// Salas do multiplayer na INTERNET: um Durable Object por código de sala.
 // Só apresenta um jogador ao outro (oferta e resposta da ligação direta); os botões da luta não passam por aqui.
-// Mesmo protocolo do tools/salas_local.py (rede local). Como publicar: servidor/LEIAME.md.
+// Mesmo protocolo do tools/salas_local.py (rede local).
 //   GET  /salas/ping           -> { ok }
 //   POST /salas/<CODIGO> JSON  -> { acao: abrir | fechar | mandar | buscar, de, para?, dados? }
 // Nada é gravado em disco: se o objeto for reciclado, o anfitrião abre a sala de novo na próxima busca.
+// O site e este servidor têm o mesmo endereço, então não há CORS (antes era um Worker à parte, o nc-salas).
 
 const VALIDADE_MS = 90_000;   // sem o anfitrião buscar: a sala some
 const MAX_CORPO = 20_000;
@@ -11,28 +12,17 @@ const MAX_CAIXA = 32;
 const CODIGO = /^\/salas\/([A-Z0-9]{4})$/;
 const NOME = /^[A-Za-z0-9-]{1,40}$/;
 
-// ORIGEM (variável do wrangler.toml): endereço do site do jogo; "*" deixa qualquer página pedir
-const cabecalhos = (env) => ({
-  'Access-Control-Allow-Origin': env.ORIGEM || '*',
-  'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
-  'Access-Control-Allow-Headers': 'Content-Type',
-  'Access-Control-Max-Age': '86400',
-  'Cache-Control': 'no-store',
-});
-const responder = (env, status, corpo) => new Response(JSON.stringify(corpo), {
-  status, headers: { ...cabecalhos(env), 'Content-Type': 'application/json' },
+const responder = (status, corpo) => new Response(JSON.stringify(corpo), {
+  status, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' },
 });
 
-export default {
-  async fetch(pedido, env) {
-    const caminho = new URL(pedido.url).pathname;
-    if (pedido.method === 'OPTIONS') return new Response(null, { status: 204, headers: cabecalhos(env) });
-    if (caminho === '/salas/ping') return responder(env, 200, { ok: true });
-    const m = CODIGO.exec(caminho);
-    if (!m || pedido.method !== 'POST') return responder(env, 404, { ok: false });
-    return env.SALAS.get(env.SALAS.idFromName(m[1])).fetch(pedido);
-  },
-};
+export async function tratarSalas(pedido, env) {
+  const caminho = new URL(pedido.url).pathname;
+  if (caminho === '/salas/ping') return responder(200, { ok: true });
+  const m = CODIGO.exec(caminho);
+  if (!m || pedido.method !== 'POST') return responder(404, { ok: false });
+  return env.SALAS.get(env.SALAS.idFromName(m[1])).fetch(pedido);
+}
 
 export class Sala {
   constructor(estado, env) {
@@ -45,7 +35,7 @@ export class Sala {
     let corpo = null;
     if (texto.length <= MAX_CORPO) { try { corpo = JSON.parse(texto); } catch (e) { /* inválido */ } }
     const [status, resposta] = this.tratar(corpo);
-    return responder(this.env, status, resposta);
+    return responder(status, resposta);
   }
 
   tratar(p) {

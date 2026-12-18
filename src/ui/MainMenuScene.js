@@ -4,14 +4,16 @@ import { Dados } from '../core/Dados.js';
 import { Save } from '../meta/Save.js';
 import { proximoObjetivo } from '../meta/Desbloqueios.js';
 import { Sala } from '../meta/Sala.js';
+import { estado as estadoConta, aoMudar as aoMudarConta } from '../meta/Conta.js';
 import { salvarJogadores } from './jogadores.js';
-import { COR, fundo, texto, faixaTitulo, mostradorRyo, rodape, menuVertical, etiqueta, retrato, pincel } from './ui.js';
+import { COR, fundo, texto, faixaTitulo, mostradorRyo, rodape, menuVertical, etiqueta, retrato, pincel, aviso } from './ui.js';
 import { criarControle, entrada, irPara } from './controle.js';
 
 const DESCRICOES = {
   fases: 'Escolha um ninja e cumpra missões para ganhar Ryō.',
   loja: 'Gaste seus Ryō para chamar novos ninjas.',
   desafios: 'Condições secretas que liberam ninjas e dão Ryō.',
+  conta: 'Guarde o progresso numa conta com e-mail e senha e jogue em outro navegador.',
   opcoes: 'Som, tremor, reduzir movimento, margem da tela, controles e mais.',
   multi: 'Crie uma sala ou entre com um código. Prévia: a rede ainda não existe.',
   sobrevivencia: 'Ondas sem fim. Até onde você aguenta? Em breve!',
@@ -36,22 +38,29 @@ export class MainMenuScene extends Phaser.Scene {
     this.painelProgresso();
     const desc = texto(this, 40, ALTURA - 56, '', { cor: COR.tinta2, largMax: 300 });
 
-    menuVertical(this, ctrl, [
+    // CONTA só aparece quando há servidor de contas (site online); no PC local o menu é o de sempre
+    const itens = () => [
       { texto: 'MISSÕES', valor: 'fases' },
       { texto: 'MULTIPLAYER', valor: 'multi', nota: 'prévia' },
       { texto: 'LOJA NINJA', valor: 'loja' },
       { texto: 'DESAFIOS SECRETOS', valor: 'desafios' },
+      ...(estadoConta.disponivel ? [{ texto: 'CONTA', valor: 'conta', nota: estadoConta.conflito ? 'escolher!' : estadoConta.logado ? 'ligada' : '' }] : []),
       { texto: 'OPÇÕES', valor: 'opcoes' },
       { texto: 'SOBREVIVÊNCIA', valor: 'sobrevivencia', desabilitado: true, nota: 'em breve' },
-    ], {
+    ];
+    const menu = menuVertical(this, ctrl, itens(), {
       x: 70, y: 82, passo: 30, escala: 2, largura: 270, escada: 5,
       aoMudar: (it) => desc.setText(DESCRICOES[it.valor] || ''),
       aoEscolher: (it) => {
-        const destino = { fases: 'CharacterSelect', loja: 'Shop', desafios: 'Challenges', opcoes: 'Options', multi: 'Multiplayer' }[it.valor];
+        const destino = { fases: 'CharacterSelect', loja: 'Shop', desafios: 'Challenges', opcoes: 'Options', multi: 'Multiplayer', conta: 'Conta' }[it.valor];
         if (destino) irPara(this, destino);
       },
       aoVoltar: () => irPara(this, 'Title'),
     });
+    // a resposta do servidor de contas pode chegar depois de o menu abrir
+    const parar = aoMudarConta(() => { if (this.scene.isActive()) menu.trocarItens(itens()); });
+    this.events.once('shutdown', parar);
+    if (estadoConta.aviso) aviso(this, estadoConta.aviso, { segundos: 3.5 });
     rodape(this, [['vertical', 'escolher'], ['confirmar', 'confirmar'], ['voltar', 'voltar']]);
     entrada(this);
   }

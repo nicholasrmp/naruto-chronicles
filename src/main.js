@@ -15,6 +15,8 @@ import { OptionsScene } from './ui/OptionsScene.js';
 import { MultiplayerScene } from './ui/MultiplayerScene.js';
 import { SalaScene } from './ui/SalaScene.js';
 import { MinijogoScene } from './ui/MinijogoScene.js';
+import { ContaScene } from './ui/ContaScene.js';
+import { Conta } from './meta/Conta.js';
 import { instalarMinijogos } from './ui/portaisMinijogo.js';
 import { Save } from './meta/Save.js';
 import { instalarSincronia } from './core/Sincronia.js';
@@ -34,7 +36,7 @@ const game = new Phaser.Game({
   scene: [
     BootScene, TitleScene, MainMenuScene, CharacterSelectScene, StageSelectScene,
     ShopScene, ChallengesScene, StageScene, HudScene, PauseScene, ResultsScene, OptionsScene,
-    MultiplayerScene, SalaScene, MinijogoScene,
+    MultiplayerScene, SalaScene, MinijogoScene, ContaScene,
   ],
 });
 
@@ -46,6 +48,9 @@ Sala.aoMudar(instalarRelogioOculto(game, () => !!Sala.atual || !!game.registry.g
 addEventListener('load', () => carimbo().catch(() => { /* a sala tenta de novo */ }));
 
 instalarMinijogos(game);   // objetos que abrem os minijogos dentro das missões
+
+// conta com e-mail e senha: só liga se o servidor de contas responder (site online); sem ele o jogo segue com o save local
+Conta.iniciar().catch((e) => console.warn('[conta]', e));
 
 // Acesso para depuração e testes automáticos (console / Playwright).
 window.NC = { game, Save };

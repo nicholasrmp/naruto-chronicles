@@ -1,12 +1,39 @@
-// Site do jogo na Cloudflare (Workers com arquivos estáticos).
-// 1) python tools/publicar/montar_site.py      -> monta _site/
-// 2) npx wrangler deploy -c tools/publicar/wrangler.jsonc
-// O servidor de salas do multiplayer é outro projeto: servidor/wrangler.toml.
+// Worker ÚNICO do Naruto Chronicles na Cloudflare: o site (arquivos estáticos) + salas do multiplayer + contas.
+// Publicar (só com o OK do usuário): ver servidor/LEIAME.md.
+//   python tools/publicar/montar_site.py            -> monta _site/
+//   npx wrangler deploy -c tools/publicar/wrangler.jsonc
+// No PC:  npx wrangler dev -c tools/publicar/wrangler.jsonc --local   (usa tools/publicar/.dev.vars, que não vai para o git)
 {
   "name": "naruto-chronicles",
+  "main": "../../servidor/index.js",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "../../_site",
-    "not_found_handling": "404-page"
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/salas/*", "/api/*"]
+  },
+  "durable_objects": {
+    "bindings": [
+      { "name": "SALAS", "class_name": "Sala" },
+      { "name": "LIMITES", "class_name": "Limitador" }
+    ]
+  },
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["Sala", "Limitador"] }
+  ],
+  "d1_databases": [
+    {
+      "binding": "CONTAS",
+      "database_name": "nc-contas",
+      // Trocar pelo id que `npx wrangler d1 create nc-contas` mostrar (o id não é segredo).
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "../../servidor/migracoes"
+    }
+  ],
+  "vars": {
+    // Custo do PBKDF2 da senha. O plano gratuito dá 10 ms de CPU por pedido: medir no site publicado.
+    "ITERACOES": "50000"
   }
+  // Segredo: PIMENTA (npx wrangler secret put PIMENTA -c tools/publicar/wrangler.jsonc). Não existe em arquivo.
 }

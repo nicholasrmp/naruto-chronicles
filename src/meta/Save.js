@@ -16,6 +16,7 @@ const NOVO = () => ({
   fases: {},              // { <faseId>: { concluida, melhorRank, melhorTempo } }
   desafios: {},           // { <desafioId>: true }
   skins: {},              // { <personagemId>: <skinId> } roupa escolhida na seleção (ausente = clássica)
+  conta: {},              // só deste aparelho (src/meta/Conta.js): { email, revisao } da conta que guarda o progresso
   totais: { inimigos: 0, fasesConcluidas: 0, ryoGanho: 0, partidas: 0 },
   opcoes: { volumeMusica: 0.7, volumeEfeitos: 0.8, tremorTela: true, reduzirMovimento: prefereMenosMovimento(), margemTela: 0 },
 });
@@ -69,7 +70,7 @@ export const Save = {
   carregar() {
     let txt = null;
     try { txt = localStorage.getItem(CHAVE); } catch (e) { console.warn('[Save] localStorage indisponível', e); }
-    if (!txt) { dados = NOVO(); return dados; }
+    if (!txt) { dados = NOVO(); this.carregado = true; return dados; }
     try {
       const lido = JSON.parse(txt);
       if (!ehObjeto(lido)) throw new Error('save não é um objeto');
@@ -81,13 +82,37 @@ export const Save = {
       try { localStorage.setItem(CHAVE_CORROMPIDO, txt); } catch (e2) { /* sem espaço: segue sem a cópia */ }
       dados = NOVO();
     }
+    this.carregado = true;
     return dados;
   },
-  gravar() {
+  // `silencioso`: não avisa a conta (Conta.js grava o próprio registro sem disparar um envio).
+  gravar(silencioso = false) {
     try { localStorage.setItem(CHAVE, JSON.stringify(dados)); } catch (e) { console.warn('[Save] não gravou', e); }
+    if (!silencioso) { try { this.aoGravar?.(); } catch (e) { console.warn('[Save] aoGravar', e); } }
   },
+  carregado: false,   // true depois de Save.carregar() (a Conta espera por isso para comparar com o servidor)
+  aoGravar: null,   // gancho: Conta.js agenda o envio do progresso quando há conta
   apagar() { dados = NOVO(); this.gravar(); },
   get dados() { return dados; },
+
+  // ---- Progresso na conta: tudo menos o que é só deste aparelho (opções e o registro da conta) ----
+  paraConta() {
+    const { opcoes, conta, ...resto } = dados;
+    return JSON.parse(JSON.stringify(resto));
+  },
+  // Troca o progresso local pelo que veio da conta, mantendo as opções e o registro da conta deste aparelho.
+  deConta(progresso) {
+    const novo = migrar({ ...progresso, opcoes: dados.opcoes, conta: dados.conta });
+    dados = novo;
+    this.gravar(true);
+  },
+  // Sem nada jogado ainda? (nenhum Ryō, ninja, missão, desafio ou partida)
+  vazio(d = dados) {
+    return !d.ryo && !(d.liberados || []).length && !Object.keys(d.fases || {}).length
+      && !Object.keys(d.desafios || {}).length && !(d.totais?.partidas) && !(d.totais?.inimigos);
+  },
+  get conta() { return dados.conta || {}; },
+  definirConta(c) { dados.conta = c || {}; this.gravar(true); },
 
   // ---- Opções (volumeMusica 0..1, volumeEfeitos 0..1, tremorTela bool, reduzirMovimento bool, margemTela 0..0.1) ----
   get opcoes() { return dados.opcoes; },

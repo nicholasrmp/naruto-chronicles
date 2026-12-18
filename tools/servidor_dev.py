@@ -29,6 +29,15 @@ class SemCache(http.server.SimpleHTTPRequestHandler):
         super().__init__(*args, directory=RAIZ, **kwargs)
 
     def do_GET(self):
+        if self.path.startswith('/api/conta/'):
+            # contas só existem no site online (servidor/contas.js): aqui o jogo recebe "indisponível" sem erro 404 no console
+            corpo = b'{"ok":false,"codigo":"indisponivel"}'
+            self.send_response(200)
+            self.send_header('Content-Type', 'application/json')
+            self.send_header('Content-Length', str(len(corpo)))
+            self.end_headers()
+            self.wfile.write(corpo)
+            return
         if not salas_local.get(self):
             super().do_GET()
 

@@ -246,3 +246,18 @@ Registro do andamento desta frente (o mais recente em cima). Formato: data, o qu
 - **Testado:** `tools/testes/jogo_teste.html` com o save travado, um robô jogando cada minijogo e teclas J/Esc reais; sem erros no
   console. **Não testado:** por uma pessoa jogando (a dificuldade pode precisar de ajuste) nem com controle físico.
 - **Página inicial restaurada (14/12, a pedido do usuário):** `index.html` voltou ao original; o protótipo que o tinha substituído em 13/12 16:17 está em `index_prototipo_beat_and_up.html`.
+
+## Contas com e-mail e senha (2026-12-18, pedido do usuário)
+
+- Worker único `naruto-chronicles` (site + salas + contas, D1 para usuários/sessões/progressos). Senha com PBKDF2-SHA256, sal por conta e
+  pimenta (segredo), limite por IP e trava por conta, cookie HttpOnly/SameSite=Strict. Decisões do usuário: jogar sem conta e criar depois
+  levando o progresso; sem e-mail de confirmação nem recuperação de senha na 1ª versão; conflito: lado vazio cede, com progresso nos dois
+  o jogador escolhe; D1 para guardar.
+- Telas: item CONTA no menu principal (só com servidor de contas), `ContaScene` (entrar, criar, salvar agora, baixar cópia, sair, apagar,
+  e a escolha do conflito) e formulário HTML por cima do jogo (`campoHtml.js`). A fonte pixel não tem `@`: o e-mail aparece com "arroba".
+- **Testado no PC (wrangler dev, banco local):** 32 verificações da API (`tools/testes/contas_api.mjs`), criar conta e envio do progresso pela
+  tela, entrar em "outro aparelho" com save vazio (traz o da conta), conflito com as duas escolhas, senha errada, apagar conta, recarregar logado, e o jogo no
+  `servidor_dev.py` (sem CONTA no menu, sem erro).
+- **Não testado:** Cloudflare de verdade (custo de CPU do PBKDF2 no plano gratuito, D1 remoto, cookie com HTTPS), dois computadores, controle
+  físico nas telas de conta, celular.
+- **Pendente:** publicar (espera o OK do usuário; comandos em `servidor/LEIAME.md`); depois apagar o Worker antigo `nc-salas`.

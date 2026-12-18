@@ -974,6 +974,11 @@ fichas precisa atualizar as âncoras da folha.
 - **Kidōmaru/Tayuya rodada 6 (2026-12-16, Frente 4):** `flecha.tiros [t...]`, `flecha.arco`, `flecha.leque n`, `flecha.sprite`, `flecha.atordoamento`; `flechaCarregada.solta` (tique do golpe); `aranha.anda` + velocidade/alcancePerto/danoGarra/teiaLonge/recargaTeia/recargaGarra; `vermes.esperaDanca`. Folhas opcionais: fx:kido_impacto, kido_carga, kido_disparo, kido_flecha_gigante, tayu_doki1..3, tayu_impacto.
 - **Sakon rodada 6 (2026-12-16, Frente 4):** forma `animEntrada2`/`quadrosEntrada2` (segunda tira de entrada emendada); `dupla { dx, dy, dyGolpe, passo, dano, atraso, alcanceExtra }`; golpe `ukonAtraso`; `rashomon.alturaFolha`, `rashomon.duplo` + espera/queda/deitado/raioQueda. `fxAcerto` cuja folha não existe cai no impacto padrão. Folhas opcionais: fx:sakon_acerto; fx:sakon_rashomon é escalada pela altura.
 - Amplificação (2026-12-16, Selo 1 do Sasuke): `prefixo` (como a forma: enquanto ligada, sem forma, cada anim usa `<prefixo><nome>` se a tira existir) e `animSaida` + `quadrosSaida` (tocada quando ela acaba sozinha, por tempo ou chakra, em pé e livre).
+- **Contas (Frente 3, 2026-12-18):** o servidor é um Worker único (`servidor/`, config em `tools/publicar/wrangler.jsonc`): site + `/salas/` + `/api/conta/`.
+  O save local ganhou `conta: { email, revisao, sujo }` (só deste aparelho; as opções e esse registro não vão para a conta) e
+  `Save.gravar(silencioso)`, `Save.aoGravar`, `Save.paraConta()`, `Save.deConta()`, `Save.vazio()`, `Save.carregado`. `src/meta/Conta.js` cuida
+  do login e do envio; sem servidor de contas o menu não mostra CONTA. `data/ui/rede.json` não mudou; no site publicado o
+  `rede_publicado.json` aponta para o próprio endereço. Detalhes e como publicar: `servidor/LEIAME.md`.
 
 ## Áudio dos repositórios — elenco ampliado
 - data/audio/sons.json seleciona 85 chaves de efeitos/vozes provenientes dos repositórios do usuário; arquivos e hashes em data/audio/fontes.json. Audios CC0 antigos são preservados no disco.
