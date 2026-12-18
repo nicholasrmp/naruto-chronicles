@@ -1,0 +1,365 @@
+{
+ "_sobre": "Akamaru (2026-12-13): companheiro do Kiba. Guarda do ChatGPT (folha 327, filhote ~31 px) + animações do PixelLab (pixminimax a partir do quadro 0 da guarda, 96x64, patas em y=60). Jobs em efeitos personagens/akamaru/pl/jobs.txt.",
+ "_quadro": {
+  "largura": 96,
+  "altura": 64,
+  "chao": 60,
+  "centroBruto": 50,
+  "peBruto": 60
+ },
+ "parado": {
+  "quadros": [
+   [
+    "guarda",
+    0
+   ],
+   [
+    "guarda",
+    1
+   ],
+   [
+    "guarda",
+    2
+   ],
+   [
+    "guarda",
+    3
+   ]
+  ],
+  "fps": 5,
+  "repetir": true
+ },
+ "andar": {
+  "quadros": [
+   [
+    "andar",
+    1
+   ],
+   [
+    "andar",
+    2
+   ],
+   [
+    "andar",
+    3
+   ],
+   [
+    "andar",
+    4
+   ],
+   [
+    "andar",
+    5
+   ],
+   [
+    "andar",
+    6
+   ],
+   [
+    "andar",
+    7
+   ],
+   [
+    "andar",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": true
+ },
+ "correr": {
+  "quadros": [
+   [
+    "correr",
+    1
+   ],
+   [
+    "correr",
+    2
+   ],
+   [
+    "correr",
+    3
+   ],
+   [
+    "correr",
+    4
+   ],
+   [
+    "correr",
+    5
+   ],
+   [
+    "correr",
+    6
+   ],
+   [
+    "correr",
+    7
+   ],
+   [
+    "correr",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": true
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "pulo",
+    1
+   ],
+   [
+    "pulo",
+    2
+   ],
+   [
+    "pulo",
+    3
+   ],
+   [
+    "pulo",
+    4
+   ],
+   [
+    "pulo",
+    5
+   ],
+   [
+    "pulo",
+    6
+   ],
+   [
+    "pulo",
+    7
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro",
+  "apagar": {
+   "6": [
+    [
+     0,
+     40,
+     39,
+     63
+    ]
+   ]
+  }
+ },
+ "morder": {
+  "quadros": [
+   [
+    "morder",
+    1
+   ],
+   [
+    "morder",
+    2
+   ],
+   [
+    "morder",
+    3
+   ],
+   [
+    "morder",
+    4
+   ],
+   [
+    "morder",
+    5
+   ],
+   [
+    "morder",
+    6
+   ],
+   [
+    "morder",
+    7
+   ],
+   [
+    "morder",
+    8
+   ]
+  ],
+  "fps": 16,
+  "repetir": false
+ },
+ "garra": {
+  "quadros": [
+   [
+    "garra",
+    1
+   ],
+   [
+    "garra",
+    2
+   ],
+   [
+    "garra",
+    3
+   ],
+   [
+    "garra",
+    4
+   ],
+   [
+    "garra",
+    5
+   ],
+   [
+    "garra",
+    6
+   ],
+   [
+    "garra",
+    7
+   ],
+   [
+    "garra",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false
+ },
+ "marcar": {
+  "quadros": [
+   [
+    "marcar",
+    1
+   ],
+   [
+    "marcar",
+    2
+   ],
+   [
+    "marcar",
+    3
+   ],
+   [
+    "marcar",
+    4
+   ],
+   [
+    "marcar",
+    5
+   ],
+   [
+    "marcar",
+    6
+   ],
+   [
+    "marcar",
+    7
+   ],
+   [
+    "marcar",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false
+ },
+ "latir": {
+  "quadros": [
+   [
+    "latir",
+    1
+   ],
+   [
+    "latir",
+    2
+   ],
+   [
+    "latir",
+    3
+   ],
+   [
+    "latir",
+    4
+   ],
+   [
+    "latir",
+    5
+   ],
+   [
+    "latir",
+    6
+   ],
+   [
+    "latir",
+    7
+   ],
+   [
+    "latir",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": true
+ },
+ "dano": {
+  "quadros": [
+   [
+    "dano",
+    1
+   ],
+   [
+    "dano",
+    2
+   ],
+   [
+    "dano",
+    3
+   ],
+   [
+    "dano",
+    4
+   ]
+  ],
+  "fps": 12,
+  "repetir": false
+ },
+ "caido": {
+  "quadros": [
+   [
+    "caido",
+    1
+   ],
+   [
+    "caido",
+    2
+   ],
+   [
+    "caido",
+    3
+   ],
+   [
+    "caido",
+    4
+   ],
+   [
+    "caido",
+    5
+   ],
+   [
+    "caido",
+    6
+   ],
+   [
+    "caido",
+    7
+   ],
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false
+ }
+}

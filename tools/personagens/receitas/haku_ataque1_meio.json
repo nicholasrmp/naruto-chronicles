@@ -1,0 +1,5 @@
+{"base": "assets/characters/haku/_referencia/base_guarda_176.png", "saida": "assets/characters/haku/_referencia/quadros/acerto1_1.png",
+ "apagar": [[101,72,118,99]],
+ "colar": [{"de": "assets/characters/haku/_referencia/quadros/ataque1b_4.png", "ret": [106,78,124,95], "dx": -4, "dy": 0},
+           {"de": "assets/characters/haku/_referencia/quadros/ataque1b_4.png", "ret": [134,78,152,95], "dx": -14, "dy": 0}],
+ "bordear": [[100,92,103,100]]}

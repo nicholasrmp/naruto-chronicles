@@ -1,0 +1,450 @@
+{
+ "_sobre": "Bandido de porrete (inimigo comum). Quadros soltos em assets/characters/bandido_porrete/_referencia/quadros/. Montar: python tools/personagens/montar_soltos.py bandido_porrete --json",
+ "_quadro": {
+  "largura": 160,
+  "altura": 160,
+  "chao": 155,
+  "centroBruto": 88,
+  "peBruto": 150,
+  "semRosa": false,
+  "escala": 1.2
+ },
+ "parado": {
+  "quadros": [
+   [
+    "parado",
+    0
+   ],
+   [
+    "parado",
+    1
+   ],
+   [
+    "parado",
+    2
+   ],
+   [
+    "parado",
+    3
+   ]
+  ],
+  "fps": 6,
+  "repetir": true
+ },
+ "andar": {
+  "quadros": [
+   [
+    "andar2",
+    1
+   ],
+   [
+    "andar2",
+    2
+   ],
+   [
+    "andar2",
+    3
+   ],
+   [
+    "andar2",
+    4
+   ],
+   [
+    "andar2",
+    5
+   ],
+   [
+    "andar2",
+    6
+   ],
+   [
+    "andar2",
+    7
+   ],
+   [
+    "andar2",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "ataque1b",
+    1
+   ],
+   [
+    "ataque1b",
+    3
+   ],
+   [
+    "ataque1b",
+    6
+   ],
+   [
+    "ataque1b",
+    7
+   ],
+   [
+    "ataque1b",
+    8
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 150,
+   "1": 100,
+   "2": 33,
+   "4": 50
+  },
+  "semBrancoChao": 141,
+  "semCor": [],
+  "apagar": {
+   "1": [
+    [
+     152,
+     100,
+     175,
+     140
+    ]
+   ]
+  },
+  "trocarCor": {
+   "1": [
+    {
+     "ret": [
+      126,
+      98,
+      176,
+      150
+     ],
+     "de": [
+      190,
+      90,
+      0,
+      255,
+      215,
+      125
+     ],
+     "para": null
+    },
+    {
+     "ret": [
+      90,
+      118,
+      126,
+      150
+     ],
+     "de": [
+      200,
+      100,
+      0,
+      255,
+      215,
+      110
+     ],
+     "para": null
+    }
+   ]
+  }
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "ataque2",
+    1
+   ],
+   [
+    "ataque2",
+    4
+   ],
+   [
+    "ataque2",
+    6
+   ],
+   [
+    "ataque2",
+    7
+   ],
+   [
+    "ataque2",
+    8
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 133,
+   "1": 83,
+   "4": 50
+  },
+  "semBrancoChao": 141
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "defesa",
+    4
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "dano": {
+  "quadros": [
+   [
+    "dano2",
+    3
+   ],
+   [
+    "dano2",
+    5
+   ],
+   [
+    "dano2",
+    7
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "semCor": [],
+  "apagar": {},
+  "trocarCor": {
+   "0": [
+    {
+     "ret": [
+      90,
+      20,
+      176,
+      110
+     ],
+     "de": [
+      200,
+      90,
+      0,
+      255,
+      210,
+      60
+     ],
+     "para": null
+    }
+   ],
+   "1": [
+    {
+     "ret": [
+      90,
+      20,
+      176,
+      110
+     ],
+     "de": [
+      200,
+      90,
+      0,
+      255,
+      210,
+      60
+     ],
+     "para": null
+    }
+   ],
+   "2": [
+    {
+     "ret": [
+      90,
+      20,
+      176,
+      110
+     ],
+     "de": [
+      200,
+      90,
+      0,
+      255,
+      210,
+      60
+     ],
+     "para": null
+    }
+   ]
+  }
+ },
+ "caido": {
+  "quadros": [
+   [
+    "caido2",
+    2
+   ],
+   [
+    "caido2",
+    3
+   ],
+   [
+    "caido2",
+    4
+   ],
+   [
+    "caido2",
+    5
+   ],
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro",
+  "semCor": [],
+  "apagar": {
+   "3": [
+    [
+     157,
+     110,
+     175,
+     135
+    ]
+   ]
+  }
+ },
+ "ko": {
+  "quadros": [
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 1,
+  "repetir": false,
+  "chao": "por_quadro",
+  "apagar": {
+   "0": [
+    [
+     144,
+     118,
+     175,
+     126
+    ],
+    [
+     150,
+     127,
+     175,
+     152
+    ],
+    [
+     130,
+     149,
+     142,
+     156
+    ]
+   ]
+  }
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "levantando",
+    1
+   ],
+   [
+    "levantando",
+    2
+   ],
+   [
+    "levantando",
+    3
+   ],
+   [
+    "levantando",
+    4
+   ],
+   [
+    "levantando",
+    5
+   ],
+   [
+    "levantando",
+    6
+   ],
+   [
+    "levantando",
+    7
+   ],
+   [
+    "levantando",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "pulo2",
+    3
+   ],
+   [
+    "pulo2",
+    5
+   ]
+  ],
+  "fps": 8,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "0": 63
+  }
+ },
+ "pouso": {
+  "quadros": [
+   [
+    "pulo2",
+    1
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "jutsu": {
+  "quadros": [
+   [
+    "especial",
+    1
+   ],
+   [
+    "especial",
+    2
+   ],
+   [
+    "especial",
+    3
+   ],
+   [
+    "especial",
+    4
+   ],
+   [
+    "especial",
+    6
+   ],
+   [
+    "especial",
+    8
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "3": 100,
+   "5": 50
+  },
+  "semBrancoChao": 141,
+  "semCor": []
+ }
+}

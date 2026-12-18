@@ -1,0 +1,1447 @@
+{
+  "id": "itachi",
+  "herda": "genin",
+  "nome": "Itachi Uchiha",
+  "nomeCurto": "Itachi",
+  "cor": "#2a2a34",
+  "descricao": "???",
+  "folhas": {
+    "andar": {
+      "imagem": "assets/characters/itachi/andar.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "correr": {
+      "imagem": "assets/characters/itachi/correr.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "pulo": {
+      "imagem": "assets/characters/itachi/pulo.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "pouso": {
+      "imagem": "assets/characters/itachi/pouso.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "ataque1": {
+      "imagem": "assets/characters/itachi/ataque1.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "aereo": {
+      "imagem": "assets/characters/itachi/aereo.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "defesa": {
+      "imagem": "assets/characters/itachi/defesa.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "dano": {
+      "imagem": "assets/characters/itachi/dano.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "caido": {
+      "imagem": "assets/characters/itachi/caido.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "levantando": {
+      "imagem": "assets/characters/itachi/levantando.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "parado": {
+      "imagem": "assets/characters/itachi/parado.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "carregar": {
+      "imagem": "assets/characters/itachi/carregar.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "vitoria": {
+      "imagem": "assets/characters/itachi/vitoria.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "ataque2": {
+      "imagem": "assets/characters/itachi/ataque2.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "ataque3": {
+      "imagem": "assets/characters/itachi/ataque3.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "gokakyu": {
+      "imagem": "assets/characters/itachi/gokakyu.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "hosenka": {
+      "imagem": "assets/characters/itachi/hosenka.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "contra_corvos": {
+      "imagem": "assets/characters/itachi/contra_corvos.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "combo_uchiha": {
+      "imagem": "assets/characters/itachi/combo_uchiha.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 136
+    },
+    "chuva_shurikens": {
+      "imagem": "assets/characters/itachi/chuva_shurikens.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "genjutsu_corvos": {
+      "imagem": "assets/characters/itachi/genjutsu_corvos.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "karasu_bunshin": {
+      "imagem": "assets/characters/itachi/karasu_bunshin.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 136
+    },
+    "amaterasu": {
+      "imagem": "assets/characters/itachi/amaterasu.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "tsukuyomi": {
+      "imagem": "assets/characters/itachi/tsukuyomi.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "corrida_ataque": {
+      "imagem": "assets/characters/itachi/corrida_ataque.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "bote": {
+      "imagem": "assets/characters/itachi/bote.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "giro_baixo": {
+      "imagem": "assets/characters/itachi/giro_baixo.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "chute_forte": {
+      "imagem": "assets/characters/itachi/chute_forte.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "revoada": {
+      "imagem": "assets/characters/itachi/revoada.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "jutsu": {
+      "imagem": "assets/characters/itachi/jutsu.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "especial": {
+      "imagem": "assets/characters/itachi/especial.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "contra_corvos_golpe": {
+      "imagem": "assets/characters/itachi/contra_corvos_golpe.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "ko": {
+      "imagem": "assets/characters/itachi/ko.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "susanoo_surgir": {
+      "imagem": "assets/characters/itachi/susanoo/surgir.png",
+      "larguraQuadro": 368,
+      "alturaQuadro": 388
+    },
+    "susanoo_parado": {
+      "imagem": "assets/characters/itachi/susanoo/parado.png",
+      "larguraQuadro": 518,
+      "alturaQuadro": 500
+    },
+    "susanoo_sumir": {
+      "imagem": "assets/characters/itachi/susanoo/sumir.png",
+      "larguraQuadro": 368,
+      "alturaQuadro": 388
+    },
+    "susanoo_escudo": {
+      "imagem": "assets/characters/itachi/susanoo/escudo.png",
+      "larguraQuadro": 518,
+      "alturaQuadro": 500
+    },
+    "susanoo_corte": {
+      "imagem": "assets/characters/itachi/susanoo/corte.png",
+      "larguraQuadro": 518,
+      "alturaQuadro": 500
+    },
+    "susanoo_corte_sobe": {
+      "imagem": "assets/characters/itachi/susanoo/corte_sobe.png",
+      "larguraQuadro": 518,
+      "alturaQuadro": 500
+    },
+    "susanoo_soco": {
+      "imagem": "assets/characters/itachi/susanoo/soco.png",
+      "larguraQuadro": 518,
+      "alturaQuadro": 500
+    },
+    "susanoo_investida": {
+      "imagem": "assets/characters/itachi/susanoo/investida.png",
+      "larguraQuadro": 518,
+      "alturaQuadro": 500
+    },
+    "susanoo_magatama": {
+      "imagem": "assets/characters/itachi/susanoo/magatama.png",
+      "larguraQuadro": 518,
+      "alturaQuadro": 500
+    },
+    "susanoo_selamento": {
+      "imagem": "assets/characters/itachi/susanoo/selamento.png",
+      "larguraQuadro": 518,
+      "alturaQuadro": 500
+    },
+    "susanoo_esq_surgir": {
+      "imagem": "assets/characters/itachi/susanoo/esq_surgir.png",
+      "larguraQuadro": 368,
+      "alturaQuadro": 388
+    },
+    "susanoo_esq_parado": {
+      "imagem": "assets/characters/itachi/susanoo/esq_parado.png",
+      "larguraQuadro": 368,
+      "alturaQuadro": 388
+    },
+    "susanoo_esq_soco": {
+      "imagem": "assets/characters/itachi/susanoo/esq_soco.png",
+      "larguraQuadro": 368,
+      "alturaQuadro": 388
+    },
+    "susanoo_esq_garra": {
+      "imagem": "assets/characters/itachi/susanoo/esq_garra.png",
+      "larguraQuadro": 368,
+      "alturaQuadro": 388
+    },
+    "susanoo_esq_escudo": {
+      "imagem": "assets/characters/itachi/susanoo/esq_escudo.png",
+      "larguraQuadro": 368,
+      "alturaQuadro": 388
+    },
+    "susanoo_esq_agarrar": {
+      "imagem": "assets/characters/itachi/susanoo/esq_agarrar.png",
+      "larguraQuadro": 368,
+      "alturaQuadro": 388
+    },
+    "susanoo_esq_sumir": {
+      "imagem": "assets/characters/itachi/susanoo/esq_sumir.png",
+      "larguraQuadro": 368,
+      "alturaQuadro": 388
+    },
+    "susanoo_esq_completar": {
+      "imagem": "assets/characters/itachi/susanoo/esq_completar.png",
+      "larguraQuadro": 368,
+      "alturaQuadro": 388
+    },
+    "susanoo_completo_voltar": {
+      "imagem": "assets/characters/itachi/susanoo/completo_voltar.png",
+      "larguraQuadro": 368,
+      "alturaQuadro": 388
+    },
+    "susanoo_expansao": {
+      "imagem": "assets/characters/itachi/susanoo/expansao.png",
+      "larguraQuadro": 518,
+      "alturaQuadro": 500
+    },
+    "tsukuyomi_kunai": {
+      "imagem": "assets/characters/itachi/tsukuyomi_kunai.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "tsukuyomi_parado": {
+      "imagem": "assets/characters/itachi/tsukuyomi_parado.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "mangekyo_c1": {
+      "imagem": "assets/characters/itachi/mangekyo_c1.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "mangekyo_c2": {
+      "imagem": "assets/characters/itachi/mangekyo_c2.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "mangekyo_c3": {
+      "imagem": "assets/characters/itachi/mangekyo_c3.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "mangekyo_c4": {
+      "imagem": "assets/characters/itachi/mangekyo_c4.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "mangekyo_c5": {
+      "imagem": "assets/characters/itachi/mangekyo_c5.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "mangekyo_c6": {
+      "imagem": "assets/characters/itachi/mangekyo_c6.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "mangekyo_c7": {
+      "imagem": "assets/characters/itachi/mangekyo_c7.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "mangekyo_c8": {
+      "imagem": "assets/characters/itachi/mangekyo_c8.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "mangekyo_c9": {
+      "imagem": "assets/characters/itachi/mangekyo_c9.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "sharingan_c1": {
+      "imagem": "assets/characters/itachi/sharingan_c1.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "sharingan_c2": {
+      "imagem": "assets/characters/itachi/sharingan_c2.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "sharingan_c3": {
+      "imagem": "assets/characters/itachi/sharingan_c3.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "sharingan_c4": {
+      "imagem": "assets/characters/itachi/sharingan_c4.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "sharingan_c5": {
+      "imagem": "assets/characters/itachi/sharingan_c5.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    }
+  },
+  "animacoes": {
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 9,
+      "repetir": true
+    },
+    "correr": {
+      "folha": "correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "pulo": {
+      "folha": "pulo",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "2": 83
+      }
+    },
+    "pouso": {
+      "folha": "pouso",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 30,
+      "repetir": false,
+      "segurar": {
+        "1": 33
+      }
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 13.33,
+      "repetir": false
+    },
+    "aereo": {
+      "folha": "aereo",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 30,
+      "repetir": false,
+      "segurar": {
+        "2": 17
+      }
+    },
+    "defesa": {
+      "folha": "defesa",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 30,
+      "repetir": false
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 22,
+      "repetir": false,
+      "segurar": {
+        "0": 33
+      }
+    },
+    "caido": {
+      "folha": "caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 13,
+      "repetir": false
+    },
+    "levantando": {
+      "folha": "levantando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 26,
+      "repetir": false
+    },
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": true
+    },
+    "carregar": {
+      "folha": "carregar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 4,
+      "repetir": true
+    },
+    "vitoria": {
+      "folha": "vitoria",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 5,
+      "repetir": false,
+      "segurar": {
+        "2": 150,
+        "3": 200,
+        "4": 200,
+        "5": 600
+      }
+    },
+    "ataque2": {
+      "folha": "ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 17,
+      "repetir": false
+    },
+    "ataque3": {
+      "folha": "ataque3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "gokakyu": {
+      "folha": "gokakyu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "6": 133
+      }
+    },
+    "hosenka": {
+      "folha": "hosenka",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 15,
+      "repetir": false
+    },
+    "contra_corvos": {
+      "folha": "contra_corvos",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 6,
+      "repetir": false
+    },
+    "combo_uchiha": {
+      "folha": "combo_uchiha",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 7.33,
+      "repetir": false
+    },
+    "chuva_shurikens": {
+      "folha": "chuva_shurikens",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "genjutsu_corvos": {
+      "folha": "genjutsu_corvos",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "karasu_bunshin": {
+      "folha": "karasu_bunshin",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 7.33,
+      "repetir": false
+    },
+    "amaterasu": {
+      "folha": "amaterasu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 5.33,
+      "repetir": false,
+      "segurar": {
+        "5": 100
+      }
+    },
+    "tsukuyomi": {
+      "folha": "tsukuyomi",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 6.67,
+      "repetir": false
+    },
+    "corrida_ataque": {
+      "folha": "corrida_ataque",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 13,
+      "repetir": false
+    },
+    "bote": {
+      "folha": "bote",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 10.67,
+      "repetir": false
+    },
+    "giro_baixo": {
+      "folha": "giro_baixo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "chute_forte": {
+      "folha": "chute_forte",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "revoada": {
+      "folha": "revoada",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "jutsu": {
+      "folha": "jutsu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "6": 133
+      }
+    },
+    "especial": {
+      "folha": "especial",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 6,
+      "repetir": false
+    },
+    "contra_corvos_golpe": {
+      "folha": "contra_corvos_golpe",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 11.33,
+      "repetir": false
+    },
+    "ko": {
+      "folha": "ko",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "susanoo_surgir": {
+      "folha": "susanoo_surgir",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "susanoo_parado": {
+      "folha": "susanoo_parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": true
+    },
+    "susanoo_sumir": {
+      "folha": "susanoo_sumir",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "susanoo_escudo": {
+      "folha": "susanoo_escudo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "susanoo_corte": {
+      "folha": "susanoo_corte",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "susanoo_corte_sobe": {
+      "folha": "susanoo_corte_sobe",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "susanoo_soco": {
+      "folha": "susanoo_soco",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "susanoo_investida": {
+      "folha": "susanoo_investida",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "susanoo_magatama": {
+      "folha": "susanoo_magatama",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "susanoo_selamento": {
+      "folha": "susanoo_selamento",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "susanoo_esq_surgir": {
+      "folha": "susanoo_esq_surgir",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "susanoo_esq_parado": {
+      "folha": "susanoo_esq_parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": true
+    },
+    "susanoo_esq_soco": {
+      "folha": "susanoo_esq_soco",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "susanoo_esq_garra": {
+      "folha": "susanoo_esq_garra",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "susanoo_esq_escudo": {
+      "folha": "susanoo_esq_escudo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "susanoo_esq_agarrar": {
+      "folha": "susanoo_esq_agarrar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "susanoo_esq_sumir": {
+      "folha": "susanoo_esq_sumir",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "susanoo_esq_completar": {
+      "folha": "susanoo_esq_completar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "susanoo_completo_voltar": {
+      "folha": "susanoo_completo_voltar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "susanoo_expansao": {
+      "folha": "susanoo_expansao",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "tsukuyomi_kunai": {
+      "folha": "tsukuyomi_kunai",
+      "quadros": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "fps": 13.33,
+      "repetir": false
+    },
+    "tsukuyomi_parado": {
+      "folha": "tsukuyomi_parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": true
+    },
+    "mangekyo_c1": {
+      "folha": "mangekyo_c1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "3": 80
+      }
+    },
+    "mangekyo_c2": {
+      "folha": "mangekyo_c2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "3": 80
+      }
+    },
+    "mangekyo_c3": {
+      "folha": "mangekyo_c3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "4": 80
+      }
+    },
+    "mangekyo_c4": {
+      "folha": "mangekyo_c4",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "4": 80
+      }
+    },
+    "mangekyo_c5": {
+      "folha": "mangekyo_c5",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "1": 120,
+        "2": 150
+      }
+    },
+    "mangekyo_c6": {
+      "folha": "mangekyo_c6",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "1": 150
+      }
+    },
+    "mangekyo_c7": {
+      "folha": "mangekyo_c7",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "4": 80
+      }
+    },
+    "mangekyo_c8": {
+      "folha": "mangekyo_c8",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "4": 100
+      }
+    },
+    "mangekyo_c9": {
+      "folha": "mangekyo_c9",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 10,
+      "repetir": false,
+      "segurar": {
+        "2": 200,
+        "3": 300
+      }
+    },
+    "sharingan_c1": {
+      "folha": "sharingan_c1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "3": 60
+      }
+    },
+    "sharingan_c2": {
+      "folha": "sharingan_c2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "3": 70
+      }
+    },
+    "sharingan_c3": {
+      "folha": "sharingan_c3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "2": 60
+      }
+    },
+    "sharingan_c4": {
+      "folha": "sharingan_c4",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "3": 60
+      }
+    },
+    "sharingan_c5": {
+      "folha": "sharingan_c5",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "1": 80
+      }
+    }
+  },
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.5,
+    "origemY": 0.97059,
+    "olhaEsquerda": false
+  },
+  "retrato": "assets/characters/itachi/retrato.png"
+}

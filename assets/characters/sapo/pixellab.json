@@ -1,0 +1,23 @@
+{
+  "nome": "Sapo da invocação (Kuchiyose do Naruto)",
+  "origem": "ChatGPT (automação pelo navegador do app, 2026-12-03): efeitos personagens/28. sapo_vistas.png = _referencia/chatgpt_4vistas.png → vista de perfil (_referencia/vista_direita.png) → image_to_pixelart sem 'faithful', 142×142 (job de8ba3c7-2914-48da-bdd1-cb889de51f55) → _referencia/quadro_base_192.png",
+  "animacoes": {
+    "parado": {
+      "job": "97a8cba7-bd84-4df5-b61f-8159c1a3def4",
+      "modo": "animate_image_pixminimax 4 quadros, 192×192, último quadro preso ao primeiro",
+      "quadros": "[0,1,2,3]"
+    },
+    "preparo": {
+      "job": "4c9a3614-917f-4c50-acb1-e450f7e74ca5",
+      "modo": "animate_image_pixminimax 4 quadros de pulo_1 até pulo_2 (quadros ergue_0..4)",
+      "quadros": "ergue [0,1,3,4]"
+    },
+    "pulo": {
+      "job": "4422e6d0-34f8-4018-9f12-8cae6c68698a",
+      "modo": "animate_image_pixminimax 8 quadros de pulo_2 até pulo_7 (quadros voo_0..8)",
+      "quadros": "voo [2,3,4,6,7]; 4 px de folga sob os pés (origem 188/192)"
+    }
+  },
+  "montagem": "python tools/personagens/montar_sapo.py (quadros em _referencia/quadros/)",
+  "descartado": "1ª versão com o sapo sentado de 184 px (px_livre.png 208×208, jobs c5bf352e…/1cf8e9bd…/be4c13b0…): grande demais para a tela de 360 px; tiras em _antigo/v1_184px, quadros em _referencia/quadros_184. Conversão 'faithful' (px_fiel.png, job 4a297c2f…) descartada: cores lavadas."
+}

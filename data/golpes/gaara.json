@@ -1,0 +1,598 @@
+{
+  "id": "gaara",
+  "atributos": {
+    "vida": 1300,
+    "ataque": 110,
+    "defesa": 55,
+    "velocidade": 78,
+    "chakra": 140
+  },
+  "golpes": {
+    "ataque1": {
+      "nome": "Chicote de areia",
+      "anim": "ataque1",
+      "inicio": 9,
+      "ativo": 5,
+      "recuperacao": 12,
+      "dano": 30,
+      "empurrao": 6,
+      "caixa": {
+        "x": 14,
+        "largura": 76,
+        "profundidade": 18
+      },
+      "proximo": "ataque2",
+      "fxGolpe": [
+        {
+          "chave": "fx:areia_chicote",
+          "quadro": 2,
+          "x": 8,
+          "y": 56,
+          "origemX": 0
+        }
+      ]
+    },
+    "ataque2": {
+      "nome": "Chicote de volta",
+      "anim": "ataque2",
+      "inicio": 8,
+      "ativo": 5,
+      "recuperacao": 13,
+      "dano": 32,
+      "empurrao": 6,
+      "caixa": {
+        "x": 14,
+        "largura": 76,
+        "profundidade": 18
+      },
+      "proximo": "ataque3",
+      "fxGolpe": [
+        {
+          "chave": "fx:areia_chicote2",
+          "quadro": 1,
+          "x": 8,
+          "y": 60,
+          "origemX": 0
+        }
+      ]
+    },
+    "ataque3": {
+      "nome": "Punho de areia",
+      "anim": "ataque3",
+      "inicio": 10,
+      "ativo": 5,
+      "recuperacao": 11,
+      "dano": 55,
+      "empurrao": 24,
+      "derruba": true,
+      "tremor": 0.01,
+      "pausa": 6,
+      "caixa": {
+        "x": 20,
+        "largura": 76,
+        "profundidade": 20,
+        "alturaMax": 70
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:areia_punho",
+          "quadro": 3,
+          "x": 8,
+          "y": 52,
+          "origemX": 0
+        }
+      ]
+    },
+    "especial": {
+      "provisorio": true,
+      "cooldown": 8,
+      "nome": "Defesa Absoluta",
+      "anim": "defesa_absoluta",
+      "naoCopiavel": true,
+      "inicio": 10,
+      "ativo": 10,
+      "recuperacao": 32,
+      "dano": 0,
+      "custoChakra": 40,
+      "ganhoChakra": 0,
+      "caixa": null,
+      "barreira": {
+        "duracao": 5,
+        "raio": 60,
+        "reducao": 0.7,
+        "bloqueia": true,
+        "fx": {
+          "chave": "fx:areia_cupula",
+          "segura": [
+            4,
+            5
+          ]
+        }
+      }
+    },
+    "jutsu": {
+      "provisorio": true,
+      "cooldown": 3,
+      "nome": "Rajada de Areia",
+      "anim": "rajada_areia",
+      "naoCopiavel": true,
+      "inicio": 12,
+      "ativo": 4,
+      "recuperacao": 19,
+      "dano": 40,
+      "custoChakra": 15,
+      "empurrao": 8,
+      "pausa": 3,
+      "ganhoChakra": 0,
+      "caixa": null,
+      "projetil": {
+        "forma": "bola",
+        "cor": "#c8a060",
+        "velocidade": 340,
+        "alcance": 260,
+        "quantidade": 1,
+        "raio": 18,
+        "altura": 52,
+        "profundidade": 16,
+        "eventoProprio": true,
+        "sprite": "fx:areia_rajada"
+      }
+    },
+    "sequencia": {
+      "provisorio": true,
+      "cooldown": 3,
+      "nome": "Braço de Areia",
+      "anim": "braco_areia",
+      "naoCopiavel": true,
+      "inicio": 18,
+      "ativo": 12,
+      "recuperacao": 8,
+      "dano": 45,
+      "custoChakra": 12,
+      "acertos": 3,
+      "intervaloAcerto": 5,
+      "derruba": true,
+      "empurrao": 30,
+      "empurraoParcial": 2,
+      "pausa": 5,
+      "tremor": 0.01,
+      "ganhoChakra": 1,
+      "parcial": [
+        {
+          "dano": 22
+        },
+        {
+          "dano": 24
+        }
+      ],
+      "caixa": {
+        "x": 20,
+        "largura": 90,
+        "profundidade": 20,
+        "alturaMax": 70
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:areia_mao",
+          "quadro": 0,
+          "x": 62,
+          "y": 0,
+          "chao": true
+        }
+      ]
+    },
+    "sequencia_cima": {
+      "provisorio": true,
+      "cooldown": 4,
+      "nome": "Pilar de Areia",
+      "anim": "pilar_areia",
+      "naoCopiavel": true,
+      "inicio": 27,
+      "ativo": 6,
+      "recuperacao": 8,
+      "dano": 45,
+      "custoChakra": 18,
+      "derruba": true,
+      "lanca": 520,
+      "empurrao": 0,
+      "pausa": 6,
+      "tremor": 0.012,
+      "ganhoChakra": 0,
+      "aviso": {
+        "quadros": 12,
+        "fx": "fx:areia_aviso",
+        "escala": 0.45,
+        "escalaY": 0.6
+      },
+      "naAlvo": true,
+      "caixa": {
+        "x": -20,
+        "largura": 40,
+        "profundidade": 18,
+        "alturaMax": 120
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:areia_pilar",
+          "quadro": 9,
+          "noAlvo": true,
+          "chao": true,
+          "segura": [
+            4,
+            5
+          ],
+          "soltaEm": 38
+        }
+      ],
+      "quedaReta": true
+    },
+    "sequencia_baixo": {
+      "provisorio": true,
+      "cooldown": 6,
+      "nome": "Sabaku Kyū",
+      "anim": "sabaku_kyu",
+      "naoCopiavel": true,
+      "inicio": 12,
+      "ativo": 6,
+      "recuperacao": 24,
+      "dano": 15,
+      "custoChakra": 25,
+      "empurrao": 0,
+      "pausa": 4,
+      "tremor": 0.008,
+      "ganhoChakra": 0,
+      "status": [
+        {
+          "tipo": "amarrado",
+          "duracao": 3
+        }
+      ],
+      "caixa": null,
+      "prisao": {
+        "alcance": 240,
+        "max": 3,
+        "visual": "areia"
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:areia_caixao",
+          "quadro": 13,
+          "nosPresos": true,
+          "chao": true,
+          "segura": [
+            4,
+            7
+          ],
+          "enquantoStatus": "amarrado",
+          "fecha": false
+        }
+      ]
+    },
+    "sequencia_pulo": {
+      "provisorio": true,
+      "cooldown": 3,
+      "nome": "Investida de Areia",
+      "anim": "investida_areia",
+      "naoCopiavel": true,
+      "inicio": 6,
+      "ativo": 18,
+      "recuperacao": 11,
+      "dano": 40,
+      "custoChakra": 15,
+      "derruba": true,
+      "empurrao": 26,
+      "avanco": 170,
+      "avancoExato": true,
+      "pausa": 5,
+      "tremor": 0.01,
+      "ganhoChakra": 0,
+      "caixa": {
+        "x": 4,
+        "largura": 50,
+        "profundidade": 20,
+        "alturaMax": 60
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:areia_surfe",
+          "quadro": 6,
+          "x": 8,
+          "y": 0,
+          "chao": true,
+          "segue": true
+        }
+      ]
+    },
+    "sequencia_cima_pulo": {
+      "provisorio": true,
+      "cooldown": 7,
+      "nome": "Sabaku Sōsō",
+      "anim": "sabaku_soso",
+      "naoCopiavel": true,
+      "inicio": 8,
+      "ativo": 24,
+      "recuperacao": 8,
+      "dano": 15,
+      "custoChakra": 40,
+      "empurrao": 0,
+      "pausa": 4,
+      "tremor": 0.008,
+      "ganhoChakra": 0,
+      "status": [
+        {
+          "tipo": "amarrado",
+          "duracao": 1
+        }
+      ],
+      "caixa": null,
+      "prisao": {
+        "alcance": 260,
+        "max": 3,
+        "segundaEm": 21,
+        "segundo": {
+          "dano": 80,
+          "derruba": true
+        },
+        "visual": "areia"
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:areia_funeral",
+          "quadro": 9,
+          "nosPresos": true,
+          "chao": true
+        }
+      ]
+    },
+    "sequencia_baixo_pulo": {
+      "provisorio": true,
+      "cooldown": 8,
+      "nome": "Ryūsa Bakuryū",
+      "anim": "ryusa_bakuryu",
+      "naoCopiavel": true,
+      "inicio": 24,
+      "ativo": 18,
+      "recuperacao": 8,
+      "dano": 50,
+      "custoChakra": 45,
+      "acertos": 3,
+      "intervaloAcerto": 8,
+      "derruba": true,
+      "empurrao": 40,
+      "empurraoParcial": 4,
+      "pausa": 6,
+      "tremor": 0.016,
+      "ganhoChakra": 0,
+      "parcial": [
+        {
+          "dano": 25
+        },
+        {
+          "dano": 25
+        }
+      ],
+      "aviso": {
+        "quadros": 20,
+        "cor": "#c8a060",
+        "fx": "fx:areia_aviso",
+        "escalaY": 1
+      },
+      "caixa": {
+        "x": 10,
+        "largura": 200,
+        "profundidade": 40,
+        "alturaMax": 50
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:areia_onda",
+          "quadro": 8,
+          "x": 50,
+          "y": 0,
+          "chao": true
+        },
+        {
+          "chave": "fx:areia_onda",
+          "quadro": 16,
+          "x": 110,
+          "y": 0,
+          "chao": true
+        },
+        {
+          "chave": "fx:areia_onda",
+          "quadro": 24,
+          "x": 170,
+          "y": 0,
+          "chao": true
+        }
+      ]
+    },
+    "bote": {
+      "nome": "Bote",
+      "anim": "bote",
+      "inicio": 6,
+      "ativo": 7,
+      "recuperacao": 10,
+      "dano": 40,
+      "derruba": true,
+      "empurrao": 22,
+      "pausa": 6,
+      "tremor": 0.005,
+      "avanco": 46,
+      "caixa": {
+        "x": 6,
+        "largura": 48,
+        "profundidade": 16,
+        "alturaMax": 60
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:areia_garra",
+          "quadro": 0,
+          "x": 16,
+          "y": 84,
+          "origemX": 0
+        }
+      ]
+    },
+    "chute_forte": {
+      "nome": "Estouro de areia",
+      "anim": "chute_forte",
+      "inicio": 9,
+      "ativo": 6,
+      "recuperacao": 14,
+      "dano": 42,
+      "derruba": true,
+      "empurrao": 40,
+      "pausa": 7,
+      "tremor": 0.006,
+      "avanco": 24,
+      "caixa": {
+        "x": 10,
+        "largura": 60,
+        "profundidade": 16,
+        "alturaMax": 70
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:areia_estouro",
+          "quadro": 2,
+          "x": 8,
+          "y": 52,
+          "origemX": 0
+        }
+      ]
+    },
+    "giro_baixo": {
+      "nome": "Rasteira de areia",
+      "anim": "giro_baixo",
+      "inicio": 8,
+      "ativo": 10,
+      "recuperacao": 12,
+      "dano": 38,
+      "derruba": true,
+      "empurrao": 18,
+      "pausa": 6,
+      "tremor": 0.005,
+      "avanco": 30,
+      "caixa": {
+        "x": -14,
+        "largura": 80,
+        "profundidade": 20,
+        "alturaMax": 30
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:areia_rasteira",
+          "quadro": 1,
+          "x": -6,
+          "y": 26,
+          "origemX": 0,
+          "chao": true
+        }
+      ]
+    },
+    "aereo": {
+      "fxGolpe": [
+        {
+          "chave": "fx:areia_lanca",
+          "quadro": 0,
+          "x": 0,
+          "y": 10,
+          "origemX": 0
+        }
+      ]
+    }
+  },
+  "fxVitoria": {
+    "chave": "fx:areia_redemoinho"
+  },
+  "secretos": {
+    "sabaku_taiso": {
+      "nome": "Sabaku Taisō",
+      "passos": [
+        "frente",
+        "baixo",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {frente}, {baixo}, {jutsu}",
+      "secreto": true,
+      "tipo": "golpe",
+      "custoChakra": 50,
+      "cooldown": 90,
+      "golpe": "sabaku_taiso",
+      "golpes": {
+        "sabaku_taiso": {
+          "nome": "Sabaku Taisō",
+          "anim": "ryusa_bakuryu",
+          "inicio": 10,
+          "ativo": 112,
+          "recuperacao": 14,
+          "dano": 0,
+          "caixa": null,
+          "superarmadura": true,
+          "ganhoChakra": 0,
+          "naoCopiavel": true,
+          "marAreia": {
+            "aviso": 30,
+            "preso": 90,
+            "presoChefe": 36,
+            "danoPrender": 10,
+            "dano": 70,
+            "lanca": 360,
+            "passo": 160,
+            "fxMar": "fx:areia_mar",
+            "fxTsunami": "fx:areia_tsunami",
+            "picoTsunami": 20
+          }
+        }
+      }
+    },
+    "shukaku": {
+      "nome": "Shukaku de Areia",
+      "passos": [
+        "tras",
+        "baixo",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {tras}, {baixo}, {jutsu}",
+      "secreto": true,
+      "tipo": "golpe",
+      "custoChakra": 60,
+      "cooldown": 120,
+      "golpe": "mugen_sajin",
+      "golpes": {
+        "mugen_sajin": {
+          "nome": "Fūton: Mugen Sajin Daitoppa",
+          "anim": "defesa_absoluta",
+          "inicio": 20,
+          "ativo": 78,
+          "recuperacao": 16,
+          "dano": 0,
+          "caixa": null,
+          "superarmadura": true,
+          "ganhoChakra": 0,
+          "naoCopiavel": true,
+          "shukakuSopro": {
+            "atras": 46,
+            "disparo": 46,
+            "velocidade": 300,
+            "raio": 56,
+            "faixa": 40,
+            "acertos": 5,
+            "intervalo": 8,
+            "dano": 16,
+            "fim": 76,
+            "alturaBala": 50,
+            "boca": 73,
+            "fxShukaku": "fx:shukaku_areia",
+            "fxBala": "fx:areia_bala_vento",
+            "fxEstouro": "fx:areia_estouro",
+            "alturaBoca": 90,
+            "descida": 60
+          }
+        }
+      }
+    }
+  }
+}

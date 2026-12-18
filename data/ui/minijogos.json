@@ -1,0 +1,13 @@
+{
+  "_sobre": "Minijogos dentro das missões (src/ui/portaisMinijogo.js e MinijogoScene.js). parte = 1, 2, 3...; a câmera não volta: ponha o portal pouco depois do gatilhoX de uma onda; x = fração da largura da parte; y = fração da faixa do chão (0 = fundo, 1 = frente). Quem um minijogo libera fica em data/roster.json: desbloqueio { tipo: 'minijogo', minijogo: <id> }.",
+  "minijogos": [
+    { "id": "equilibrio", "nome": "Equilíbrio na Água", "fase": "ponte_naruto", "parte": 3, "x": 0.59, "y": 0.96, "escondido": true,
+      "premio": { "ryo": 300, "repetir": 60 } },
+    { "id": "alvos", "nome": "Tiro ao Alvo", "fase": "campo_treinamento", "parte": 1, "x": 0.135, "y": 0.12,
+      "premio": { "ryo": 200, "repetir": 40 } },
+    { "id": "guizos", "nome": "Teste do Guizo", "fase": "campo_treinamento", "parte": 3, "x": 0.39, "y": 0.12,
+      "premio": { "ryo": 250, "repetir": 50 } },
+    { "id": "arvore", "nome": "Subida na Árvore", "fase": "floresta_da_morte", "parte": 2, "x": 0.21, "y": 0.12,
+      "premio": { "ryo": 300, "repetir": 60 } }
+  ]
+}

@@ -1,0 +1,363 @@
+"""FRENTE CENÁRIOS — base dos mapas no "estilo NTSD" em tamanho 5x (13/12/2026).
+Recorte das folhas magenta, fundo com parallax, chão contínuo, distribuição dos marcos sem repetição, blocos de 2000 px
+e a redistribuição do jogo (ondas 3x; caixas, itens e bichos na mesma densidade). Usado por montar_ntsd.py."""
+import copy
+import json
+import os
+import shutil
+
+import numpy as np
+from PIL import Image
+from scipy import ndimage
+
+ORIG = 'efeitos cenarios/ntsd'
+PROTO = 'efeitos cenarios/proto_ntsd'
+PE = 208                       # linha do pé do cenário
+Y0, ALTO = 194, 166            # faixa do chão pintado
+BLOCO = 2000                   # largura de cada pedaço do plano do meio
+FIXO = {'repetir': False, 'fixo': True, 'semSombra': True, 'balanco': 0}
+
+
+# ---------------------------------------------------------------- imagens
+def sem_emenda(im, sobra=80):
+    """vira um ladrilho horizontal: costura o fim no começo pelo caminho de menor diferença."""
+    a = np.array(im.convert('RGB')).astype(float)
+    h, w, _ = a.shape
+    esq, dire = a[:, :sobra], a[:, w - sobra:]
+    custo = ((esq - dire) ** 2).sum(-1)
+    ac = custo.copy()
+    for y in range(1, h):
+        ac[y] += np.minimum(np.minimum(np.r_[1e18, ac[y - 1, :-1]], ac[y - 1]), np.r_[ac[y - 1, 1:], 1e18])
+    corte = np.zeros(h, int)
+    corte[-1] = int(ac[-1].argmin())
+    for y in range(h - 2, -1, -1):
+        c = corte[y + 1]
+        ini = max(c - 1, 0)
+        corte[y] = ini + int(ac[y, ini:c + 2].argmin())
+    saida = a[:, :w - sobra].copy()
+    for y in range(h):
+        x = corte[y]
+        saida[y, :x] = dire[y, :x]
+    return Image.fromarray(saida.clip(0, 255).astype(np.uint8))
+
+
+def cores(im, n):
+    return im.convert('RGB').quantize(n, method=Image.MEDIANCUT, dither=Image.NONE).convert('RGB')
+
+
+def magenta(a):
+    r, g, b = a[..., 0], a[..., 1], a[..., 2]
+    return (r > 120) & (b > 120) & (g < 120) & (r - g > 50) & (b - g > 50)
+
+
+def sem_rosa(a):
+    """tira o reflexo do fundo magenta que o gerador deixa na grama e nas bordas."""
+    a = a.copy()
+    m = np.minimum(a[..., 0] - a[..., 1], a[..., 2] - a[..., 1])
+    s = np.where(m > 18, m - 6, 0)
+    a[..., 0] = np.clip(a[..., 0] - (s * .9).astype(int), 0, 255)
+    a[..., 2] = np.clip(a[..., 2] - (s * .7).astype(int), 0, 255)
+    return a
+
+
+def reduzir(rgba, altura=None, largura_max=None, escala=None):
+    w, h = rgba.size
+    e = escala or altura / h
+    if largura_max and w * e > largura_max:
+        e = largura_max / w
+    q = np.array(rgba.convert('RGBa').resize((max(1, round(w * e)), max(1, round(h * e))), Image.LANCZOS).convert('RGBA'))
+    q[..., 3] = np.where(q[..., 3] > 127, 255, 0)
+    return Image.fromarray(q, 'RGBA')
+
+
+def rgba_de(a, cheio):
+    return Image.fromarray(np.dstack([a * cheio[..., None], cheio * 255]).astype(np.uint8), 'RGBA')
+
+
+def recorte(arquivo, caixa, altura=None, largura_max=None, escala=None, aparar=True, distante=False):
+    a = np.array(Image.open(arquivo).convert('RGB').crop(caixa)).astype(int)
+    cheio = ~magenta(a)
+    if distante:                                            # halo de névoa sobre o magenta fica rosado: sai junto
+        cheio &= ~((a[..., 0] - a[..., 1] > 30) & (a[..., 2] - a[..., 1] > 30))
+        a = sem_rosa(a)
+    im = rgba_de(a, cheio)
+    if aparar:
+        im = im.crop(im.getbbox())
+    if distante:                                            # laterais desfeitas em farelo: nada de borda reta no horizonte
+        q = np.array(im)
+        larg = max(q.shape[1] // 8, 24)
+        rampa = np.clip(np.minimum(np.arange(q.shape[1]), np.arange(q.shape[1])[::-1]) / larg, 0, 1)
+        ruido = np.array(Image.fromarray((np.random.default_rng(4).random((q.shape[0] // 6 + 1, q.shape[1] // 6 + 1)) * 255).astype(np.uint8))
+                         .resize((q.shape[1], q.shape[0]), Image.BILINEAR)) / 255.0
+        q[..., 3] = np.where(rampa[None, :] >= ruido * .98, q[..., 3], 0)
+        im = Image.fromarray(q, 'RGBA')
+    return reduzir(im, altura, largura_max, escala)
+
+
+def folha(arquivo, nomes, alturas, largura_max=330, linhas=2, vazado=()):
+    """folha de 3 colunas x `linhas`: cada peça é o conjunto de manchas cujo centro cai na célula (assim o que passa da célula não é cortado)."""
+    a = np.array(Image.open(arquivo).convert('RGB')).astype(int)
+    cheio = ~magenta(a)
+    original = a.copy()
+    a = sem_rosa(a)
+    rot, n = ndimage.label(ndimage.binary_dilation(cheio, iterations=3))
+    h, w = cheio.shape
+    celulas = {}
+    for i, fatia in enumerate(ndimage.find_objects(rot), 1):
+        if (rot[fatia] == i).sum() < 250:
+            continue
+        cy, cx = (fatia[0].start + fatia[0].stop) / 2, (fatia[1].start + fatia[1].stop) / 2
+        celulas.setdefault((min(int(cy / (h / linhas)), linhas - 1), min(int(cx / (w / 3)), 2)), []).append(i)
+    pecas = {}
+    for k, nome in enumerate(nomes):
+        ids = celulas.get((k // 3, k % 3))
+        if not ids:
+            raise SystemExit(f'{arquivo}: célula {k} ({nome}) vazia — conferir a folha')
+        mascara = cheio & np.isin(rot, ids)
+        if nome in vazado:                                  # redes e teias: o magenta vaza pelos furos
+            mascara &= ~((original[..., 0] - original[..., 1] > 28) & (original[..., 2] - original[..., 1] > 28))
+        im = rgba_de(a, mascara)
+        pecas[nome] = reduzir(im.crop(im.getbbox()), alturas[nome], largura_max)
+    return pecas
+
+
+def mancha(rng, colunas, linhas, larg, alt):
+    return np.array(Image.fromarray((rng.random((linhas, colunas)) * 255).astype(np.uint8)).resize((larg, alt), Image.BICUBIC)) / 255.0
+
+
+# ---------------------------------------------------------------- planos distantes
+def divisa(arquivo):
+    """linha em que acaba o céu e começa a metade magenta (o gerador não respeita exatamente o meio)."""
+    a = np.array(Image.open(arquivo).convert('RGB')).astype(int)
+    linhas = magenta(a).mean(1)
+    return int(np.argmax((linhas > .6) & (np.arange(a.shape[0]) > 300)))
+
+
+def fundo_distante(arquivo, destino, caixa=None, linha=None, lua=False):
+    """céu+morros repetíveis (ceu.png) e a fileira de copas (copas.png) que passa na frente do marco distante."""
+    im = Image.open(arquivo).convert('RGB').crop(caixa or (0, 0, 1536, divisa(arquivo) - 3)).resize((691, 229), Image.LANCZOS)
+    ceu = cores(sem_emenda(im), 96)
+    a = np.array(ceu).astype(int)
+    if lua:                                                 # 2º ladrilho sem a lua: nunca duas luas na tela
+        claro = (a[..., 0] > 150) & (a[..., 1] > 180) & (a[..., 2] > 215) & (np.arange(a.shape[0])[:, None] < 110)
+        rot, n = ndimage.label(claro)
+        if n:
+            maior = 1 + int(np.argmax([(rot == i).sum() for i in range(1, n + 1)]))
+            ys, xs = np.where(rot == maior)
+            cy, cx, r = int(ys.mean()), int(xs.mean()), int(max(np.ptp(ys), np.ptp(xs)) / 2 + 14)
+            yy, xx = np.mgrid[0:a.shape[0], 0:a.shape[1]]
+            disco = np.clip((r + 8 - np.hypot(yy - cy, xx - cx)) / 8, 0, 1)[..., None]
+            semlua = a * (1 - disco) + np.roll(a, a.shape[1] // 3, axis=1) * disco
+            Image.fromarray(np.hstack([a, semlua]).astype(np.uint8)).save(f'{destino}/ceu.png', optimize=True)
+        else:
+            ceu.save(f'{destino}/ceu.png', optimize=True)
+    else:
+        ceu.save(f'{destino}/ceu.png', optimize=True)
+    verde = (a[..., 1] > a[..., 2] + 14) & (np.arange(a.shape[0])[:, None] > 125)
+    topo = np.where(verde.any(0), verde.argmax(0), a.shape[0] - 40)
+    topo = np.array([np.median(np.take(topo, range(i - 4, i + 5), mode='wrap')) for i in range(a.shape[1])]).astype(int)
+    if linha or verde.any(0).mean() < .7:                       # noite e névoa não têm verde para medir: corte ondulado
+        x = np.arange(a.shape[1])
+        topo = ((linha or 156) + 7 * np.sin(x * 2 * np.pi / 97) + 4 * np.sin(x * 2 * np.pi / 31)).astype(int)
+    alfa = (np.arange(a.shape[0])[:, None] >= topo[None, :] + 6) * 255
+    Image.fromarray(np.dstack([a, alfa]).astype(np.uint8), 'RGBA').save(f'{destino}/copas.png', optimize=True)
+
+
+# ---------------------------------------------------------------- plano do meio
+class Meio:
+    def __init__(self, largura, pecas):
+        self.W, self.P = largura, pecas
+        self.im = Image.new('RGBA', (largura, 360))
+        self.marcas = []                                   # (nome, x esquerdo, largura) para sombra e interativos
+
+    def colar(self, im, x, y):
+        if x >= self.W or y >= 360 or x + im.width <= 0:
+            return
+        self.im.alpha_composite(im, (max(x, 0), max(y, 0)), (max(-x, 0), max(-y, 0)))
+
+    def por(self, nome, x, pe=PE, nevoa=0.0, sombra=True, espelhar=False):
+        q = self.P[nome]
+        if espelhar:
+            q = q.transpose(Image.FLIP_LEFT_RIGHT)
+        if nevoa:
+            n = np.array(q)
+            n[..., :3] = (n[..., :3] * (1 - nevoa) + np.array([90, 150, 150]) * nevoa).astype(np.uint8)
+            q = Image.fromarray(n, 'RGBA')
+        self.colar(q, int(x), int(pe - q.height))
+        if sombra:
+            self.marcas.append((nome, int(x), q.width))
+        return q.width
+
+    def arvoredo(self, ordem, semente=2, passo=(220, 560), pe=PE - 16):
+        """árvores médias atrás da cerca, esmaecidas, em intervalos sorteados: quebram a linha reta do fundo."""
+        rng = np.random.default_rng(semente)
+        x = int(rng.integers(40, 200))
+        while x < self.W:
+            self.por(ordem[int(rng.integers(len(ordem)))], x, pe, nevoa=.3, sombra=False, espelhar=bool(rng.integers(2)))
+            x += int(rng.integers(*passo))
+
+    def fileira(self, ordem, pe=PE - 6, semente=1, vao=0):
+        """beira da clareira: módulos baixos em ordem sorteada (sem padrão que se repita a cada tela)."""
+        rng = np.random.default_rng(semente)
+        x, ultimo = -30, None
+        while x < self.W:
+            n = ordem[int(rng.integers(len(ordem)))]
+            if n == ultimo and len(set(ordem)) > 1:
+                continue
+            ultimo = n
+            self.por(n, x, pe, nevoa=.14, sombra=False, espelhar=bool(rng.integers(2)))
+            x += self.P[n].width - 22 + (int(rng.integers(vao // 2, vao)) if vao else 0)
+
+    def faixa(self, im, base):
+        x = 0
+        while x < self.W:
+            self.colar(im, x, base - im.height)
+            x += im.width - 4
+
+    def chao(self, arquivo, caixa=None, semente=3):
+        t = Image.open(arquivo).convert('RGB')
+        if caixa:
+            t = t.crop(caixa)
+        lad = np.array(cores(sem_emenda(t.resize((760, 250), Image.LANCZOS), 120), 64)).astype(float)
+        rng = np.random.default_rng(semente)
+        c = np.tile(lad[40:40 + ALTO], (1, self.W // lad.shape[1] + 2, 1))[:, :self.W]
+        c *= (.91 + .18 * mancha(rng, self.W // 60, 4, self.W, ALTO))[..., None]
+        c *= np.r_[np.linspace(.72, 1.0, 30), np.ones(ALTO - 30)][:, None, None]
+        beira = (mancha(rng, self.W // 7, 1, self.W, 1)[0] * 9 + rng.random(self.W) * 2).astype(int)
+        alfa = (np.arange(ALTO)[:, None] >= beira[None, :]) * 255
+        self.im.alpha_composite(Image.fromarray(np.dstack([c.clip(0, 255), alfa]).astype(np.uint8), 'RGBA'), (0, Y0))
+
+    def sombra(self, x, larg, y=199, alt=12, forca=120):
+        yy, xx = np.mgrid[0:alt, 0:larg]
+        d = np.hypot((xx - larg / 2) / (larg / 2), (yy - alt / 2) / (alt / 2))
+        s = np.zeros((alt, larg, 4), np.uint8)
+        s[..., 0], s[..., 1], s[..., 3] = 60, 30, (np.clip(1 - d, 0, 1) ** .7 * forca).astype(np.uint8)
+        self.colar(Image.fromarray(s, 'RGBA'), x, y)
+
+    def acabar(self, tufo, destino, passo=270, semente=5):
+        for _, x, larg in self.marcas:
+            self.sombra(x, larg)
+        if tufo is not None:
+            rng = np.random.default_rng(semente)
+            x = 30
+            while x < self.W:
+                self.colar(tufo, x, 199)
+                x += passo + int(rng.integers(-80, 80))
+        camadas = []
+        for k, x in enumerate(range(0, self.W, BLOCO)):
+            self.im.crop((x, 0, min(x + BLOCO, self.W), 360)).save(f'{destino}/meio{k}.png', optimize=True)
+            camadas.append({'imagem': f'{destino}/meio{k}.png', 'rolagem': 1, 'x': x, 'y': 0, **FIXO})
+        return camadas
+
+
+def vagas(largura, n, borda=260, semente=7, folga=.08):
+    """centros de n marcos ao longo da parte, com um pouco de irregularidade."""
+    rng = np.random.default_rng(semente)
+    passo = (largura - 2 * borda) / max(n - 1, 1)
+    return [int(borda + passo * i + rng.uniform(-folga, folga) * passo) for i in range(n)]
+
+
+def tira(quadros, caminho):
+    im = Image.new('RGBA', (quadros[0].width * len(quadros), quadros[0].height))
+    for i, q in enumerate(quadros):
+        im.paste(q, (i * q.width, 0))
+    im.save(caminho, optimize=True)
+
+
+def animado(caminho, x, fps, base):
+    """camada animada de 4 quadros com o pé em `base`."""
+    im = Image.open(caminho).convert('RGBA')
+    pe = im.crop((0, 0, im.width // 4, im.height)).getbbox()[3]
+    return {'imagem': caminho, 'rolagem': 1, 'x': int(x), 'y': int(base - pe), 'animacao': {'quadros': 4, 'fps': fps}, **FIXO}
+
+
+def panorama(camadas, largura, saida, escala=1.0):
+    pv = Image.new('RGBA', (largura, 360))
+    for c in camadas:
+        im = Image.open(c['imagem']).convert('RGBA')
+        if c.get('animacao'):
+            im = im.crop((0, 0, im.width // 4, im.height))
+        x, y = c.get('x', 0), c.get('y', 0)
+        if c.get('repetir') is False:
+            if x < largura:
+                pv.alpha_composite(im, (max(x, 0), max(y, 0)), (max(-x, 0), max(-y, 0)))
+        else:
+            for x in range(0, largura, im.width):
+                pv.alpha_composite(im, (x, max(y, 0)), (0, max(-y, 0)))
+    if escala != 1:
+        pv = pv.resize((round(largura * escala), round(360 * escala)), Image.LANCZOS)
+    pv.convert('RGB').save(saida)
+
+
+# ---------------------------------------------------------------- jogo (ondas, caixas, itens, bichos)
+def mover(obj, dx):
+    o = copy.deepcopy(obj)
+    if 'x' in o:
+        o['x'] = int(o['x'] + dx)
+    return o
+
+
+def expandir_ondas(ondas, larg_nova, vezes=3, trocar=None):
+    """cada onda original vira `vezes`; só uma leva fala e itens; o chefe fica só na última."""
+    n = len(ondas) * vezes
+    ini, fim = 420, larg_nova - 520
+    novas = []
+    for k in range(n):
+        o = ondas[k // vezes]
+        r = k % vezes
+        chefe = bool(o.get('chefe'))
+        principal = r == (vezes - 1 if chefe else 0)
+        gx = int(ini + (fim - ini) * k / max(n - 1, 1))
+        w = copy.deepcopy(o)
+        dx = gx - o['gatilhoX']
+        if not principal:
+            for chave in ('fala', 'itens', 'chefe', 'arena'):
+                w.pop(chave, None)
+            base = ondas[max(k // vezes - 1, 0)] if chefe else o
+            inimigos = copy.deepcopy([e for e in base['inimigos'] if not (e.get('lider') or e.get('multVida') or e.get('chefe'))])
+            if not inimigos:
+                inimigos = [{'id': (trocar or {}).get('chefe', ondas[0]['inimigos'][0]['id']), 'qtd': 2}]
+            for e in inimigos:
+                if trocar and e['id'] in trocar:
+                    e['id'], e['qtd'] = trocar[e['id']], 2
+                if e.get('entrada') in ('poca', 'roteiro'):        # a poça e a chegada roteirizada são da onda original
+                    for chave in ('entrada', 'x', 'y', 'fxEntrada'):
+                        e.pop(chave, None)
+                if r == 2 and not chefe:
+                    e['lado'] = 'ambos'
+            w['inimigos'] = inimigos
+            if chefe:
+                dx = gx - base['gatilhoX']
+        for e in w['inimigos']:
+            if 'x' in e:
+                e['x'] = int(e['x'] + dx)
+        w['gatilhoX'] = gx
+        novas.append(w)
+    return novas
+
+
+def repetir_espalhado(lista, larg_orig, vezes, semente=2, sem_segredo=True):
+    rng = np.random.default_rng(semente)
+    saida = []
+    for c in range(vezes):
+        for o in lista or []:
+            q = mover(o, c * larg_orig)
+            if c:
+                q['x'] += int(rng.integers(-90, 90))
+                if sem_segredo and q.get('secreto'):
+                    q.pop('secreto')
+                    q.pop('valor', None)
+            saida.append(q)
+    return saida
+
+
+def backup(fase_id):
+    """guarda o JSON de antes do estilo NTSD e devolve sempre esse original (o montador pode rodar várias vezes)."""
+    origem, guardado = f'data/stages/{fase_id}.json', f'data/stages/_antigo/{fase_id}_antes_ntsd.json'
+    if not os.path.exists(guardado):
+        shutil.copy(origem, guardado)
+    return json.load(open(guardado, encoding='utf-8'))
+
+
+def gravar(fase):
+    json.dump(fase, open(f"data/stages/{fase['id']}.json", 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=2)

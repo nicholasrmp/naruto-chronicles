@@ -1,0 +1,347 @@
+{
+ "_sobre": "Zabuza Momochi (chefe do Lago da Névoa; também jogável). Brutos de 240x240 em assets/characters/zabuza/_referencia/quadros/. Montar: python tools/personagens/montar_soltos.py zabuza --json",
+ "_quadro": {
+  "largura": 240,
+  "altura": 192,
+  "chao": 186,
+  "centroBruto": 120,
+  "peBruto": 206,
+  "semCor": [
+   [
+    150,
+    0,
+    0,
+    255,
+    62,
+    70
+   ]
+  ]
+ },
+ "parado": {
+  "quadros": [
+   [
+    "parado",
+    0
+   ],
+   [
+    "parado",
+    1
+   ],
+   [
+    "parado",
+    4
+   ],
+   [
+    "parado",
+    1
+   ]
+  ],
+  "fps": 6,
+  "repetir": true
+ },
+ "andar": {
+  "quadros": [
+   [
+    "andar2",
+    1
+   ],
+   [
+    "andar2",
+    2
+   ],
+   [
+    "andar2",
+    3
+   ],
+   [
+    "andar2",
+    4
+   ],
+   [
+    "andar2",
+    5
+   ],
+   [
+    "andar2",
+    6
+   ],
+   [
+    "andar2",
+    7
+   ],
+   [
+    "andar2",
+    8
+   ]
+  ],
+  "fps": 9,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "ataque1",
+    1
+   ],
+   [
+    "ataque1",
+    2
+   ],
+   [
+    "acerto1",
+    0
+   ],
+   [
+    "ataque1",
+    7
+   ],
+   [
+    "ataque1",
+    8
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 67,
+   "1": 50,
+   "2": 133,
+   "3": 33,
+   "4": 33
+  }
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "ataque2",
+    1
+   ],
+   [
+    "ataque2",
+    3
+   ],
+   [
+    "acerto2",
+    0
+   ],
+   [
+    "ataque2",
+    8
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 50,
+   "1": 33,
+   "2": 184,
+   "3": 67
+  }
+ },
+ "ataque3": {
+  "quadros": [
+   [
+    "ataque3",
+    1
+   ],
+   [
+    "ataque3",
+    2
+   ],
+   [
+    "ataque3",
+    6
+   ],
+   [
+    "ataque3",
+    7
+   ],
+   [
+    "ataque3",
+    8
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 100,
+   "1": 83,
+   "2": 117,
+   "3": 100,
+   "4": 117
+  },
+  "apagar": {
+   "2": [
+    [
+     126,
+     194,
+     138,
+     208
+    ]
+   ]
+  }
+ },
+ "jutsu": {
+  "quadros": [
+   [
+    "jutsu",
+    1
+   ],
+   [
+    "jutsu",
+    2
+   ],
+   [
+    "jutsu",
+    3
+   ],
+   [
+    "jutsu",
+    4
+   ],
+   [
+    "jutsu",
+    8
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 33,
+   "1": 17,
+   "2": 17,
+   "3": 350,
+   "4": 67
+  }
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "defesa2",
+    4
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "dano": {
+  "quadros": [
+   [
+    "dano",
+    4
+   ],
+   [
+    "dano",
+    5
+   ],
+   [
+    "dano",
+    6
+   ],
+   [
+    "dano",
+    7
+   ]
+  ],
+  "fps": 12,
+  "repetir": false
+ },
+ "caido": {
+  "quadros": [
+   [
+    "caido",
+    3
+   ],
+   [
+    "caido",
+    4
+   ],
+   [
+    "caido",
+    5
+   ],
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 9,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "ko": {
+  "quadros": [
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 1,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "levantando",
+    1
+   ],
+   [
+    "levantando",
+    2
+   ],
+   [
+    "levantando",
+    4
+   ],
+   [
+    "levantando",
+    6
+   ],
+   [
+    "levantando",
+    7
+   ],
+   [
+    "levantando",
+    8
+   ]
+  ],
+  "fps": 11,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "pulo2",
+    2
+   ],
+   [
+    "pulo2",
+    3
+   ],
+   [
+    "pulo2",
+    6
+   ]
+  ],
+  "fps": 8,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "1": 125
+  }
+ },
+ "pouso": {
+  "quadros": [
+   [
+    "pouso",
+    0
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ }
+}

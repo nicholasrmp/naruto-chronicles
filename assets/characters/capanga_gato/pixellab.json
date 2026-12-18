@@ -1,0 +1,18 @@
+{
+ "fluxo": "folha de 4 vistas (ChatGPT) → image_to_pixelart da folha inteira (198×132) → perfil direito (extrair_vista_px --colunas) → guarda 3/4 (pixminimax, quadro 4) → animações pixminimax (guarda no início e no fim quando fecha) → montar_soltos.py",
+ "ref": "efeitos personagens/ref_inimigo_capanga_gato.png",
+ "folha_px": "6a9e3126-99d9-4048-9b04-ddd1159d608f",
+ "guarda": "2bc931aa-6af3-4c36-91f6-f8d605cdcb65 (quadro 4)",
+ "anims": {
+  "parado": "8218ff3d-a018-4540-ba54-20d69ee32b3f",
+  "andar": "92001c61-7628-42c2-9b9b-7c730a5dcb51",
+  "ataque1": "c8c4d2d3-f849-4d3a-90e6-974b5734c767",
+  "ataque2": "49419a82-0e62-4d17-b7b4-77b4e5374d2a",
+  "defesa": "bf217861-7d5d-410f-8d2e-fc011ca2964b",
+  "dano": "c8bb99e7-7dee-4c66-a112-51fad49a561b",
+  "caido": "d8beae36-6b46-415c-b1d5-668691d787c7",
+  "pulo": "9b4f7744-28e5-4019-8ff5-362e6bc4655d",
+  "levantando": "191e0541-6bd9-406d-a136-71a5fae38803"
+ },
+ "quadros_brutos": "_referencia/quadros/<animacao>_<i>.png (índice 0 = quadro inicial enviado)"
+}

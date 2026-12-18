@@ -1,0 +1,17 @@
+{
+ "fase": "ponte_naruto",
+ "projeto_pixellab": "4433ad6a-3d2a-4f1a-9da4-a1f5e1be7228",
+ "ferramenta": "create_image_pixen (11 geracoes, sem inpaint) + montagem em Python (PIL/numpy)",
+ "camadas": {
+  "fundo": {"arquivo":"fundo.png","tamanho":[640,260],"y":0,"rolagem":0.15,"repetir":true,"origem":"fundoA","asset_id":"f9fab7be-ebc3-5b4c-8289-32251331b90e","job_id":"311a8701-5589-4edf-9e70-eaf2e70e459d","seed":101,"pos":"metade esquerda [0..320) + espelho (emenda 0.00); 22% de neblina #c8d4dc"},
+  "meio": {"arquivo":"meio.png","tamanho":[640,200],"y":52,"rolagem":0.5,"repetir":true,"origem":"parapetoA + andaimeA + andaimeB","asset_ids":{"parapeito":"0dc27180-bab1-5ef0-9269-4e8a43c373a0","andaimeA":"c9c15d45-7cc5-5f48-99a0-9e1eef643822","andaimeB":"74429ec1-2e16-57b7-afc6-52e3e23c4a75"},"seeds":{"parapeito":301,"andaimeA":601,"andaimeB":602},"pos":"parapeito montado entre centros de pilar (160 px) + espelho, periodo 320 x2; andaimes a 35% de neblina em x14..270 e x440..632 (longe das bordas)"},
+  "chao": {"arquivo":"chao.png","tamanho":[640,128],"y":242,"rolagem":1,"repetir":true,"origem":"chaoB","asset_id":"90e792a9-c1e4-5ad1-9e59-29513e049ea0","job_id":"aecadc46-e4cf-4bc6-8ee5-45b9823f8bbb","seed":211,"pos":"metade esquerda + espelho; cor recalibrada cinza-azulado, contraste das rachaduras x0.55; meio-fio escuro nas linhas 0-17 (y 242-259, fora da faixa 260-340); juntas desenhadas. chaoA (seed 201, parede de tijolos) descartado em _antigo"},
+  "frente": {"arquivo":"frente.png","tamanho":[640,360],"y":0,"rolagem":1.3,"repetir":true,"frente":true,"origem":"sacosA + vergalhaoA","asset_ids":{"sacos":"597a2bc7-4fc8-588d-902b-51167297d9c8","vergalhao_barril":"a5ce8c32-c4de-5ee3-a778-d46deef6d2e9"},"seeds":{"sacos":801,"vergalhao":802},"pos":"2 pecas coladas na borda inferior (x30 e x470), sem emenda"}
+ },
+ "marcos": {
+  "marco_guindaste": {"arquivo":"marco_guindaste.png","tamanho":[255,256],"asset_id":"a470843e-1495-5ce1-875f-9634f24a34d8","job_id":"fead84b0-f8f1-4475-9cb1-09a61c0dbd9f","seed":401,"sugestao":"repetir:false, rolagem 0.5, y=-2 (base em y~254), x~500 (camada)"},
+  "marco_fim_ponte": {"arquivo":"marco_fim_ponte.png","tamanho":[218,200],"asset_id":"705d063b-7a4f-533d-b59e-d821b6a3fec3","job_id":"0c8a5754-0e8c-4360-bf99-ebb9da20da71","seed":501,"sugestao":"repetir:false, rolagem 1, y=58 (base em y~258), x~1830; entre meio e chao"},
+  "marco_pilha_materiais": {"arquivo":"marco_pilha_materiais.png","tamanho":[172,123],"asset_id":"35e94dea-ca7b-5731-b868-eeb561b3be1d","job_id":"b54fce21-49c5-4aab-bbc9-bfec390241ec","seed":701,"sugestao":"opcional; repetir:false, rolagem 0.5 ou 1, base em y~252; nao colocar junto do guindaste"}
+ },
+ "descartados": ["chaoA (seed 201) - parede de tijolos escura no lugar de piso"]
+}

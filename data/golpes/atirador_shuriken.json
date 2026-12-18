@@ -1,0 +1,90 @@
+{
+  "_leia": "Frente 4 (2026-12-12): Leque de shuriken mais fechado (pedido do usuário no artefato da Floresta: só 1 das 3 acertava dois bonecos a 200 e 260 px). Espalhamento 22° -> 8°: a 250 px as laterais desviam ~9 px de profundidade, dentro da faixa de 16. Cada shuriken é um sub-evento (eventoProprio): o mesmo alvo pode levar as 3, por isso dano 16 -> 9 por shuriken (2 acertos ~ o dano antigo). Depois (pedido do usuário via Frente 1): `atravessa`, cada shuriken pega todos na linha; 27 por alvo com as 3, igual ao de um alvo só. Revisão do usuário: leque aberto (36°, 18° entre as shurikens) e profundidade 10: de perto (≳60 px) só a do meio pega um alvo na linha.",
+  "id": "atirador_shuriken",
+  "golpes": {
+    "jutsu": {
+      "dano": 9,
+      "projetil": {
+        "espalhamento": 36,
+        "profundidade": 10,
+        "eventoProprio": true,
+        "atravessa": true
+      },
+      "inicio": 14
+    },
+    "especial": {
+      "nome": "Shuriken das Sombras",
+      "anim": "jutsu",
+      "inicio": 14,
+      "ativo": 4,
+      "recuperacao": 24,
+      "dano": 18,
+      "empurrao": 6,
+      "pausa": 3,
+      "custoChakra": 20,
+      "cooldown": 7,
+      "projetil": {
+        "forma": "shuriken",
+        "sprite": "fx:shuriken",
+        "saida": "mao",
+        "velocidade": 380,
+        "alcance": 340,
+        "quantidade": 1,
+        "raio": 7,
+        "profundidade": 16,
+        "alturaMax": 50,
+        "divide": {
+          "em": 110,
+          "quantidade": 5,
+          "espalhamento": 60,
+          "fx": "fx:clone_estouro",
+          "fxQuadro": 1
+        }
+      }
+    }
+  },
+  "_leia2": "Jutsus de verdade dos ninjas comuns (2026-12-12, lista aprovada pelo usuário via Frente 1): especial = Shuriken das Sombras (1 shuriken que vira 5 a 110 px, `projetil.divide`); o Leque segue no jutsu. maos medidas na tira jutsu (Frente 4).",
+  "maos": {
+    "_nota": "[x à frente, y acima dos pés] da mão em cada quadro da tira (Frente 4, 2026-12-12)",
+    "jutsu": [
+      [
+        14,
+        79
+      ],
+      [
+        12,
+        79
+      ],
+      [
+        10,
+        78
+      ],
+      [
+        48,
+        76
+      ],
+      [
+        44,
+        76
+      ],
+      [
+        15,
+        79
+      ]
+    ]
+  },
+  "ia": {
+    "repertorio": [
+      {
+        "golpe": "especial",
+        "dist": [
+          150,
+          320
+        ],
+        "alinhado": 40,
+        "chance": 0.4,
+        "recarga": 8
+      }
+    ]
+  }
+}

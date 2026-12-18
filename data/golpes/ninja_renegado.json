@@ -1,0 +1,28 @@
+{
+  "_leia": "Equilíbrio dos inimigos comuns (2026-12-06): a correção do relógio da IA fez todas as ondas atacarem; aqui o ritmo e a pressão voltam ao patamar jogável. Dano, vida e comportamentos iguais ao modelo, exceto o que está listado.",
+  "id": "ninja_renegado",
+  "golpes": {
+    "ataque1": {
+      "recuperacao": 28,
+      "dano": 20
+    },
+    "ataque2": {
+      "recuperacao": 36,
+      "dano": 24
+    },
+    "jutsu": {
+      "recuaPerto": {
+        "distancia": 60,
+        "passo": 36
+      },
+      "projetil": {
+        "sprite": "fx:kunai"
+      }
+    }
+  },
+  "ia": {
+    "reacao": 700,
+    "chanceJutsu": 0.06,
+    "recargaAtaque": 5000
+  }
+}

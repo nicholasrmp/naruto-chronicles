@@ -1,0 +1,38 @@
+{
+  "_leia": "Lote 22 (docs/SPEC_ia_floresta.md): dados de combate da Floresta da Morte, mesclados por cima de data/characters/chuva_ilusionista.json. Valores provisórios.",
+  "id": "chuva_ilusionista",
+  "golpes": {
+    "especial": {
+      "nome": "Clones de ilusão",
+      "anim": "clones_ilusao",
+      "provisorio": true,
+      "cooldown": 12,
+      "inicio": 12,
+      "ativo": 2,
+      "recuperacao": 20,
+      "dano": 0,
+      "custoChakra": 0,
+      "ganhoChakra": 0,
+      "clonesIlusao": {
+        "quantidade": 2,
+        "max": 2,
+        "quadros": 480,
+        "velocidade": 55
+      }
+    }
+  },
+  "ia": {
+    "repertorio": [
+      {
+        "golpe": "especial",
+        "dist": [
+          60,
+          240
+        ],
+        "alinhado": 200,
+        "chance": 0.6,
+        "recarga": 12
+      }
+    ]
+  }
+}

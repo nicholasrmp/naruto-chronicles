@@ -1,0 +1,1795 @@
+{
+  "_nota": "Sons de combate dos repositórios indicados pelo usuário. Fontes e hashes: data/audio/fontes.json; créditos: assets/audio/CREDITOS.md. Arquivos CC0 antigos preservados no disco.",
+  "audios": {
+    "som:repo_arremesso": "assets/audio/repositorios/ntsd/008.ogg",
+    "som:repo_impacto": "assets/audio/repositorios/ntsd/014.ogg",
+    "som:repo_impacto_forte": "assets/audio/repositorios/ntsd/020.ogg",
+    "som:repo_swish": "assets/audio/repositorios/ntsd/007.ogg",
+    "som:repo_lamina": "assets/audio/repositorios/ntsd/028.ogg",
+    "som:repo_chakra": "assets/audio/repositorios/ntsd/052.ogg",
+    "som:repo_rasengan_hit": "assets/audio/repositorios/ntsd/027.ogg",
+    "som:repo_terra": "assets/audio/repositorios/ntsd/021.ogg",
+    "som:repo_palma": "assets/audio/repositorios/ntsd/053.ogg",
+    "som:repo_flauta3": "assets/audio/repositorios/ntsd/058.ogg",
+    "som:repo_pesado": "assets/audio/repositorios/ntsd/054.ogg",
+    "som:repo_espada": "assets/audio/repositorios/ntsd/059.ogg",
+    "som:repo_flecha": "assets/audio/repositorios/ntsd/060.ogg",
+    "som:repo_fumaca": "assets/audio/repositorios/ntsd/061.ogg",
+    "som:repo_sombra": "assets/audio/repositorios/ntsd/075.ogg",
+    "som:repo_rasengan_carga": "assets/audio/repositorios/ntsd/078.ogg",
+    "som:repo_agua": "assets/audio/repositorios/ntsd/089.ogg",
+    "som:repo_flauta1": "assets/audio/repositorios/ntsd/101.ogg",
+    "som:repo_domo": "assets/audio/repositorios/ntsd/092.ogg",
+    "som:repo_flauta2": "assets/audio/repositorios/ntsd/102.ogg",
+    "som:repo_chidori": "assets/audio/repositorios/ntsd/103.ogg",
+    "som:repo_teia": "assets/audio/repositorios/ntsd/018.ogg",
+    "som:repo_insetos": "assets/audio/repositorios/ntsd/insect.ogg",
+    "som:repo_onda": "assets/audio/repositorios/ntsd/wave.ogg",
+    "som:repo_cura": "assets/audio/repositorios/ntsd/052.ogg",
+    "som:repo_mangekyou": "assets/audio/repositorios/ntsd/mangekyou.ogg",
+    "som:repo_katon": "assets/audio/repositorios/ntsd/067.ogg",
+    "som:voz_naruto_0": "assets/audio/repositorios/ntsd/s0071.ogg",
+    "som:repo_vento": "assets/audio/repositorios/ntsd/073.ogg",
+    "som:voz_naruto_1": "assets/audio/repositorios/ntsd/s0072.ogg",
+    "som:voz_naruto_2": "assets/audio/repositorios/ntsd/s0076.ogg",
+    "som:voz_sasuke_1": "assets/audio/repositorios/ntsd/s0005.ogg",
+    "som:voz_sakura_0": "assets/audio/repositorios/ntsd/s0102.ogg",
+    "som:voz_sasuke_0": "assets/audio/repositorios/ntsd/s0004.ogg",
+    "som:voz_sasuke_2": "assets/audio/repositorios/ntsd/s0008.ogg",
+    "som:voz_sakura_1": "assets/audio/repositorios/ntsd/s0101.ogg",
+    "som:voz_kakashi_0": "assets/audio/repositorios/ntsd/s0196.ogg",
+    "som:voz_sakura_2": "assets/audio/repositorios/ntsd/s0098.ogg",
+    "som:voz_kakashi_1": "assets/audio/repositorios/ntsd/s0197.ogg",
+    "som:voz_kakashi_2": "assets/audio/repositorios/ntsd/s0205.ogg",
+    "som:voz_rock_lee_1": "assets/audio/repositorios/ntsd/s0173.ogg",
+    "som:voz_rock_lee_0": "assets/audio/repositorios/ntsd/s0170.ogg",
+    "som:voz_rock_lee_2": "assets/audio/repositorios/ntsd/s0184.ogg",
+    "som:voz_gaara_2": "assets/audio/repositorios/ntsd/s0112.ogg",
+    "som:voz_gaara_1": "assets/audio/repositorios/ntsd/s0117.ogg",
+    "som:voz_gaara_0": "assets/audio/repositorios/ntsd/s0118.ogg",
+    "som:voz_neji_0": "assets/audio/repositorios/ntsd/s0149.ogg",
+    "som:voz_neji_1": "assets/audio/repositorios/ntsd/s0150.ogg",
+    "som:voz_neji_2": "assets/audio/repositorios/ntsd/s0156.ogg",
+    "som:voz_shino_0": "assets/audio/repositorios/ntsd/s0048.ogg",
+    "som:voz_shino_1": "assets/audio/repositorios/ntsd/s0049.ogg",
+    "som:voz_shino_2": "assets/audio/repositorios/ntsd/s0047.ogg",
+    "som:voz_kankuro_0": "assets/audio/repositorios/ntsd/s0051.ogg",
+    "som:voz_kankuro_1": "assets/audio/repositorios/ntsd/s0052.ogg",
+    "som:voz_kankuro_2": "assets/audio/repositorios/ntsd/s0058.ogg",
+    "som:voz_kiba_0": "assets/audio/repositorios/ntsd/s0031.ogg",
+    "som:voz_kiba_1": "assets/audio/repositorios/ntsd/s0038.ogg",
+    "som:voz_kiba_2": "assets/audio/repositorios/ntsd/s0036.ogg",
+    "som:voz_shikamaru_1": "assets/audio/repositorios/ntsd/s0188.ogg",
+    "som:voz_shikamaru_0": "assets/audio/repositorios/ntsd/s0187.ogg",
+    "som:voz_shikamaru_2": "assets/audio/repositorios/ntsd/s0191.ogg",
+    "som:voz_jiraiya_0": "assets/audio/repositorios/ntsd/s0063.ogg",
+    "som:voz_jiraiya_1": "assets/audio/repositorios/ntsd/s0062.ogg",
+    "som:voz_jiraiya_2": "assets/audio/repositorios/ntsd/s0069.ogg",
+    "som:voz_kisame_0": "assets/audio/repositorios/ntsd/s0219.ogg",
+    "som:voz_kisame_1": "assets/audio/repositorios/ntsd/s0220.ogg",
+    "som:voz_kisame_2": "assets/audio/repositorios/ntsd/s0230.ogg",
+    "som:voz_orochimaru_0": "assets/audio/repositorios/ntsd/s0029.ogg",
+    "som:voz_orochimaru_1": "assets/audio/repositorios/ntsd/s0028.ogg",
+    "som:voz_orochimaru_2": "assets/audio/repositorios/ntsd/s0025.ogg",
+    "som:voz_itachi_1": "assets/audio/repositorios/ntsd/s0209.ogg",
+    "som:voz_itachi_0": "assets/audio/repositorios/ntsd/s0208.ogg",
+    "som:repo_rasengan": "assets/audio/repositorios/naruto_ultimate/rasengan.ogg",
+    "som:voz_itachi_2": "assets/audio/repositorios/ntsd/s0214.ogg",
+    "som:repo_sharingan": "assets/audio/repositorios/naruto_ultimate/sharingan.ogg",
+    "som:repo_summon": "assets/audio/repositorios/naruto/summon.ogg",
+    "som:repo_punch": "assets/audio/repositorios/naruto/punch.ogg",
+    "som:voz_hinata_0": "assets/audio/repositorios/bvn/hinata_174.ogg",
+    "som:voz_hinata_1": "assets/audio/repositorios/bvn/hinata_181.ogg",
+    "som:voz_hinata_2": "assets/audio/repositorios/bvn/hinata_1.ogg",
+    "som:voz_kimimaro_0": "assets/audio/repositorios/bvn/kimimaro_49.ogg",
+    "som:voz_kimimaro_1": "assets/audio/repositorios/bvn/kimimaro_99.ogg",
+    "som:voz_kimimaro_2": "assets/audio/repositorios/bvn/kimimaro_1.ogg",
+    "som:repo_rasenshuriken": "assets/audio/repositorios/naruto/rasenshuriken.ogg",
+    "som:repo_salto": "assets/audio/repositorios/ntsd/017.ogg"
+  },
+  "grupos": {
+    "golpe_leve": [
+      "repo_punch"
+    ],
+    "golpe_forte": [
+      "repo_impacto_forte",
+      "repo_pesado"
+    ],
+    "corte": [
+      "repo_swish"
+    ],
+    "arremesso": [
+      "repo_arremesso"
+    ],
+    "defesa": [
+      "repo_lamina"
+    ],
+    "explosao": [
+      "repo_impacto_forte"
+    ],
+    "pedra": [
+      "repo_terra"
+    ],
+    "estrondo": [
+      "repo_pesado"
+    ],
+    "aviso": [
+      "repo_palma"
+    ],
+    "fumaca": [
+      "repo_fumaca"
+    ],
+    "energia": [
+      "repo_chakra"
+    ],
+    "energia_impacto": [
+      "repo_rasengan_hit"
+    ],
+    "fogo": [
+      "repo_katon"
+    ],
+    "raio": [
+      "repo_chidori"
+    ],
+    "agua": [
+      "repo_agua"
+    ],
+    "vento": [
+      "repo_vento"
+    ],
+    "terra": [
+      "repo_terra"
+    ],
+    "gelo": [
+      "repo_lamina"
+    ],
+    "planta": [
+      "repo_insetos"
+    ],
+    "cura": [
+      "repo_cura"
+    ],
+    "grito": [],
+    "carga_fogo": [
+      "repo_chakra"
+    ],
+    "carga_agua": [
+      "repo_chakra"
+    ],
+    "carga_raio": [
+      "repo_chidori"
+    ],
+    "carga_vento": [
+      "repo_rasengan_carga"
+    ],
+    "carga_terra": [
+      "repo_chakra"
+    ],
+    "carga_gelo": [
+      "repo_chakra"
+    ],
+    "carga_energia": [
+      "repo_chakra"
+    ],
+    "chidori": [
+      "repo_chidori"
+    ],
+    "rasengan_especifico": [
+      "repo_rasengan"
+    ],
+    "rasenshuriken": [
+      "repo_rasenshuriken"
+    ],
+    "shadowclone": [
+      "repo_fumaca"
+    ],
+    "sharingan": [
+      "repo_sharingan"
+    ],
+    "summon": [
+      "repo_summon"
+    ],
+    "ntsd_rai": [
+      "repo_chidori"
+    ],
+    "ntsd_rai_blast": [
+      "repo_chidori"
+    ],
+    "ntsd_mangekyou": [
+      "repo_mangekyou"
+    ],
+    "ntsd_katon": [
+      "repo_katon"
+    ],
+    "ntsd_wave": [
+      "repo_onda"
+    ],
+    "ntsd_soco": [
+      "repo_punch"
+    ],
+    "ntsd_pulo": [
+      "repo_salto"
+    ],
+    "ntsd_especial": [
+      "repo_chakra"
+    ],
+    "ntsd_defesa": [
+      "repo_lamina"
+    ],
+    "repo_arremesso": [
+      "repo_arremesso"
+    ],
+    "repo_impacto": [
+      "repo_impacto"
+    ],
+    "repo_impacto_forte": [
+      "repo_impacto_forte"
+    ],
+    "repo_swish": [
+      "repo_swish"
+    ],
+    "repo_lamina": [
+      "repo_lamina"
+    ],
+    "repo_chakra": [
+      "repo_chakra"
+    ],
+    "repo_rasengan_hit": [
+      "repo_rasengan_hit"
+    ],
+    "repo_terra": [
+      "repo_terra"
+    ],
+    "repo_palma": [
+      "repo_palma"
+    ],
+    "repo_flauta3": [
+      "repo_flauta3"
+    ],
+    "repo_pesado": [
+      "repo_pesado"
+    ],
+    "repo_espada": [
+      "repo_espada"
+    ],
+    "repo_flecha": [
+      "repo_flecha"
+    ],
+    "repo_fumaca": [
+      "repo_fumaca"
+    ],
+    "repo_sombra": [
+      "repo_sombra"
+    ],
+    "repo_rasengan_carga": [
+      "repo_rasengan_carga"
+    ],
+    "repo_agua": [
+      "repo_agua"
+    ],
+    "repo_flauta1": [
+      "repo_flauta1"
+    ],
+    "repo_domo": [
+      "repo_domo"
+    ],
+    "repo_flauta2": [
+      "repo_flauta2"
+    ],
+    "repo_chidori": [
+      "repo_chidori"
+    ],
+    "repo_teia": [
+      "repo_teia"
+    ],
+    "repo_insetos": [
+      "repo_insetos"
+    ],
+    "repo_onda": [
+      "repo_onda"
+    ],
+    "repo_cura": [
+      "repo_cura"
+    ],
+    "repo_mangekyou": [
+      "repo_mangekyou"
+    ],
+    "repo_katon": [
+      "repo_katon"
+    ],
+    "repo_vento": [
+      "repo_vento"
+    ],
+    "repo_rasengan": [
+      "repo_rasengan"
+    ],
+    "repo_sharingan": [
+      "repo_sharingan"
+    ],
+    "repo_summon": [
+      "repo_summon"
+    ],
+    "repo_punch": [
+      "repo_punch"
+    ],
+    "voz_naruto_ataque": [
+      "voz_naruto_0",
+      "voz_naruto_1"
+    ],
+    "voz_naruto_dano": [
+      "voz_naruto_2"
+    ],
+    "voz_sasuke_ataque": [
+      "voz_sasuke_0",
+      "voz_sasuke_1"
+    ],
+    "voz_sasuke_dano": [
+      "voz_sasuke_2"
+    ],
+    "voz_sakura_ataque": [
+      "voz_sakura_0",
+      "voz_sakura_1"
+    ],
+    "voz_sakura_dano": [
+      "voz_sakura_2"
+    ],
+    "voz_kakashi_ataque": [
+      "voz_kakashi_0",
+      "voz_kakashi_1"
+    ],
+    "voz_kakashi_dano": [
+      "voz_kakashi_2"
+    ],
+    "voz_rock_lee_ataque": [
+      "voz_rock_lee_0",
+      "voz_rock_lee_1"
+    ],
+    "voz_rock_lee_dano": [
+      "voz_rock_lee_2"
+    ],
+    "voz_gaara_ataque": [
+      "voz_gaara_0",
+      "voz_gaara_1"
+    ],
+    "voz_gaara_dano": [
+      "voz_gaara_2"
+    ],
+    "voz_neji_ataque": [
+      "voz_neji_0",
+      "voz_neji_1"
+    ],
+    "voz_neji_dano": [
+      "voz_neji_2"
+    ],
+    "voz_shino_ataque": [
+      "voz_shino_0",
+      "voz_shino_1"
+    ],
+    "voz_shino_dano": [
+      "voz_shino_2"
+    ],
+    "voz_kankuro_ataque": [
+      "voz_kankuro_0",
+      "voz_kankuro_1"
+    ],
+    "voz_kankuro_dano": [
+      "voz_kankuro_2"
+    ],
+    "voz_kiba_ataque": [
+      "voz_kiba_0",
+      "voz_kiba_1"
+    ],
+    "voz_kiba_dano": [
+      "voz_kiba_2"
+    ],
+    "voz_shikamaru_ataque": [
+      "voz_shikamaru_0",
+      "voz_shikamaru_1"
+    ],
+    "voz_shikamaru_dano": [
+      "voz_shikamaru_2"
+    ],
+    "voz_jiraiya_ataque": [
+      "voz_jiraiya_0",
+      "voz_jiraiya_1"
+    ],
+    "voz_jiraiya_dano": [
+      "voz_jiraiya_2"
+    ],
+    "voz_kisame_ataque": [
+      "voz_kisame_0",
+      "voz_kisame_1"
+    ],
+    "voz_kisame_dano": [
+      "voz_kisame_2"
+    ],
+    "voz_orochimaru_ataque": [
+      "voz_orochimaru_0",
+      "voz_orochimaru_1"
+    ],
+    "voz_orochimaru_dano": [
+      "voz_orochimaru_2"
+    ],
+    "voz_itachi_ataque": [
+      "voz_itachi_0",
+      "voz_itachi_1"
+    ],
+    "voz_itachi_dano": [
+      "voz_itachi_2"
+    ],
+    "voz_hinata_ataque": [
+      "voz_hinata_0",
+      "voz_hinata_1"
+    ],
+    "voz_hinata_dano": [
+      "voz_hinata_2"
+    ],
+    "voz_kimimaro_ataque": [
+      "voz_kimimaro_0",
+      "voz_kimimaro_1"
+    ],
+    "voz_kimimaro_dano": [
+      "voz_kimimaro_2"
+    ]
+  },
+  "regras": [
+    [
+      "^(poeira|riscos|molhado|zzz|estrelas|coracao|petalas|sinos|distracao|surdez|paralisia)|rastro|_olhos|^olho|aura|_pes|chakra_|^cen_(pano|passaros|morcego|brilho|riacho|fogueira|lanterna|cachoeira|espuma|esporos|penas|sobe|fumaca_sobe|areia)",
+      null,
+      0
+    ],
+    [
+      "chidori|raikiri|raiden|lobo_raio",
+      "raio",
+      0.45
+    ],
+    [
+      "rasengan.*(impacto|explos)|rasengan_estouro",
+      "energia_impacto",
+      0.65
+    ],
+    [
+      "rasengan",
+      "vento",
+      0.4
+    ],
+    [
+      "dosu_|onda_som",
+      "energia",
+      0.45
+    ],
+    [
+      "impacto_forte|impacto_chao|_chao_impacto|cratera|rachadura|guarda_quebrada",
+      "golpe_forte",
+      0.75
+    ],
+    [
+      "gelo|neve",
+      "gelo",
+      0.55
+    ],
+    [
+      "bloqueio|barreira",
+      "defesa",
+      0.6
+    ],
+    [
+      "^impacto$|impacto",
+      "golpe_leve",
+      0.65
+    ],
+    [
+      "fumaca|kai|^tronco|palha",
+      "fumaca",
+      0.45
+    ],
+    [
+      "explosao|explosiva|estouro|bomba|etiqueta|papel",
+      "explosao",
+      0.6
+    ],
+    [
+      "fogo|chama|queimando|cen_explosao",
+      "fogo",
+      0.55
+    ],
+    [
+      "raio|descarga|eletr",
+      "raio",
+      0.55
+    ],
+    [
+      "agua|poca|geiser|cen_respingo|onda(?!_som)",
+      "agua",
+      0.55
+    ],
+    [
+      "areia|terra|lancas|palha",
+      "terra",
+      0.55
+    ],
+    [
+      "vento|corrente|lamina|sopro|tornado|redemoinho|giro|kaiten",
+      "vento",
+      0.5
+    ],
+    [
+      "folhas|raizes|mokuton|teia|insetos|enxame",
+      "planta",
+      0.45
+    ],
+    [
+      "corte|garra|mordida|espada|kunai|shuriken|fuuma|senbon|agulha|arpao|makibishi",
+      "corte",
+      0.5
+    ],
+    [
+      "selo|controle|manto|forma|carga|kuchiyose|genjutsu|ruptura|drena",
+      "energia",
+      0.45
+    ],
+    [
+      ".",
+      "energia_impacto",
+      0.4
+    ]
+  ],
+  "semVoz": [
+    "sakura",
+    "hinata",
+    "kin",
+    "kunoichi_renegada",
+    "boneco_treino",
+    "aranha_gigante",
+    "centopeia_gigante",
+    "sapo",
+    "serpente_gigante",
+    "serpente_colossal",
+    "sanguessuga",
+    "karasu",
+    "kuroari",
+    "manda",
+    "gamabunta"
+  ],
+  "elementos": [
+    [
+      "fogo|queima|chama",
+      "carga_fogo"
+    ],
+    [
+      "raio|eletr|descarga",
+      "carga_raio"
+    ],
+    [
+      "agua|bolha|geiser",
+      "carga_agua"
+    ],
+    [
+      "gelo|neve",
+      "carga_gelo"
+    ],
+    [
+      "areia|terra|rocha|lancas",
+      "carga_terra"
+    ],
+    [
+      "vento|lamina_vento|tornado|redemoinho",
+      "carga_vento"
+    ]
+  ],
+  "perfisGolpes": {
+    "fisico": {
+      "preparo": null,
+      "ataque": {
+        "grupo": "repo_swish",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "golpe_leve",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "arma": {
+      "preparo": null,
+      "ataque": {
+        "grupo": "repo_swish",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "repo_lamina",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "arremesso": {
+      "preparo": null,
+      "ataque": {
+        "grupo": "repo_arremesso",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "repo_lamina",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "fogo": {
+      "preparo": {
+        "grupo": "repo_chakra",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_katon",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "explosao",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "raio": {
+      "preparo": {
+        "grupo": "repo_chakra",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_chidori",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "repo_chidori",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "rasengan": {
+      "preparo": {
+        "grupo": "repo_rasengan_carga",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_rasengan",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "repo_rasengan_hit",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "agua": {
+      "preparo": {
+        "grupo": "repo_chakra",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_agua",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "repo_onda",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "areia": {
+      "preparo": {
+        "grupo": "repo_chakra",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_terra",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "repo_pesado",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "gelo": {
+      "preparo": {
+        "grupo": "repo_chakra",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_lamina",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "repo_lamina",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "vento": {
+      "preparo": {
+        "grupo": "repo_chakra",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_vento",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "golpe_forte",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "clones": {
+      "preparo": {
+        "grupo": "repo_chakra",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_fumaca",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      }
+    },
+    "invocacao": {
+      "preparo": {
+        "grupo": "repo_chakra",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_summon",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "golpe_forte",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "explosivo": {
+      "preparo": null,
+      "ataque": {
+        "grupo": "repo_arremesso",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "explosao",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "sonoro": {
+      "preparo": {
+        "grupo": "repo_chakra",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_palma",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "repo_rasengan_hit",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "sinos": {
+      "preparo": null,
+      "ataque": {
+        "grupo": "repo_flauta3",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "repo_lamina",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "insetos": {
+      "preparo": {
+        "grupo": "repo_chakra",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_insetos",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "repo_insetos",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "cura": {
+      "preparo": {
+        "grupo": "repo_chakra",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_cura",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      }
+    },
+    "genjutsu": {
+      "preparo": {
+        "grupo": "repo_chakra",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_sharingan",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      }
+    },
+    "chakra": {
+      "preparo": {
+        "grupo": "repo_chakra",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_palma",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "repo_rasengan_hit",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "chidori": {
+      "preparo": {
+        "grupo": "repo_chakra",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_chidori",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "repo_chidori",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "rasengan_especifico": {
+      "preparo": {
+        "grupo": "repo_rasengan_carga",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_rasengan",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "repo_rasengan_hit",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "rasenshuriken": {
+      "preparo": {
+        "grupo": "repo_rasengan_carga",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "rasenshuriken",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "repo_rasengan_hit",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "shadowclone": {
+      "preparo": {
+        "grupo": "repo_chakra",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_fumaca",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      }
+    },
+    "summon": {
+      "preparo": {
+        "grupo": "repo_chakra",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_summon",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "golpe_forte",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "ntsd_rai": {
+      "preparo": "carga_raio",
+      "ataque": {
+        "grupo": "ntsd_rai",
+        "volume": 0.6,
+        "intervalo": 90
+      },
+      "acerto": "energia_impacto"
+    },
+    "ntsd_mangekyou": {
+      "preparo": null,
+      "ataque": {
+        "grupo": "ntsd_mangekyou",
+        "volume": 0.5,
+        "intervalo": 90
+      }
+    },
+    "pesado": {
+      "preparo": null,
+      "ataque": {
+        "grupo": "repo_swish",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "golpe_forte",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "ntsd_wave": {
+      "preparo": {
+        "grupo": "repo_chakra",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_onda",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "repo_agua",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "terra": {
+      "preparo": {
+        "grupo": "repo_chakra",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_domo",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "repo_terra",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "hyuga": {
+      "preparo": null,
+      "ataque": {
+        "grupo": "repo_swish",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "repo_palma",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "sombra": {
+      "preparo": {
+        "grupo": "repo_chakra",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_sombra",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "repo_palma",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "medico": {
+      "preparo": {
+        "grupo": "repo_chakra",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_lamina",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "repo_palma",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "marionete": {
+      "preparo": null,
+      "ataque": {
+        "grupo": "repo_arremesso",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "repo_lamina",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "presas": {
+      "preparo": null,
+      "ataque": {
+        "grupo": "repo_swish",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "golpe_forte",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "akimichi": {
+      "preparo": {
+        "grupo": "repo_chakra",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_pesado",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "golpe_forte",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "teia": {
+      "preparo": {
+        "grupo": "repo_chakra",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_teia",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "repo_teia",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "flauta": {
+      "preparo": null,
+      "ataque": {
+        "grupo": "repo_flauta1",
+        "volume": 0.5,
+        "intervalo": 700,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "repo_flauta2",
+        "volume": 0.55,
+        "intervalo": 450,
+        "tom": 0
+      }
+    },
+    "ossos": {
+      "preparo": null,
+      "ataque": {
+        "grupo": "repo_espada",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "repo_lamina",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    },
+    "serpente": {
+      "preparo": {
+        "grupo": "repo_chakra",
+        "volume": 0.32,
+        "intervalo": 300,
+        "tom": 0
+      },
+      "ataque": {
+        "grupo": "repo_teia",
+        "volume": 0.5,
+        "intervalo": 180,
+        "tom": 0
+      },
+      "acerto": {
+        "grupo": "repo_lamina",
+        "volume": 0.55,
+        "intervalo": 90,
+        "tom": 0
+      }
+    }
+  },
+  "regrasGolpes": [
+    [
+      "rasenshuriken",
+      "rasenshuriken"
+    ],
+    [
+      "rasengan",
+      "rasengan_especifico"
+    ],
+    [
+      "chidori|raikiri|raiden|raiju|raiton|eletric|descarga|lobo_raio",
+      "chidori"
+    ],
+    [
+      "katon|gokakyu|hosenka|ryuka|endan|amaterasu|fogo|chama",
+      "fogo"
+    ],
+    [
+      "sino|senbons?.sonoro|sinfonia|prisao[ _]sonora",
+      "sinos"
+    ],
+    [
+      "suigadan|suiryu|suiko|goshoku|suiton|suisho|daibakufu|bakusui|suiro|mizu|agua|cachoeira",
+      "agua"
+    ],
+    [
+      "hyosho|hyoro|gelo|neve|espelhos",
+      "gelo"
+    ],
+    [
+      "sabaku|shukaku|ryusa|areia|defesa_absoluta",
+      "areia"
+    ],
+    [
+      "doton|domo|(^|[ _])terra([ _]|$)|rocha|shinju|zanshu",
+      "terra"
+    ],
+    [
+      "futon|zanku|daitoppa|pressao|sopro|vento|tornado|redemoinho|kaiten|rajada_rasteira|impulso_ar|bombardeio|kusho|kuusho",
+      "vento"
+    ],
+    [
+      "kikaichu|mushi|inseto|enxame|infestacao",
+      "insetos"
+    ],
+    [
+      "kagemane|kage kubi|sombra",
+      "sombra"
+    ],
+    [
+      "flauta|melodia|correntes de som|mugen onsa|makyo no ran",
+      "flauta"
+    ],
+    [
+      "kumo|teia|aranha",
+      "teia"
+    ],
+    [
+      "osso|tsubaki|yanagi|karamatsu|teshi|sawarabi|tessenka",
+      "ossos"
+    ],
+    [
+      "ressonancia|kyomei|vibracao|auditiva|frequencia|onda_som|dosu_|sonora",
+      "sonoro"
+    ],
+    [
+      "cura|shosen|saisei|byakugo|(^|[ _])kai([ _]|$)",
+      "cura"
+    ],
+    [
+      "bisturi|cirurg|muscular|chakra no mesu",
+      "medico"
+    ],
+    [
+      "mangekyo|sharingan|tsukuyomi|genjutsu|oiroke|henge|distracao|ilusao|corvos|nehan|kamui",
+      "genjutsu"
+    ],
+    [
+      "kuchiyose|invocacao|gamabunta|gamaken|katsuyu|manda|hokage|edo_tensei|doki",
+      "summon"
+    ],
+    [
+      "clones|bunshin|clone",
+      "shadowclone"
+    ],
+    [
+      "explosiv|bomba|armadilha",
+      "explosivo"
+    ],
+    [
+      "shuriken|fuuma|fuma|senbon|agulha|arremesso|makibishi|kunais.*leque|leque.*kunais",
+      "arremesso"
+    ],
+    [
+      "espada|kunai|lamina|corte|garra|kusanagi|corrente|arpao|retalh|fios",
+      "arma"
+    ],
+    [
+      "soco|chute|combo|rendan|renge|lotus|palma|juken|punho|investida|senpu|shofu|juventude|joelhada|shannaro",
+      "fisico"
+    ]
+  ],
+  "usarVozGenerica": false,
+  "vozes": {
+    "naruto": {
+      "ataque": "voz_naruto_ataque",
+      "dano": "voz_naruto_dano"
+    },
+    "sasuke": {
+      "ataque": "voz_sasuke_ataque",
+      "dano": "voz_sasuke_dano"
+    },
+    "sakura": {
+      "ataque": "voz_sakura_ataque",
+      "dano": "voz_sakura_dano"
+    },
+    "kakashi": {
+      "ataque": "voz_kakashi_ataque",
+      "dano": "voz_kakashi_dano"
+    },
+    "rock_lee": {
+      "ataque": "voz_rock_lee_ataque",
+      "dano": "voz_rock_lee_dano"
+    },
+    "gaara": {
+      "ataque": "voz_gaara_ataque",
+      "dano": "voz_gaara_dano"
+    },
+    "neji": {
+      "ataque": "voz_neji_ataque",
+      "dano": "voz_neji_dano"
+    },
+    "shino": {
+      "ataque": "voz_shino_ataque",
+      "dano": "voz_shino_dano"
+    },
+    "kankuro": {
+      "ataque": "voz_kankuro_ataque",
+      "dano": "voz_kankuro_dano"
+    },
+    "kiba": {
+      "ataque": "voz_kiba_ataque",
+      "dano": "voz_kiba_dano"
+    },
+    "shikamaru": {
+      "ataque": "voz_shikamaru_ataque",
+      "dano": "voz_shikamaru_dano"
+    },
+    "jiraiya": {
+      "ataque": "voz_jiraiya_ataque",
+      "dano": "voz_jiraiya_dano"
+    },
+    "kisame": {
+      "ataque": "voz_kisame_ataque",
+      "dano": "voz_kisame_dano"
+    },
+    "orochimaru": {
+      "ataque": "voz_orochimaru_ataque",
+      "dano": "voz_orochimaru_dano"
+    },
+    "itachi": {
+      "ataque": "voz_itachi_ataque",
+      "dano": "voz_itachi_dano"
+    },
+    "hinata": {
+      "ataque": "voz_hinata_ataque",
+      "dano": "voz_hinata_dano"
+    },
+    "kimimaro": {
+      "ataque": "voz_kimimaro_ataque",
+      "dano": "voz_kimimaro_dano"
+    }
+  },
+  "personagens": {
+    "naruto": {
+      "regrasGolpes": [
+        [
+          "rasenshuriken",
+          "rasenshuriken"
+        ],
+        [
+          "rasengan",
+          "rasengan_especifico"
+        ],
+        [
+          "clone|bunshin",
+          "shadowclone"
+        ]
+      ]
+    },
+    "sasuke": {
+      "regrasGolpes": [
+        [
+          "chidori|raiden|raikiri",
+          "chidori"
+        ],
+        [
+          "katon|gokakyu|hosenka|amaterasu",
+          "fogo"
+        ]
+      ]
+    },
+    "sakura": {
+      "regrasGolpes": [
+        [
+          "cura|shosen",
+          "cura"
+        ],
+        [
+          "shannaro|okasho|esmag|impacto",
+          "pesado"
+        ]
+      ]
+    },
+    "iruka": {
+      "regrasGolpes": [
+        [
+          "barreira|selo",
+          "chakra"
+        ]
+      ]
+    },
+    "kakashi": {
+      "regrasGolpes": [
+        [
+          "raikiri|chidori|raiden|raiju",
+          "chidori"
+        ]
+      ]
+    },
+    "rock_lee": {
+      "regrasGolpes": [
+        [
+          "renge|lotus|senpu|juventude|portao",
+          "pesado"
+        ]
+      ]
+    },
+    "dosu": {
+      "regrasGolpes": [
+        [
+          "resson|vibra|som|onda|kyomei|sonor|frequencia",
+          "sonoro"
+        ]
+      ]
+    },
+    "zaku": {
+      "regrasGolpes": [
+        [
+          "zanku|pressao|vento|sopro|canhao|rajada|bombardeio",
+          "vento"
+        ]
+      ]
+    },
+    "kin": {
+      "regrasGolpes": [
+        [
+          "sino|sonor",
+          "sinos"
+        ]
+      ]
+    },
+    "gaara": {
+      "regrasGolpes": [
+        [
+          "sabaku|areia|shukaku|ryusa",
+          "areia"
+        ]
+      ]
+    },
+    "haku": {
+      "regrasGolpes": [
+        [
+          "estocada de senbon",
+          "arma"
+        ],
+        [
+          "hyoton|hyosho|hyoro|gelo|espelho|neve|congelado|sensatsu|suisho",
+          "gelo"
+        ]
+      ]
+    },
+    "zabuza": {
+      "regrasGolpes": [
+        [
+          "suiton|suiryu|mizu|suiro",
+          "agua"
+        ],
+        [
+          "nevoa|kirigakure",
+          "shadowclone"
+        ]
+      ]
+    },
+    "mizuki": {
+      "regrasGolpes": [
+        [
+          "fuuma|shuriken",
+          "arremesso"
+        ]
+      ]
+    },
+    "itachi": {
+      "regrasGolpes": [
+        [
+          "amaterasu|katon",
+          "fogo"
+        ],
+        [
+          "tsukuyomi|sharingan|susanoo|totsuka|yata",
+          "genjutsu"
+        ]
+      ]
+    },
+    "irmaos_nevoa": {
+      "regrasGolpes": [
+        [
+          "corrente|arpao|garra",
+          "arma"
+        ]
+      ]
+    },
+    "neji": {
+      "regrasGolpes": [
+        [
+          "kaiten",
+          "vento"
+        ],
+        [
+          "palma|juken|hakke|trigrama|tenketsu|chakra|byakugan",
+          "hyuga"
+        ]
+      ]
+    },
+    "shino": {
+      "regrasGolpes": [
+        [
+          "mushi|kikaichu|enxame|inseto|infestacao",
+          "insetos"
+        ]
+      ]
+    },
+    "hinata": {
+      "regrasGolpes": [
+        [
+          "circular|shugo",
+          "vento"
+        ],
+        [
+          "palma|juken|hakke|tenketsu|punho|leoes|byakugan",
+          "hyuga"
+        ]
+      ]
+    },
+    "kankuro": {
+      "regrasGolpes": [
+        [
+          "marionete|karasu|kuroari|lamina|garra|mordida|agulha|braco|cruzado",
+          "marionete"
+        ],
+        [
+          "veneno|venenosa",
+          "sonoro"
+        ]
+      ]
+    },
+    "kiba": {
+      "regrasGolpes": [
+        [
+          "tsuga|gatsuga|garoga|presas|akamaru|selvagem|garra",
+          "presas"
+        ]
+      ]
+    },
+    "shikamaru": {
+      "regrasGolpes": [
+        [
+          "kagemane|kage kubi|sombra",
+          "sombra"
+        ]
+      ]
+    },
+    "choji": {
+      "regrasGolpes": [
+        [
+          "nikudan|baika|akimichi|borboleta|barrigada|esmagamento",
+          "akimichi"
+        ]
+      ]
+    },
+    "kabuto": {
+      "regrasGolpes": [
+        [
+          "shosen|cura",
+          "cura"
+        ],
+        [
+          "nehan|sono",
+          "genjutsu"
+        ],
+        [
+          "bisturi|cirurg|muscular|corte|estocada|palma",
+          "medico"
+        ]
+      ]
+    },
+    "jiraiya": {
+      "regrasGolpes": [
+        [
+          "rasengan",
+          "rasengan_especifico"
+        ],
+        [
+          "katon|endan|fogo",
+          "fogo"
+        ],
+        [
+          "yomi|numa|oleo|teppodama",
+          "agua"
+        ],
+        [
+          "hari|ranjishigami|cabelo",
+          "arma"
+        ]
+      ]
+    },
+    "kisame": {
+      "regrasGolpes": [
+        [
+          "samehada",
+          "arma"
+        ],
+        [
+          "suiton|mizu|suiro|suiko|goshoku|bakusui|tubarao",
+          "agua"
+        ]
+      ]
+    },
+    "tsunade": {
+      "regrasGolpes": [
+        [
+          "cura|shosen|byakugo|saisei",
+          "cura"
+        ],
+        [
+          "kuchiyose|katsuyu",
+          "summon"
+        ],
+        [
+          "okasho|tsuten|soco|chute|ombrada|investida",
+          "pesado"
+        ]
+      ]
+    },
+    "jirobo": {
+      "regrasGolpes": [
+        [
+          "doton|domo|terra",
+          "terra"
+        ],
+        [
+          "absorcao|drena",
+          "chakra"
+        ],
+        [
+          "rakan|pisao|joelhada|ombrada",
+          "pesado"
+        ]
+      ]
+    },
+    "kidomaru": {
+      "regrasGolpes": [
+        [
+          "kumo|teia",
+          "teia"
+        ],
+        [
+          "kunai|chuva de ouro|flecha|arco",
+          "arremesso"
+        ],
+        [
+          "armadura|ouro",
+          "chakra"
+        ]
+      ]
+    },
+    "sakon": {
+      "regrasGolpes": [
+        [
+          "taren|chute duplo|gancho|cabecada",
+          "pesado"
+        ],
+        [
+          "kisei|parasita|fusao",
+          "chakra"
+        ]
+      ]
+    },
+    "tayuya": {
+      "regrasGolpes": [
+        [
+          "golpe de flauta|flautada",
+          "arma"
+        ],
+        [
+          "melodia|correntes de som|mugen|makyo|solo de flauta",
+          "flauta"
+        ],
+        [
+          "invocacao|doki",
+          "summon"
+        ]
+      ]
+    },
+    "kimimaro": {
+      "regrasGolpes": [
+        [
+          "osso|tsubaki|yanagi|karamatsu|teshi|tessenka|sawarabi|laminas do chao",
+          "ossos"
+        ]
+      ]
+    },
+    "orochimaru": {
+      "regrasGolpes": [
+        [
+          "serpente|senei|snake",
+          "serpente"
+        ],
+        [
+          "kusang|kusanagi",
+          "arma"
+        ]
+      ]
+    }
+  }
+}

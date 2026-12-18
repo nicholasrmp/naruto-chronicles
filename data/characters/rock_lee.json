@@ -1,0 +1,1648 @@
+{
+  "id": "rock_lee",
+  "herda": "genin",
+  "nome": "Rock Lee",
+  "nomeCurto": "Lee",
+  "cor": "#2e8b57",
+  "descricao": "Só taijutsu. Muito rápido; jutsus custam pouco chakra.",
+  "folhas": {
+    "andar": {
+      "imagem": "assets/characters/rock_lee/andar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "correr": {
+      "imagem": "assets/characters/rock_lee/correr.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pulo": {
+      "imagem": "assets/characters/rock_lee/pulo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pouso": {
+      "imagem": "assets/characters/rock_lee/pouso.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque1": {
+      "imagem": "assets/characters/rock_lee/ataque1.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque2": {
+      "imagem": "assets/characters/rock_lee/ataque2.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "ataque3": {
+      "imagem": "assets/characters/rock_lee/ataque3.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "aereo": {
+      "imagem": "assets/characters/rock_lee/aereo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "defesa": {
+      "imagem": "assets/characters/rock_lee/defesa.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "dano": {
+      "imagem": "assets/characters/rock_lee/dano.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "caido": {
+      "imagem": "assets/characters/rock_lee/caido.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "levantando": {
+      "imagem": "assets/characters/rock_lee/levantando.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "carregar": {
+      "imagem": "assets/characters/rock_lee/carregar.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "parado": {
+      "imagem": "assets/characters/rock_lee/parado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "vitoria": {
+      "imagem": "assets/characters/rock_lee/vitoria.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque4": {
+      "imagem": "assets/characters/rock_lee/ataque4.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "senpu": {
+      "imagem": "assets/characters/rock_lee/senpu.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "combo_juventude": {
+      "imagem": "assets/characters/rock_lee/combo_juventude.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "shofu": {
+      "imagem": "assets/characters/rock_lee/shofu.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "rasteira_360": {
+      "imagem": "assets/characters/rock_lee/rasteira_360.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "investida_relampago": {
+      "imagem": "assets/characters/rock_lee/investida_relampago.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "kage_buyo": {
+      "imagem": "assets/characters/rock_lee/kage_buyo.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "omote_renge": {
+      "imagem": "assets/characters/rock_lee/omote_renge.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 176
+    },
+    "daisenpu": {
+      "imagem": "assets/characters/rock_lee/daisenpu.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 176
+    },
+    "corrida_ataque": {
+      "imagem": "assets/characters/rock_lee/corrida_ataque.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "bote": {
+      "imagem": "assets/characters/rock_lee/bote.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "giro_baixo": {
+      "imagem": "assets/characters/rock_lee/giro_baixo.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "chute_forte": {
+      "imagem": "assets/characters/rock_lee/chute_forte.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "p5_transformar": {
+      "imagem": "assets/characters/rock_lee/p5_transformar.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "p5_parado": {
+      "imagem": "assets/characters/rock_lee/p5_parado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "p5_ataque1": {
+      "imagem": "assets/characters/rock_lee/p5_ataque1.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "p5_ataque2": {
+      "imagem": "assets/characters/rock_lee/p5_ataque2.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "p5_ataque3": {
+      "imagem": "assets/characters/rock_lee/p5_ataque3.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "p5_ataque4": {
+      "imagem": "assets/characters/rock_lee/p5_ataque4.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 144
+    },
+    "p5_omote_renge": {
+      "imagem": "assets/characters/rock_lee/p5_omote_renge.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 176
+    },
+    "p5_combo_juventude": {
+      "imagem": "assets/characters/rock_lee/p5_combo_juventude.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "p5_daisenpu": {
+      "imagem": "assets/characters/rock_lee/p5_daisenpu.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "p5_senpu": {
+      "imagem": "assets/characters/rock_lee/p5_senpu.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "p5_rasteira_360": {
+      "imagem": "assets/characters/rock_lee/p5_rasteira_360.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 144
+    },
+    "p5_investida_relampago": {
+      "imagem": "assets/characters/rock_lee/p5_investida_relampago.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "p5_kage_buyo": {
+      "imagem": "assets/characters/rock_lee/p5_kage_buyo.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 144
+    },
+    "p5_secreto_ativar": {
+      "imagem": "assets/characters/rock_lee/p5_secreto_ativar.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "p5_secreto_final": {
+      "imagem": "assets/characters/rock_lee/p5_secreto_final.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "p5_exausto": {
+      "imagem": "assets/characters/rock_lee/p5_exausto.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "p5_correr": {
+      "imagem": "assets/characters/rock_lee/p5_correr.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "p5_andar": {
+      "imagem": "assets/characters/rock_lee/p5_andar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "p5_bote": {
+      "imagem": "assets/characters/rock_lee/p5_bote.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "p5_corrida_ataque": {
+      "imagem": "assets/characters/rock_lee/p5_corrida_ataque.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "p5_aereo": {
+      "imagem": "assets/characters/rock_lee/p5_aereo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "p5_pulo": {
+      "imagem": "assets/characters/rock_lee/p5_pulo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "p5_defesa": {
+      "imagem": "assets/characters/rock_lee/p5_defesa.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "p5_dano": {
+      "imagem": "assets/characters/rock_lee/p5_dano.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "p5_caido": {
+      "imagem": "assets/characters/rock_lee/p5_caido.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "p5_levantando": {
+      "imagem": "assets/characters/rock_lee/p5_levantando.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "p5_carregar": {
+      "imagem": "assets/characters/rock_lee/p5_carregar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "p5_pouso": {
+      "imagem": "assets/characters/rock_lee/p5_pouso.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "p5_vitoria": {
+      "imagem": "assets/characters/rock_lee/p5_vitoria.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "p5_shofu": {
+      "imagem": "assets/characters/rock_lee/p5_shofu.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 144
+    },
+    "jutsu": {
+      "imagem": "assets/characters/rock_lee/jutsu.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "especial": {
+      "imagem": "assets/characters/rock_lee/especial.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 176
+    },
+    "ko": {
+      "imagem": "assets/characters/rock_lee/ko.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "p5_ko": {
+      "imagem": "assets/characters/rock_lee/p5_ko.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "p5_combo1": {
+      "imagem": "assets/characters/rock_lee/p5_combo1.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "p5_combo2": {
+      "imagem": "assets/characters/rock_lee/p5_combo2.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "p5_combo3": {
+      "imagem": "assets/characters/rock_lee/p5_combo3.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "p5_combo4": {
+      "imagem": "assets/characters/rock_lee/p5_combo4.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "p5_combo5": {
+      "imagem": "assets/characters/rock_lee/p5_combo5.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "p5_combo6": {
+      "imagem": "assets/characters/rock_lee/p5_combo6.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "p5_combo7": {
+      "imagem": "assets/characters/rock_lee/p5_combo7.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "p5_combo8": {
+      "imagem": "assets/characters/rock_lee/p5_combo8.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "p5_combo9": {
+      "imagem": "assets/characters/rock_lee/p5_combo9.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "pesos_c1": {
+      "imagem": "assets/characters/rock_lee/pesos_c1.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "pesos_c2": {
+      "imagem": "assets/characters/rock_lee/pesos_c2.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "pesos_c3": {
+      "imagem": "assets/characters/rock_lee/pesos_c3.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "pesos_c4": {
+      "imagem": "assets/characters/rock_lee/pesos_c4.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "pesos_c5": {
+      "imagem": "assets/characters/rock_lee/pesos_c5.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "portao1_c1": {
+      "imagem": "assets/characters/rock_lee/portao1_c1.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "portao1_c2": {
+      "imagem": "assets/characters/rock_lee/portao1_c2.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "portao1_c3": {
+      "imagem": "assets/characters/rock_lee/portao1_c3.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "portao1_c4": {
+      "imagem": "assets/characters/rock_lee/portao1_c4.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "portao1_c5": {
+      "imagem": "assets/characters/rock_lee/portao1_c5.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "portao1_c6": {
+      "imagem": "assets/characters/rock_lee/portao1_c6.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    }
+  },
+  "animacoes": {
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "correr": {
+      "folha": "correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 10.5,
+      "repetir": true
+    },
+    "pulo": {
+      "folha": "pulo",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "2": 83
+      }
+    },
+    "pouso": {
+      "folha": "pouso",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 30,
+      "repetir": false,
+      "segurar": {
+        "1": 33
+      }
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 18,
+      "repetir": false
+    },
+    "ataque2": {
+      "folha": "ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 15,
+      "repetir": false,
+      "segurar": {
+        "1": 40,
+        "2": 60
+      }
+    },
+    "ataque3": {
+      "folha": "ataque3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 18,
+      "repetir": false
+    },
+    "aereo": {
+      "folha": "aereo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 30,
+      "repetir": false,
+      "segurar": {
+        "2": 17
+      }
+    },
+    "defesa": {
+      "folha": "defesa",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 30,
+      "repetir": false
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 22,
+      "repetir": false,
+      "segurar": {
+        "0": 33
+      }
+    },
+    "caido": {
+      "folha": "caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 13,
+      "repetir": false
+    },
+    "levantando": {
+      "folha": "levantando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 26,
+      "repetir": false
+    },
+    "carregar": {
+      "folha": "carregar",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 67,
+        "1": 50
+      }
+    },
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 5,
+      "repetir": true
+    },
+    "vitoria": {
+      "folha": "vitoria",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 8,
+      "repetir": false,
+      "segurar": {
+        "5": 400
+      }
+    },
+    "ataque4": {
+      "folha": "ataque4",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 18,
+      "repetir": false
+    },
+    "senpu": {
+      "folha": "senpu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "combo_juventude": {
+      "folha": "combo_juventude",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12.5,
+      "repetir": false
+    },
+    "shofu": {
+      "folha": "shofu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 13,
+      "repetir": false
+    },
+    "rasteira_360": {
+      "folha": "rasteira_360",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "investida_relampago": {
+      "folha": "investida_relampago",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 13,
+      "repetir": false
+    },
+    "kage_buyo": {
+      "folha": "kage_buyo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 8,
+      "repetir": false,
+      "segurar": {
+        "6": 176
+      }
+    },
+    "omote_renge": {
+      "folha": "omote_renge",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": false
+    },
+    "daisenpu": {
+      "folha": "daisenpu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 9.33,
+      "repetir": false
+    },
+    "corrida_ataque": {
+      "folha": "corrida_ataque",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 13,
+      "repetir": false
+    },
+    "bote": {
+      "folha": "bote",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 13,
+      "repetir": false
+    },
+    "giro_baixo": {
+      "folha": "giro_baixo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "chute_forte": {
+      "folha": "chute_forte",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "p5_transformar": {
+      "folha": "p5_transformar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 15,
+      "repetir": false,
+      "segurar": {
+        "1": 67,
+        "2": 67,
+        "3": 200,
+        "4": 67
+      }
+    },
+    "p5_parado": {
+      "folha": "p5_parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 5,
+      "repetir": true
+    },
+    "p5_ataque1": {
+      "folha": "p5_ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "1": 33
+      }
+    },
+    "p5_ataque2": {
+      "folha": "p5_ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "2": 33
+      }
+    },
+    "p5_ataque3": {
+      "folha": "p5_ataque3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "2": 33
+      }
+    },
+    "p5_ataque4": {
+      "folha": "p5_ataque4",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 15,
+      "repetir": false,
+      "segurar": {
+        "2": 67
+      }
+    },
+    "p5_omote_renge": {
+      "folha": "p5_omote_renge",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "4": 83,
+        "5": 167,
+        "6": 250
+      }
+    },
+    "p5_combo_juventude": {
+      "folha": "p5_combo_juventude",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "1": 33,
+        "2": 33,
+        "3": 33,
+        "4": 100
+      }
+    },
+    "p5_daisenpu": {
+      "folha": "p5_daisenpu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 15,
+      "repetir": false,
+      "segurar": {
+        "0": 67,
+        "1": 200,
+        "3": 67,
+        "4": 67
+      }
+    },
+    "p5_senpu": {
+      "folha": "p5_senpu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "1": 33,
+        "3": 33,
+        "5": 100,
+        "6": 17
+      }
+    },
+    "p5_rasteira_360": {
+      "folha": "p5_rasteira_360",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 15,
+      "repetir": false,
+      "segurar": {
+        "2": 67,
+        "4": 133
+      }
+    },
+    "p5_investida_relampago": {
+      "folha": "p5_investida_relampago",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "3": 100,
+        "4": 17
+      }
+    },
+    "p5_kage_buyo": {
+      "folha": "p5_kage_buyo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 15,
+      "repetir": false,
+      "segurar": {
+        "2": 33,
+        "3": 33,
+        "4": 100,
+        "5": 33
+      }
+    },
+    "p5_secreto_ativar": {
+      "folha": "p5_secreto_ativar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 15,
+      "repetir": false,
+      "segurar": {
+        "0": 167,
+        "1": 33,
+        "2": 67,
+        "3": 33
+      }
+    },
+    "p5_secreto_final": {
+      "folha": "p5_secreto_final",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "0": 83,
+        "1": 50,
+        "2": 50,
+        "3": 50,
+        "4": 50,
+        "7": 217,
+        "8": 50
+      }
+    },
+    "p5_exausto": {
+      "folha": "p5_exausto",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 6,
+      "repetir": true
+    },
+    "p5_correr": {
+      "folha": "p5_correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 20,
+      "repetir": true
+    },
+    "p5_andar": {
+      "folha": "p5_andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "p5_bote": {
+      "folha": "p5_bote",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 13,
+      "repetir": false
+    },
+    "p5_corrida_ataque": {
+      "folha": "p5_corrida_ataque",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 13,
+      "repetir": false
+    },
+    "p5_aereo": {
+      "folha": "p5_aereo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 30,
+      "repetir": false,
+      "segurar": {
+        "2": 17
+      }
+    },
+    "p5_pulo": {
+      "folha": "p5_pulo",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "2": 83
+      }
+    },
+    "p5_defesa": {
+      "folha": "p5_defesa",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 30,
+      "repetir": false
+    },
+    "p5_dano": {
+      "folha": "p5_dano",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 22,
+      "repetir": false,
+      "segurar": {
+        "0": 33
+      }
+    },
+    "p5_caido": {
+      "folha": "p5_caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 13,
+      "repetir": false
+    },
+    "p5_levantando": {
+      "folha": "p5_levantando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 20,
+      "repetir": false
+    },
+    "p5_carregar": {
+      "folha": "p5_carregar",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 67,
+        "1": 50
+      }
+    },
+    "p5_pouso": {
+      "folha": "p5_pouso",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 45,
+      "repetir": false
+    },
+    "p5_vitoria": {
+      "folha": "p5_vitoria",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 8,
+      "repetir": false,
+      "segurar": {
+        "5": 400
+      }
+    },
+    "p5_shofu": {
+      "folha": "p5_shofu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 15,
+      "repetir": false,
+      "segurar": {
+        "1": 33,
+        "2": 100
+      }
+    },
+    "jutsu": {
+      "folha": "jutsu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "especial": {
+      "folha": "especial",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 9.33,
+      "repetir": false
+    },
+    "ko": {
+      "folha": "ko",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "p5_ko": {
+      "folha": "p5_ko",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "p5_combo1": {
+      "folha": "p5_combo1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "2": 50
+      }
+    },
+    "p5_combo2": {
+      "folha": "p5_combo2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "3": 50
+      }
+    },
+    "p5_combo3": {
+      "folha": "p5_combo3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "4": 50
+      }
+    },
+    "p5_combo4": {
+      "folha": "p5_combo4",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "3": 50
+      }
+    },
+    "p5_combo5": {
+      "folha": "p5_combo5",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "2": 50
+      }
+    },
+    "p5_combo6": {
+      "folha": "p5_combo6",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "2": 50
+      }
+    },
+    "p5_combo7": {
+      "folha": "p5_combo7",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "2": 50
+      }
+    },
+    "p5_combo8": {
+      "folha": "p5_combo8",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "1": 80
+      }
+    },
+    "p5_combo9": {
+      "folha": "p5_combo9",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "2": 100,
+        "3": 200
+      }
+    },
+    "pesos_c1": {
+      "folha": "pesos_c1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "4": 50
+      }
+    },
+    "pesos_c2": {
+      "folha": "pesos_c2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "3": 50
+      }
+    },
+    "pesos_c3": {
+      "folha": "pesos_c3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "3": 50
+      }
+    },
+    "pesos_c4": {
+      "folha": "pesos_c4",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "4": 50
+      }
+    },
+    "pesos_c5": {
+      "folha": "pesos_c5",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "3": 70
+      }
+    },
+    "portao1_c1": {
+      "folha": "portao1_c1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "5": 50
+      }
+    },
+    "portao1_c2": {
+      "folha": "portao1_c2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "2": 50
+      }
+    },
+    "portao1_c3": {
+      "folha": "portao1_c3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "4": 60
+      }
+    },
+    "portao1_c4": {
+      "folha": "portao1_c4",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "4": 60
+      }
+    },
+    "portao1_c5": {
+      "folha": "portao1_c5",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "3": 60
+      }
+    },
+    "portao1_c6": {
+      "folha": "portao1_c6",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "4": 100
+      }
+    }
+  },
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.5,
+    "origemY": 0.96875,
+    "olhaEsquerda": false
+  },
+  "retrato": "assets/characters/rock_lee/retrato.png"
+}

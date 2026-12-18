@@ -1,0 +1,5 @@
+{"base": "assets/characters/mizuki/_referencia/quadros/jutsu3_3.png", "saida": "assets/characters/mizuki/_referencia/quadros/lanca_1.png",
+ "apagar": [[0,30,72,99],[100,64,116,94]],
+ "colar": [{"de": "assets/characters/mizuki/_referencia/quadros/jutsu3_6.png", "ret": [96,69,110,83], "dx": 0, "dy": 1},
+           {"de": "assets/characters/mizuki/_referencia/quadros/jutsu3_6.png", "ret": [110,69,138,84], "dx": -2, "dy": 4}],
+ "bordear": [[69,62,73,100],[100,83,102,114]]}

@@ -1,0 +1,601 @@
+{
+ "_sobre": "Karasu, a marionete do Kankurō (2026-12-13): arte do ChatGPT (folha 306) convertida em pixel e animada no PixelLab (pixminimax 192x160 a partir de karasu_gpt_1). Quadro 224x160, pé (âncora no chão) em y=156, centro do tronco em x=112 em TODAS as tiras. Flutuação e deslocamentos pelo código. Quadros com rastro de corte pintado foram pulados (ataque1 q3, ataque2 q5, cruzado q5, laminas_sobe q3); o clarão da boca das agulhas é apagado (semCor laranja + soltos). Revisão de anatomia (2026-12-13): tirados quadros de costas do ataque4, rosto vazio das agulhas, rastros do cruzado/laminas_sobe, língua e vermelho da nuvem; investida refeita em pé (job de1dee29). Ajustes do usuário (2026-12-13): ataque4 = giro completo novo (giro2, o antigo em _antigo/ataque4_giro_fraco_v1.png); combo_laminas novo (rastros q5/q7 pulados); aereo (golpe de cima, rastro q6 pulado); vitoria (braços erguidos rindo). aereo: q5 (corpo virado de cabeça para baixo) tirado.",
+ "_quadro": {
+  "largura": 224,
+  "altura": 160,
+  "chao": 156,
+  "centroBruto": 80,
+  "peBruto": 152
+ },
+ "flutuar": {
+  "quadros": [
+   [
+    "flutuar",
+    1
+   ],
+   [
+    "flutuar",
+    2
+   ],
+   [
+    "flutuar",
+    3
+   ],
+   [
+    "flutuar",
+    4
+   ],
+   [
+    "flutuar",
+    5
+   ],
+   [
+    "flutuar",
+    6
+   ],
+   [
+    "flutuar",
+    7
+   ],
+   [
+    "flutuar",
+    8
+   ]
+  ],
+  "fps": 8,
+  "repetir": true
+ },
+ "andar": {
+  "quadros": [
+   [
+    "flutuar",
+    1
+   ],
+   [
+    "flutuar",
+    2
+   ],
+   [
+    "flutuar",
+    3
+   ],
+   [
+    "flutuar",
+    4
+   ],
+   [
+    "flutuar",
+    5
+   ],
+   [
+    "flutuar",
+    6
+   ],
+   [
+    "flutuar",
+    7
+   ],
+   [
+    "flutuar",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": true
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "ataque1",
+    1
+   ],
+   [
+    "ataque1",
+    2
+   ],
+   [
+    "ataque1",
+    4
+   ],
+   [
+    "ataque1",
+    5
+   ],
+   [
+    "ataque1",
+    6
+   ],
+   [
+    "ataque1",
+    7
+   ],
+   [
+    "ataque1",
+    8
+   ]
+  ],
+  "fps": 18,
+  "repetir": false,
+  "segurar": {
+   "2": 80
+  }
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "ataque2",
+    1
+   ],
+   [
+    "ataque2",
+    2
+   ],
+   [
+    "ataque2",
+    3
+   ],
+   [
+    "ataque2",
+    4
+   ],
+   [
+    "ataque2",
+    6
+   ],
+   [
+    "ataque2",
+    7
+   ],
+   [
+    "ataque2",
+    8
+   ]
+  ],
+  "fps": 18,
+  "repetir": false,
+  "segurar": {
+   "4": 80
+  }
+ },
+ "ataque3": {
+  "quadros": [
+   [
+    "ataque3",
+    0
+   ],
+   [
+    "ataque3",
+    1
+   ],
+   [
+    "ataque3",
+    2
+   ],
+   [
+    "ataque3",
+    3
+   ],
+   [
+    "ataque3",
+    4
+   ],
+   [
+    "ataque3",
+    6
+   ],
+   [
+    "ataque3",
+    8
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "segurar": {
+   "1": 90
+  }
+ },
+ "ataque4": {
+  "quadros": [
+   [
+    "giro2",
+    1
+   ],
+   [
+    "giro2",
+    2
+   ],
+   [
+    "giro2",
+    3
+   ],
+   [
+    "giro2",
+    4
+   ],
+   [
+    "giro2",
+    5
+   ],
+   [
+    "giro2",
+    6
+   ],
+   [
+    "giro2",
+    7
+   ],
+   [
+    "giro2",
+    8
+   ]
+  ],
+  "fps": 16
+ },
+ "cruzado": {
+  "quadros": [
+   [
+    "cruzado",
+    1
+   ],
+   [
+    "cruzado",
+    2
+   ],
+   [
+    "cruzado",
+    3
+   ],
+   [
+    "cruzado",
+    4
+   ],
+   [
+    "cruzado",
+    7
+   ],
+   [
+    "cruzado",
+    8
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "segurar": {
+   "3": 120,
+   "4": 100
+  }
+ },
+ "agulhas": {
+  "quadros": [
+   [
+    "agulhas",
+    1
+   ],
+   [
+    "agulhas",
+    2
+   ],
+   [
+    "agulhas",
+    3
+   ],
+   [
+    "agulhas",
+    5
+   ],
+   [
+    "agulhas",
+    3
+   ],
+   [
+    "agulhas",
+    5
+   ],
+   [
+    "agulhas",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "semCor": [
+   [
+    190,
+    80,
+    0,
+    255,
+    210,
+    100
+   ]
+  ]
+ },
+ "laminas_sobe": {
+  "quadros": [
+   [
+    "laminas_sobe",
+    1
+   ],
+   [
+    "laminas_sobe",
+    2
+   ],
+   [
+    "laminas_sobe",
+    5
+   ],
+   [
+    "laminas_sobe",
+    6
+   ],
+   [
+    "laminas_sobe",
+    8
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "segurar": {
+   "2": 120
+  },
+  "deslocar": {
+   "1": [
+    0,
+    -3
+   ]
+  }
+ },
+ "nuvem": {
+  "quadros": [
+   [
+    "nuvem",
+    2
+   ],
+   [
+    "nuvem",
+    3
+   ],
+   [
+    "nuvem",
+    4
+   ],
+   [
+    "nuvem",
+    5
+   ],
+   [
+    "nuvem",
+    6
+   ],
+   [
+    "nuvem",
+    7
+   ],
+   [
+    "nuvem",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "segurar": {
+   "2": 300
+  },
+  "semCor": [
+   [
+    110,
+    0,
+    0,
+    200,
+    45,
+    70
+   ]
+  ]
+ },
+ "investida": {
+  "quadros": [
+   [
+    "investida_v2",
+    2
+   ],
+   [
+    "investida_v2",
+    3
+   ],
+   [
+    "investida_v2",
+    4
+   ],
+   [
+    "investida_v2",
+    5
+   ],
+   [
+    "investida_v2",
+    6
+   ],
+   [
+    "investida_v2",
+    7
+   ],
+   [
+    "investida_v2",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false
+ },
+ "caido": {
+  "quadros": [
+   [
+    "caido",
+    1
+   ],
+   [
+    "caido",
+    2
+   ],
+   [
+    "caido",
+    3
+   ],
+   [
+    "caido",
+    4
+   ],
+   [
+    "caido",
+    5
+   ],
+   [
+    "caido",
+    6
+   ],
+   [
+    "caido",
+    7
+   ],
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "recompor": {
+  "quadros": [
+   [
+    "caido",
+    8
+   ],
+   [
+    "caido",
+    6
+   ],
+   [
+    "caido",
+    5
+   ],
+   [
+    "caido",
+    4
+   ],
+   [
+    "caido",
+    3
+   ],
+   [
+    "caido",
+    2
+   ],
+   [
+    "caido",
+    1
+   ],
+   [
+    "flutuar",
+    1
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "combo_laminas": {
+  "quadros": [
+   [
+    "combo_laminas",
+    1
+   ],
+   [
+    "combo_laminas",
+    2
+   ],
+   [
+    "combo_laminas",
+    3
+   ],
+   [
+    "combo_laminas",
+    4
+   ],
+   [
+    "combo_laminas",
+    6
+   ],
+   [
+    "combo_laminas",
+    8
+   ]
+  ],
+  "fps": 14
+ },
+ "aereo": {
+  "quadros": [
+   [
+    "aereo",
+    1
+   ],
+   [
+    "aereo",
+    2
+   ],
+   [
+    "aereo",
+    3
+   ],
+   [
+    "aereo",
+    4
+   ],
+   [
+    "aereo",
+    7
+   ],
+   [
+    "aereo",
+    8
+   ]
+  ],
+  "fps": 14
+ },
+ "vitoria": {
+  "quadros": [
+   [
+    "vitoria",
+    1
+   ],
+   [
+    "vitoria",
+    2
+   ],
+   [
+    "vitoria",
+    3
+   ],
+   [
+    "vitoria",
+    4
+   ],
+   [
+    "vitoria",
+    5
+   ],
+   [
+    "vitoria",
+    6
+   ],
+   [
+    "vitoria",
+    7
+   ],
+   [
+    "vitoria",
+    8
+   ]
+  ],
+  "fps": 8
+ }
+}

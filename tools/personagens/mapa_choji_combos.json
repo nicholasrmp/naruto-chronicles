@@ -1,0 +1,343 @@
+{
+ "_quadro": {
+  "largura": 160,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 96,
+  "peBruto": 152,
+  "semAmarelo": false,
+  "semVermelho": false
+ },
+ "borboleta_combo1": {
+  "quadros": [
+   [
+    "cfbo1",
+    2
+   ],
+   [
+    "cfbo1",
+    3
+   ],
+   [
+    "cfbo1",
+    4
+   ],
+   [
+    "cfbo1",
+    5
+   ],
+   [
+    "cfbo1",
+    6
+   ],
+   [
+    "cfbo1",
+    7
+   ]
+  ],
+  "fps": 18,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "1": 60
+  },
+  "altura": 144
+ },
+ "borboleta_combo2": {
+  "quadros": [
+   [
+    "cfbo2",
+    1
+   ],
+   [
+    "cfbo2",
+    2
+   ],
+   [
+    "cfbo2",
+    3
+   ],
+   [
+    "cfbo2",
+    4
+   ],
+   [
+    "cfbo2",
+    5
+   ],
+   [
+    "cfbo2",
+    6
+   ],
+   [
+    "cfbo2",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "4": 60
+  },
+  "altura": 144
+ },
+ "borboleta_combo3": {
+  "quadros": [
+   [
+    "cfbo3",
+    1
+   ],
+   [
+    "cfbo3",
+    2
+   ],
+   [
+    "cfbo3",
+    4
+   ],
+   [
+    "cfbo3",
+    5
+   ],
+   [
+    "cfbo3",
+    6
+   ],
+   [
+    "cfbo3",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "3": 60
+  },
+  "altura": 144
+ },
+ "borboleta_combo4": {
+  "quadros": [
+   [
+    "cfbo4",
+    1
+   ],
+   [
+    "cfbo4",
+    2
+   ],
+   [
+    "cfbo4",
+    3
+   ],
+   [
+    "cfbo4",
+    4
+   ],
+   [
+    "cfbo4",
+    5
+   ],
+   [
+    "cfbo4",
+    6
+   ],
+   [
+    "cfbo4",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "3": 70
+  },
+  "altura": 144
+ },
+ "borboleta_combo5": {
+  "quadros": [
+   [
+    "cfbo5",
+    1
+   ],
+   [
+    "cfbo5",
+    2
+   ],
+   [
+    "cfbo5",
+    3
+   ],
+   [
+    "cfbo5",
+    4
+   ],
+   [
+    "cfbo5",
+    5
+   ],
+   [
+    "cfbo5",
+    6
+   ],
+   [
+    "cfbo5",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "4": 60
+  },
+  "altura": 144
+ },
+ "borboleta_combo6": {
+  "quadros": [
+   [
+    "cfbo6",
+    1
+   ],
+   [
+    "cfbo6",
+    2
+   ],
+   [
+    "cfbo6",
+    4
+   ],
+   [
+    "cfbo6",
+    5
+   ],
+   [
+    "cfbo6",
+    6
+   ],
+   [
+    "cfbo6",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "2": 60
+  },
+  "altura": 144
+ },
+ "borboleta_combo7": {
+  "quadros": [
+   [
+    "cfbo7",
+    1
+   ],
+   [
+    "cfbo7",
+    3
+   ],
+   [
+    "cfbo7",
+    4
+   ],
+   [
+    "cfbo7",
+    5
+   ],
+   [
+    "cfbo7",
+    6
+   ],
+   [
+    "cfbo7",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "1": 70
+  },
+  "altura": 144
+ },
+ "borboleta_combo8": {
+  "quadros": [
+   [
+    "cfbo9",
+    1
+   ],
+   [
+    "cfbo9",
+    2
+   ],
+   [
+    "cfbo9",
+    3
+   ],
+   [
+    "cfbo9",
+    4
+   ],
+   [
+    "cfbo9",
+    5
+   ],
+   [
+    "cfbo9",
+    6
+   ],
+   [
+    "cfbo9",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "3": 80
+  },
+  "altura": 144
+ },
+ "borboleta_combo9": {
+  "quadros": [
+   [
+    "cfboa",
+    1
+   ],
+   [
+    "cfboa",
+    2
+   ],
+   [
+    "cfboa",
+    3
+   ],
+   [
+    "cfboaL",
+    5
+   ],
+   [
+    "cfboa",
+    6
+   ],
+   [
+    "cfboa",
+    7
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "2": 250,
+   "3": 250
+  },
+  "altura": 144
+ }
+}

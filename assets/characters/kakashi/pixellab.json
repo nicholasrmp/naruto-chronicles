@@ -1,0 +1,25 @@
+{
+ "personagem": "0d0adbfc-171e-45de-8487-4b3deaea9f6d",
+ "nome": "Kakashi clássico",
+ "origem": "efeitos personagens/44. ref_kakashi.png -> image_to_pixelart (sheet) -> create_character v3 importado (4 direções)",
+ "animacoes": {
+  "parado": {
+   "grupo": "b81fa756-45e3-4454-a319-c826f8b98284",
+   "pixellab": "parado_guard",
+   "modo": "skeleton-v3 move guard energy 1.1 (direção east)",
+   "quadros": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "quadro_tamanho": [
+    160,
+    160
+   ]
+  }
+ }
+}

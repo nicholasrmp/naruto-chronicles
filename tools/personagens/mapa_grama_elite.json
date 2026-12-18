@@ -1,0 +1,349 @@
+{
+ "_sobre": "grama_elite (Floresta da Morte, 2026-12-05): base = referência em pixel art do usuário; esqueletos do Ninja Renegado (andar, ataques, jutsu, caído, levantando) e texto (parado, dano, defesa, pulo, pouso). Quadros brutos 192x160, pés y=150. Gerar de novo: python \"efeitos personagens/floresta_ninjas_sprites/montar.py\"",
+ "_quadro": {
+  "largura": 160,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 80,
+  "peBruto": 150,
+  "semVermelho": false,
+  "semAmarelo": false
+ },
+ "parado": {
+  "quadros": [
+   [
+    "parado",
+    0
+   ],
+   [
+    "parado",
+    1
+   ],
+   [
+    "parado",
+    2
+   ],
+   [
+    "parado",
+    3
+   ],
+   [
+    "parado",
+    4
+   ],
+   [
+    "parado",
+    5
+   ],
+   [
+    "parado",
+    6
+   ],
+   [
+    "parado",
+    7
+   ]
+  ],
+  "fps": 8,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "andar": {
+  "quadros": [
+   [
+    "andar",
+    1
+   ],
+   [
+    "andar",
+    2
+   ],
+   [
+    "andar",
+    3
+   ],
+   [
+    "andar",
+    4
+   ],
+   [
+    "andar",
+    5
+   ],
+   [
+    "andar",
+    6
+   ],
+   [
+    "andar",
+    7
+   ],
+   [
+    "andar",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "ataque1",
+    1
+   ],
+   [
+    "ataque1",
+    2
+   ],
+   [
+    "ataque1",
+    3
+   ],
+   [
+    "ataque1",
+    4
+   ],
+   [
+    "ataque1",
+    5
+   ],
+   [
+    "ataque1",
+    6
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "0": 33,
+   "1": 33,
+   "2": 67,
+   "3": 17,
+   "4": 33
+  },
+  "largura": 192
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "ataque2",
+    1
+   ],
+   [
+    "ataque2",
+    2
+   ],
+   [
+    "ataque2",
+    3
+   ],
+   [
+    "ataque2",
+    4
+   ],
+   [
+    "ataque2",
+    5
+   ],
+   [
+    "ataque2",
+    6
+   ],
+   [
+    "ataque2",
+    7
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "0": 33,
+   "1": 33,
+   "2": 50,
+   "3": 33,
+   "4": 17,
+   "5": 33,
+   "6": 50
+  }
+ },
+ "jutsu": {
+  "quadros": [
+   [
+    "jutsu",
+    1
+   ],
+   [
+    "jutsu",
+    2
+   ],
+   [
+    "jutsu",
+    3
+   ],
+   [
+    "jutsu",
+    4
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "0": 33,
+   "1": 33,
+   "2": 33,
+   "3": 67
+  }
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "defesa",
+    1
+   ],
+   [
+    "defesa",
+    3
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "dano": {
+  "quadros": [
+   [
+    "dano_r2",
+    1
+   ],
+   [
+    "dano_r2",
+    2
+   ],
+   [
+    "dano_r2",
+    3
+   ],
+   [
+    "dano_r2",
+    4
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro",
+  "semVermelho": true,
+  "semCor": [
+   [
+    100,
+    0,
+    0,
+    255,
+    62,
+    70
+   ]
+  ]
+ },
+ "caido": {
+  "quadros": [
+   [
+    "caido",
+    1
+   ],
+   [
+    "caido",
+    2
+   ],
+   [
+    "caido",
+    3
+   ],
+   [
+    "caido",
+    4
+   ],
+   [
+    "caido",
+    5
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "levantando",
+    1
+   ],
+   [
+    "levantando",
+    2
+   ],
+   [
+    "levantando",
+    3
+   ],
+   [
+    "levantando",
+    4
+   ],
+   [
+    "levantando",
+    6
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "pulo",
+    2
+   ],
+   [
+    "pulo",
+    4
+   ],
+   [
+    "pulo",
+    7
+   ]
+  ],
+  "fps": 8,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "0": 63
+  }
+ },
+ "pouso": {
+  "quadros": [
+   [
+    "pouso",
+    2
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "ko": {
+  "quadros": [
+   [
+    "caido",
+    5
+   ]
+  ],
+  "fps": 1,
+  "repetir": false,
+  "chao": "por_quadro"
+ }
+}

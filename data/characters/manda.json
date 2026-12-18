@@ -1,0 +1,115 @@
+{
+  "id": "manda",
+  "nome": "Manda",
+  "nomeCurto": "Manda",
+  "herda": "inimigo_comum",
+  "cor": "#7a3f86",
+  "descricao": "Serpente gigante do secreto Kuchiyose: Manda do Orochimaru (roxa, listras escuras, barriga lilás, olhos amarelos). Não luta sozinha: só a arte é usada pela invocação autônoma. Arte do ChatGPT (6 poses na mesma escala) convertida em pixel art 1x. Quadro 616x264 (v2, 2026-12-12; v1 de 592 em _antigo); rolo no chão de x=35 a 348; pés (chão) em y=260; origem no centro do rolo (x=192). Bote (folha bote, quadro 3): cabeça até x=595, boca aberta x~580, y 40..149, ~400 px à frente da origem. Varredura (folha varredura): 0 erguida, 1 cauda erguida atrás (x 15), 2 cauda varrendo rente ao chão até x=410 (~220 px à frente da origem, y 235..260).",
+  "invocacao": true,
+  "desenho": {
+    "origemX": 0.3119,
+    "origemY": 0.9848
+  },
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/manda/parado.png",
+      "larguraQuadro": 616,
+      "alturaQuadro": 264
+    },
+    "chegada": {
+      "imagem": "assets/characters/manda/chegada.png",
+      "larguraQuadro": 616,
+      "alturaQuadro": 264
+    },
+    "bote": {
+      "imagem": "assets/characters/manda/bote.png",
+      "larguraQuadro": 616,
+      "alturaQuadro": 264
+    },
+    "saida": {
+      "imagem": "assets/characters/manda/saida.png",
+      "larguraQuadro": 616,
+      "alturaQuadro": 264
+    },
+    "varredura": {
+      "imagem": "assets/characters/manda/varredura.png",
+      "larguraQuadro": 616,
+      "alturaQuadro": 264
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 6,
+      "repetir": true
+    },
+    "chegada": {
+      "folha": "chegada",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "bote": {
+      "folha": "bote",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        2,
+        0
+      ],
+      "fps": 12,
+      "segurar": {
+        "1": 220,
+        "3": 380
+      },
+      "repetir": false
+    },
+    "varredura": {
+      "folha": "varredura",
+      "quadros": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "fps": 12,
+      "segurar": {
+        "1": 260,
+        "2": 320
+      },
+      "repetir": false
+    },
+    "saida": {
+      "folha": "saida",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false
+    }
+  }
+}

@@ -1,0 +1,400 @@
+{
+ "_sobre": "Ninja Renegado (inimigo comum). Quadros soltos do PixelLab em assets/characters/ninja_renegado/_referencia/quadros/. Montar: python tools/personagens/montar_soltos.py ninja_renegado --json",
+ "_quadro": {
+  "largura": 160,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 89,
+  "peBruto": 151,
+  "semCor": [
+   [
+    150,
+    0,
+    0,
+    255,
+    62,
+    70
+   ]
+  ]
+ },
+ "parado": {
+  "quadros": [
+   [
+    "parado",
+    0
+   ],
+   [
+    "parado",
+    1
+   ],
+   [
+    "parado",
+    2
+   ],
+   [
+    "parado",
+    3
+   ]
+  ],
+  "fps": 6,
+  "repetir": true
+ },
+ "andar": {
+  "quadros": [
+   [
+    "andar",
+    1
+   ],
+   [
+    "andar",
+    2
+   ],
+   [
+    "andar",
+    3
+   ],
+   [
+    "andar",
+    4
+   ],
+   [
+    "andar",
+    5
+   ],
+   [
+    "andar",
+    6
+   ],
+   [
+    "andar",
+    7
+   ],
+   [
+    "andar",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "jab",
+    1
+   ],
+   [
+    "jab",
+    2
+   ],
+   [
+    "jab",
+    4
+   ],
+   [
+    "jab",
+    6
+   ],
+   [
+    "jab",
+    7
+   ],
+   [
+    "jab",
+    8
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 33,
+   "1": 33,
+   "2": 67,
+   "3": 17,
+   "4": 33
+  },
+  "semCor": [
+   [
+    0,
+    150,
+    150,
+    160,
+    255,
+    255
+   ]
+  ],
+  "semBrancoChao": 141
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "ataque2",
+    1
+   ],
+   [
+    "ataque2",
+    2
+   ],
+   [
+    "ataque2",
+    4
+   ],
+   [
+    "ataque2",
+    5
+   ],
+   [
+    "ataque2",
+    6
+   ],
+   [
+    "ataque2",
+    7
+   ],
+   [
+    "ataque2",
+    8
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 33,
+   "1": 33,
+   "2": 50,
+   "3": 33,
+   "4": 17,
+   "5": 33,
+   "6": 50
+  }
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "defesa",
+    1
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "dano": {
+  "quadros": [
+   [
+    "dano4",
+    3
+   ],
+   [
+    "dano4",
+    5
+   ],
+   [
+    "dano4",
+    7
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "semCor": [
+   [
+    165,
+    110,
+    0,
+    180,
+    130,
+    30
+   ],
+   [
+    175,
+    110,
+    70,
+    185,
+    120,
+    90
+   ]
+  ]
+ },
+ "caido": {
+  "quadros": [
+   [
+    "caido2",
+    2
+   ],
+   [
+    "caido2",
+    3
+   ],
+   [
+    "caido2",
+    4
+   ],
+   [
+    "caido2",
+    5
+   ],
+   [
+    "caido2",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "ko": {
+  "quadros": [
+   [
+    "caido2",
+    8
+   ]
+  ],
+  "fps": 1,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "levantando",
+    1
+   ],
+   [
+    "levantando",
+    2
+   ],
+   [
+    "levantando",
+    3
+   ],
+   [
+    "levantandoL",
+    6
+   ],
+   [
+    "levantando",
+    7
+   ],
+   [
+    "levantando",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro",
+  "apagar": {
+   "0": [
+    [
+     122,
+     138,
+     140,
+     155
+    ]
+   ]
+  }
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "pulo3",
+    2
+   ],
+   [
+    "pulo3",
+    4
+   ],
+   [
+    "pulo3",
+    6
+   ]
+  ],
+  "fps": 8,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "pouso": {
+  "quadros": [
+   [
+    "pulo3",
+    1
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "_antigo_ataque1": {
+  "quadros": [
+   [
+    "ataque1",
+    1
+   ],
+   [
+    "ataque1",
+    2
+   ],
+   [
+    "ataque1",
+    3
+   ],
+   [
+    "ataque1",
+    5
+   ],
+   [
+    "ataque1",
+    6
+   ],
+   [
+    "ataque1",
+    7
+   ],
+   [
+    "ataque1",
+    8
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "3": 50,
+   "5": 50,
+   "6": 50
+  }
+ },
+ "jutsu": {
+  "quadros": [
+   [
+    "especial",
+    1
+   ],
+   [
+    "especial",
+    3
+   ],
+   [
+    "especial",
+    4
+   ],
+   [
+    "especial",
+    5
+   ],
+   [
+    "especial",
+    7
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 33,
+   "1": 33,
+   "2": 33,
+   "3": 67,
+   "4": 50
+  },
+  "semBrancoChao": 141,
+  "semCor": []
+ }
+}

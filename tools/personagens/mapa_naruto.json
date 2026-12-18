@@ -1,0 +1,2212 @@
+{
+ "parado": {
+  "de": "parado_guard_forte",
+  "fps": 8,
+  "repetir": true
+ },
+ "parado_ferido": {
+  "de": "parado_ntsd_b",
+  "fps": 7,
+  "repetir": true,
+  "quadros": [
+   0,
+   1,
+   2,
+   5,
+   6
+  ],
+  "retoque": "tools/personagens/retoques/naruto/parado_ferido.png"
+ },
+ "andar": {
+  "de": "n9a_andar",
+  "quadros": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "fps": 10,
+  "repetir": true,
+  "chao": "por_quadro",
+  "retoque": "tools/personagens/retoques/naruto/andar.png"
+ },
+ "correr": {
+  "de": "correr_ninja",
+  "quadros": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   3
+  ],
+  "fps": 10.5,
+  "repetir": true,
+  "clarearSombra": [
+   1,
+   2
+  ],
+  "remendos": {
+   "2": [
+    {
+     "suavizar": {
+      "minimo": 18
+     }
+    }
+   ]
+  }
+ },
+ "pulo": {
+  "de": "n9a_pulo",
+  "quadros": [
+   1,
+   2,
+   [
+    "pulo_pmm",
+    2
+   ]
+  ],
+  "fps": 12,
+  "chao": "por_quadro",
+  "segurar": {
+   "2": 83
+  },
+  "retoque": "tools/personagens/retoques/naruto/pulo.png"
+ },
+ "ataque1": {
+  "de": "n9b_ataque1",
+  "quadros": [
+   0,
+   1,
+   2,
+   5,
+   6,
+   7
+  ],
+  "fps": 30,
+  "centro": "pes",
+  "segurar": {
+   "1": 67,
+   "2": 33,
+   "3": 17,
+   "4": 17
+  },
+  "chao": "por_quadro"
+ },
+ "ataque2": {
+  "pronta": "assets/characters/naruto/ataque2.png",
+  "fps": 30,
+  "repetir": false,
+  "segurar": {
+   "0": 50,
+   "1": 17,
+   "2": 100,
+   "3": 33
+  },
+  "_fonte_montar_soltos": {
+   "quadros": [
+    [
+     "ataque2_haymaker_gpt",
+     1
+    ],
+    [
+     "ataque2_haymaker_gpt",
+     2
+    ],
+    [
+     "ataque2_haymaker_gpt",
+     3
+    ],
+    [
+     "ataque2_haymaker_gpt",
+     4
+    ]
+   ],
+   "fps": 30,
+   "repetir": false,
+   "chao": "fixo",
+   "segurar": {
+    "0": 50,
+    "1": 17,
+    "2": 100,
+    "3": 33
+   },
+   "semAmarelo": false,
+   "semVermelho": false,
+   "deslocar": {
+    "0": [
+     -5,
+     0
+    ],
+    "1": [
+     -5,
+     0
+    ],
+    "2": [
+     -5,
+     0
+    ],
+    "3": [
+     -5,
+     0
+    ]
+   },
+   "_nota": "2026-12-07 haymaker por cima (ChatGPT folha_285), diferente do soco reto do ataque1; montado com montar_soltos e _quadro temporário {largura 160, altura 128, chao 124, centroBruto 112, peBruto 168}; furos internos tapados; ataque2_sai = último quadro desta tira"
+  }
+ },
+ "ataque3": {
+  "de": "n9b_ataque3",
+  "quadros": [
+   0,
+   1,
+   2,
+   6,
+   8
+  ],
+  "fps": 30,
+  "centro": "pes",
+  "segurar": {
+   "0": 17,
+   "1": 67,
+   "2": 133,
+   "4": 17
+  },
+  "ajusteX": -2,
+  "retoque": "tools/personagens/retoques/naruto/ataque3.png",
+  "_correcao_manual": "2026-12-07: quadros descidos [0, 5, 5, 5, 0] px para o pé de apoio tocar o chão (y 124); antes flutuavam. Remontar desfaz: reaplicar. Antiga em _antigo/ataque3_antes_pe_no_chao_2026-12-07.png"
+ },
+ "corrida_ataque": {
+  "quadros": [
+   [
+    "corrida_gpt",
+    0
+   ],
+   [
+    "corrida_gpt",
+    1
+   ],
+   [
+    "corrida_gpt",
+    2
+   ],
+   [
+    "corrida_gpt",
+    3
+   ],
+   [
+    "corrida_gpt",
+    4
+   ],
+   [
+    "corrida_gpt",
+    5
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "chao": "por_quadro",
+  "largura": 192,
+  "_nota": "em pé pelo ChatGPT (2026-12-06), o mergulho deitado foi recusado; brutos 224x176 pé 168 centro 112",
+  "segurar": {
+   "2": 50,
+   "3": 33,
+   "4": 33,
+   "5": 34
+  }
+ },
+ "aereo": {
+  "de": "aereo_voadora",
+  "quadros": [
+   1,
+   [
+    "p_aereo_estica",
+    2
+   ],
+   [
+    "p_aereo_estica",
+    3
+   ],
+   [
+    "p_aereo_chute",
+    3
+   ]
+  ],
+  "fps": 30,
+  "chao": "por_quadro",
+  "segurar": {
+   "2": 17
+  },
+  "retoque": "tools/personagens/retoques/naruto/aereo.png"
+ },
+ "defesa": {
+  "de": "n9e_defesa",
+  "quadros": [
+   0,
+   2,
+   3
+  ],
+  "fps": 30,
+  "centro": "pes",
+  "retoque": "tools/personagens/retoques/naruto/defesa.png"
+ },
+ "dano": {
+  "de": "dano_pmm",
+  "quadros": [
+   2,
+   3,
+   4,
+   7,
+   8
+  ],
+  "fps": 22,
+  "centroDe": -1,
+  "segurar": {
+   "0": 33
+  },
+  "semVermelho": [
+   0,
+   1
+  ],
+  "retoque": "tools/personagens/retoques/naruto/dano.png"
+ },
+ "caido": {
+  "de": "caido_pmm",
+  "quadros": [
+   2,
+   [
+    "p_caido_2_3",
+    2
+   ],
+   4,
+   5,
+   6,
+   3,
+   7,
+   8
+  ],
+  "fps": 13,
+  "chao": "por_quadro",
+  "retoque": "tools/personagens/retoques/naruto/caido.png"
+ },
+ "levantando": {
+  "de": "levantando_ponte",
+  "quadros": [
+   1,
+   [
+    "n9h_levantando_sentar",
+    2
+   ],
+   2,
+   3,
+   [
+    "r10g_levantando_meio",
+    2
+   ],
+   4,
+   6,
+   7,
+   8
+  ],
+  "fps": 26,
+  "chao": "por_quadro",
+  "centroDe": -1,
+  "deslocar": {
+   "0": 11,
+   "1": 9,
+   "2": 8,
+   "3": 5,
+   "4": 3
+  },
+  "retoque": "tools/personagens/retoques/naruto/levantando.png"
+ },
+ "ko": {
+  "de": "caido_pmm",
+  "quadros": [
+   8
+  ],
+  "fps": 1,
+  "chao": "por_quadro"
+ },
+ "jutsu": {
+  "de": "r11f_jutsu",
+  "quadros": [
+   0,
+   1,
+   8
+  ],
+  "fps": 12,
+  "semCiano": true,
+  "semPoeira": true,
+  "segurar": {
+   "1": 333,
+   "2": 150
+  },
+  "retoque": "tools/personagens/retoques/naruto/jutsu.png"
+ },
+ "especial": {
+  "de": "especial_calcanhar_a",
+  "quadros": [
+   1,
+   [
+    "p_especial_2_3",
+    1
+   ],
+   [
+    "n9g_especial_meio",
+    0
+   ],
+   [
+    "n9g_especial_meio",
+    1
+   ],
+   [
+    "p_especial_2_3",
+    3
+   ],
+   3,
+   6,
+   [
+    "p_especial_6_7",
+    2
+   ],
+   [
+    "p_especial_6_7",
+    3
+   ],
+   8
+  ],
+  "fps": 18,
+  "altura": 160,
+  "manterSoltos": true,
+  "segurar": {
+   "0": 55,
+   "6": 40,
+   "9": 55
+  },
+  "remendos": {
+   "6": [
+    {
+     "apagar": [
+      113,
+      65,
+      119,
+      71
+     ]
+    },
+    {
+     "apagar": [
+      124,
+      71,
+      132,
+      80
+     ]
+    }
+   ]
+  },
+  "retoque": "tools/personagens/retoques/naruto/especial.png"
+ },
+ "rasengan": {
+  "de": "rasengan_c",
+  "quadros": [
+   [
+    "n9c_rasengan",
+    2
+   ],
+   [
+    "n9c_rasengan",
+    2
+   ],
+   [
+    "n9c_rasengan",
+    2
+   ],
+   [
+    "n9c_rasengan",
+    2
+   ],
+   [
+    "n9c_rasengan",
+    2
+   ],
+   [
+    "n9c_rasengan",
+    4
+   ]
+  ],
+  "fps": 20,
+  "largura": 192,
+  "centro": "pes",
+  "segurar": {
+   "4": 83,
+   "5": 100
+  },
+  "retoque": "tools/personagens/retoques/naruto/rasengan.png"
+ },
+ "carregar": {
+  "de": "n9c_carregar",
+  "quadros": [
+   1,
+   [
+    "n9c_carregar_sai",
+    1
+   ],
+   3
+  ],
+  "fps": 15,
+  "repetir": false,
+  "centro": "pes"
+ },
+ "recuperar": {
+  "de": "recuperar_ponte",
+  "quadros": [
+   1,
+   [
+    "p_recuperar_4_5",
+    2
+   ],
+   5,
+   [
+    "recuperar_mortal",
+    5
+   ],
+   [
+    "recuperar_mortal",
+    6
+   ],
+   6
+  ],
+  "fps": 28,
+  "repetir": false,
+  "chao": "por_quadro",
+  "centroRef": [
+   "recuperar_ponte",
+   8
+  ],
+  "retoque": "tools/personagens/retoques/naruto/recuperar.png",
+  "segurar": {
+   "0": 21,
+   "1": 21,
+   "2": 21,
+   "3": 21,
+   "4": 21,
+   "5": 36
+  }
+ },
+ "pouso": {
+  "de": "n9a_pouso",
+  "quadros": [
+   3,
+   5,
+   7
+  ],
+  "fps": 30,
+  "repetir": false,
+  "chao": "por_quadro",
+  "semPoeira": "grupos",
+  "segurar": {
+   "1": 33
+  },
+  "retoque": "tools/personagens/retoques/naruto/pouso.png"
+ },
+ "defesa_quebrada": {
+  "de": "r11b_quebrada_passo2",
+  "quadros": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   6,
+   6
+  ],
+  "fps": 14,
+  "centro": "pes",
+  "segurar": {
+   "7": 71
+  },
+  "retoque": "tools/personagens/retoques/naruto/defesa_quebrada.png"
+ },
+ "pulo_longo": {
+  "de": "pulo_longo_a",
+  "quadros": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro",
+  "retoque": "tools/personagens/retoques/naruto/pulo_longo.png"
+ },
+ "frear": {
+  "de": "n9a_frear",
+  "quadros": [
+   3,
+   5,
+   6
+  ],
+  "fps": 18,
+  "semPoeira": true,
+  "retoque": "tools/personagens/retoques/naruto/frear.png"
+ },
+ "dano_costas": {
+  "de": "dano_costas_a",
+  "quadros": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "fps": 20,
+  "centroDe": -1,
+  "remendos": {
+   "0": [
+    {
+     "recolorir": {
+      "escuro": 48,
+      "para": [
+       11,
+       30,
+       88
+      ],
+      "abaixo": 0.8
+     }
+    }
+   ],
+   "1": [
+    {
+     "recolorir": {
+      "escuro": 48,
+      "para": [
+       11,
+       30,
+       88
+      ],
+      "abaixo": 0.8
+     }
+    }
+   ],
+   "2": [
+    {
+     "recolorir": {
+      "escuro": 48,
+      "para": [
+       11,
+       30,
+       88
+      ],
+      "abaixo": 0.8
+     }
+    }
+   ],
+   "3": [
+    {
+     "recolorir": {
+      "escuro": 48,
+      "para": [
+       11,
+       30,
+       88
+      ],
+      "abaixo": 0.8
+     }
+    }
+   ],
+   "4": [
+    {
+     "recolorir": {
+      "escuro": 48,
+      "para": [
+       11,
+       30,
+       88
+      ],
+      "abaixo": 0.8
+     }
+    }
+   ],
+   "5": [
+    {
+     "recolorir": {
+      "escuro": 48,
+      "para": [
+       11,
+       30,
+       88
+      ],
+      "abaixo": 0.8
+     }
+    }
+   ]
+  },
+  "retoque": "tools/personagens/retoques/naruto/dano_costas.png"
+ },
+ "caido_frente": {
+  "de": "caido_frente_a",
+  "quadros": [
+   1,
+   [
+    "p_caido_frente_1_2",
+    1
+   ],
+   [
+    "p_caido_frente_1_2",
+    2
+   ],
+   3,
+   4,
+   5
+  ],
+  "fps": 12,
+  "chao": "por_quadro",
+  "retoque": "tools/personagens/retoques/naruto/caido_frente.png"
+ },
+ "ko_frente": {
+  "de": "caido_frente_a",
+  "quadros": [
+   8
+  ],
+  "fps": 1,
+  "chao": "por_quadro"
+ },
+ "_antigo_agarrar": {
+  "de": "n9b_agarrar",
+  "quadros": [
+   [
+    "p_agarrar_entra",
+    2
+   ],
+   [
+    "p_agarrar_entra",
+    3
+   ],
+   1,
+   2
+  ],
+  "fps": 30,
+  "segurar": {
+   "3": 101
+  },
+  "retoque": "tools/personagens/retoques/naruto/agarrar.png"
+ },
+ "_antigo_agarrar_golpe": {
+  "de": "r10d_agarrar_golpe",
+  "quadros": [
+   0,
+   1,
+   [
+    "agarrar_golpe_a",
+    4
+   ],
+   [
+    "agarrar_golpe_a",
+    5
+   ],
+   [
+    "agarrar_golpe_a",
+    6
+   ],
+   1,
+   7
+  ],
+  "fps": 30,
+  "segurar": {
+   "0": 33,
+   "2": 33,
+   "6": 67
+  },
+  "deslocar": {
+   "2": 7,
+   "3": 7,
+   "4": 7
+  },
+  "retoque": "tools/personagens/retoques/naruto/agarrar_golpe.png"
+ },
+ "_antigo_arremessar": {
+  "de": "r11d_arremessar",
+  "quadros": [
+   0,
+   2,
+   4,
+   6,
+   8
+  ],
+  "fps": 30,
+  "segurar": {
+   "1": 17,
+   "2": 17,
+   "4": 117
+  },
+  "retoque": "tools/personagens/retoques/naruto/arremessar.png"
+ },
+ "agarrado": {
+  "de": "n9d_agarrado_c",
+  "quadros": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "fps": 12,
+  "repetir": true,
+  "retoque": "tools/personagens/retoques/naruto/agarrado.png"
+ },
+ "pegar": {
+  "de": "pegar_a",
+  "quadros": [
+   1,
+   3,
+   4
+  ],
+  "fps": 18,
+  "segurar": {
+   "1": 33
+  },
+  "retoque": "tools/personagens/retoques/naruto/pegar.png"
+ },
+ "carregar_item": {
+  "de": "carregar_item_b",
+  "quadros": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "fps": 9,
+  "repetir": true,
+  "clarearSombra": [
+   2,
+   3,
+   4
+  ],
+  "remendos": {
+   "6": [
+    {
+     "apagar": [
+      93,
+      111,
+      102,
+      134
+     ]
+    }
+   ]
+  },
+  "ajusteY": {
+   "1": 2
+  },
+  "retoque": "tools/personagens/retoques/naruto/carregar_item.png"
+ },
+ "arremessar_item": {
+  "de": "arremessar_item_c",
+  "quadros": [
+   0,
+   0,
+   [
+    "fuuma_saca_b",
+    2
+   ],
+   5,
+   [
+    "r12e_fuuma_volta",
+    5
+   ],
+   7
+  ],
+  "fps": 20,
+  "segurar": {
+   "2": 17
+  },
+  "retoque": "tools/personagens/retoques/naruto/arremessar_item.png"
+ },
+ "ataque_arma": {
+  "de": "n9b_ataque1",
+  "quadros": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7
+  ],
+  "fps": 30,
+  "centro": "pes",
+  "segurar": {
+   "0": 100,
+   "2": 33
+  },
+  "chao": "por_quadro",
+  "retoque": "tools/personagens/retoques/naruto/ataque_arma.png"
+ },
+ "gancho": {
+  "de": "gancho_b",
+  "quadros": [
+   1,
+   1,
+   1,
+   3,
+   [
+    "p_gancho_cai",
+    1
+   ],
+   [
+    "p_gancho_cai",
+    2
+   ],
+   [
+    "p_gancho_cai",
+    3
+   ]
+  ],
+  "fps": 30,
+  "altura": 160,
+  "semPoeira": true,
+  "segurar": {
+   "3": 33,
+   "4": 17,
+   "5": 17,
+   "6": 33
+  },
+  "ajusteY": {
+   "0": 34,
+   "1": 17,
+   "6": 18
+  },
+  "retoque": "tools/personagens/retoques/naruto/gancho.png"
+ },
+ "cansado": {
+  "de": "n9e_cansado",
+  "quadros": [
+   [
+    "p_cansado_entra",
+    1
+   ],
+   [
+    "p_cansado_entra",
+    2
+   ],
+   [
+    "p_cansado_entra",
+    3
+   ],
+   6,
+   7,
+   0,
+   1,
+   1
+  ],
+  "fps": 15,
+  "repetir": false,
+  "centro": "pes",
+  "retoque": "tools/personagens/retoques/naruto/cansado.png"
+ },
+ "vitoria": {
+  "de": "n9a_vitoria",
+  "quadros": [
+   2,
+   3,
+   [
+    "r12b_vitoria_ponte",
+    1
+   ],
+   [
+    "r11a_vitoria_ponte",
+    0
+   ],
+   4,
+   [
+    "r11a_vitoria_ponte2",
+    0
+   ],
+   7
+  ],
+  "fps": 8,
+  "segurar": {
+   "1": 60,
+   "4": 205,
+   "5": 125,
+   "6": 160
+  },
+  "retoque": "tools/personagens/retoques/naruto/vitoria.png"
+ },
+ "invocar": {
+  "de": "r11f_invocar",
+  "quadros": [
+   1,
+   2,
+   5,
+   [
+    "invocar_a",
+    6
+   ],
+   [
+    "invocar_a",
+    7
+   ]
+  ],
+  "fps": 16,
+  "segurar": {
+   "1": 125,
+   "4": 150
+  },
+  "semPoeira": true,
+  "retoque": "tools/personagens/retoques/naruto/invocar.png"
+ },
+ "tonto": {
+  "de": "n9e_tonto",
+  "quadros": [
+   4,
+   0,
+   1,
+   7,
+   6
+  ],
+  "fps": 12,
+  "repetir": true,
+  "centro": "pes",
+  "retoque": "tools/personagens/retoques/naruto/tonto.png"
+ },
+ "levantando_frente": {
+  "de": "levantando_frente_a",
+  "quadros": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "fps": 24,
+  "chao": "por_quadro",
+  "centroRef": [
+   "levantando_frente_a",
+   8
+  ]
+ },
+ "arremessar_pesado": {
+  "de": "arremessar_pesado_b",
+  "quadros": [
+   [
+    "carregar_item_b",
+    8
+   ],
+   [
+    "p_pesado_arco",
+    1
+   ],
+   [
+    "p_pesado_arco",
+    2
+   ],
+   [
+    "r10h_pesado_ponte2",
+    3
+   ],
+   [
+    "n9d_pesado_impulso",
+    3
+   ],
+   7
+  ],
+  "fps": 25,
+  "segurar": {
+   "3": 40,
+   "5": 120
+  },
+  "retoque": "tools/personagens/retoques/naruto/arremessar_pesado.png"
+ },
+ "ataque_arma_ar": {
+  "de": "ataque_arma_ar_a",
+  "quadros": [
+   1,
+   2,
+   4
+  ],
+  "fps": 20,
+  "chao": "por_quadro",
+  "segurar": {
+   "1": 17,
+   "2": 33
+  },
+  "laminaCinza": [
+   0,
+   1,
+   2
+  ],
+  "retoque": "tools/personagens/retoques/naruto/ataque_arma_ar.png"
+ },
+ "arremessar_ar": {
+  "de": "n9i_arremessar_ar",
+  "quadros": [
+   1,
+   2,
+   4,
+   0
+  ],
+  "fps": 20,
+  "chao": "por_quadro",
+  "retoque": "tools/personagens/retoques/naruto/arremessar_ar.png",
+  "segurar": {
+   "2": 50
+  }
+ },
+ "ataque_arma_corrida": {
+  "de": "n9d_arma_corrida",
+  "quadros": [
+   0,
+   1,
+   2,
+   2,
+   4,
+   6
+  ],
+  "fps": 40,
+  "segurar": {
+   "4": 58,
+   "5": 75
+  },
+  "laminaCinza": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "semPoeira": true,
+  "retoque": "tools/personagens/retoques/naruto/ataque_arma_corrida.png"
+ },
+ "pulo_parede": {
+  "de": "n9a_pulo_parede2",
+  "quadros": [
+   1,
+   3,
+   5,
+   8
+  ],
+  "fps": 14,
+  "chao": "por_quadro",
+  "semPoeira": true,
+  "ajusteY": {
+   "2": -8,
+   "3": -5
+  },
+  "retoque": "tools/personagens/retoques/naruto/pulo_parede.png"
+ },
+ "montado": {
+  "de": "parado_guard_forte",
+  "quadros": [
+   1,
+   2,
+   4,
+   2
+  ],
+  "fps": 6,
+  "repetir": true,
+  "retoque": "tools/personagens/retoques/naruto/montado.png"
+ },
+ "rasengan_ajuda": {
+  "de": "n9c_rasengan_ajuda",
+  "quadros": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "fps": 12,
+  "repetir": true,
+  "retoque": "tools/personagens/retoques/naruto/rasengan_ajuda.png"
+ },
+ "_pontes": {
+  "carregar_item_b": [
+   "parado_guard_forte",
+   0
+  ],
+  "arremessar_pesado_b": [
+   "parado_guard_forte",
+   0
+  ],
+  "arremessar_item_c": [
+   "parado_guard_forte",
+   0
+  ],
+  "ataque_arma_c": [
+   "parado_guard_forte",
+   0
+  ],
+  "p_pesado_arco": [
+   "carregar_item_b",
+   8
+  ],
+  "p_pesado_sai2": [
+   "arremessar_pesado_b",
+   7
+  ],
+  "p_ferido_entra": [
+   "parado_guard_forte",
+   0
+  ],
+  "p_defesa_entra": [
+   "parado_guard_forte",
+   0
+  ],
+  "p_agarrar_entra": [
+   "parado_guard_forte",
+   0
+  ],
+  "p_cansado_entra": [
+   "parado_guard_forte",
+   0
+  ],
+  "p_arremessar_sai": [
+   "arremessar_a",
+   8
+  ],
+  "p_pegar_sai": [
+   "pegar_a",
+   4
+  ],
+  "p_carregar_sai": [
+   "carregar_selo_b",
+   1
+  ],
+  "p_cansado_sai": [
+   "cansado_a",
+   4
+  ],
+  "p_especial_sai": [
+   "especial_calcanhar_a",
+   8
+  ],
+  "p_corrida_ataque_sai": [
+   "corrida_ataque_ombro",
+   8
+  ],
+  "p_arma_corrida_sai": [
+   "ataque_arma_corrida_a",
+   8
+  ],
+  "p_ataque3_sai": [
+   "ataque3_pmm",
+   7
+  ],
+  "p_quebrada_6_8": [
+   "defesa_quebrada_a",
+   6
+  ],
+  "p_caido_2_3": [
+   "caido_pmm",
+   2
+  ],
+  "p_caido_frente_1_2": [
+   "caido_frente_a",
+   1
+  ],
+  "p_especial_2_3": [
+   "especial_calcanhar_a",
+   2
+  ],
+  "p_especial_6_7": [
+   "especial_calcanhar_a",
+   6
+  ],
+  "p_invocar_5_6": [
+   "invocar_a",
+   5
+  ],
+  "p_ataque2_4_7": [
+   "ataque2_pmm",
+   4
+  ],
+  "p_agarrar_b3_golpe2": [
+   "agarrar_b",
+   3
+  ],
+  "p_arremessar_1_3": [
+   "arremessar_a",
+   1
+  ],
+  "p_recuperar_2_3": [
+   "recuperar_ponte",
+   2
+  ],
+  "p_rasengan_c1_c3": [
+   "rasengan_c",
+   1
+  ],
+  "p_rasengan_sai": [
+   "rasengan_c",
+   5
+  ],
+  "p_tonto_sai": [
+   "tonto_b",
+   4
+  ],
+  "p_quebrada_sai": [
+   "defesa_quebrada_a",
+   8
+  ],
+  "p_ataque1_entra": [
+   "ataque1_pmm",
+   4,
+   4
+  ],
+  "p_ataque1_sai": [
+   "ataque1_pmm",
+   6
+  ],
+  "p_ataque2_golpe": [
+   "ataque2_pmm",
+   1
+  ],
+  "p_jutsu_entra": [
+   "jutsu_selo_c",
+   3,
+   4
+  ],
+  "p_jutsu_c5_sai": [
+   "jutsu_selo_c",
+   5
+  ],
+  "p_gancho_cai": [
+   "gancho_b",
+   3
+  ],
+  "p_aereo_estica": [
+   "aereo_voadora",
+   1
+  ],
+  "p_ataque2_sai": [
+   "ataque2_pmm",
+   7
+  ],
+  "p_arma_golpe": [
+   "ataque_arma_c",
+   7
+  ],
+  "p_aereo_chute": [
+   "p_aereo_estica",
+   3
+  ],
+  "p_jutsu_vivo": [
+   "jutsu_selo_c",
+   5
+  ],
+  "aereo_soco_a": [
+   "aereo_voadora",
+   1
+  ],
+  "giro_ar_a": [
+   "aereo_voadora",
+   1
+  ],
+  "defesa_ar_a": [
+   "aereo_voadora",
+   1
+  ],
+  "bote_a": [
+   "parado_guard_forte",
+   0
+  ],
+  "giro_baixo_a": [
+   "parado_guard_forte",
+   0
+  ],
+  "fuuma_saca_b": [
+   "parado_guard_forte",
+   0
+  ],
+  "montado_salto_a": [
+   "montado_a",
+   1
+  ],
+  "arremessar_giro_a": [
+   "agarrar_b",
+   3
+  ],
+  "n9b_aereo_soco": [
+   "aereo_voadora",
+   1
+  ],
+  "n9d_agarrado_c": [
+   "agarrado_a",
+   2
+  ],
+  "n9b_agarrar": [
+   "parado_guard_forte",
+   0
+  ],
+  "n9a_andar": [
+   "parado_guard_forte",
+   0
+  ],
+  "n9d_arremessar_ar_b": [
+   "aereo_voadora",
+   1
+  ],
+  "n9d_pesado_impulso": [
+   "p_pesado_arco",
+   2
+  ],
+  "n9b_ataque1": [
+   "parado_guard_forte",
+   0
+  ],
+  "n9b_ataque2-f98d208c": [
+   "parado_guard_forte",
+   0
+  ],
+  "n9b_ataque3": [
+   "parado_guard_forte",
+   0
+  ],
+  "n9b_corrida_ataque-4991bbcb": [
+   "correr_pmm",
+   1
+  ],
+  "n9b_corrida_ataque_sai": [
+   "n9b_corrida_ataque-4991bbcb",
+   8
+  ],
+  "n9d_arma_b": [
+   "parado_guard_forte",
+   0
+  ],
+  "n9d_arma_corrida": [
+   "ataque_arma_corrida_a",
+   4
+  ],
+  "n9d_arma_corrida_sai": [
+   "n9d_arma_corrida",
+   6
+  ],
+  "n9c_carregar": [
+   "parado_guard_forte",
+   0
+  ],
+  "n9a_frear": [
+   "parado_guard_forte",
+   0
+  ],
+  "n9c_jutsu_curto": [
+   "parado_guard_forte",
+   0
+  ],
+  "n9a_pouso": [
+   "parado_guard_forte",
+   0,
+   8
+  ],
+  "n9a_pulo": [
+   "parado_guard_forte",
+   0
+  ],
+  "n9a_pulo_longo": [
+   "parado_guard_forte",
+   0
+  ],
+  "n9a_pulo_parede2": [
+   "parado_guard_forte",
+   0
+  ],
+  "n9c_rasengan": [
+   "rasengan_c",
+   1
+  ],
+  "n9c_rasengan_ajuda": [
+   "rasengan_ajuda_b",
+   2
+  ],
+  "n9a_vitoria": [
+   "parado_guard_forte",
+   0
+  ],
+  "n9a_vitoria2": [
+   "parado_guard_forte",
+   0
+  ],
+  "n9f_arremessar_giro": [
+   "parado_guard_forte",
+   0
+  ],
+  "n9f_arremessar_giro_b": [
+   "n9f_arremessar_giro",
+   1
+  ],
+  "n9f_bote": [
+   "bote_a",
+   3
+  ],
+  "n9e_cansado": [
+   "cansado_a",
+   1
+  ],
+  "n9e_defesa": [
+   "parado_guard_forte",
+   0
+  ],
+  "n9e_defesa_ar": [
+   "pulo_pmm",
+   2
+  ],
+  "n9e_defesa_quebrada": [
+   "defesa_quebrada_a",
+   1
+  ],
+  "n9g_especial_meio": [
+   "p_especial_2_3",
+   1
+  ],
+  "n9f_giro_baixo": [
+   "parado_guard_forte",
+   0
+  ],
+  "n9g_jutsu_curto_sai": [
+   "n9c_jutsu_curto",
+   2
+  ],
+  "n9h_levantando_sentar": [
+   "levantando_ponte",
+   1
+  ],
+  "n9g_salto_prep": [
+   "montado_salto_a",
+   0
+  ],
+  "n9g_salto_voo": [
+   "montado_salto_a",
+   1
+  ],
+  "n9e_tonto": [
+   "tonto_b",
+   5
+  ],
+  "n9i_arremessar_ar": [
+   "n9d_arremessar_ar",
+   0
+  ],
+  "r10d_agarrar_golpe": [
+   "n9b_agarrar",
+   3
+  ],
+  "r10d_arremessar": [
+   "n9b_agarrar",
+   3
+  ],
+  "n9c_carregar_sai": [
+   "n9c_carregar",
+   3,
+   0
+  ],
+  "r10e_fuuma_volta": [
+   "arremessar_item_c",
+   5
+  ],
+  "jutsu_selo_b": [
+   "jutsu_selo_c",
+   0,
+   0
+  ],
+  "r10g_levantando_meio": [
+   "levantando_ponte",
+   3
+  ],
+  "pulo_longo_a": [
+   "parado_guard_forte",
+   0
+  ],
+  "r10h_pesado_ponte2": [
+   "n9d_pesado_impulso",
+   0
+  ],
+  "p_recuperar_4_5": [
+   "recuperar_ponte",
+   5,
+   4
+  ],
+  "r11d_aereo_soco_volta": [
+   "n9b_aereo_soco",
+   2
+  ],
+  "r11d_arremessar": [
+   "r10d_arremessar",
+   0
+  ],
+  "r11d_arremessar_giro": [
+   "r10d_arremessar",
+   0
+  ],
+  "r11b_quebrada_passo2": [
+   "n9e_defesa_quebrada",
+   1
+  ],
+  "r11f_invocar": [
+   "parado_guard_forte",
+   0
+  ],
+  "r11f_jutsu": [
+   "parado_guard_forte",
+   0
+  ],
+  "r11f_salto2": [
+   "n9g_salto_prep",
+   0
+  ],
+  "r11a_vitoria_ponte": [
+   "n9a_vitoria",
+   3
+  ],
+  "r11a_vitoria_ponte2": [
+   "n9a_vitoria",
+   5
+  ],
+  "r12e_fuuma_volta": [
+   "r10e_fuuma_volta",
+   2
+  ],
+  "r12e_montado_salto": [
+   "r11f_salto2",
+   2
+  ],
+  "r12b_vitoria_ponte": [
+   "n9a_vitoria",
+   3
+  ]
+ },
+ "rasengan_correr": {
+  "de": "correr_ninja",
+  "quadros": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   3
+  ],
+  "fps": 10.5,
+  "repetir": true,
+  "clarearSombra": [
+   1,
+   2
+  ],
+  "remendos": {
+   "2": [
+    {
+     "suavizar": {
+      "minimo": 18
+     }
+    }
+   ]
+  },
+  "retoque": "tools/personagens/retoques/naruto/rasengan_correr.png"
+ },
+ "ferido_entra": {
+  "de": "p_ferido_entra",
+  "quadros": [
+   0,
+   2,
+   3
+  ],
+  "fps": 14,
+  "centroRef": [
+   "parado_guard_forte",
+   0
+  ],
+  "retoque": "tools/personagens/retoques/naruto/ferido_entra.png"
+ },
+ "pulo_longo_ataque": {
+  "de": "pulo_longo_ataque_a",
+  "quadros": [
+   1,
+   [
+    "n9a_pulo_longo",
+    1
+   ],
+   0,
+   4,
+   [
+    "n9a_pouso",
+    6
+   ],
+   [
+    "n9a_pouso",
+    8
+   ]
+  ],
+  "fps": 18,
+  "chao": "por_quadro",
+  "segurar": {
+   "3": 160
+  },
+  "semPoeira": "grupos",
+  "retoque": "tools/personagens/retoques/naruto/pulo_longo_ataque.png"
+ },
+ "arremessar_sai": {
+  "de": "r11d_arremessar",
+  "quadros": [
+   2,
+   [
+    "p_arremessar_sai",
+    4
+   ]
+  ],
+  "fps": 22,
+  "sair_de": "arremessar",
+  "retoque": "tools/personagens/retoques/naruto/arremessar_sai.png"
+ },
+ "arremessar_pesado_sai": {
+  "de": "p_pesado_sai2",
+  "quadros": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "fps": 22,
+  "sair_de": "arremessar_pesado"
+ },
+ "pegar_sai": {
+  "de": "p_pegar_sai",
+  "quadros": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "fps": 22,
+  "sair_de": "pegar",
+  "retoque": "tools/personagens/retoques/naruto/pegar_sai.png"
+ },
+ "carregar_sai": {
+  "de": "n9c_carregar_sai",
+  "quadros": [
+   1,
+   2,
+   4
+  ],
+  "fps": 22,
+  "sair_de": "carregar",
+  "retoque": "tools/personagens/retoques/naruto/carregar_sai.png"
+ },
+ "cansado_sai": {
+  "de": "p_cansado_sai",
+  "quadros": [
+   2,
+   3,
+   4
+  ],
+  "fps": 22,
+  "sair_de": "cansado",
+  "retoque": "tools/personagens/retoques/naruto/cansado_sai.png"
+ },
+ "jutsu_sai": {
+  "de": "p_jutsu_c5_sai",
+  "quadros": [
+   3,
+   4
+  ],
+  "fps": 13,
+  "sair_de": "jutsu",
+  "semCiano": true
+ },
+ "rasengan_sai": {
+  "de": "p_rasengan_sai",
+  "quadros": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "fps": 22,
+  "sair_de": "rasengan",
+  "largura": 192,
+  "retoque": "tools/personagens/retoques/naruto/rasengan_sai.png"
+ },
+ "especial_sai": {
+  "de": "p_especial_sai",
+  "quadros": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "fps": 22,
+  "sair_de": "especial",
+  "semPoeira": "grupos"
+ },
+ "ataque_arma_corrida_sai": {
+  "de": "n9d_arma_corrida_sai",
+  "quadros": [
+   1,
+   2,
+   3
+  ],
+  "fps": 22,
+  "sair_de": "ataque_arma_corrida",
+  "semPoeira": true,
+  "retoque": "tools/personagens/retoques/naruto/ataque_arma_corrida_sai.png"
+ },
+ "ataque3_sai": {
+  "de": "n9b_ataque3",
+  "quadros": [
+   8
+  ],
+  "fps": 22,
+  "sair_de": "ataque3"
+ },
+ "carregar_item_parado": {
+  "de": "carregar_item_b",
+  "quadros": [
+   8
+  ],
+  "fps": 1,
+  "retoque": "tools/personagens/retoques/naruto/carregar_item_parado.png"
+ },
+ "tonto_sai": {
+  "de": "p_tonto_sai",
+  "quadros": [
+   0,
+   [
+    "p_cansado_sai",
+    3
+   ],
+   4
+  ],
+  "fps": 20,
+  "sair_de": "tonto",
+  "retoque": "tools/personagens/retoques/naruto/tonto_sai.png"
+ },
+ "defesa_quebrada_sai": {
+  "de": "p_quebrada_sai",
+  "quadros": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "fps": 20,
+  "sair_de": "defesa_quebrada",
+  "retoque": "tools/personagens/retoques/naruto/defesa_quebrada_sai.png"
+ },
+ "jutsu_curto": {
+  "de": "n9c_jutsu_curto",
+  "quadros": [
+   0,
+   1,
+   2
+  ],
+  "fps": 15,
+  "semCiano": true,
+  "segurar": {
+   "2": 150
+  },
+  "retoque": "tools/personagens/retoques/naruto/jutsu_curto.png"
+ },
+ "jutsu_curto_sai": {
+  "de": "n9g_jutsu_curto_sai",
+  "quadros": [
+   0,
+   3
+  ],
+  "fps": 20,
+  "sair_de": "jutsu_curto",
+  "semCiano": true,
+  "retoque": "tools/personagens/retoques/naruto/jutsu_curto_sai.png"
+ },
+ "ataque1_sai": {
+  "de": "n9b_ataque1",
+  "quadros": [
+   8
+  ],
+  "fps": 22,
+  "sair_de": "ataque1"
+ },
+ "ataque2_sai": {
+  "pronta": "assets/characters/naruto/ataque2_sai.png",
+  "fps": 22,
+  "repetir": false,
+  "_nota": "2026-12-07: 1 quadro = último quadro do ataque2 haymaker (recorte direto da tira)"
+ },
+ "aereo_soco": {
+  "de": "n9b_aereo_soco",
+  "quadros": [
+   0,
+   [
+    "aereo_soco_a",
+    1
+   ],
+   2,
+   [
+    "r11d_aereo_soco_volta",
+    3
+   ],
+   [
+    "r11d_aereo_soco_volta",
+    4
+   ]
+  ],
+  "fps": 30,
+  "chao": "por_quadro",
+  "segurar": {
+   "0": 17,
+   "1": 17,
+   "2": 117,
+   "3": 17,
+   "4": 17
+  },
+  "retoque": "tools/personagens/retoques/naruto/aereo_soco.png"
+ },
+ "_antigo_giro_ar": {
+  "de": "pulo_pmm",
+  "quadros": [
+   7,
+   7,
+   7,
+   7
+  ],
+  "girar": {
+   "1": 90,
+   "2": 180,
+   "3": 270
+  },
+  "fps": 30,
+  "repetir": true,
+  "segurar": {
+   "0": 33,
+   "1": 33,
+   "2": 33,
+   "3": 33
+  }
+ },
+ "bote": {
+  "quadros": [
+   [
+    "bote_gpt",
+    1
+   ],
+   [
+    "bote_gpt",
+    2
+   ],
+   [
+    "bote_gpt",
+    3
+   ],
+   [
+    "bote_gpt",
+    4
+   ],
+   [
+    "bote_gpt",
+    5
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "chao": "por_quadro",
+  "largura": 192,
+  "_nota": "em pé pelo ChatGPT (2026-12-06), o mergulho deitado foi recusado; brutos 224x176 pé 168 centro 112",
+  "segurar": {
+   "0": 17,
+   "2": 83,
+   "3": 50,
+   "4": 50
+  }
+ },
+ "giro_baixo": {
+  "de": "n9f_giro_baixo",
+  "quadros": [
+   1,
+   [
+    "giro_baixo_a",
+    2
+   ],
+   [
+    "giro_baixo_a",
+    3
+   ],
+   [
+    "giro_baixo_a",
+    3
+   ],
+   [
+    "n9f_giro_baixo",
+    6
+   ],
+   [
+    "giro_baixo_a",
+    8
+   ]
+  ],
+  "fps": 15,
+  "semPoeira": "grupos",
+  "segurar": {
+   "2": 100
+  },
+  "chao": "por_quadro",
+  "retoque": "tools/personagens/retoques/naruto/giro_baixo.png"
+ },
+ "fuuma": {
+  "de": "arremessar_item_c",
+  "quadros": [
+   [
+    "fuuma_saca_b",
+    1
+   ],
+   [
+    "fuuma_saca_b",
+    2
+   ],
+   2,
+   3,
+   4,
+   5,
+   [
+    "r12e_fuuma_volta",
+    3
+   ],
+   [
+    "r12e_fuuma_volta",
+    5
+   ]
+  ],
+  "fps": 15,
+  "segurar": {
+   "4": 0,
+   "5": 0,
+   "6": 17,
+   "7": 33
+  },
+  "remendos": {
+   "4": [
+    {
+     "apagar": [
+      124,
+      94,
+      142,
+      109
+     ]
+    },
+    {
+     "apagar": [
+      138,
+      109,
+      143,
+      118
+     ]
+    }
+   ]
+  },
+  "retoque": "tools/personagens/retoques/naruto/fuuma.png"
+ },
+ "montado_salto": {
+  "de": "r11f_salto2",
+  "quadros": [
+   0,
+   2,
+   7,
+   8
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro",
+  "semPoeira": true,
+  "segurar": {
+   "3": 83
+  }
+ },
+ "defesa_ar": {
+  "de": "n9e_defesa_ar",
+  "quadros": [
+   [
+    "pulo_pmm",
+    2
+   ],
+   [
+    "pulo_pmm",
+    2
+   ]
+  ],
+  "fps": 15,
+  "chao": "por_quadro",
+  "centro": "pes",
+  "retoque": "tools/personagens/retoques/naruto/defesa_ar.png"
+ },
+ "arremessado": {
+  "de": "n9i_arremessar_ar",
+  "quadros": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "girar": {
+   "1": 270,
+   "2": 180,
+   "3": 90
+  },
+  "fps": 12,
+  "repetir": true
+ },
+ "arremessar_giro": {
+  "de": "r11d_arremessar_giro",
+  "quadros": [
+   0,
+   1,
+   4,
+   6,
+   8
+  ],
+  "fps": 30,
+  "segurar": {
+   "1": 33,
+   "4": 133
+  },
+  "retoque": "tools/personagens/retoques/naruto/arremessar_giro.png"
+ },
+ "arremessar_giro_sai": {
+  "de": "r11d_arremessar",
+  "quadros": [
+   2,
+   [
+    "p_arremessar_sai",
+    4
+   ]
+  ],
+  "fps": 22,
+  "sair_de": "arremessar_giro",
+  "retoque": "tools/personagens/retoques/naruto/arremessar_giro_sai.png"
+ },
+ "henge": {
+  "pronta": "tools/personagens/retoques/naruto/henge.png",
+  "fps": 30,
+  "segurar": {
+   "0": 33,
+   "1": 50,
+   "2": 17,
+   "3": 133,
+   "4": 67,
+   "5": 100
+  }
+ },
+ "_nota_2026-12-05": "agarrar, agarrar_golpe, arremessar, giro_ar e rendan_final refeitos à mão: efeitos personagens/naruto_correcoes/compor.py (não remontar daqui)",
+ "_antigo_em_pe": {
+  "corrida_ataque": {
+   "de": "n9b_corrida_ataque-4991bbcb",
+   "quadros": [
+    3,
+    8
+   ],
+   "fps": 30,
+   "segurar": {
+    "0": 67,
+    "1": 233
+   },
+   "retoque": "tools/personagens/retoques/naruto/corrida_ataque.png"
+  },
+  "bote": {
+   "de": "bote_a",
+   "quadros": [
+    1,
+    [
+     "n9f_bote",
+     0
+    ],
+    [
+     "n9f_bote",
+     1
+    ],
+    [
+     "n9f_bote",
+     3
+    ],
+    [
+     "n9f_bote",
+     7
+    ]
+   ],
+   "fps": 15,
+   "semPoeira": "grupos",
+   "segurar": {
+    "0": 50,
+    "1": 33,
+    "4": 17
+   },
+   "ajusteY": {
+    "0": 5
+   },
+   "retoque": "tools/personagens/retoques/naruto/bote.png"
+  },
+  "corrida_ataque_sai": {
+   "de": "n9b_corrida_ataque_sai",
+   "quadros": [
+    [
+     "n9f_bote",
+     1
+    ],
+    1,
+    2,
+    3
+   ],
+   "fps": 20,
+   "sair_de": "corrida_ataque",
+   "semPoeira": true
+  }
+ },
+ "_antigo_ataque2_soco_reto": {
+  "de": "n9b_ataque1",
+  "quadros": [
+   [
+    "n9b_ataque2-f98d208c",
+    1
+   ],
+   4,
+   5,
+   6,
+   7
+  ],
+  "fps": 30,
+  "centro": "pes",
+  "segurar": {
+   "0": 100,
+   "1": 67
+  },
+  "chao": "por_quadro",
+  "deslocar": {
+   "0": 12,
+   "1": -6,
+   "2": -6,
+   "3": -6,
+   "4": -6
+  },
+  "retoque": "tools/personagens/retoques/naruto/ataque2.png"
+ },
+ "_antigo_ataque2_sai": {
+  "de": "n9b_ataque1",
+  "quadros": [
+   8
+  ],
+  "fps": 22,
+  "sair_de": "ataque2"
+ }
+}

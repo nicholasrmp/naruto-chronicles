@@ -1,0 +1,1333 @@
+{
+  "id": "campo_treinamento",
+  "nome": "Campo de Treinamento",
+  "subtitulo": "Da trilha da vila ao Campo de Treinamento 3 e à beira do riacho.",
+  "largura": 14500,
+  "chao": {
+    "yMin": 232,
+    "yMax": 347
+  },
+  "ceu": [
+    "#2f86e0",
+    "#7fc4f0"
+  ],
+  "corLonge": "#5f8f6a",
+  "corPerto": "#3f6f4a",
+  "corChao": "#7a6a42",
+  "tempoPar": 840,
+  "recompensa": {
+    "ryo": 120,
+    "bonusPrimeiraVez": 200
+  },
+  "ondas": [
+    {
+      "gatilhoX": 380,
+      "inimigos": [
+        {
+          "id": "boneco_treino",
+          "qtd": 3
+        }
+      ],
+      "fala": {
+        "quem": "Iruka",
+        "texto": "Comece pelos bonecos! J ataca, K pula, L é o jutsu."
+      }
+    },
+    {
+      "gatilhoX": 950,
+      "inimigos": [
+        {
+          "id": "boneco_treino",
+          "qtd": 4
+        }
+      ],
+      "fala": {
+        "quem": "Iruka",
+        "texto": "Pegue a kunai no chão (J perto dela) e arremesse nos bonecos!"
+      }
+    },
+    {
+      "gatilhoX": 1500,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 2
+        }
+      ],
+      "fala": {
+        "quem": "Iruka",
+        "texto": "Agora são ninjas de verdade. Fique atento!"
+      }
+    },
+    {
+      "gatilhoX": 400,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 2
+        }
+      ],
+      "fala": {
+        "quem": "Iruka",
+        "texto": "O Campo de Treinamento 3... cuidado, eles conhecem o terreno."
+      }
+    },
+    {
+      "gatilhoX": 950,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 3,
+          "lado": "ambos"
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1500,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 2
+        },
+        {
+          "id": "boneco_treino",
+          "qtd": 2
+        }
+      ],
+      "itens": [
+        {
+          "tipo": "ramen",
+          "x": 420
+        }
+      ]
+    },
+    {
+      "gatilhoX": 2050,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 4,
+          "lado": "ambos"
+        }
+      ],
+      "fala": {
+        "quem": "Iruka",
+        "texto": "Mais deles! Use o terreno: arremesse o que tiver à mão."
+      }
+    },
+    {
+      "gatilhoX": 400,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 3
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1000,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 3,
+          "lado": "ambos"
+        }
+      ],
+      "itens": [
+        {
+          "tipo": "ramen",
+          "x": 300
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1550,
+      "chefe": true,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 1,
+          "multVida": 3,
+          "lider": true,
+          "nome": "Líder dos Renegados"
+        },
+        {
+          "id": "ninja_renegado",
+          "qtd": 2,
+          "lado": "ambos"
+        }
+      ],
+      "fala": {
+        "quem": "Líder dos Renegados",
+        "texto": "Um bando de aprendizes? Vão voltar para a Academia chorando!"
+      }
+    }
+  ],
+  "camadas": [
+    {
+      "imagem": "assets/stages/campo_treinamento/ntsd/p1/ceu.png",
+      "rolagem": 0.0143,
+      "y": -8,
+      "longe": true
+    },
+    {
+      "imagem": "assets/stages/campo_treinamento/ntsd/p1/longe0.png",
+      "rolagem": 0.3,
+      "x": 220,
+      "y": 56,
+      "longe": true,
+      "repetir": false,
+      "fixo": true,
+      "semSombra": true,
+      "balanco": 0
+    },
+    {
+      "imagem": "assets/stages/campo_treinamento/ntsd/p1/copas.png",
+      "rolagem": 0.45,
+      "y": -8,
+      "longe": true
+    },
+    {
+      "imagem": "assets/stages/campo_treinamento/ntsd/p1/meio0.png",
+      "rolagem": 1,
+      "x": 0,
+      "y": 0,
+      "repetir": false,
+      "fixo": true,
+      "semSombra": true,
+      "balanco": 0
+    },
+    {
+      "imagem": "assets/stages/campo_treinamento/ntsd/p1/meio1.png",
+      "rolagem": 1,
+      "x": 2000,
+      "y": 0,
+      "repetir": false,
+      "fixo": true,
+      "semSombra": true,
+      "balanco": 0
+    },
+    {
+      "imagem": "assets/stages/campo_treinamento/ntsd/bandeira.png",
+      "rolagem": 1,
+      "x": 690,
+      "y": 108,
+      "animacao": {
+        "quadros": 4,
+        "fps": 6
+      },
+      "repetir": false,
+      "fixo": true,
+      "semSombra": true,
+      "balanco": 0
+    },
+    {
+      "imagem": "assets/stages/campo_treinamento/ntsd/iruka_ao_fundo.png",
+      "rolagem": 1,
+      "x": 2512,
+      "y": 120,
+      "animacao": {
+        "quadros": 4,
+        "fps": 5
+      },
+      "repetir": false,
+      "fixo": true,
+      "semSombra": true,
+      "balanco": 0
+    }
+  ],
+  "musica": "assets/audio/musica/fases/vila_konoha.mp3",
+  "miniatura": null,
+  "clima": {
+    "folhas": {
+      "qtd": 4,
+      "cores": [
+        "#7bbf3a",
+        "#a8d84a"
+      ]
+    }
+  },
+  "objetos": [
+    {
+      "tipo": "caixote",
+      "x": 560,
+      "y": 262,
+      "conteudo": "ryo"
+    },
+    {
+      "tipo": "barril",
+      "x": 880,
+      "y": 318,
+      "conteudo": "ramen"
+    },
+    {
+      "tipo": "caixote",
+      "x": 1100,
+      "y": 300,
+      "conteudo": "aleatorio"
+    },
+    {
+      "tipo": "jarro",
+      "x": 1280,
+      "y": 270,
+      "conteudo": "ryo"
+    }
+  ],
+  "partes": [
+    {
+      "nome": "Trilha de Konoha",
+      "largura": 4000,
+      "chao": {
+        "yMin": 232,
+        "yMax": 347
+      },
+      "ceu": [
+        "#2f86e0",
+        "#7fc4f0"
+      ],
+      "ondas": [
+        {
+          "gatilhoX": 420,
+          "inimigos": [
+            {
+              "id": "boneco_treino",
+              "qtd": 3
+            }
+          ],
+          "fala": {
+            "quem": "Iruka",
+            "texto": "Comece pelos bonecos! J ataca, K pula, L é o jutsu."
+          }
+        },
+        {
+          "gatilhoX": 1185,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "ambos"
+            },
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "ambos"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1950,
+          "inimigos": [
+            {
+              "id": "boneco_treino",
+              "qtd": 4
+            }
+          ],
+          "fala": {
+            "quem": "Iruka",
+            "texto": "Pegue a kunai no chão (J perto dela) e arremesse nos bonecos!"
+          }
+        },
+        {
+          "gatilhoX": 2715,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "entrada": "arbusto",
+              "x": 2795
+            }
+          ],
+          "fala": {
+            "quem": "Iruka",
+            "texto": "Agora são ninjas de verdade. Fique atento!"
+          }
+        },
+        {
+          "gatilhoX": 3480,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "ambos"
+            },
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "ambos"
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "lenha",
+          "x": 130,
+          "y": 253,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "balde",
+          "x": 1790,
+          "y": 240,
+          "conteudo": "ramen"
+        },
+        {
+          "tipo": "caixote",
+          "x": 2618,
+          "y": 240,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "arbusto",
+          "x": 130,
+          "y": 240,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "boneco_palha",
+          "x": 1750,
+          "y": 253,
+          "conteudo": "aleatorio"
+        },
+        {
+          "tipo": "arbusto",
+          "x": 1828,
+          "y": 244,
+          "conteudo": "ramen"
+        },
+        {
+          "tipo": "lenha",
+          "x": 2580,
+          "y": 244,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "balde",
+          "x": 3870,
+          "y": 240,
+          "conteudo": "ramen"
+        },
+        {
+          "tipo": "caixote",
+          "x": 130,
+          "y": 244,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "arbusto",
+          "x": 2658,
+          "y": 253,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "boneco_palha",
+          "x": 3870,
+          "y": 253,
+          "conteudo": "aleatorio"
+        },
+        {
+          "tipo": "arbusto",
+          "x": 3870,
+          "y": 244,
+          "conteudo": "ramen"
+        }
+      ],
+      "itensChao": [
+        {
+          "tipo": "arma",
+          "id": "kunai",
+          "x": 900,
+          "y": 300
+        },
+        {
+          "tipo": "leve",
+          "id": "shuriken",
+          "x": 980,
+          "y": 270
+        },
+        {
+          "tipo": "arma",
+          "id": "kunai",
+          "x": 2911,
+          "y": 300
+        },
+        {
+          "tipo": "leve",
+          "id": "shuriken",
+          "x": 3021,
+          "y": 270
+        }
+      ],
+      "clima": {
+        "folhas": {
+          "qtd": 4,
+          "cores": [
+            "#7bbf3a",
+            "#a8d84a"
+          ]
+        }
+      },
+      "figurantes": [
+        {
+          "tipo": "gaivotas",
+          "qtd": 3,
+          "yMin": 40,
+          "yMax": 110,
+          "fx": "fx:cen_passaros"
+        }
+      ],
+      "ambiente": {
+        "bichos": [
+          {
+            "tipo": "passaro",
+            "x": 300,
+            "y": 229
+          },
+          {
+            "tipo": "passaro",
+            "x": 318,
+            "y": 229,
+            "espelhar": true
+          },
+          {
+            "tipo": "passaro",
+            "x": 1010,
+            "y": 229
+          },
+          {
+            "tipo": "coelho",
+            "x": 1130,
+            "y": 229
+          },
+          {
+            "tipo": "passaro",
+            "x": 2373,
+            "y": 229
+          },
+          {
+            "tipo": "passaro",
+            "x": 2360,
+            "y": 229,
+            "espelhar": true
+          },
+          {
+            "tipo": "passaro",
+            "x": 2920,
+            "y": 229
+          },
+          {
+            "tipo": "coelho",
+            "x": 3043,
+            "y": 229
+          }
+        ],
+        "vento": {
+          "intervalo": [
+            7,
+            13
+          ],
+          "folhas": 14
+        },
+        "cameo": {
+          "folha": "assets/stages/campo_treinamento/kit/kakashi_galho.png",
+          "larguraQuadro": 51,
+          "alturaQuadro": 64,
+          "quadros": 4,
+          "x": 3796,
+          "y": 120,
+          "espelhar": true,
+          "raio": 150,
+          "fala": "Kakashi: Yo. Continuem treinando..."
+        },
+        "interativos": [
+          {
+            "tipo": "arvore",
+            "x": 257,
+            "solta": "ramen"
+          },
+          {
+            "tipo": "arvore",
+            "x": 3770,
+            "ninja": "ninja_renegado"
+          }
+        ]
+      },
+      "camadas": [
+        {
+          "imagem": "assets/stages/campo_treinamento/ntsd/p1/ceu.png",
+          "rolagem": 0.0143,
+          "y": -8,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/campo_treinamento/ntsd/p1/longe0.png",
+          "rolagem": 0.3,
+          "x": 220,
+          "y": 56,
+          "longe": true,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/campo_treinamento/ntsd/p1/copas.png",
+          "rolagem": 0.45,
+          "y": -8,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/campo_treinamento/ntsd/p1/meio0.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/campo_treinamento/ntsd/p1/meio1.png",
+          "rolagem": 1,
+          "x": 2000,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/campo_treinamento/ntsd/bandeira.png",
+          "rolagem": 1,
+          "x": 690,
+          "y": 108,
+          "animacao": {
+            "quadros": 4,
+            "fps": 6
+          },
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/campo_treinamento/ntsd/iruka_ao_fundo.png",
+          "rolagem": 1,
+          "x": 2512,
+          "y": 120,
+          "animacao": {
+            "quadros": 4,
+            "fps": 5
+          },
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        }
+      ],
+      "eventos": [
+        {
+          "tipo": "disparada",
+          "x": 1500,
+          "ate": 3600,
+          "folha": "assets/stages/campo_treinamento/eventos/javali.png",
+          "larguraQuadro": 112,
+          "alturaQuadro": 72,
+          "quadros": 6,
+          "qtd": 3,
+          "intervalo": [
+            12,
+            17
+          ],
+          "fala": "Javalis em disparada! Saiam da frente!"
+        }
+      ],
+      "decalques": {
+        "imagens": []
+      }
+    },
+    {
+      "nome": "Campo de Treinamento 3",
+      "largura": 6500,
+      "chao": {
+        "yMin": 232,
+        "yMax": 347
+      },
+      "ceu": [
+        "#2f86e0",
+        "#7fc4f0"
+      ],
+      "ondas": [
+        {
+          "gatilhoX": 420,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 2
+            }
+          ],
+          "fala": {
+            "quem": "Iruka",
+            "texto": "O Campo de Treinamento 3... cuidado, eles conhecem o terreno."
+          }
+        },
+        {
+          "gatilhoX": 1192,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "ambos"
+            },
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "ambos"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1964,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 3,
+              "lado": "ambos",
+              "entrada": "cima",
+              "x": 2014,
+              "fxEntrada": {
+                "chave": "cen_folhas",
+                "y": 70,
+                "ancora": "centro",
+                "escala": 1.4
+              }
+            }
+          ]
+        },
+        {
+          "gatilhoX": 2736,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 2
+            },
+            {
+              "id": "boneco_treino",
+              "qtd": 2
+            }
+          ],
+          "itens": [
+            {
+              "tipo": "ramen",
+              "x": 420
+            }
+          ]
+        },
+        {
+          "gatilhoX": 3508,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "ambos"
+            },
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "ambos"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 4280,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 4,
+              "lado": "ambos",
+              "entrada": "arbusto",
+              "x": 4380
+            }
+          ],
+          "fala": {
+            "quem": "Iruka",
+            "texto": "Mais deles saindo da mata! Use o tronco e o que tiver à mão."
+          }
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "sacos",
+          "x": 130,
+          "y": 253,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "barril",
+          "x": 130,
+          "y": 244,
+          "conteudo": "pilula"
+        },
+        {
+          "tipo": "lenha",
+          "x": 2321,
+          "y": 253,
+          "conteudo": "ramen"
+        },
+        {
+          "tipo": "caixote",
+          "x": 2250,
+          "y": 300,
+          "conteudo": "ryo",
+          "valor": 100,
+          "secreto": true
+        },
+        {
+          "tipo": "arbusto",
+          "x": 2361,
+          "y": 240,
+          "conteudo": "aleatorio"
+        },
+        {
+          "tipo": "boneco_palha",
+          "x": 130,
+          "y": 240,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "sacos",
+          "x": 3806,
+          "y": 240,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "barril",
+          "x": 3768,
+          "y": 244,
+          "conteudo": "pilula"
+        },
+        {
+          "tipo": "lenha",
+          "x": 6370,
+          "y": 240,
+          "conteudo": "ramen"
+        },
+        {
+          "tipo": "caixote",
+          "x": 6370,
+          "y": 253,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "arbusto",
+          "x": 3846,
+          "y": 253,
+          "conteudo": "aleatorio"
+        },
+        {
+          "tipo": "boneco_palha",
+          "x": 2399,
+          "y": 244,
+          "conteudo": "ryo"
+        }
+      ],
+      "itensChao": [
+        {
+          "tipo": "leve",
+          "id": "pedra",
+          "x": 1180,
+          "y": 320
+        },
+        {
+          "tipo": "leve",
+          "id": "pedra",
+          "x": 3609,
+          "y": 320
+        }
+      ],
+      "clima": {
+        "folhas": {
+          "qtd": 6,
+          "cores": [
+            "#7bbf3a",
+            "#a8d84a"
+          ]
+        }
+      },
+      "figurantes": [
+        {
+          "tipo": "gaivotas",
+          "qtd": 3,
+          "yMin": 40,
+          "yMax": 110,
+          "fx": "fx:cen_passaros"
+        }
+      ],
+      "ambiente": {
+        "bichos": [
+          {
+            "tipo": "coelho",
+            "x": 960,
+            "y": 229,
+            "espelhar": true
+          },
+          {
+            "tipo": "coelho",
+            "x": 3280,
+            "y": 229,
+            "espelhar": true
+          }
+        ],
+        "vento": {
+          "intervalo": [
+            6,
+            12
+          ],
+          "folhas": 16
+        },
+        "interativos": [
+          {
+            "tipo": "arvore",
+            "x": 6276,
+            "solta": "ramen"
+          },
+          {
+            "tipo": "alvo",
+            "x": 1919,
+            "ryo": 20
+          },
+          {
+            "tipo": "esconderijo",
+            "x": 602,
+            "solta": "guizo"
+          },
+          {
+            "tipo": "esconderijo",
+            "x": 2070,
+            "solta": "guizo"
+          }
+        ]
+      },
+      "perigos": [
+        {
+          "tipo": "tronco",
+          "x": 1420,
+          "y": 300,
+          "imagem": "assets/stages/campo_treinamento/kit/tronco.png",
+          "dano": 45,
+          "alcance": 420
+        },
+        {
+          "tipo": "tronco",
+          "x": 3806,
+          "y": 300,
+          "imagem": "assets/stages/campo_treinamento/kit/tronco.png",
+          "dano": 45,
+          "alcance": 420
+        }
+      ],
+      "decalques": {
+        "imagens": []
+      },
+      "camadas": [
+        {
+          "imagem": "assets/stages/campo_treinamento/ntsd/p2/ceu.png",
+          "rolagem": 0.0082,
+          "y": -8,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/campo_treinamento/ntsd/p2/longe0.png",
+          "rolagem": 0.3,
+          "x": 2018,
+          "y": 45,
+          "longe": true,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/campo_treinamento/ntsd/p2/copas.png",
+          "rolagem": 0.45,
+          "y": -8,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/campo_treinamento/ntsd/p2/meio0.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/campo_treinamento/ntsd/p2/meio1.png",
+          "rolagem": 1,
+          "x": 2000,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/campo_treinamento/ntsd/p2/meio2.png",
+          "rolagem": 1,
+          "x": 4000,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/campo_treinamento/ntsd/p2/meio3.png",
+          "rolagem": 1,
+          "x": 6000,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/campo_treinamento/ntsd/bandeira.png",
+          "rolagem": 1,
+          "x": 737,
+          "y": 108,
+          "animacao": {
+            "quadros": 4,
+            "fps": 6
+          },
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/campo_treinamento/ntsd/iruka_ao_fundo.png",
+          "rolagem": 1,
+          "x": 3700,
+          "y": 120,
+          "animacao": {
+            "quadros": 4,
+            "fps": 5
+          },
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        }
+      ],
+      "eventos": [
+        {
+          "tipo": "perseguicao",
+          "x": 4450,
+          "velocidade": 70,
+          "imagem": "assets/stages/campo_treinamento/eventos/pedra_rolante.png",
+          "dano": 22,
+          "fala": "A pedra do treino se soltou! CORRAM!",
+          "obstaculo": "assets/stages/campo_treinamento/kit/toco_alto.png",
+          "obstaculos": [
+            [
+              4820,
+              258
+            ],
+            [
+              5010,
+              322
+            ],
+            [
+              5190,
+              280
+            ],
+            [
+              5340,
+              240
+            ],
+            [
+              5480,
+              318
+            ],
+            [
+              5620,
+              262
+            ],
+            [
+              5790,
+              300
+            ],
+            [
+              5950,
+              250
+            ],
+            [
+              6100,
+              328
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Beira do Riacho",
+      "largura": 4000,
+      "chao": {
+        "yMin": 232,
+        "yMax": 347
+      },
+      "ceu": [
+        "#2f86e0",
+        "#7fc4f0"
+      ],
+      "ondas": [
+        {
+          "gatilhoX": 420,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 3
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1440,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "ambos"
+            },
+            {
+              "id": "bandido_porrete",
+              "qtd": 1,
+              "lado": "ambos"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 2460,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "ambos"
+            },
+            {
+              "id": "bandido_porrete",
+              "qtd": 1,
+              "lado": "ambos"
+            }
+          ],
+          "itens": [
+            {
+              "tipo": "ramen",
+              "x": 300
+            }
+          ]
+        },
+        {
+          "gatilhoX": 3480,
+          "chefe": true,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 1,
+              "multVida": 3,
+              "entrada": "cima",
+              "x": 3080,
+              "fxEntrada": {
+                "chave": "cen_respingo",
+                "y": 216,
+                "escala": 2,
+                "tremor": 0.006
+              },
+              "lider": true,
+              "nome": "Líder dos Renegados"
+            },
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "ambos"
+            }
+          ],
+          "fala": {
+            "quem": "Líder dos Renegados",
+            "texto": "Um bando de aprendizes? Vão voltar para a Academia chorando!"
+          }
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "balde",
+          "x": 130,
+          "y": 240,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "caixote",
+          "x": 1965,
+          "y": 240,
+          "conteudo": "pilula"
+        },
+        {
+          "tipo": "balde",
+          "x": 2524,
+          "y": 240,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "caixote",
+          "x": 2564,
+          "y": 253,
+          "conteudo": "pilula"
+        }
+      ],
+      "itensChao": [
+        {
+          "tipo": "pesado",
+          "id": "pedra_grande",
+          "x": 1180,
+          "y": 320
+        },
+        {
+          "tipo": "pesado",
+          "id": "pedra_grande",
+          "x": 3106,
+          "y": 320
+        }
+      ],
+      "clima": {
+        "folhas": {
+          "qtd": 5,
+          "cores": [
+            "#7bbf3a",
+            "#a8d84a"
+          ]
+        }
+      },
+      "efeitos": [],
+      "figurantes": [
+        {
+          "tipo": "gaivotas",
+          "qtd": 3,
+          "yMin": 40,
+          "yMax": 110,
+          "fx": "fx:cen_passaros"
+        }
+      ],
+      "ambiente": {
+        "bichos": [],
+        "vento": {
+          "intervalo": [
+            7,
+            14
+          ],
+          "folhas": 12
+        },
+        "interativos": [
+          {
+            "tipo": "arvore",
+            "x": 208,
+            "solta": "ramen"
+          }
+        ]
+      },
+      "decalques": {
+        "imagens": []
+      },
+      "camadas": [
+        {
+          "imagem": "assets/stages/campo_treinamento/ntsd/p3/ceu.png",
+          "rolagem": 0.0143,
+          "y": -8,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/campo_treinamento/ntsd/p3/longe0.png",
+          "rolagem": 0.3,
+          "x": 1268,
+          "y": 34,
+          "longe": true,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/campo_treinamento/ntsd/p3/copas.png",
+          "rolagem": 0.45,
+          "y": -8,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/campo_treinamento/ntsd/p3/meio0.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/campo_treinamento/ntsd/p3/meio1.png",
+          "rolagem": 1,
+          "x": 2000,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/campo_treinamento/ntsd/bandeira.png",
+          "rolagem": 1,
+          "x": 518,
+          "y": 108,
+          "animacao": {
+            "quadros": 4,
+            "fps": 6
+          },
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        }
+      ],
+      "eventos": [
+        {
+          "tipo": "disparada",
+          "x": 1100,
+          "ate": 3300,
+          "folha": "assets/stages/campo_treinamento/eventos/javali.png",
+          "larguraQuadro": 112,
+          "alturaQuadro": 72,
+          "quadros": 6,
+          "qtd": 4,
+          "intervalo": [
+            10,
+            15
+          ]
+        }
+      ]
+    }
+  ],
+  "_chefePlanejado": "Líder dos Renegados (inimigo próprio, arte via Gemini → PixelLab pela Frente 1); por enquanto ninja_renegado com multVida 3.",
+  "decalques": {
+    "imagens": [
+      "assets/stages/campo_treinamento/kit/decal_mancha_esc.png",
+      "assets/stages/campo_treinamento/kit/decal_mancha_cla.png",
+      "assets/stages/campo_treinamento/kit/decal_pedrinhas.png",
+      "assets/stages/campo_treinamento/kit/decal_tufo.png",
+      "assets/stages/campo_treinamento/kit/decal_graveto.png",
+      "assets/stages/campo_treinamento/kit/decal_mancha_g1.png",
+      "assets/stages/campo_treinamento/kit/decal_mancha_g2.png"
+    ],
+    "porMil": 32,
+    "semente": 3
+  }
+}

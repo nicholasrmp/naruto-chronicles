@@ -1,0 +1,97 @@
+{
+  "id": "sapo",
+  "nome": "Sapo Ninja",
+  "nomeCurto": "Sapo",
+  "herda": "inimigo_comum",
+  "cor": "#c8431f",
+  "descricao": "Sapo gigante da invocação (Kuchiyose) do Naruto. Não luta sozinho: só a arte é usada por src/combat/Invocacao.js.",
+  "invocacao": true,
+  "desenho": {
+    "origemX": 0.5,
+    "origemY": 0.9792
+  },
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/sapo/parado.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 192
+    },
+    "preparo": {
+      "imagem": "assets/characters/sapo/preparo.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 192
+    },
+    "pulo": {
+      "imagem": "assets/characters/sapo/pulo.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 192
+    },
+    "pouso": {
+      "imagem": "assets/characters/sapo/pouso.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 192
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        0,
+        1,
+        2,
+        0,
+        1
+      ],
+      "fps": 10,
+      "repetir": true,
+      "segurar": {
+        "0": 400,
+        "1": 400,
+        "2": 400,
+        "3": 400,
+        "5": 300,
+        "6": 400
+      }
+    },
+    "preparo": {
+      "folha": "preparo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 30,
+      "repetir": false,
+      "segurar": {
+        "0": 67
+      }
+    },
+    "pulo": {
+      "folha": "pulo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 8,
+      "repetir": false
+    },
+    "pouso": {
+      "folha": "pouso",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "1": 150
+      }
+    }
+  }
+}

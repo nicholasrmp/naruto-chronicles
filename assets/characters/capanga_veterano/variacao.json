@@ -1,0 +1,31 @@
+{
+ "base": "capanga_gato",
+ "receita": {
+  "nome": "Capanga Veterano",
+  "nomeCurto": "Veterano",
+  "cor": "#2f4a34",
+  "descricao": "Espadachim do Gatō de quimono verde-escuro: mais rápido e resistente.",
+  "trocas": [
+   {
+    "matiz": [
+     195,
+     265
+    ],
+    "satMin": 0.08,
+    "paraMatiz": 140,
+    "sat": 1.5,
+    "luz": 1.5,
+    "luzMax": 0.55
+   }
+  ],
+  "atributos": {
+   "vida": 220,
+   "ataque": 82,
+   "velocidade": 76
+  },
+  "ia": {
+   "reacao": 540,
+   "chanceDefesa": 0.16
+  }
+ }
+}

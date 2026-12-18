@@ -1,0 +1,1110 @@
+{
+  "id": "zaku",
+  "atributos": {
+    "vida": 920,
+    "ataque": 98,
+    "defesa": 22,
+    "velocidade": 100,
+    "chakra": 120,
+    "regenChakra": 4
+  },
+  "rastros": {
+    "soco": {
+      "chave": "fx:zaku_sopro_palma",
+      "origemX": 0,
+      "x": 14,
+      "naMao": true,
+      "angulo": "braco"
+    }
+  },
+  "fxCarga": "fx:zaku_carga_chao",
+  "maos": {
+    "_nota": "Pontos da mão por quadro da tira [x à frente dos pés, y acima dos pés], medidos pela Frente 1 (2026-12-11); fxGolpe/rastro com naMao.",
+    "ataque1": [
+      [
+        31,
+        74
+      ],
+      [
+        29,
+        74
+      ],
+      [
+        63,
+        68
+      ],
+      [
+        46,
+        71
+      ]
+    ],
+    "ataque2": [
+      [
+        28,
+        76
+      ],
+      [
+        29,
+        43
+      ],
+      [
+        33,
+        47
+      ],
+      [
+        40,
+        67
+      ]
+    ],
+    "ataque3": [
+      [
+        30,
+        74
+      ],
+      [
+        34,
+        37
+      ],
+      [
+        30,
+        45
+      ],
+      [
+        31,
+        45
+      ],
+      [
+        45,
+        69
+      ]
+    ],
+    "zankuha": [
+      [
+        35,
+        73
+      ],
+      [
+        31,
+        74
+      ],
+      [
+        29,
+        74
+      ],
+      [
+        61,
+        70
+      ],
+      [
+        63,
+        68
+      ],
+      [
+        61,
+        70
+      ],
+      [
+        60,
+        70
+      ],
+      [
+        46,
+        71
+      ]
+    ],
+    "combo_pressao": [
+      [
+        33,
+        67
+      ],
+      [
+        62,
+        69
+      ],
+      [
+        42,
+        67
+      ],
+      [
+        19,
+        70
+      ],
+      [
+        65,
+        71
+      ],
+      [
+        60,
+        71
+      ],
+      [
+        39,
+        50
+      ],
+      [
+        39,
+        50
+      ],
+      [
+        34,
+        58
+      ],
+      [
+        36,
+        71
+      ],
+      [
+        48,
+        71
+      ],
+      [
+        48,
+        71
+      ],
+      [
+        49,
+        71
+      ],
+      [
+        49,
+        71
+      ],
+      [
+        49,
+        71
+      ],
+      [
+        45,
+        71
+      ]
+    ],
+    "impulso_rajada": [
+      [
+        29,
+        74
+      ],
+      [
+        35,
+        69
+      ],
+      [
+        35,
+        69
+      ],
+      [
+        60,
+        70
+      ]
+    ],
+    "zankukyokuha": [
+      [
+        45,
+        71
+      ],
+      [
+        30,
+        71
+      ],
+      [
+        21,
+        66
+      ],
+      [
+        21,
+        66
+      ],
+      [
+        20,
+        65
+      ],
+      [
+        58,
+        73
+      ],
+      [
+        58,
+        73
+      ],
+      [
+        57,
+        73
+      ],
+      [
+        57,
+        73
+      ],
+      [
+        57,
+        73
+      ],
+      [
+        52,
+        71
+      ],
+      [
+        34,
+        58
+      ]
+    ],
+    "propulsao_ascendente": [
+      [
+        57,
+        53
+      ],
+      [
+        60,
+        51
+      ],
+      [
+        60,
+        51
+      ],
+      [
+        26,
+        137
+      ],
+      [
+        26,
+        137
+      ],
+      [
+        26,
+        137
+      ],
+      [
+        26,
+        133
+      ],
+      [
+        39,
+        84
+      ]
+    ],
+    "pa_corrente": [
+      [
+        35,
+        69
+      ],
+      [
+        35,
+        69
+      ],
+      [
+        35,
+        69
+      ],
+      [
+        35,
+        69
+      ],
+      [
+        35,
+        69
+      ],
+      [
+        35,
+        69
+      ],
+      [
+        35,
+        69
+      ],
+      [
+        35,
+        69
+      ]
+    ],
+    "pa_final": [
+      [
+        43,
+        70
+      ],
+      [
+        56,
+        72
+      ],
+      [
+        56,
+        72
+      ],
+      [
+        56,
+        72
+      ],
+      [
+        43,
+        71
+      ],
+      [
+        43,
+        71
+      ],
+      [
+        43,
+        71
+      ],
+      [
+        43,
+        71
+      ]
+    ]
+  },
+  "golpes": {
+    "ataque1": {
+      "nome": "Palma de Ar",
+      "anim": "ataque1",
+      "inicio": 8,
+      "ativo": 4,
+      "recuperacao": 7,
+      "dano": 24,
+      "empurrao": 10,
+      "caixa": {
+        "x": 8,
+        "largura": 40
+      },
+      "proximo": "ataque2",
+      "rastro": {
+        "tipo": "soco",
+        "quadro": 8
+      }
+    },
+    "ataque2": {
+      "nome": "Palma Dupla",
+      "anim": "ataque2",
+      "inicio": 10,
+      "ativo": 6,
+      "recuperacao": 12,
+      "dano": 26,
+      "empurrao": 16,
+      "caixa": {
+        "x": 8,
+        "largura": 46
+      },
+      "proximo": "ataque3"
+    },
+    "ataque3": {
+      "nome": "Rajada de Palma",
+      "anim": "ataque3",
+      "inicio": 10,
+      "ativo": 6,
+      "recuperacao": 16,
+      "dano": 34,
+      "empurrao": 60,
+      "derruba": false,
+      "pausa": 4,
+      "tremor": 0.006,
+      "caixa": {
+        "x": 10,
+        "largura": 90,
+        "profundidade": 24
+      }
+    },
+    "especial": {
+      "cooldown": 5,
+      "nome": "Explosão de Pressão",
+      "anim": "explosao_pressao",
+      "maior": true,
+      "inicio": 20,
+      "ativo": 12,
+      "recuperacao": 8,
+      "dano": 50,
+      "custoChakra": 60,
+      "derruba": true,
+      "empurrao": 80,
+      "empurraRadial": true,
+      "pausa": 6,
+      "tremor": 0.01,
+      "ganhoChakra": 0,
+      "anel": {
+        "raio": 100,
+        "quadros": 22,
+        "invisivel": true
+      },
+      "sopro": {
+        "x": -110,
+        "largura": 220,
+        "profundidade": 30,
+        "forca": 420
+      },
+      "caixa": {
+        "x": -100,
+        "largura": 200,
+        "profundidade": 30,
+        "alturaMax": 90
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:zaku_explosao_chao",
+          "quadro": 20,
+          "x": 0,
+          "y": 0,
+          "chao": true
+        }
+      ],
+      "fxAcerto": "zaku_impacto_ar"
+    },
+    "jutsu": {
+      "cooldown": 4,
+      "nome": "Zankūha",
+      "anim": "zankuha",
+      "inicio": 11,
+      "ativo": 4,
+      "recuperacao": 15,
+      "dano": 35,
+      "custoChakra": 25,
+      "derruba": false,
+      "caixa": null,
+      "empurrao": 40,
+      "pausa": 4,
+      "tremor": 0.004,
+      "ganhoChakra": 0,
+      "projetil": {
+        "forma": "onda",
+        "velocidade": 600,
+        "alcance": 140,
+        "invisivel": true,
+        "atravessa": true,
+        "raio": 14,
+        "altura": 34,
+        "profundidade": 22,
+        "alturaMax": 60,
+        "saidaX": 20,
+        "sopro": {
+          "forca": 300
+        }
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:zaku_zankuha",
+          "naMao": true,
+          "origemX": 0,
+          "segue": true,
+          "angulo": "braco",
+          "quadroTira": 3
+        }
+      ],
+      "fxAcerto": "zaku_impacto_ar"
+    },
+    "sequencia": {
+      "cooldown": 3,
+      "nome": "Combo de Pressão",
+      "anim": "combo_pressao",
+      "inicio": 4,
+      "ativo": 45,
+      "recuperacao": 4,
+      "dano": 34,
+      "custoChakra": 8,
+      "acertos": 5,
+      "intervaloAcerto": 7,
+      "temposAcerto": [
+        4,
+        14,
+        24,
+        36,
+        44
+      ],
+      "derruba": true,
+      "empurrao": 70,
+      "empurraoParcial": 0,
+      "avanco": 24,
+      "investida": {
+        "recuperacaoErro": 12,
+        "desliza": 0
+      },
+      "pausa": 4,
+      "tremor": 0.008,
+      "ganhoChakra": 1,
+      "parcial": [
+        {
+          "dano": 14,
+          "fxAcerto": false
+        },
+        {
+          "dano": 14,
+          "fxAcerto": false
+        },
+        {
+          "dano": 18,
+          "fxAcerto": false
+        },
+        {
+          "dano": 18,
+          "fxAcerto": false
+        }
+      ],
+      "caixa": {
+        "x": 4,
+        "largura": 44,
+        "profundidade": 20,
+        "alturaMax": 70
+      },
+      "caixas": [
+        {
+          "de": 0,
+          "ate": 30,
+          "caixa": {
+            "x": 4,
+            "largura": 44,
+            "profundidade": 20,
+            "alturaMax": 70
+          }
+        },
+        {
+          "de": 30,
+          "ate": 60,
+          "caixa": {
+            "x": 4,
+            "largura": 100,
+            "profundidade": 22,
+            "alturaMax": 70
+          }
+        }
+      ],
+      "fxGolpe": [
+        {
+          "chave": "fx:zaku_sopro_palma",
+          "naMao": true,
+          "origemX": 0,
+          "segue": true,
+          "angulo": "braco",
+          "quadro": 4
+        },
+        {
+          "chave": "fx:zaku_sopro_palma",
+          "naMao": true,
+          "origemX": 0,
+          "segue": true,
+          "angulo": "braco",
+          "quadro": 14
+        },
+        {
+          "chave": "fx:zaku_sopro_palma",
+          "naMao": true,
+          "origemX": 0,
+          "segue": true,
+          "angulo": "braco",
+          "quadro": 24
+        },
+        {
+          "chave": "fx:zaku_sopro_palma",
+          "naMao": true,
+          "origemX": 0,
+          "segue": true,
+          "angulo": "braco",
+          "quadro": 36
+        },
+        {
+          "chave": "fx:zaku_sopro_palma",
+          "naMao": true,
+          "origemX": 0,
+          "segue": true,
+          "angulo": "braco",
+          "quadro": 44,
+          "escala": 1.4
+        }
+      ],
+      "fxAcerto": "zaku_impacto_ar"
+    },
+    "sequencia_cima": {
+      "cooldown": 3,
+      "nome": "Propulsão Ascendente",
+      "anim": "propulsao_ascendente",
+      "inicio": 8,
+      "ativo": 8,
+      "recuperacao": 18,
+      "dano": 45,
+      "custoChakra": 20,
+      "derruba": true,
+      "lanca": 360,
+      "empurrao": 6,
+      "pausa": 6,
+      "tremor": 0.008,
+      "ganhoChakra": 0,
+      "salto": {
+        "vz": 560,
+        "vx": 0,
+        "vxFrente": 30,
+        "atraso": 17
+      },
+      "caixa": {
+        "x": -40,
+        "largura": 80,
+        "profundidade": 24,
+        "alturaMax": 80
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:zaku_sopro_palma",
+          "naMao": 1,
+          "origemX": 0,
+          "angulo": 90,
+          "espelhaAngulo": true,
+          "quadroTira": 1
+        },
+        {
+          "chave": "fx:zaku_explosao_chao",
+          "quadro": 17,
+          "x": 0,
+          "y": 0,
+          "chao": true
+        }
+      ],
+      "fxAcerto": "zaku_impacto_ar"
+    },
+    "sequencia_baixo": {
+      "cooldown": 6,
+      "nome": "Rajada Rasteira",
+      "anim": "rajada_rasteira",
+      "inicio": 10,
+      "ativo": 15,
+      "recuperacao": 15,
+      "dano": 40,
+      "custoChakra": 20,
+      "derruba": true,
+      "empurrao": 30,
+      "pausa": 5,
+      "tremor": 0.006,
+      "ganhoChakra": 0,
+      "sopro": {
+        "largura": 160,
+        "profundidade": 26,
+        "forca": 450
+      },
+      "caixa": {
+        "x": 0,
+        "largura": 155,
+        "profundidade": 24,
+        "alturaMax": 24
+      }
+    },
+    "sequencia_pulo": {
+      "cooldown": 3,
+      "nome": "Impulso de Ar",
+      "anim": "impulso_ar",
+      "inicio": 2,
+      "ativo": 15,
+      "recuperacao": 4,
+      "dano": 0,
+      "custoChakra": 25,
+      "avanco": 150,
+      "invencivelAte": 17,
+      "pausa": 0,
+      "ganhoChakra": 0,
+      "encadeia": "impulso_rajada"
+    },
+    "impulso_rajada": {
+      "nome": "Rajada do Impulso",
+      "anim": "impulso_rajada",
+      "inicio": 5,
+      "ativo": 2,
+      "recuperacao": 10,
+      "dano": 40,
+      "derruba": false,
+      "caixa": null,
+      "empurrao": 50,
+      "pausa": 4,
+      "tremor": 0.006,
+      "ganhoChakra": 0,
+      "projetil": {
+        "forma": "onda",
+        "velocidade": 900,
+        "alcance": 150,
+        "invisivel": true,
+        "atravessa": true,
+        "raio": 14,
+        "altura": 34,
+        "profundidade": 22,
+        "alturaMax": 60,
+        "saidaX": 14
+      },
+      "fxAcerto": "zaku_impacto_ar",
+      "fxGolpe": [
+        {
+          "chave": "fx:zaku_sopro_palma",
+          "naMao": true,
+          "origemX": 0,
+          "segue": true,
+          "angulo": "braco",
+          "quadro": 5
+        }
+      ]
+    },
+    "sequencia_cima_pulo": {
+      "cooldown": 7,
+      "nome": "Bombardeio Aéreo",
+      "anim": "bombardeio_aereo",
+      "maior": true,
+      "inicio": 15,
+      "ativo": 22,
+      "recuperacao": 14,
+      "dano": 20,
+      "custoChakra": 35,
+      "derruba": false,
+      "empurrao": 8,
+      "pausa": 3,
+      "tremor": 0.004,
+      "ganhoChakra": 0,
+      "salto": {
+        "vz": 480,
+        "vx": 0,
+        "vxFrente": 40,
+        "atraso": 11
+      },
+      "explode": {
+        "raio": 40,
+        "dano": 30,
+        "empurrao": 16,
+        "invisivel": true,
+        "fx": "fx:explosao_ar",
+        "fxY": 40
+      },
+      "projetil": {
+        "forma": "onda",
+        "velocidade": 260,
+        "vz": -240,
+        "alcance": 400,
+        "raio": 12,
+        "altura": 20,
+        "profundidade": 20,
+        "alturaMax": 40,
+        "saidaX": 16,
+        "rajada": {
+          "quantidade": 3,
+          "intervalo": 8,
+          "ajustavel": true
+        },
+        "sprite": "fx:zaku_bala_ar"
+      }
+    },
+    "sequencia_baixo_pulo": {
+      "cooldown": 7,
+      "nome": "Zankūkyokuha",
+      "anim": "zankukyokuha",
+      "maior": true,
+      "inicio": 21,
+      "ativo": 4,
+      "recuperacao": 26,
+      "dano": 70,
+      "custoChakra": 50,
+      "derruba": true,
+      "caixa": null,
+      "empurrao": 90,
+      "pausa": 7,
+      "tremor": 0.012,
+      "ganhoChakra": 0,
+      "projetil": {
+        "forma": "onda",
+        "velocidade": 380,
+        "alcance": 140,
+        "invisivel": true,
+        "atravessa": true,
+        "escala": 2,
+        "raio": 18,
+        "altura": 34,
+        "profundidade": 40,
+        "alturaMax": 70,
+        "saidaX": 20,
+        "sopro": {
+          "forca": 520
+        }
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:zaku_zankukyokuha",
+          "naMao": true,
+          "origemX": 0,
+          "segue": true,
+          "angulo": "braco",
+          "quadroTira": 5
+        }
+      ],
+      "fxAcerto": "zaku_impacto_ar"
+    }
+  },
+  "ia": {
+    "_nota": "Lote 23 (docs/SPEC_equipe_som.md §1): repertório como INIMIGO (o jogável ignora `ia`). Zaku mantém distância (~150 px) e foge do colado com o Impulso de Ar. Valores provisórios.",
+    "reacao": 400,
+    "distancia": 36,
+    "distanciaTiro": 150,
+    "tiroSoPronto": false,
+    "chanceTiro": 0.35,
+    "tiroExtraMax": 10,
+    "chanceDefesa": 0.1,
+    "chanceJutsu": 0,
+    "custoChakra": 0.35,
+    "repertorio": [
+      {
+        "golpe": "sequencia_pulo",
+        "dist": [
+          0,
+          50
+        ],
+        "alinhado": 18,
+        "chance": 0.7,
+        "recarga": 5,
+        "recuar": true,
+        "reposiciona": 0
+      },
+      {
+        "golpe": "sequencia_pulo",
+        "dist": [
+          90,
+          170
+        ],
+        "alinhado": 12,
+        "chance": 0.6,
+        "recarga": 6,
+        "avancoAlvo": true,
+        "reposiciona": 0
+      },
+      {
+        "golpe": "jutsu",
+        "dist": [
+          70,
+          170
+        ],
+        "alinhado": 14,
+        "chance": 0.5,
+        "recarga": 5
+      },
+      {
+        "golpe": "sequencia_baixo",
+        "dist": [
+          50,
+          200
+        ],
+        "alinhado": 14,
+        "chance": 0.6,
+        "recarga": 5
+      },
+      {
+        "golpe": "sequencia_baixo_pulo",
+        "dist": [
+          60,
+          200
+        ],
+        "alinhado": 14,
+        "chance": 0.5,
+        "recarga": 6
+      },
+      {
+        "golpe": "sequencia_cima_pulo",
+        "dist": [
+          90,
+          200
+        ],
+        "alinhado": 14,
+        "chance": 0.6,
+        "recarga": 6
+      },
+      {
+        "golpe": "especial",
+        "dist": [
+          0,
+          50
+        ],
+        "chance": 0.5,
+        "recarga": 6
+      },
+      {
+        "golpe": "especial",
+        "dist": [
+          50,
+          90
+        ],
+        "chance": 0.5,
+        "recarga": 6,
+        "condicao": "cercado",
+        "reposiciona": 0
+      },
+      {
+        "golpe": "especial",
+        "dist": [
+          100,
+          200
+        ],
+        "alinhado": 16,
+        "chance": 0.45,
+        "recarga": 8,
+        "reposiciona": 0
+      },
+      {
+        "golpe": "sequencia_cima",
+        "dist": [
+          0,
+          45
+        ],
+        "chance": 0.5,
+        "recarga": 3
+      },
+      {
+        "golpe": "sequencia",
+        "dist": [
+          0,
+          50
+        ],
+        "chance": 0.25,
+        "recarga": 3
+      }
+    ]
+  },
+  "comoChefe": {
+    "_nota": "Lote 23: mesclado por cima do jogável só quando opts.chefe (Equipe do Som). Vida 700 (design); os ataques de área ganham aviso no chão.",
+    "atributos": {
+      "vida": 700,
+      "chakra": 150,
+      "regenChakra": 10
+    },
+    "ia": {
+      "cerebro": "equipe",
+      "equipe": "som"
+    },
+    "golpes": {
+      "especial": {
+        "aviso": {
+          "quadros": 20
+        }
+      },
+      "sequencia_baixo_pulo": {
+        "aviso": {
+          "quadros": 21
+        }
+      },
+      "sequencia_cima_pulo": {
+        "aviso": {
+          "quadros": 15,
+          "caixa": {
+            "x": 20,
+            "largura": 240,
+            "profundidade": 24
+          }
+        }
+      }
+    }
+  },
+  "secretos": {
+    "pressao_absoluta": {
+      "nome": "Pressão Absoluta",
+      "passos": [
+        "frente",
+        "frente",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {frente}, {frente}, {jutsu}",
+      "secreto": true,
+      "provisorio": true,
+      "tipo": "golpe",
+      "custoChakra": 45,
+      "cooldown": 90,
+      "golpe": "pa_corrente",
+      "golpes": {
+        "pa_corrente": {
+          "nome": "Corrente de Pressão",
+          "anim": "pa_corrente",
+          "provisorio": true,
+          "inicio": 8,
+          "ativo": 190,
+          "recuperacao": 2,
+          "dano": 8,
+          "acertos": 10,
+          "intervaloAcerto": 20,
+          "derruba": false,
+          "superarmadura": true,
+          "empurrao": 0,
+          "empurraoParcial": 0,
+          "pausa": 1,
+          "tremor": 0.003,
+          "ganhoChakra": 0,
+          "sopro": {
+            "largura": 300,
+            "profundidade": 40,
+            "forca": 520,
+            "duracao": 200,
+            "desvia": true,
+            "arrasta": 160,
+            "ajustavel": true,
+            "folha": "fx:zaku_pa_corrente",
+            "folhaY": 69,
+            "folhaX": 35
+          },
+          "caixa": {
+            "x": 0,
+            "largura": 300,
+            "profundidade": 40,
+            "alturaMax": 90
+          },
+          "encadeia": "pa_final",
+          "fxAcerto": "zaku_impacto_ar",
+          "fxGolpe": [
+            {
+              "chave": "fx:zaku_pa_aura",
+              "quadro": 0,
+              "x": 0,
+              "y": 0,
+              "chao": true,
+              "atras": true,
+              "segue": true,
+              "laco": true
+            }
+          ],
+          "escurece": {
+            "alpha": 0.4
+          }
+        },
+        "pa_final": {
+          "nome": "Estouro da Corrente",
+          "anim": "pa_final",
+          "provisorio": true,
+          "inicio": 8,
+          "ativo": 6,
+          "recuperacao": 10,
+          "dano": 120,
+          "derruba": true,
+          "lanca": 360,
+          "empurrao": 90,
+          "pausa": 12,
+          "tremor": 0.024,
+          "ganhoChakra": 0,
+          "anel": {
+            "raio": 130,
+            "quadros": 24,
+            "invisivel": true
+          },
+          "caixa": {
+            "x": 0,
+            "largura": 330,
+            "profundidade": 56,
+            "alturaMax": 110
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:zaku_pa_canhao",
+              "naMao": 1,
+              "origemX": 0,
+              "quadroTira": 1
+            },
+            {
+              "chave": "fx:zaku_estouro",
+              "quadro": 8,
+              "x": 60,
+              "y": 0,
+              "chao": true
+            }
+          ],
+          "fxAcerto": "zaku_impacto_ar",
+          "escurece": {
+            "alpha": 0.4
+          },
+          "corteTela": {
+            "chave": null,
+            "quadro": 18,
+            "cor": 16777215,
+            "alpha": 0.6,
+            "duracao": 50,
+            "fade": 160
+          }
+        }
+      }
+    }
+  }
+}

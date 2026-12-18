@@ -1,0 +1,336 @@
+{
+ "_quadro": {
+  "largura": 160,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 80,
+  "peBruto": 150,
+  "semVermelho": false,
+  "semAmarelo": false
+ },
+ "disfarce_parado": {
+  "quadros": [
+   [
+    "disfarce_parado",
+    1
+   ],
+   [
+    "disfarce_parado",
+    2
+   ],
+   [
+    "disfarce_parado",
+    3
+   ],
+   [
+    "disfarce_parado",
+    4
+   ],
+   [
+    "disfarce_parado",
+    5
+   ],
+   [
+    "disfarce_parado",
+    6
+   ],
+   [
+    "disfarce_parado",
+    7
+   ],
+   [
+    "disfarce_parado",
+    8
+   ]
+  ],
+  "fps": 8,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "disfarce_andar": {
+  "quadros": [
+   [
+    "disfarce_andar",
+    1
+   ],
+   [
+    "disfarce_andar",
+    2
+   ],
+   [
+    "disfarce_andar",
+    3
+   ],
+   [
+    "disfarce_andar",
+    4
+   ],
+   [
+    "disfarce_andar",
+    5
+   ],
+   [
+    "disfarce_andar",
+    6
+   ],
+   [
+    "disfarce_andar",
+    7
+   ],
+   [
+    "disfarce_andar",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "disfarce_ataque1": {
+  "quadros": [
+   [
+    "disfarce_ataque1",
+    1
+   ],
+   [
+    "disfarce_ataque1",
+    2
+   ],
+   [
+    "disfarce_ataque1",
+    3
+   ],
+   [
+    "disfarce_ataque1",
+    4
+   ],
+   [
+    "disfarce_ataque1",
+    5
+   ],
+   [
+    "disfarce_ataque1",
+    6
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "0": 33,
+   "1": 33,
+   "2": 67,
+   "3": 17,
+   "4": 33
+  },
+  "largura": 192
+ },
+ "disfarce_ataque2": {
+  "quadros": [
+   [
+    "disfarce_ataque2",
+    1
+   ],
+   [
+    "disfarce_ataque2",
+    2
+   ],
+   [
+    "disfarce_ataque2",
+    3
+   ],
+   [
+    "disfarce_ataque2",
+    4
+   ],
+   [
+    "disfarce_ataque2",
+    5
+   ],
+   [
+    "disfarce_ataque2",
+    6
+   ],
+   [
+    "disfarce_ataque2",
+    7
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "0": 33,
+   "1": 33,
+   "2": 50,
+   "3": 33,
+   "4": 17,
+   "5": 33,
+   "6": 50
+  }
+ },
+ "disfarce_jutsu": {
+  "quadros": [
+   [
+    "disfarce_jutsu",
+    1
+   ],
+   [
+    "disfarce_jutsu",
+    2
+   ],
+   [
+    "disfarce_jutsu",
+    3
+   ],
+   [
+    "disfarce_jutsu",
+    4
+   ],
+   [
+    "disfarce_jutsu",
+    5
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "0": 33,
+   "1": 33,
+   "2": 33,
+   "3": 67,
+   "4": 50
+  }
+ },
+ "disfarce_defesa": {
+  "quadros": [
+   [
+    "disfarce_defesa",
+    1
+   ],
+   [
+    "disfarce_defesa",
+    3
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "disfarce_dano": {
+  "quadros": [
+   [
+    "disfarce_dano",
+    1
+   ],
+   [
+    "disfarce_dano",
+    2
+   ],
+   [
+    "disfarce_dano",
+    3
+   ],
+   [
+    "disfarce_dano",
+    4
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro",
+  "semVermelho": true
+ },
+ "disfarce_caido": {
+  "quadros": [
+   [
+    "disfarce_caido",
+    1
+   ],
+   [
+    "disfarce_caido",
+    2
+   ],
+   [
+    "disfarce_caido",
+    3
+   ],
+   [
+    "disfarce_caido",
+    4
+   ],
+   [
+    "disfarce_caido",
+    5
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "disfarce_levantando": {
+  "quadros": [
+   [
+    "disfarce_levantando",
+    1
+   ],
+   [
+    "disfarce_levantando",
+    2
+   ],
+   [
+    "disfarce_levantando",
+    3
+   ],
+   [
+    "disfarce_levantando",
+    4
+   ],
+   [
+    "disfarce_levantando",
+    5
+   ],
+   [
+    "disfarce_levantando",
+    6
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "disfarce_pulo": {
+  "quadros": [
+   [
+    "disfarce_pulo",
+    2
+   ],
+   [
+    "disfarce_pulo",
+    4
+   ],
+   [
+    "disfarce_pulo",
+    6
+   ]
+  ],
+  "fps": 8,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "0": 63
+  }
+ },
+ "disfarce_pouso": {
+  "quadros": [
+   [
+    "disfarce_pouso",
+    2
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ }
+}

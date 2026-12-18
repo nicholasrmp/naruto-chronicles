@@ -1,0 +1,427 @@
+{
+ "_sobre": "ninja_areia (2026-12-14, Frente 1): guarda do ChatGPT (efeitos personagens/423b_guarda_ninja_areia_gpt.png, 100 px) + PixMiniMax a partir dela. Quadros em assets/characters/ninja_areia/_referencia/quadros. areia_olhosB = arremesso por baixo (a 1a versão virava de frente e desenhava areia). Montar: python tools/personagens/montar_soltos.py ninja_areia --json",
+ "_quadro": {
+  "largura": 160,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 80,
+  "peBruto": 124
+ },
+ "parado": {
+  "quadros": [
+   [
+    "guarda",
+    0
+   ],
+   [
+    "guarda",
+    1
+   ],
+   [
+    "guarda",
+    2
+   ],
+   [
+    "guarda",
+    3
+   ]
+  ],
+  "fps": 5,
+  "repetir": true
+ },
+ "andar": {
+  "quadros": [
+   [
+    "andar",
+    1
+   ],
+   [
+    "andar",
+    2
+   ],
+   [
+    "andar",
+    3
+   ],
+   [
+    "andar",
+    4
+   ],
+   [
+    "andar",
+    5
+   ],
+   [
+    "andar",
+    6
+   ],
+   [
+    "andar",
+    7
+   ],
+   [
+    "andar",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": true
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "ataque1",
+    1
+   ],
+   [
+    "ataque1",
+    2
+   ],
+   [
+    "ataque1",
+    3
+   ],
+   [
+    "ataque1",
+    4
+   ],
+   [
+    "ataque1",
+    5
+   ],
+   [
+    "ataque1",
+    6
+   ],
+   [
+    "ataque1",
+    7
+   ],
+   [
+    "ataque1",
+    8
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "apagar": {
+   "3": [
+    [
+     142,
+     48,
+     159,
+     68
+    ]
+   ]
+  }
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "ataque2",
+    1
+   ],
+   [
+    "ataque2",
+    2
+   ],
+   [
+    "ataque2",
+    3
+   ],
+   [
+    "ataque2",
+    4
+   ],
+   [
+    "ataque2",
+    5
+   ],
+   [
+    "ataque2",
+    6
+   ],
+   [
+    "ataque2",
+    7
+   ],
+   [
+    "ataque2",
+    8
+   ]
+  ],
+  "fps": 16,
+  "repetir": false
+ },
+ "jutsu": {
+  "quadros": [
+   [
+    "rajada",
+    1
+   ],
+   [
+    "rajada",
+    2
+   ],
+   [
+    "rajada",
+    3
+   ],
+   [
+    "rajada",
+    4
+   ],
+   [
+    "rajada",
+    5
+   ],
+   [
+    "rajada",
+    6
+   ],
+   [
+    "rajada",
+    7
+   ],
+   [
+    "rajada",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false
+ },
+ "rajada_vento": {
+  "quadros": [
+   [
+    "rajada",
+    1
+   ],
+   [
+    "rajada",
+    2
+   ],
+   [
+    "rajada",
+    3
+   ],
+   [
+    "rajada",
+    4
+   ],
+   [
+    "rajada",
+    5
+   ],
+   [
+    "rajada",
+    6
+   ],
+   [
+    "rajada",
+    7
+   ],
+   [
+    "rajada",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false
+ },
+ "areia_olhos": {
+  "quadros": [
+   [
+    "areia_olhosB",
+    1
+   ],
+   [
+    "areia_olhosB",
+    2
+   ],
+   [
+    "areia_olhosB",
+    3
+   ],
+   [
+    "areia_olhosB",
+    4
+   ],
+   [
+    "areia_olhosB",
+    5
+   ],
+   [
+    "areia_olhosB",
+    6
+   ],
+   [
+    "areia_olhosB",
+    7
+   ],
+   [
+    "areia_olhosB",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "defesa",
+    3
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "dano": {
+  "quadros": [
+   [
+    "dano",
+    2
+   ],
+   [
+    "dano",
+    3
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "caido": {
+  "quadros": [
+   [
+    "caido",
+    2
+   ],
+   [
+    "caido",
+    3
+   ],
+   [
+    "caido",
+    4
+   ],
+   [
+    "caido",
+    5
+   ],
+   [
+    "caido",
+    6
+   ],
+   [
+    "caido",
+    7
+   ],
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "apagar": {
+   "0": [
+    [
+     92,
+     28,
+     152,
+     72
+    ]
+   ],
+   "1": [
+    [
+     126,
+     28,
+     156,
+     72
+    ]
+   ]
+  }
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "levantando",
+    1
+   ],
+   [
+    "levantando",
+    2
+   ],
+   [
+    "levantando",
+    3
+   ],
+   [
+    "levantando",
+    4
+   ],
+   [
+    "levantando",
+    5
+   ],
+   [
+    "levantando",
+    6
+   ],
+   [
+    "levantando",
+    7
+   ],
+   [
+    "levantando",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "pulo",
+    2
+   ],
+   [
+    "pulo",
+    3
+   ],
+   [
+    "pulo",
+    4
+   ],
+   [
+    "pulo",
+    5
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "pouso": {
+  "quadros": [
+   [
+    "pulo",
+    7
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "ko": {
+  "quadros": [
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ }
+}

@@ -1,0 +1,92 @@
+{
+  "_leia": "Lote 22 (docs/SPEC_ia_floresta.md): dados de combate da Floresta da Morte, mesclados por cima de data/characters/grama_armadilheiro.json. Valores provisórios.",
+  "id": "grama_armadilheiro",
+  "golpes": {
+    "especial": {
+      "nome": "Etiqueta explosiva",
+      "anim": "plantar",
+      "provisorio": true,
+      "cooldown": 7,
+      "inicio": 14,
+      "ativo": 2,
+      "recuperacao": 18,
+      "dano": 26,
+      "pausa": 6,
+      "tremor": 0.008,
+      "custoChakra": 0,
+      "ganhoChakra": 0,
+      "armadilha": {
+        "raio": 6,
+        "gatilho": 26,
+        "duracao": 12,
+        "max": 2,
+        "frente": 40,
+        "explode": {
+          "raio": 40,
+          "dano": 26,
+          "empurrao": 14,
+          "derruba": true
+        },
+        "sprite": "fx:etiqueta_explosiva",
+        "laco": true
+      }
+    },
+    "jutsu": {
+      "nome": "Lanças de terra",
+      "anim": "jutsu",
+      "elemento": "terra",
+      "inicio": 30,
+      "ativo": 6,
+      "recuperacao": 20,
+      "dano": 26,
+      "derruba": true,
+      "empurrao": 8,
+      "pausa": 5,
+      "tremor": 0.008,
+      "custoChakra": 22,
+      "projetil": null,
+      "naAlvo": true,
+      "aviso": {
+        "quadros": 26,
+        "cor": "#b07a3c"
+      },
+      "caixa": {
+        "x": -28,
+        "largura": 56,
+        "profundidade": 20,
+        "alturaMax": 60
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:lancas_terra",
+          "quadro": 20,
+          "noAlvo": true,
+          "chao": true
+        }
+      ],
+      "fxAcerto": "impacto",
+      "seguraTira": {
+        "quadro": 4,
+        "de": 11,
+        "ate": 36
+      }
+    }
+  },
+  "ia": {
+    "recuaApos": 40,
+    "repertorio": [
+      {
+        "golpe": "especial",
+        "dist": [
+          80,
+          220
+        ],
+        "alinhado": 22,
+        "chance": 0.7,
+        "recarga": 7,
+        "condicao": "armadilhas<2"
+      }
+    ]
+  },
+  "_leia2": "Jutsus de verdade dos ninjas comuns (2026-12-12, lista aprovada pelo usuário via Frente 1): jutsu = Lanças de terra (Doton) sob o alvo, com aviso; a Etiqueta explosiva segue no especial. Etiqueta explosiva: folha fx:etiqueta_explosiva (Frente 1, papel com selo chiando, em laço) no lugar do papel de 2–3 px em código. Lanças de terra (pedido do usuário via Frente 1, 2026-12-12): mão no chão durante o aviso — `seguraTira` para a tira de jutsu no quadro 4 (mão no chão, o mesmo da Etiqueta) dos quadros 11 a 36 do golpe; ele só levanta depois que as lanças sobem."
+}

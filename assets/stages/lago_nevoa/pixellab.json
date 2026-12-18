@@ -1,0 +1,18 @@
+{
+ "fase": "lago_nevoa",
+ "projeto_pixellab": "4433ad6a-3d2a-4f1a-9da4-a1f5e1be7228",
+ "ferramenta": "create_image_pixen (1 geracao cada) + montagem em Python (PIL)",
+ "geracoes_gastas": 18,
+ "camadas": {
+  "fundo": {"arquivo": "fundo.png", "tamanho": [640,260], "y": 0, "rolagem": 0.15, "job_id": "e7e61b5d-4b94-4b93-a5d7-9f55fb03aae7", "asset_id": "93870dd2-1326-57f4-8a1c-27e63d3d4300", "seed": 12, "pos": "janela x[120..440) espelhada (emenda perfeita, diferenca col0 vs col639 = 0). Descartado: fundo11 (seed 11, 4e891798...)"},
+  "meio": {"arquivo": "meio.png", "tamanho": [640,200], "y": 40, "rolagem": 0.5, "jobs": {"ilhota_pinheiros": "c27999c9-9b11-4a02-b0d1-e35de1a3c320 (seed 51, asset 6840301b-2c8e-5270-a459-8e2421e547cc)", "ilhota_arvore_morta": "402c9516-1793-458a-b305-e1fd010f4be1 (seed 53, asset 8d1b8a80-2fd2-5cb1-a836-7b41da9cae8f)"}, "pos": "2 pecas no_background montadas em x=70 e x=390 (longe das bordas, sem emenda), escala 0.85/0.8, 35-38% de bruma; base na linha 196 (tela 236)"},
+  "agua": {"arquivo": "agua.png", "tamanho": [1920,40], "quadros": 3, "y": 198, "rolagem": 0.5, "pos": "procedural (Python, seed 5): ondinhas que crescem/somem em ciclo de 3 quadros, loop sem salto; entre meio e chao", "animacao": {"quadros": 3, "fps": 3}},
+  "chao": {"arquivo": "chao.png", "tamanho": [640,128], "y": 232, "rolagem": 1, "job_id": "b0cac0fb-a9e9-4f8f-b8ab-14613f0a7b6c", "asset_id": "04863c7b-eda6-5020-9f8c-600945850c03", "seed": 22, "pos": "sem alteracao; emenda col0 vs col639 = 16.3 (vizinhas ~16.9). Descartado: chao21 (seed 21, a8b4f43e...)"},
+  "frente": {"arquivo": "frente.png", "tamanho": [640,360], "y": 0, "rolagem": 1.3, "jobs": ["4754dbc1-af81-405d-91bc-7bdf38958525 (seed 82)", "9edbf229-ffd4-4d94-a811-7aa3b0d458b0 (seed 83)", "a0be139b-99af-4943-ae4c-89c2c48ee76c (seed 81)"], "assets": ["7c9a933f-697f-5d96-863f-2bd0f8f02fa1","d52fbe0a-b1f2-512a-a40a-78b3ce931961","35398de2-5ef2-51f6-bcd2-76255049e2cd"], "pos": "3 tufos de juncos (no_background) em x=34, 300 (espelhado), 500, base em y=360; bordas laterais transparentes"}
+ },
+ "marcos": {
+  "marco_tronco": {"arquivo": "marco_tronco.png", "tamanho": [186,94], "job_id": "9efa21d4-cb7d-41e5-b102-2931e0f8fa83", "asset_id": "db50d2d7-12a7-5ef7-80ac-155f65b14623", "seed": 32, "sugestao": "rolagem 1, base y~246 (na margem, atras da faixa andavel), x do mundo ~700"},
+  "marco_pedras": {"arquivo": "marco_pedras.png", "tamanho": [121,78], "job_id": "bd173874-f9d0-4d6f-a655-414ca196755b", "asset_id": "83e20fb4-b78c-5235-a069-8dbf7fc7b200", "seed": 41, "sugestao": "rolagem 0.6, base y~238 (na agua), x do mundo ~1250"}
+ },
+ "descartados_nao_usados": ["tronco31 (1d25ea70...)", "pedras42 (e2836d6c...)", "meio52 (df72f332...)", "juncos61/62 (c17c0f9c..., ba0b7a68...) tinham base preta opaca", "pedra71 (d17248d8...)"]
+}

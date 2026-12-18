@@ -1,0 +1,1101 @@
+{
+  "id": "lago_nevoa",
+  "nome": "Lago da Névoa",
+  "subtitulo": "O Demônio da Névoa Oculta.",
+  "largura": 12000,
+  "chao": {
+    "yMin": 232,
+    "yMax": 347
+  },
+  "ceu": [
+    "#9aa8b4",
+    "#d8e0e6"
+  ],
+  "corLonge": "#7a8894",
+  "corPerto": "#5a6874",
+  "corChao": "#4a5a4a",
+  "tempoPar": 840,
+  "recompensa": {
+    "ryo": 320,
+    "bonusPrimeiraVez": 400
+  },
+  "requisito": {
+    "fase": "estrada_ondas"
+  },
+  "ondas": [
+    {
+      "gatilhoX": 380,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 3,
+          "entrada": "nevoa"
+        }
+      ],
+      "fala": {
+        "quem": "Tazuna",
+        "texto": "Chegamos ao País das Ondas... fiquem de olhos abertos."
+      }
+    },
+    {
+      "gatilhoX": 950,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 2,
+          "lado": "ambos"
+        },
+        {
+          "id": "ninja_renegado",
+          "qtd": 1,
+          "entrada": "agua",
+          "x": 1000
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1550,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 4,
+          "lado": "ambos"
+        }
+      ],
+      "fala": {
+        "quem": "Kakashi",
+        "texto": "Essa névoa não é natural. Protejam o Tazuna!"
+      }
+    },
+    {
+      "gatilhoX": 400,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 3,
+          "entrada": "arbusto",
+          "x": 430
+        }
+      ]
+    },
+    {
+      "gatilhoX": 950,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 3,
+          "lado": "ambos",
+          "entrada": "nevoa"
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1500,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 2,
+          "lado": "ambos"
+        },
+        {
+          "id": "ninja_renegado",
+          "qtd": 2
+        }
+      ],
+      "itens": [
+        {
+          "tipo": "ramen",
+          "x": 400
+        }
+      ]
+    },
+    {
+      "gatilhoX": 2000,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 4,
+          "lado": "ambos",
+          "entrada": "cima",
+          "x": 2020
+        }
+      ],
+      "fala": {
+        "quem": "Kakashi",
+        "texto": "Esse instinto assassino... é o Zabuza."
+      }
+    },
+    {
+      "gatilhoX": 400,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 3,
+          "entrada": "agua",
+          "x": 420,
+          "fxEntrada": {
+            "chave": "cen_respingo",
+            "escala": 1.3,
+            "tremor": 0.002
+          }
+        }
+      ]
+    },
+    {
+      "gatilhoX": 850,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 4,
+          "lado": "ambos"
+        }
+      ],
+      "itens": [
+        {
+          "tipo": "ramen",
+          "x": 320
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1150,
+      "chefe": true,
+      "inimigos": [
+        {
+          "id": "zabuza",
+          "qtd": 1,
+          "multVida": 1.2,
+          "entrada": "roteiro"
+        }
+      ]
+    }
+  ],
+  "camadas": [
+    {
+      "imagem": "assets/stages/lago_nevoa/ntsd/p1/ceu.png",
+      "rolagem": 0.0143,
+      "y": -8,
+      "longe": true
+    },
+    {
+      "imagem": "assets/stages/lago_nevoa/ntsd/p1/longe0.png",
+      "rolagem": 0.3,
+      "x": 220,
+      "y": 35,
+      "longe": true,
+      "repetir": false,
+      "fixo": true,
+      "semSombra": true,
+      "balanco": 0
+    },
+    {
+      "imagem": "assets/stages/lago_nevoa/ntsd/p1/copas.png",
+      "rolagem": 0.45,
+      "y": -8,
+      "longe": true
+    },
+    {
+      "imagem": "assets/stages/lago_nevoa/ntsd/p1/meio0.png",
+      "rolagem": 1,
+      "x": 0,
+      "y": 0,
+      "repetir": false,
+      "fixo": true,
+      "semSombra": true,
+      "balanco": 0
+    },
+    {
+      "imagem": "assets/stages/lago_nevoa/ntsd/p1/meio1.png",
+      "rolagem": 1,
+      "x": 2000,
+      "y": 0,
+      "repetir": false,
+      "fixo": true,
+      "semSombra": true,
+      "balanco": 0
+    }
+  ],
+  "musica": "assets/audio/musica/fases/cachoeira.mp3",
+  "miniatura": null,
+  "clima": {
+    "nevoa": {
+      "cor": "#e4ecf0",
+      "alfa": 0.35,
+      "frente": 0.1,
+      "velocidade": 7,
+      "altura": 160
+    }
+  },
+  "objetos": [
+    {
+      "tipo": "jarro",
+      "x": 560,
+      "y": 280,
+      "conteudo": "ryo"
+    },
+    {
+      "tipo": "jarro",
+      "x": 900,
+      "y": 300,
+      "conteudo": "pilula"
+    },
+    {
+      "tipo": "barril",
+      "x": 1100,
+      "y": 320,
+      "conteudo": "aleatorio"
+    },
+    {
+      "tipo": "barril",
+      "x": 1430,
+      "y": 318,
+      "conteudo": "ramen"
+    }
+  ],
+  "partes": [
+    {
+      "nome": "Cais da Névoa",
+      "largura": 4000,
+      "chao": {
+        "yMin": 232,
+        "yMax": 347
+      },
+      "ceu": [
+        "#9aa8b4",
+        "#d8e0e6"
+      ],
+      "clima": {
+        "nevoa": {
+          "cor": "#e4ecf0",
+          "alfa": 0.18,
+          "velocidade": 6,
+          "altura": 160
+        }
+      },
+      "ondas": [
+        {
+          "gatilhoX": 420,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 3,
+              "entrada": "nevoa"
+            }
+          ],
+          "fala": {
+            "quem": "Tazuna",
+            "texto": "Chegamos ao País das Ondas... fiquem de olhos abertos."
+          }
+        },
+        {
+          "gatilhoX": 1185,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 2,
+              "lado": "ambos"
+            },
+            {
+              "id": "ninja_renegado",
+              "qtd": 1,
+              "lado": "ambos"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1950,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 1,
+              "lado": "ambos"
+            },
+            {
+              "id": "capanga_gato",
+              "qtd": 1,
+              "lado": "ambos"
+            },
+            {
+              "id": "ninja_renegado",
+              "qtd": 1,
+              "entrada": "agua",
+              "x": 2000
+            }
+          ]
+        },
+        {
+          "gatilhoX": 2715,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 3,
+              "lado": "ambos"
+            },
+            {
+              "id": "capanga_gato",
+              "qtd": 1,
+              "lado": "ambos"
+            }
+          ],
+          "fala": {
+            "quem": "Kakashi",
+            "texto": "Essa névoa não é natural. Protejam o Tazuna!"
+          }
+        },
+        {
+          "gatilhoX": 3480,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 2,
+              "lado": "ambos"
+            },
+            {
+              "id": "capanga_gato",
+              "qtd": 1,
+              "lado": "ambos"
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "cesto_peixe",
+          "x": 130,
+          "y": 240,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "caixote",
+          "x": 1608,
+          "y": 253,
+          "conteudo": "aleatorio"
+        },
+        {
+          "tipo": "balde",
+          "x": 2520,
+          "y": 240,
+          "conteudo": "ramen"
+        },
+        {
+          "tipo": "sacos",
+          "x": 1648,
+          "y": 240,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "barril",
+          "x": 1686,
+          "y": 244,
+          "conteudo": "aleatorio"
+        },
+        {
+          "tipo": "cesto_peixe",
+          "x": 2560,
+          "y": 253,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "caixote",
+          "x": 3870,
+          "y": 240,
+          "conteudo": "aleatorio"
+        },
+        {
+          "tipo": "balde",
+          "x": 3870,
+          "y": 244,
+          "conteudo": "ramen"
+        },
+        {
+          "tipo": "sacos",
+          "x": 2482,
+          "y": 244,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "barril",
+          "x": 3870,
+          "y": 253,
+          "conteudo": "aleatorio"
+        }
+      ],
+      "efeitos": [],
+      "eventos": [],
+      "ambiente": {
+        "bichos": [
+          {
+            "tipo": "sapo",
+            "x": 1180,
+            "y": 229
+          },
+          {
+            "tipo": "sapo",
+            "x": 3253,
+            "y": 229
+          }
+        ],
+        "vento": {
+          "intervalo": [
+            9,
+            15
+          ],
+          "folhas": 6
+        },
+        "interativos": []
+      },
+      "figurantes": [
+        {
+          "tipo": "gaivotas",
+          "qtd": 3,
+          "yMin": 30,
+          "yMax": 100,
+          "fx": "fx:cen_passaros"
+        }
+      ],
+      "decalques": {
+        "imagens": []
+      },
+      "camadas": [
+        {
+          "imagem": "assets/stages/lago_nevoa/ntsd/p1/ceu.png",
+          "rolagem": 0.0143,
+          "y": -8,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/lago_nevoa/ntsd/p1/longe0.png",
+          "rolagem": 0.3,
+          "x": 220,
+          "y": 35,
+          "longe": true,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/lago_nevoa/ntsd/p1/copas.png",
+          "rolagem": 0.45,
+          "y": -8,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/lago_nevoa/ntsd/p1/meio0.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/lago_nevoa/ntsd/p1/meio1.png",
+          "rolagem": 1,
+          "x": 2000,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        }
+      ],
+      "itensChao": []
+    },
+    {
+      "nome": "Mata da Margem",
+      "largura": 4400,
+      "chao": {
+        "yMin": 232,
+        "yMax": 347
+      },
+      "ceu": [
+        "#9aa8b4",
+        "#d8e0e6"
+      ],
+      "clima": {
+        "nevoa": {
+          "cor": "#e4ecf0",
+          "alfa": 0.24,
+          "velocidade": 6,
+          "altura": 160
+        }
+      },
+      "ondas": [
+        {
+          "gatilhoX": 420,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 3,
+              "entrada": "arbusto",
+              "x": 540
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1112,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "ambos"
+            },
+            {
+              "id": "ninja_nevoa",
+              "qtd": 2,
+              "lado": "ambos"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1804,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 3,
+              "lado": "ambos",
+              "entrada": "nevoa"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 2496,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 1,
+              "lado": "ambos"
+            },
+            {
+              "id": "capanga_veterano",
+              "qtd": 1,
+              "lado": "ambos"
+            },
+            {
+              "id": "ninja_renegado",
+              "qtd": 2
+            }
+          ],
+          "itens": [
+            {
+              "tipo": "ramen",
+              "x": 400
+            }
+          ]
+        },
+        {
+          "gatilhoX": 3188,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 1,
+              "lado": "ambos"
+            },
+            {
+              "id": "capanga_gato",
+              "qtd": 1,
+              "lado": "ambos"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 3880,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 3,
+              "lado": "ambos",
+              "entrada": "cima",
+              "x": 3900
+            },
+            {
+              "id": "capanga_gato",
+              "qtd": 1,
+              "lado": "ambos",
+              "entrada": "cima",
+              "x": 3900
+            }
+          ],
+          "fala": {
+            "quem": "Kakashi",
+            "texto": "Esse instinto assassino... é o Zabuza."
+          }
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "lenha",
+          "x": 1293,
+          "y": 240,
+          "conteudo": "pilula"
+        },
+        {
+          "tipo": "cesto_peixe",
+          "x": 1253,
+          "y": 253,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "caixote",
+          "x": 2120,
+          "y": 300,
+          "conteudo": "ryo",
+          "valor": 100,
+          "secreto": true
+        },
+        {
+          "tipo": "lenha",
+          "x": 3019,
+          "y": 240,
+          "conteudo": "pilula"
+        },
+        {
+          "tipo": "cesto_peixe",
+          "x": 3059,
+          "y": 253,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "caixote",
+          "x": 4113,
+          "y": 240,
+          "conteudo": "ryo"
+        }
+      ],
+      "eventos": [
+        {
+          "tipo": "corrente",
+          "imagem": "assets/stages/lago_nevoa/kit/espada.png",
+          "soOnda": true,
+          "x": 2200,
+          "girar": true,
+          "altura": 44,
+          "intervalo": [
+            6,
+            9
+          ],
+          "aviso": 1.0,
+          "dano": 35,
+          "velocidade": 560,
+          "fala": "Kakashi: Abaixem-se!"
+        }
+      ],
+      "ambiente": {
+        "bichos": [
+          {
+            "tipo": "coelho",
+            "x": 330,
+            "y": 229,
+            "folha": "assets/stages/lago_nevoa/kit/coelho_branco.png"
+          },
+          {
+            "tipo": "passaro",
+            "x": 1735,
+            "y": 229
+          },
+          {
+            "tipo": "coelho",
+            "x": 1640,
+            "y": 229,
+            "folha": "assets/stages/lago_nevoa/kit/coelho_branco.png"
+          },
+          {
+            "tipo": "coelho",
+            "x": 2450,
+            "y": 229,
+            "folha": "assets/stages/lago_nevoa/kit/coelho_branco.png"
+          },
+          {
+            "tipo": "passaro",
+            "x": 3923,
+            "y": 229
+          },
+          {
+            "tipo": "coelho",
+            "x": 3757,
+            "y": 229,
+            "folha": "assets/stages/lago_nevoa/kit/coelho_branco.png"
+          }
+        ],
+        "vento": {
+          "intervalo": [
+            7,
+            12
+          ],
+          "folhas": 10
+        },
+        "interativos": [],
+        "cameo": {
+          "folha": "assets/stages/lago_nevoa/kit/haku_galho.png",
+          "larguraQuadro": 84,
+          "alturaQuadro": 65,
+          "quadros": 2,
+          "x": 2140,
+          "y": 112,
+          "raio": 160,
+          "fala": "???: ... (um ninja mascarado observa e some)"
+        }
+      },
+      "decalques": {
+        "imagens": []
+      },
+      "camadas": [
+        {
+          "imagem": "assets/stages/lago_nevoa/ntsd/p2/ceu.png",
+          "rolagem": 0.0128,
+          "y": -8,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/lago_nevoa/ntsd/p2/longe0.png",
+          "rolagem": 0.3,
+          "x": 1388,
+          "y": 36,
+          "longe": true,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/lago_nevoa/ntsd/p2/copas.png",
+          "rolagem": 0.45,
+          "y": -8,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/lago_nevoa/ntsd/p2/meio0.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/lago_nevoa/ntsd/p2/meio1.png",
+          "rolagem": 1,
+          "x": 2000,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/lago_nevoa/ntsd/p2/meio2.png",
+          "rolagem": 1,
+          "x": 4000,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/lago_nevoa/ntsd/p2/piso_dentro.png",
+          "rolagem": 1,
+          "x": 1587,
+          "y": 198,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/lago_nevoa/ntsd/p2/parede_vista.png",
+          "rolagem": 1,
+          "x": 1781,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "animacao": {
+            "quadros": 4,
+            "fps": 10
+          }
+        },
+        {
+          "imagem": "assets/stages/lago_nevoa/kit/gruta_morro_e.png",
+          "rolagem": 1,
+          "x": 1387,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/lago_nevoa/kit/gruta_morro_s.png",
+          "rolagem": 1,
+          "x": 2701,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/lago_nevoa/kit/gruta_entrada.png",
+          "rolagem": 1,
+          "x": 1587,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/lago_nevoa/kit/gruta_saida.png",
+          "rolagem": 1,
+          "x": 2451,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true
+        }
+      ],
+      "itensChao": []
+    },
+    {
+      "nome": "O Lago",
+      "largura": 3600,
+      "chao": {
+        "yMin": 232,
+        "yMax": 347
+      },
+      "ceu": [
+        "#9aa8b4",
+        "#d8e0e6"
+      ],
+      "clima": {
+        "nevoa": {
+          "cor": "#e8eff2",
+          "alfa": 0.5,
+          "frente": 0.17,
+          "velocidade": 7,
+          "altura": 160,
+          "esconde": true
+        }
+      },
+      "ondas": [
+        {
+          "gatilhoX": 420,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 3,
+              "entrada": "agua",
+              "x": 440,
+              "fxEntrada": {
+                "chave": "cen_respingo",
+                "escala": 1.3,
+                "tremor": 0.002
+              }
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1306,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 2,
+              "lado": "ambos"
+            },
+            {
+              "id": "capanga_gato",
+              "qtd": 1,
+              "lado": "ambos"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 2193,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 2,
+              "lado": "ambos"
+            },
+            {
+              "id": "capanga_veterano",
+              "qtd": 1,
+              "lado": "ambos"
+            },
+            {
+              "id": "capanga_gato",
+              "qtd": 1,
+              "lado": "ambos"
+            }
+          ],
+          "itens": [
+            {
+              "tipo": "ramen",
+              "x": 320
+            }
+          ]
+        },
+        {
+          "gatilhoX": 3080,
+          "chefe": true,
+          "inimigos": [
+            {
+              "id": "zabuza",
+              "qtd": 1,
+              "multVida": 1.2,
+              "entrada": "roteiro"
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "caixote",
+          "x": 130,
+          "y": 253,
+          "conteudo": "aleatorio"
+        },
+        {
+          "tipo": "balde",
+          "x": 130,
+          "y": 240,
+          "conteudo": "ramen"
+        },
+        {
+          "tipo": "caixote",
+          "x": 3068,
+          "y": 240,
+          "conteudo": "aleatorio"
+        },
+        {
+          "tipo": "balde",
+          "x": 2396,
+          "y": 240,
+          "conteudo": "ramen"
+        }
+      ],
+      "eventos": [
+        {
+          "tipo": "chegadaChefe",
+          "telhadoX": 3202,
+          "telhadoY": 86,
+          "fala": "Zabuza: Hatake Kakashi... entregue o velho.",
+          "fuuma": false
+        },
+        {
+          "tipo": "ferido",
+          "folha": "assets/stages/lago_nevoa/kit/kakashi_prisao.png",
+          "larguraQuadro": 78,
+          "alturaQuadro": 63,
+          "quadros": 2,
+          "fps": 2,
+          "x": 3200,
+          "y": 186,
+          "comChefe": true,
+          "fala": "Kakashi: (Suirō no Jutsu... fui pego!)",
+          "falaMetade": "Kakashi: Fujam! Vocês não podem vencê-lo!"
+        },
+        {
+          "tipo": "fala",
+          "x": 700,
+          "texto": "Kakashi: Essa névoa... é o Kirigakure no Jutsu.",
+          "segundos": 2.6
+        }
+      ],
+      "ambiente": {
+        "bichos": [
+          {
+            "tipo": "sapo",
+            "x": 620,
+            "y": 229
+          },
+          {
+            "tipo": "sapo",
+            "x": 2459,
+            "y": 229
+          }
+        ],
+        "vento": {
+          "intervalo": [
+            10,
+            16
+          ],
+          "folhas": 6
+        },
+        "interativos": []
+      },
+      "figurantes": [
+        {
+          "tipo": "gaivotas",
+          "qtd": 2,
+          "yMin": 30,
+          "yMax": 90,
+          "fx": "fx:cen_passaros"
+        }
+      ],
+      "decalques": {
+        "imagens": []
+      },
+      "camadas": [
+        {
+          "imagem": "assets/stages/lago_nevoa/ntsd/p3/ceu.png",
+          "rolagem": 0.0162,
+          "y": -8,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/lago_nevoa/ntsd/p3/longe0.png",
+          "rolagem": 0.3,
+          "x": 1148,
+          "y": 36,
+          "longe": true,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/lago_nevoa/ntsd/p3/copas.png",
+          "rolagem": 0.45,
+          "y": -8,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/lago_nevoa/ntsd/p3/meio0.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/lago_nevoa/ntsd/p3/meio1.png",
+          "rolagem": 1,
+          "x": 2000,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        }
+      ],
+      "itensChao": []
+    }
+  ],
+  "decalques": {
+    "imagens": [
+      "assets/stages/lago_nevoa/kit/decal_mancha_esc.png",
+      "assets/stages/lago_nevoa/kit/decal_mancha_cla.png",
+      "assets/stages/lago_nevoa/kit/decal_pedrinhas.png",
+      "assets/stages/lago_nevoa/kit/decal_tufo.png",
+      "assets/stages/lago_nevoa/kit/decal_graveto.png",
+      "assets/stages/lago_nevoa/kit/decal_mancha_g1.png",
+      "assets/stages/lago_nevoa/kit/decal_mancha_g2.png"
+    ],
+    "porMil": 32,
+    "semente": 3
+  }
+}

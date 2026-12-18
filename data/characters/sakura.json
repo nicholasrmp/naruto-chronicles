@@ -1,0 +1,727 @@
+{
+  "id": "sakura",
+  "herda": "genin",
+  "nome": "Sakura Haruno",
+  "nomeCurto": "Sakura",
+  "cor": "#ff6fae",
+  "descricao": "Controle de chakra preciso. Gasta menos chakra nos jutsus.",
+  "folhas": {
+    "andar": {
+      "imagem": "assets/characters/sakura/andar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "correr": {
+      "imagem": "assets/characters/sakura/correr.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pulo": {
+      "imagem": "assets/characters/sakura/pulo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pouso": {
+      "imagem": "assets/characters/sakura/pouso.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque1": {
+      "imagem": "assets/characters/sakura/ataque1.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque2": {
+      "imagem": "assets/characters/sakura/ataque2.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque3": {
+      "imagem": "assets/characters/sakura/ataque3.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "aereo": {
+      "imagem": "assets/characters/sakura/aereo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "defesa": {
+      "imagem": "assets/characters/sakura/defesa.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "dano": {
+      "imagem": "assets/characters/sakura/dano.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "caido": {
+      "imagem": "assets/characters/sakura/caido.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "levantando": {
+      "imagem": "assets/characters/sakura/levantando.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "carregar": {
+      "imagem": "assets/characters/sakura/carregar.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "parado": {
+      "imagem": "assets/characters/sakura/parado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "vitoria": {
+      "imagem": "assets/characters/sakura/vitoria.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "shannaro": {
+      "imagem": "assets/characters/sakura/shannaro.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "kunais_leque": {
+      "imagem": "assets/characters/sakura/kunais_leque.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "combo_determinacao": {
+      "imagem": "assets/characters/sakura/combo_determinacao.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "chute_ascendente": {
+      "imagem": "assets/characters/sakura/chute_ascendente.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "armadilha": {
+      "imagem": "assets/characters/sakura/armadilha.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "investida_precisao": {
+      "imagem": "assets/characters/sakura/investida_precisao.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "ilusao_petalas": {
+      "imagem": "assets/characters/sakura/ilusao_petalas.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "kai": {
+      "imagem": "assets/characters/sakura/kai.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "corrida_ataque": {
+      "imagem": "assets/characters/sakura/corrida_ataque.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "bote": {
+      "imagem": "assets/characters/sakura/bote.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "giro_baixo": {
+      "imagem": "assets/characters/sakura/giro_baixo.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "chute_forte": {
+      "imagem": "assets/characters/sakura/chute_forte.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "jutsu": {
+      "imagem": "assets/characters/sakura/jutsu.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "especial": {
+      "imagem": "assets/characters/sakura/especial.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "ko": {
+      "imagem": "assets/characters/sakura/ko.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "controle_c1": {
+      "imagem": "assets/characters/sakura/controle_c1.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "controle_c2": {
+      "imagem": "assets/characters/sakura/controle_c2.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "controle_c3": {
+      "imagem": "assets/characters/sakura/controle_c3.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "controle_c4": {
+      "imagem": "assets/characters/sakura/controle_c4.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "controle_c5": {
+      "imagem": "assets/characters/sakura/controle_c5.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    }
+  },
+  "animacoes": {
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "correr": {
+      "folha": "correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 10.5,
+      "repetir": true
+    },
+    "pulo": {
+      "folha": "pulo",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "2": 83
+      }
+    },
+    "pouso": {
+      "folha": "pouso",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 30,
+      "repetir": false,
+      "segurar": {
+        "1": 33
+      }
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 15,
+      "repetir": false,
+      "segurar": {
+        "1": 67
+      }
+    },
+    "ataque2": {
+      "folha": "ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 15,
+      "repetir": false
+    },
+    "ataque3": {
+      "folha": "ataque3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 15,
+      "repetir": false,
+      "segurar": {
+        "2": 100
+      }
+    },
+    "aereo": {
+      "folha": "aereo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 30,
+      "repetir": false,
+      "segurar": {
+        "2": 17
+      }
+    },
+    "defesa": {
+      "folha": "defesa",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 30,
+      "repetir": false
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "caido": {
+      "folha": "caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 13,
+      "repetir": false
+    },
+    "levantando": {
+      "folha": "levantando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 26,
+      "repetir": false
+    },
+    "carregar": {
+      "folha": "carregar",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 67,
+        "1": 50
+      }
+    },
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 5,
+      "repetir": true
+    },
+    "vitoria": {
+      "folha": "vitoria",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 8,
+      "repetir": false
+    },
+    "shannaro": {
+      "folha": "shannaro",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fps": 12.5,
+      "repetir": false
+    },
+    "kunais_leque": {
+      "folha": "kunais_leque",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 24,
+      "repetir": false,
+      "segurar": {
+        "4": 60,
+        "5": 60,
+        "6": 46
+      }
+    },
+    "combo_determinacao": {
+      "folha": "combo_determinacao",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 13.5,
+      "repetir": false
+    },
+    "chute_ascendente": {
+      "folha": "chute_ascendente",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "armadilha": {
+      "folha": "armadilha",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 13,
+      "repetir": false
+    },
+    "investida_precisao": {
+      "folha": "investida_precisao",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14.5,
+      "repetir": false
+    },
+    "ilusao_petalas": {
+      "folha": "ilusao_petalas",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 5,
+      "repetir": false,
+      "segurar": {
+        "1": 250,
+        "2": 450,
+        "3": 200,
+        "5": 150
+      }
+    },
+    "kai": {
+      "folha": "kai",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "corrida_ataque": {
+      "folha": "corrida_ataque",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 13,
+      "repetir": false
+    },
+    "bote": {
+      "folha": "bote",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 13,
+      "repetir": false
+    },
+    "giro_baixo": {
+      "folha": "giro_baixo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "chute_forte": {
+      "folha": "chute_forte",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "jutsu": {
+      "folha": "jutsu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "especial": {
+      "folha": "especial",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fps": 12.5,
+      "repetir": false
+    },
+    "ko": {
+      "folha": "ko",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "kawarimi_some": {
+      "folha": "kai",
+      "quadros": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "kawarimi_golpe": {
+      "folha": "kunais_leque",
+      "quadros": [
+        3,
+        4,
+        5,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "2": 80
+      }
+    },
+    "kunais_aereas": {
+      "folha": "kunais_leque",
+      "quadros": [
+        0,
+        3,
+        4,
+        5,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "controle_c1": {
+      "folha": "controle_c1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "3": 60
+      }
+    },
+    "controle_c2": {
+      "folha": "controle_c2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "3": 60
+      }
+    },
+    "controle_c3": {
+      "folha": "controle_c3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "3": 70
+      }
+    },
+    "controle_c4": {
+      "folha": "controle_c4",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "3": 60
+      }
+    },
+    "controle_c5": {
+      "folha": "controle_c5",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "2": 90
+      }
+    }
+  },
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.5,
+    "origemY": 0.96875,
+    "olhaEsquerda": false
+  },
+  "retrato": "assets/characters/sakura/retrato.png"
+}

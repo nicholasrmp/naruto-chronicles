@@ -1,0 +1,398 @@
+{
+ "_quadro": {
+  "largura": 256,
+  "altura": 192,
+  "chao": 188,
+  "centroBruto": 132,
+  "peBruto": 188,
+  "semVermelho": false
+ },
+ "parado": {
+  "quadros": [
+   [
+    "parado",
+    0
+   ],
+   [
+    "parado",
+    1
+   ],
+   [
+    "parado",
+    2
+   ],
+   [
+    "parado",
+    3
+   ],
+   [
+    "parado",
+    4
+   ]
+  ],
+  "fps": 6,
+  "repetir": true
+ },
+ "andar": {
+  "quadros": [
+   [
+    "andar",
+    1
+   ],
+   [
+    "andar",
+    2
+   ],
+   [
+    "andar",
+    3
+   ],
+   [
+    "andar",
+    4
+   ],
+   [
+    "andar",
+    5
+   ],
+   [
+    "andar",
+    6
+   ],
+   [
+    "andar",
+    7
+   ],
+   [
+    "andar",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": true
+ },
+ "correr": {
+  "quadros": [
+   [
+    "correr",
+    1
+   ],
+   [
+    "correr",
+    2
+   ],
+   [
+    "correr",
+    3
+   ],
+   [
+    "correr",
+    4
+   ],
+   [
+    "correr",
+    5
+   ],
+   [
+    "correr",
+    6
+   ],
+   [
+    "correr",
+    7
+   ],
+   [
+    "correr",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": true
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "pulo",
+    1
+   ],
+   [
+    "pulo",
+    2
+   ],
+   [
+    "pulo",
+    3
+   ],
+   [
+    "pulo",
+    4
+   ],
+   [
+    "pulo",
+    5
+   ],
+   [
+    "pulo",
+    6
+   ],
+   [
+    "pulo",
+    7
+   ],
+   [
+    "pulo",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "ataque1",
+    1
+   ],
+   [
+    "ataque1",
+    2
+   ],
+   [
+    "ataque1",
+    3
+   ],
+   [
+    "ataque1",
+    4
+   ],
+   [
+    "ataque1",
+    5
+   ],
+   [
+    "ataque1",
+    6
+   ],
+   [
+    "ataque1",
+    7
+   ],
+   [
+    "ataque1",
+    8
+   ]
+  ],
+  "fps": 18,
+  "repetir": false,
+  "segurar": {
+   "3": 80
+  }
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "ataque2",
+    1
+   ],
+   [
+    "ataque2",
+    2
+   ],
+   [
+    "ataque2",
+    3
+   ],
+   [
+    "ataque2",
+    4
+   ],
+   [
+    "ataque2",
+    5
+   ],
+   [
+    "ataque2",
+    6
+   ],
+   [
+    "ataque2",
+    7
+   ],
+   [
+    "ataque2",
+    8
+   ]
+  ],
+  "fps": 18,
+  "repetir": false,
+  "segurar": {
+   "3": 80
+  }
+ },
+ "ataque3": {
+  "quadros": [
+   [
+    "ataque3",
+    1
+   ],
+   [
+    "ataque3",
+    2
+   ],
+   [
+    "ataque3",
+    3
+   ],
+   [
+    "ataque3",
+    4
+   ],
+   [
+    "ataque3",
+    6
+   ],
+   [
+    "ataque3",
+    7
+   ],
+   [
+    "ataque3",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "segurar": {
+   "3": 100,
+   "4": 120
+  }
+ },
+ "especial": {
+  "quadros": [
+   [
+    "especial",
+    1
+   ],
+   [
+    "especial",
+    2
+   ],
+   [
+    "especial",
+    3
+   ],
+   [
+    "especial",
+    4
+   ],
+   [
+    "especial",
+    7
+   ],
+   [
+    "especial",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "segurar": {
+   "3": 120
+  }
+ },
+ "uivo": {
+  "quadros": [
+   [
+    "uivo",
+    1
+   ],
+   [
+    "uivo",
+    2
+   ],
+   [
+    "uivo",
+    3
+   ],
+   [
+    "uivo",
+    4
+   ],
+   [
+    "uivo",
+    5
+   ],
+   [
+    "uivo",
+    6
+   ],
+   [
+    "uivo",
+    7
+   ],
+   [
+    "uivo",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "segurar": {
+   "4": 300
+  }
+ },
+ "dano": {
+  "quadros": [
+   [
+    "dano",
+    3
+   ],
+   [
+    "dano",
+    4
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "garoga_entrada": {
+  "quadros": [
+   [
+    "garoga_entrada",
+    1
+   ],
+   [
+    "garoga_entrada",
+    2
+   ],
+   [
+    "garoga_entrada",
+    3
+   ],
+   [
+    "garoga_entrada",
+    4
+   ],
+   [
+    "garoga_entrada",
+    5
+   ],
+   [
+    "garoga_entrada",
+    6
+   ],
+   [
+    "garoga_entrada",
+    7
+   ],
+   [
+    "garoga_entrada",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "por_quadro"
+ }
+}

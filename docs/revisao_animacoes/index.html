@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisão das animações</title>
+<meta name="claude:search" content="Painel de revisão das animações dos ninjas jogáveis de um beat 'em up em pixel art. Cada animação aparece como GIF, separada por personagem e por tipo (básico, combo, kit de jutsus, dano). A pessoa marca cada uma como boa ou para ajustar e escreve o que está ruim. Parece uma lista de checagem de sprites, em laranja, preto e azul.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE: ferramenta de trabalho de estúdio de jogo, direta, sem enfeite.
+   IDEA: a prancheta de aprovação de sprites: cada GIF é um quadro de teste com carimbo Bom / Ajustar.
+   PICTURE: as próprias animações rodando em painéis escuros com a linha do chão.
+   COLOUR and TYPE: laranja de Konoha como faixa dominante, preto de tinta, azul da bandana como acento (Bom); Chakra Petch + Inter.
+   LAYOUT: faixa laranja com título e progresso, trilho de personagens, filtros, grade de cartões por forma e categoria. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f7f7f5,#121315);--card:light-dark(#ffffff,#1b1d21);--ink:light-dark(#16130f,#ecebe8);--soft:light-dark(#5d5952,#a7a39b);
+--line:light-dark(#e2dfd9,#2c2f35);--or:#f2711c;--or2:light-dark(#c4500a,#ff9a4d);--az:light-dark(#1c4fa8,#6ea2ff);--azbg:light-dark(#e6eefc,#18233a);
+--rbg:light-dark(#fff0e5,#3a2416);--painel:#4a6054}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Chakra Petch",Inter,sans-serif;margin:0;line-height:1.05;text-wrap:balance}
+.topo{background:var(--or);color:#16130f;padding:clamp(22px,3.5vw,44px) max(5vw,16px) 22px}
+.topo h1{font-size:clamp(32px,5vw,48px)}
+.topo p{margin:6px 0 16px;max-width:68ch}
+.barra{display:flex;height:14px;background:#16130f;clip-path:polygon(0 0,100% 0,calc(100% - 10px) 100%,0 100%);max-width:760px}
+.barra i{display:block;height:100%}.barra .b{background:#2d6be0}.barra .r{background:#fff}
+.nums{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:10px;font-weight:600}
+.nums span b{font-family:"Chakra Petch";font-size:22px;margin-right:4px}
+.trilho{display:flex;gap:8px;overflow-x:auto;padding:14px max(5vw,16px);background:#16130f;scrollbar-width:thin}
+.trilho button{flex:none;border:0;cursor:pointer;background:#2a2b2f;color:#f1efe9;font:600 15px Inter;padding:9px 16px 9px 14px;min-height:44px;
+clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%);display:flex;flex-direction:column;align-items:flex-start;gap:1px}
+.trilho button small{font-weight:500;font-size:13px;color:#b9b5ac}
+.trilho button[aria-current=true]{background:var(--or);color:#16130f}.trilho button[aria-current=true] small{color:#3b2a1c}
+.trilho button:focus-visible,.btn:focus-visible,.cart img:focus-visible{outline:3px solid var(--az);outline-offset:2px}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding:18px max(5vw,16px) 6px}
+.ctrl h2{font-size:clamp(28px,4vw,40px);margin-right:auto}
+.filtros{display:flex;flex-wrap:wrap;gap:6px}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Inter;padding:8px 14px;min-height:44px;cursor:pointer;border-radius:6px}
+.btn[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.prim{background:var(--az);color:#fff;border-color:var(--az)}
+.estado{font-size:14px;color:var(--soft);padding:0 max(5vw,16px)}
+main{padding:0 max(5vw,16px) 64px}
+.forma{margin-top:28px;padding:8px 14px;background:#16130f;color:var(--or);font-size:22px;display:inline-block;clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%);padding-right:28px}
+.cat{margin:22px 0 10px;font-size:20px;display:flex;gap:10px;align-items:baseline}
+.cat small{font:500 14px Inter;color:var(--soft)}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.cart{background:var(--card);border:1px solid var(--line);border-radius:8px;display:flex;flex-direction:column;overflow:hidden}
+.cart.bom{border-color:var(--az);box-shadow:inset 0 0 0 1px var(--az)}
+.cart.ruim{border-color:var(--or2);box-shadow:inset 0 0 0 1px var(--or2)}
+.gifbox{background:var(--painel);display:grid;place-items:end center;min-height:190px;padding:10px 6px 0;cursor:zoom-in}
+.gifbox img{image-rendering:pixelated;max-width:100%;height:auto;display:block}
+.info{padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px;flex:1}
+.info h3{font-size:18px}
+.meta{font-size:13px;color:var(--soft);line-height:1.4}
+.meta code{font-size:13px;color:var(--ink)}
+.ent{display:inline-block;font-size:13px;font-weight:600;color:var(--az);background:var(--azbg);padding:1px 7px;border-radius:4px}
+.acoes{display:flex;gap:6px}
+.acoes .btn{flex:1;min-height:40px;padding:6px 8px}
+.acoes .ok[aria-pressed=true]{background:var(--az);border-color:var(--az);color:#fff}
+.acoes .aj[aria-pressed=true]{background:var(--or2);border-color:var(--or2);color:#fff}
+textarea{font:16px/1.4 Inter;width:100%;min-height:62px;resize:vertical;border:1px solid var(--line);border-radius:6px;padding:7px 9px;background:var(--bg);color:var(--ink)}
+.cart.ruim textarea{background:var(--rbg)}
+.vazio{padding:40px 0;color:var(--soft)}
+dialog{border:0;padding:0;background:var(--card);color:var(--ink);max-width:min(96vw,1100px);border-radius:10px}
+dialog::backdrop{background:rgb(0 0 0/.7)}
+.zoom{background:var(--painel);display:grid;place-items:center;padding:20px;min-height:300px;max-height:75vh;overflow:auto}
+.zoom img{image-rendering:pixelated}
+.dlgi{display:flex;gap:10px;align-items:center;padding:12px 14px;flex-wrap:wrap}
+.dlgi h3{margin-right:auto;font-size:20px}
+.aviso{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#16130f;color:#fff;padding:10px 16px;border-radius:6px;font-weight:600;opacity:0;transition:opacity .2s;pointer-events:none}
+.aviso.on{opacity:1}
+@media(max-width:600px){.grade{grid-template-columns:minmax(0,1fr)}.ctrl h2{width:100%}}
+@media(prefers-reduced-motion:reduce){.aviso{transition:none}}
+</style>
+</head>
+<body>
+<header class="topo">
+  <h1>Revisão das animações dos jogáveis</h1>
+  <p>Cada GIF roda no tempo do jogo (fps e quadros segurados iguais aos do JSON). As que não repetem no jogo param 0,7 s no último quadro antes de recomeçar. Clique no GIF para ampliar.</p>
+  <div class="barra" id="barra"><i class="b"></i><i class="r"></i></div>
+  <div class="nums" id="nums"></div>
+</header>
+<nav class="trilho" id="trilho" aria-label="Personagens"></nav>
+<div class="ctrl">
+  <h2 id="titulo">Carregando…</h2>
+  <div class="filtros" id="filtros" role="group" aria-label="Filtro">
+    <button class="btn" data-f="todas" aria-pressed="true">Todas</button>
+    <button class="btn" data-f="pend" aria-pressed="false">Pendentes</button>
+    <button class="btn" data-f="bom" aria-pressed="false">Boas</button>
+    <button class="btn" data-f="ruim" aria-pressed="false">Para ajustar</button>
+  </div>
+  <button class="btn prim" id="copiar">Copiar lista de ajustes</button>
+</div>
+<p class="estado" id="estado">Conectando ao salvamento…</p>
+<main id="lista"><p class="vazio">Carregando as animações…</p></main>
+<dialog id="dlg"><div class="zoom" id="zoom"></div><div class="dlgi"><h3 id="dlgt"></h3><button class="btn" id="fechar">Fechar</button></div></dialog>
+<div class="aviso" id="aviso" role="status"></div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let D=null,atual=null,filtro='todas',db=null;const gifs={},est={};
+const LS='nc-revisao-anim-v1';
+try{Object.assign(est,JSON.parse(localStorage.getItem(LS)||'{}'))}catch(e){}
+const salvarLocal=()=>{try{localStorage.setItem(LS,JSON.stringify(est))}catch(e){}};
+const chave=(p,a)=>p+'__'+a;
+const bonito=a=>a.replace(/^(k1|s2)_/,'').replace(/_/g,' ');
+function aviso(t){const a=$('#aviso');a.textContent=t;a.classList.add('on');clearTimeout(aviso.t);aviso.t=setTimeout(()=>a.classList.remove('on'),1800)}
+
+function contar(p){let b=0,r=0;for(const a of p.anims){const s=est[chave(p.id,a.anim)]?.s;if(s==='bom')b++;else if(s==='ruim')r++}return{b,r,t:p.anims.length}}
+function topo(){let b=0,r=0,t=0;for(const p of D.personagens){const c=contar(p);b+=c.b;r+=c.r;t+=c.t}
+  const [ib,ir]=document.querySelectorAll('#barra i');ib.style.width=(b/t*100)+'%';ir.style.width=(r/t*100)+'%';
+  $('#nums').innerHTML=`<span><b>${t-b-r}</b>pendentes</span><span><b>${b}</b>boas</span><span><b>${r}</b>para ajustar</span><span><b>${t}</b>animações, ${D.personagens.length} personagens</span>`;
+  $('#trilho').innerHTML=D.personagens.map(p=>{const c=contar(p);return `<button data-id="${esc(p.id)}" aria-current="${p.id===atual}">${esc(p.nome)}<small>${c.b+c.r}/${c.t} vistas${c.r?` · ${c.r} ajustar`:''}</small></button>`}).join('')}
+
+function passa(p,a){const s=est[chave(p.id,a.anim)]?.s||'';return filtro==='todas'||(filtro==='pend'&&!s)||filtro===s}
+function cartao(p,a){const k=chave(p.id,a.anim),e=est[k]||{},src=gifs[p.id]?.[a.anim]||'';
+  return `<article class="cart ${e.s||''}" data-k="${esc(k)}">
+  <div class="gifbox" data-zoom="${esc(a.anim)}"><img src="${src}" width="${a.w*2}" height="${a.h*2}" alt="${esc(bonito(a.anim))}" loading="lazy" tabindex="0"></div>
+  <div class="info"><h3>${esc(a.nome||bonito(a.anim))}</h3>
+  <div class="meta">${a.entrada?`<span class="ent">${esc(a.entrada)}</span> `:''}<code>${esc(a.anim)}</code> · ${a.quadros} quadros · ${esc(a.fps)} fps · ${a.ms} ms${a.repete?' · repete':''}</div>
+  <div class="acoes"><button class="btn ok" data-s="bom" aria-pressed="${e.s==='bom'}">Bom</button><button class="btn aj" data-s="ruim" aria-pressed="${e.s==='ruim'}">Ajustar</button></div>
+  <textarea data-n placeholder="O que está ruim / o que ajustar">${esc(e.n||'')}</textarea></div></article>`}
+
+function lista(){const p=D.personagens.find(x=>x.id===atual);if(!p)return;
+  const c=contar(p);$('#titulo').textContent=`${p.nome} · ${c.b+c.r}/${c.t}`;
+  if(!gifs[p.id]){$('#lista').innerHTML='<p class="vazio">Carregando os GIFs…</p>';return}
+  const formas=[...new Set(p.anims.map(a=>a.forma))].sort((x,y)=>(x!=='Normal')-(y!=='Normal'));
+  let h='';
+  for(const f of formas){let hf='';
+    for(const cat of D.categorias){const as=p.anims.filter(a=>a.forma===f&&a.cat===cat&&passa(p,a));if(!as.length)continue;
+      hf+=`<h3 class="cat">${esc(cat)}<small>${as.length}</small></h3><div class="grade">${as.map(a=>cartao(p,a)).join('')}</div>`}
+    if(hf)h+=(formas.length>1?`<h2 class="forma">${esc(f)}</h2>`:'')+hf}
+  $('#lista').innerHTML=h||'<p class="vazio">Nada neste filtro.</p>'}
+
+async function abrir(id){atual=id;if(location.hash!=='#'+id)history.replaceState(null,'','#'+id);topo();lista();
+  if(!gifs[id]){try{const r=await fetch('gif_'+id+'.json');gifs[id]=await r.json()}catch(e){$('#lista').innerHTML='<p class="vazio">Não consegui carregar os GIFs deste personagem.</p>';return}
+    if(atual===id)lista()}}
+
+// salvamento: uma gravação por vez por animação; a última mudança vence
+const fila={},gravando={};
+async function gravar(k){if(!db||gravando[k])return;gravando[k]=true;
+  try{while(fila[k]){const v=fila[k];delete fila[k];const [p,a]=k.split('__');
+      await db.collection('revisao').doc(k).set({personagem:p,anim:a,status:v.s||'',nota:v.n||'',quando:new Date().toLocaleString('pt-BR')})}
+    $('#estado').textContent='Salvo. As marcações ficam guardadas no artefato.'}
+  catch(e){$('#estado').textContent='Não consegui salvar no artefato ('+(e?.code||'erro')+'); ficou guardado só neste navegador.'}
+  finally{gravando[k]=false}}
+function mudar(k,v){est[k]={...(est[k]||{}),...v};salvarLocal();fila[k]=est[k];if(db){$('#estado').textContent='Salvando…';gravar(k)}}
+
+$('#trilho').addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(b)abrir(b.dataset.id)});
+$('#filtros').addEventListener('click',e=>{const b=e.target.closest('button[data-f]');if(!b)return;filtro=b.dataset.f;
+  for(const x of document.querySelectorAll('#filtros .btn'))x.setAttribute('aria-pressed',x===b);lista()});
+$('#lista').addEventListener('click',e=>{const c=e.target.closest('.cart');if(!c)return;const k=c.dataset.k;
+  const b=e.target.closest('button[data-s]');
+  if(b){const s=(est[k]?.s===b.dataset.s)?'':b.dataset.s;mudar(k,{s});c.className='cart '+s;
+    for(const x of c.querySelectorAll('button[data-s]'))x.setAttribute('aria-pressed',x.dataset.s===s);
+    if(s==='ruim')c.querySelector('textarea').focus();topo();$('#titulo').textContent=$('#titulo').textContent.replace(/\d+\/(\d+)$/,()=>{const q=contar(D.personagens.find(x=>x.id===atual));return `${q.b+q.r}/${q.t}`});return}
+  const z=e.target.closest('[data-zoom]');if(z)zoom(z)});
+$('#lista').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('.gifbox img'))zoom(e.target.parentElement)});
+const tempo={};
+$('#lista').addEventListener('input',e=>{if(!e.target.matches('textarea'))return;const k=e.target.closest('.cart').dataset.k,n=e.target.value;
+  est[k]={...(est[k]||{}),n};salvarLocal();clearTimeout(tempo[k]);tempo[k]=setTimeout(()=>mudar(k,{n}),700)});
+function zoom(z){const img=z.querySelector('img'),w=+img.getAttribute('width')*2;
+  $('#zoom').innerHTML=`<img src="${img.src}" width="${w}" alt="">`;$('#dlgt').textContent=z.parentElement.querySelector('h3').textContent+' ('+z.dataset.zoom+')';$('#dlg').showModal()}
+$('#fechar').addEventListener('click',()=>$('#dlg').close());
+$('#dlg').addEventListener('click',e=>{if(e.target===$('#dlg')||e.target.id==='zoom')$('#dlg').close()});
+
+$('#copiar').addEventListener('click',async()=>{const l=[];
+  for(const p of D.personagens){const rs=p.anims.filter(a=>est[chave(p.id,a.anim)]?.s==='ruim');if(!rs.length)continue;
+    l.push(`## ${p.nome}`);for(const a of rs)l.push(`- ${a.nome||bonito(a.anim)} (${a.anim}): ${(est[chave(p.id,a.anim)].n||'sem nota').trim()}`);l.push('')}
+  const t=l.length?l.join('\n'):'Nenhuma animação marcada para ajustar.';
+  try{await navigator.clipboard.writeText(t);aviso('Lista copiada')}catch(e){aviso('Não consegui copiar')}});
+addEventListener('hashchange',()=>{const id=location.hash.slice(1);if(D&&id!==atual&&D.personagens.some(p=>p.id===id))abrir(id)});
+
+(async()=>{try{D=await (await fetch('dados.json')).json()}catch(e){$('#lista').innerHTML='<p class="vazio">Não consegui carregar a lista de animações.</p>';return}
+  const h=location.hash.slice(1);abrir(D.personagens.some(p=>p.id===h)?h:D.personagens[0].id)})();
+
+(async()=>{let x=null;try{x=await window.claude?.use?.('db')}catch(e){}
+  if(!x){$('#estado').textContent='Salvando só neste navegador (o salvamento do artefato não está disponível aqui).';return}
+  db=x;let ok=false;const t=setTimeout(()=>{if(!ok)$('#estado').textContent='O salvamento ainda não respondeu; suas marcações ficam neste navegador até ele voltar.'},10000);
+  db.collection('revisao').onSnapshot(s=>{if(!s.metadata.fromCache){
+      if(!ok){const tem=new Set(s.docs.map(d=>d.id));   // o que foi marcado só neste navegador e ainda não está no artefato sobe agora
+        for(const k of Object.keys(est))if(!tem.has(k)&&(est[k].s||est[k].n)){fila[k]=est[k];gravar(k)}}
+      ok=true;clearTimeout(t);$('#estado').textContent='Conectado. Cada marcação é salva no artefato.'}
+    let mudou=false;for(const d of s.docs){const v=d.data()||{},k=d.id;if(fila[k]||gravando[k]||tempo[k]&&document.activeElement?.closest?.('.cart')?.dataset.k===k)continue;
+      const n={s:String(v.status||''),n:String(v.nota||'')};if(est[k]?.s!==n.s||est[k]?.n!==n.n){est[k]=n;mudou=true}}
+    if(mudou){salvarLocal();if(D){topo();if(!document.activeElement?.matches?.('textarea'))lista()}}},
+    e=>{clearTimeout(t);db=null;$('#estado').textContent='Sem conexão com o salvamento ('+(e?.code||'erro')+'); marcações ficam neste navegador.'})})();
+}
+</script>
+</body>
+</html>

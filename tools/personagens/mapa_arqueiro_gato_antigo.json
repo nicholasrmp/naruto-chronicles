@@ -1,0 +1,521 @@
+{
+ "_sobre": "Arqueiro do Gatō (inimigo comum). Quadros soltos do PixelLab em assets/characters/arqueiro_gato/_referencia/quadros/. Montar: python tools/personagens/montar_soltos.py arqueiro_gato --json",
+ "_quadro": {
+  "largura": 160,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 88,
+  "peBruto": 151,
+  "semAmarelo": false
+ },
+ "parado": {
+  "quadros": [
+   [
+    "parado",
+    0
+   ],
+   [
+    "parado",
+    1
+   ],
+   [
+    "parado",
+    2
+   ],
+   [
+    "parado",
+    3
+   ]
+  ],
+  "fps": 6,
+  "repetir": true
+ },
+ "andar": {
+  "quadros": [
+   [
+    "andar",
+    1
+   ],
+   [
+    "andar",
+    2
+   ],
+   [
+    "andar",
+    3
+   ],
+   [
+    "andar",
+    4
+   ],
+   [
+    "andar",
+    5
+   ],
+   [
+    "andar",
+    6
+   ],
+   [
+    "andar",
+    7
+   ],
+   [
+    "andar",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "ataque1b",
+    1
+   ],
+   [
+    "ataque1b",
+    2
+   ],
+   [
+    "ataque1b",
+    3
+   ],
+   [
+    "ataque1b",
+    4
+   ],
+   [
+    "ataque1b",
+    0
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 50,
+   "1": 50,
+   "2": 50,
+   "3": 100
+  }
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "ataque2b",
+    1
+   ],
+   [
+    "ataque2b",
+    2
+   ],
+   [
+    "ataque2b",
+    3
+   ],
+   [
+    "ataque2b",
+    4
+   ],
+   [
+    "ataque2b",
+    5
+   ],
+   [
+    "ataque2b",
+    6
+   ],
+   [
+    "ataque2b",
+    7
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "2": 50,
+   "3": 67,
+   "4": 33
+  }
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "defesa",
+    4
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "dano": {
+  "quadros": [
+   [
+    "dano",
+    3
+   ],
+   [
+    "dano",
+    4
+   ],
+   [
+    "dano",
+    6
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "caido": {
+  "quadros": [
+   [
+    "caido",
+    3
+   ],
+   [
+    "caido",
+    4
+   ],
+   [
+    "caido",
+    5
+   ],
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "pulo2",
+    2
+   ],
+   [
+    "pulo2",
+    4
+   ],
+   [
+    "pulo2",
+    6
+   ]
+  ],
+  "fps": 8,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "pouso": {
+  "quadros": [
+   [
+    "pulo2",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "jutsu": {
+  "quadros": [
+   [
+    "especial2",
+    1
+   ],
+   [
+    "especial2",
+    2
+   ],
+   [
+    "especial2",
+    3
+   ],
+   [
+    "especial2",
+    4
+   ],
+   [
+    "especial2",
+    6
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "segurar": {
+   "2": 100,
+   "3": 100
+  }
+ },
+ "ko": {
+  "quadros": [
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 1,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "levantando",
+    1
+   ],
+   [
+    "levantando",
+    2
+   ],
+   [
+    "levantando",
+    3
+   ],
+   [
+    "levantando",
+    4
+   ],
+   [
+    "levantando",
+    5
+   ],
+   [
+    "levantando",
+    6
+   ],
+   [
+    "levantando",
+    7
+   ],
+   [
+    "levantando",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "_antigo_pulo": {
+  "quadros": [
+   [
+    "pulo",
+    3
+   ],
+   [
+    "pulo",
+    4
+   ],
+   [
+    "pulo",
+    6
+   ]
+  ],
+  "fps": 8,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "_antigo_ataque1": {
+  "quadros": [
+   [
+    "ataque1",
+    1
+   ],
+   [
+    "ataque1",
+    2
+   ],
+   [
+    "ataque1",
+    3
+   ],
+   [
+    "ataque1",
+    4
+   ],
+   [
+    "ataque1",
+    5
+   ],
+   [
+    "ataque1",
+    6
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 33,
+   "1": 33,
+   "2": 67,
+   "3": 17,
+   "4": 33
+  },
+  "trocarCor": {
+   "2": [
+    {
+     "ret": [
+      142,
+      62,
+      172,
+      94
+     ],
+     "de": [
+      200,
+      140,
+      0,
+      255,
+      255,
+      230
+     ],
+     "para": null
+    },
+    {
+     "ret": [
+      142,
+      60,
+      176,
+      100
+     ],
+     "de": [
+      200,
+      200,
+      190,
+      255,
+      255,
+      255
+     ],
+     "para": null
+    }
+   ]
+  }
+ },
+ "_antigo_ataque2": {
+  "quadros": [
+   [
+    "ataque2",
+    1
+   ],
+   [
+    "ataque2",
+    2
+   ],
+   [
+    "ataque2",
+    3
+   ],
+   [
+    "ataque2",
+    4
+   ],
+   [
+    "ataque2",
+    5
+   ],
+   [
+    "ataque2",
+    6
+   ],
+   [
+    "ataque2",
+    7
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "2": 50,
+   "3": 67,
+   "4": 33
+  }
+ },
+ "_antigo_jutsu": {
+  "quadros": [
+   [
+    "especial",
+    2
+   ],
+   [
+    "especial",
+    3
+   ],
+   [
+    "especial",
+    4
+   ],
+   [
+    "especial",
+    5
+   ],
+   [
+    "especial",
+    6
+   ],
+   [
+    "especial",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "segurar": {
+   "2": 67,
+   "3": 100
+  },
+  "semBrancoChao": 141,
+  "trocarCor": {
+   "3": [
+    {
+     "ret": [
+      55,
+      128,
+      116,
+      153
+     ],
+     "de": [
+      110,
+      110,
+      110,
+      230,
+      230,
+      230
+     ],
+     "para": null
+    }
+   ],
+   "5": [
+    {
+     "ret": [
+      55,
+      128,
+      116,
+      153
+     ],
+     "de": [
+      110,
+      110,
+      110,
+      230,
+      230,
+      230
+     ],
+     "para": null
+    }
+   ]
+  }
+ },
+ "_antigo_pouso": {
+  "quadros": [
+   [
+    "pulo",
+    1
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ }
+}

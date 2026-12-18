@@ -1,0 +1,108 @@
+{
+  "_leia": "Lote 22 (docs/SPEC_ia_floresta.md): dados de combate da Floresta da Morte, mesclados por cima de data/characters/serpente_gigante.json. Valores provisórios. 2026-12-12 (Frente 2 apontou): ataque2 toca a tira própria `ataque2` (início 15 = quadro da mordida/golpe na tira); sem `animAtraso` (as tiras de golpe já têm a preparação desenhada, o atraso jogava a batida para depois do acerto). ataque1.proximo = ataque2: o combo de 2 golpes da IA agora sai ataque1 → ataque2.",
+  "id": "serpente_gigante",
+  "golpes": {
+    "especial": {
+      "nome": "Bote",
+      "anim": "bote_fera",
+      "provisorio": true,
+      "cooldown": 4,
+      "inicio": 18,
+      "ativo": 8,
+      "recuperacao": 20,
+      "dano": 30,
+      "empurrao": 14,
+      "pausa": 4,
+      "custoChakra": 0,
+      "ganhoChakra": 0,
+      "avanco": 70,
+      "status": [
+        {
+          "tipo": "veneno",
+          "duracao": 5,
+          "stacks": 1
+        }
+      ],
+      "aviso": {
+        "quadros": 18,
+        "pisca": true,
+        "caixa": {
+          "x": 0,
+          "largura": 150,
+          "profundidade": 14
+        }
+      },
+      "caixa": {
+        "x": 6,
+        "largura": 70,
+        "profundidade": 14,
+        "alturaMax": 60
+      }
+    },
+    "jutsu": {
+      "nome": "Constrição",
+      "anim": "constricao",
+      "provisorio": true,
+      "cooldown": 9,
+      "inicio": 16,
+      "ativo": 46,
+      "recuperacao": 18,
+      "dano": 8,
+      "acertos": 3,
+      "intervaloAcerto": 18,
+      "empurrao": 0,
+      "empurraoParcial": 0,
+      "pausa": 3,
+      "custoChakra": 0,
+      "ganhoChakra": 0,
+      "status": [
+        {
+          "tipo": "amarrado",
+          "duracao": 1.5
+        }
+      ],
+      "caixa": {
+        "x": 0,
+        "largura": 50,
+        "profundidade": 14,
+        "alturaMax": 60
+      },
+      "aviso": {
+        "quadros": 16,
+        "pisca": true
+      }
+    },
+    "ataque2": {
+      "anim": "ataque2",
+      "inicio": 15
+    },
+    "ataque1": {
+      "proximo": "ataque2"
+    }
+  },
+  "ia": {
+    "repertorio": [
+      {
+        "golpe": "jutsu",
+        "dist": [
+          0,
+          60
+        ],
+        "alinhado": 12,
+        "chance": 0.5,
+        "recarga": 9,
+        "condicao": "alvoLivre"
+      },
+      {
+        "golpe": "especial",
+        "dist": [
+          50,
+          130
+        ],
+        "alinhado": 14,
+        "chance": 0.6,
+        "recarga": 4
+      }
+    ]
+  }
+}

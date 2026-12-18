@@ -1,0 +1,2 @@
+{"base": "assets/characters/ninja_renegado/_referencia/quadros/parado_0.png", "saida": "assets/characters/ninja_renegado/_referencia/quadros/acerto1_3.png", "apagar": [[100,64,117,97]],
+ "colar": [{"de": "assets/characters/ninja_renegado/_referencia/quadros/parado_0.png", "ret": [100,64,117,97], "dx": -4, "dy": 2}], "bordear": [[96,60,118,100]]}

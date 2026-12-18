@@ -1,0 +1,1027 @@
+{
+ "_sobre": "Gaara (2026-12-06): base com a cabaça, braços cruzados; esqueletos dos quadros do Naruto (animate_with_skeleton_v3) + texto (pixminimax; efeitos de areia saem, entram como fx). Brutos 224x176, chão y=168, centro x=112. Montar: efeitos personagens/gaara/montar_gaara.py",
+ "_quadro": {
+  "largura": 160,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 112,
+  "peBruto": 168,
+  "semVermelho": false
+ },
+ "andar": {
+  "quadros": [
+   [
+    "andar",
+    1
+   ],
+   [
+    "andar",
+    2
+   ],
+   [
+    "andar",
+    3
+   ],
+   [
+    "andar",
+    4
+   ],
+   [
+    "andar",
+    5
+   ],
+   [
+    "andar",
+    6
+   ],
+   [
+    "andar",
+    7
+   ],
+   [
+    "andar",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "correr": {
+  "quadros": [
+   [
+    "correr",
+    1
+   ],
+   [
+    "correr",
+    2
+   ],
+   [
+    "correr",
+    3
+   ],
+   [
+    "correr",
+    4
+   ],
+   [
+    "correr",
+    5
+   ],
+   [
+    "correr",
+    6
+   ]
+  ],
+  "fps": 10.5,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "pulo",
+    1
+   ],
+   [
+    "pulo",
+    2
+   ],
+   [
+    "pulo",
+    3
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "2": 83
+  }
+ },
+ "pouso": {
+  "quadros": [
+   [
+    "pouso",
+    1
+   ],
+   [
+    "pouso",
+    2
+   ],
+   [
+    "pouso",
+    3
+   ]
+  ],
+  "fps": 30,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "1": 33
+  }
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "ataque1_chicote_gpt",
+    1
+   ],
+   [
+    "ataque1_chicote_gpt",
+    2
+   ],
+   [
+    "ataque1_chicote_gpt",
+    3
+   ],
+   [
+    "ataque1_chicote_gpt",
+    4
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "fixo",
+  "segurar": {
+   "2": 33
+  },
+  "_nota": "2026-12-07 chicote BAIXO de mão aberta na altura do quadril (ChatGPT 283); o braço reto antigo repetia o Punho de areia (ataque3)",
+  "ajusteX": -11
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "ataque12_gpt",
+    5
+   ],
+   [
+    "ataque12_gpt",
+    6
+   ],
+   [
+    "ataque12_gpt",
+    7
+   ],
+   [
+    "ataque12_gpt",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "fixo",
+  "segurar": {
+   "2": 67
+  }
+ },
+ "ataque3": {
+  "quadros": [
+   [
+    "ataque3_palmas_gpt",
+    1
+   ],
+   [
+    "ataque3_palmas_gpt",
+    2
+   ],
+   [
+    "ataque3_palmas_gpt",
+    3
+   ],
+   [
+    "ataque3_palmas_gpt",
+    4
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "fixo",
+  "segurar": {
+   "0": 150,
+   "2": 117
+  },
+  "deslocar": {
+   "0": [
+    -12,
+    0
+   ],
+   "1": [
+    -12,
+    0
+   ],
+   "2": [
+    -12,
+    0
+   ],
+   "3": [
+    -12,
+    0
+   ]
+  },
+  "_nota": "2026-12-07 empurrão de duas palmas (ChatGPT folha_286): único golpe do Gaara com as duas mãos; o punho para baixo (folha_284) lembrava o chicote baixo do ataque1"
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "defesa_r2_gpt",
+    1
+   ],
+   [
+    "defesa_r2_gpt",
+    2
+   ],
+   [
+    "defesa_r2_gpt",
+    3
+   ]
+  ],
+  "fps": 24,
+  "repetir": false,
+  "chao": "fixo"
+ },
+ "dano": {
+  "quadros": [
+   [
+    "dano",
+    1
+   ],
+   [
+    "dano",
+    2
+   ],
+   [
+    "dano",
+    3
+   ],
+   [
+    "dano",
+    4
+   ],
+   [
+    "dano",
+    5
+   ]
+  ],
+  "fps": 22,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "0": 33
+  }
+ },
+ "caido": {
+  "quadros": [
+   [
+    "caido",
+    1
+   ],
+   [
+    "caido",
+    2
+   ],
+   [
+    "caido",
+    3
+   ],
+   [
+    "caido",
+    4
+   ],
+   [
+    "caido",
+    6
+   ],
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 13,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "levantando",
+    1
+   ],
+   [
+    "levantando",
+    2
+   ],
+   [
+    "levantando",
+    3
+   ],
+   [
+    "levantando",
+    4
+   ],
+   [
+    "levantando",
+    5
+   ],
+   [
+    "levantando",
+    6
+   ],
+   [
+    "levantando",
+    7
+   ],
+   [
+    "levantando",
+    8
+   ],
+   [
+    "levantando",
+    9
+   ]
+  ],
+  "fps": 26,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "carregar": {
+  "quadros": [
+   [
+    "carregar",
+    1
+   ],
+   [
+    "carregar",
+    2
+   ],
+   [
+    "carregar",
+    3
+   ],
+   [
+    "carregar",
+    4
+   ],
+   [
+    "carregar",
+    5
+   ],
+   [
+    "carregar",
+    6
+   ],
+   [
+    "carregar",
+    7
+   ],
+   [
+    "carregar",
+    8
+   ]
+  ],
+  "fps": 9,
+  "repetir": true,
+  "chao": "fixo"
+ },
+ "parado": {
+  "quadros": [
+   [
+    "parado",
+    0
+   ],
+   [
+    "parado",
+    1
+   ],
+   [
+    "parado",
+    2
+   ],
+   [
+    "parado",
+    3
+   ],
+   [
+    "parado",
+    4
+   ],
+   [
+    "parado",
+    5
+   ],
+   [
+    "parado",
+    6
+   ],
+   [
+    "parado",
+    7
+   ]
+  ],
+  "fps": 6,
+  "repetir": true,
+  "chao": "fixo"
+ },
+ "vitoria": {
+  "quadros": [
+   [
+    "vitoria",
+    0
+   ],
+   [
+    "vitoria",
+    1
+   ],
+   [
+    "vitoria",
+    2
+   ],
+   [
+    "vitoria",
+    3
+   ],
+   [
+    "vitoria",
+    4
+   ],
+   [
+    "vitoria",
+    5
+   ],
+   [
+    "vitoria",
+    6
+   ],
+   [
+    "vitoria",
+    7
+   ],
+   [
+    "vitoria",
+    8
+   ]
+  ],
+  "fps": 7,
+  "repetir": false,
+  "chao": "fixo"
+ },
+ "jutsu": {
+  "quadros": [
+   [
+    "jutsu",
+    1
+   ],
+   [
+    "jutsu",
+    2
+   ],
+   [
+    "jutsu",
+    3
+   ],
+   [
+    "jutsu",
+    5
+   ],
+   [
+    "jutsu",
+    6
+   ],
+   [
+    "jutsu",
+    7
+   ],
+   [
+    "jutsu",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "fixo"
+ },
+ "especial": {
+  "quadros": [
+   [
+    "especial",
+    1
+   ],
+   [
+    "especial",
+    2
+   ],
+   [
+    "especial",
+    3
+   ],
+   [
+    "especial",
+    4
+   ],
+   [
+    "especial",
+    6
+   ],
+   [
+    "especial",
+    8
+   ],
+   [
+    "especial",
+    9
+   ],
+   [
+    "especial",
+    10
+   ],
+   [
+    "especial",
+    12
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "fixo"
+ },
+ "defesa_absoluta": {
+  "quadros": [
+   [
+    "defesa_absoluta",
+    1
+   ],
+   [
+    "defesa_absoluta",
+    2
+   ],
+   [
+    "defesa_absoluta",
+    3
+   ],
+   [
+    "defesa_absoluta",
+    4
+   ],
+   [
+    "defesa_absoluta",
+    5
+   ],
+   [
+    "defesa_absoluta",
+    7
+   ],
+   [
+    "defesa_absoluta",
+    8
+   ]
+  ],
+  "fps": 8,
+  "repetir": false,
+  "chao": "fixo"
+ },
+ "rajada_areia": {
+  "quadros": [
+   [
+    "rajada_areia_l",
+    1
+   ],
+   [
+    "rajada_areia_l",
+    2
+   ],
+   [
+    "rajada_areia_l",
+    3
+   ],
+   [
+    "rajada_areia_l",
+    4
+   ],
+   [
+    "rajada_areia_l",
+    5
+   ],
+   [
+    "rajada_areia_l",
+    6
+   ],
+   [
+    "rajada_areia_l",
+    7
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "fixo"
+ },
+ "pilar_areia": {
+  "quadros": [
+   [
+    "pilar_areia",
+    1
+   ],
+   [
+    "pilar_areia",
+    2
+   ],
+   [
+    "pilar_areia",
+    3
+   ],
+   [
+    "pilar_areia",
+    4
+   ],
+   [
+    "pilar_areia",
+    6
+   ],
+   [
+    "pilar_areia",
+    7
+   ]
+  ],
+  "fps": 11,
+  "repetir": false,
+  "chao": "fixo"
+ },
+ "sabaku_kyu": {
+  "quadros": [
+   [
+    "sabaku_kyu",
+    1
+   ],
+   [
+    "sabaku_kyu",
+    2
+   ],
+   [
+    "sabaku_kyu",
+    3
+   ],
+   [
+    "sabaku_kyu",
+    4
+   ],
+   [
+    "sabaku_kyu",
+    5
+   ],
+   [
+    "sabaku_kyu",
+    7
+   ],
+   [
+    "sabaku_kyu",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "fixo"
+ },
+ "investida_areia": {
+  "quadros": [
+   [
+    "investida_areia",
+    1
+   ],
+   [
+    "investida_areia",
+    2
+   ],
+   [
+    "investida_areia",
+    3
+   ],
+   [
+    "investida_areia",
+    4
+   ],
+   [
+    "investida_areia",
+    5
+   ],
+   [
+    "investida_areia",
+    6
+   ],
+   [
+    "investida_areia",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "fixo"
+ },
+ "sabaku_soso": {
+  "quadros": [
+   [
+    "sabaku_soso_r2",
+    1
+   ],
+   [
+    "sabaku_soso_r2",
+    2
+   ],
+   [
+    "sabaku_soso_r2",
+    3
+   ],
+   [
+    "sabaku_soso_r2",
+    4
+   ],
+   [
+    "sabaku_soso_r2",
+    6
+   ],
+   [
+    "sabaku_soso_r2",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "fixo"
+ },
+ "ryusa_bakuryu": {
+  "quadros": [
+   [
+    "ryusa_bakuryu",
+    1
+   ],
+   [
+    "ryusa_bakuryu",
+    2
+   ],
+   [
+    "ryusa_bakuryu",
+    3
+   ],
+   [
+    "ryusa_bakuryu",
+    4
+   ],
+   [
+    "ryusa_bakuryu",
+    5
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "fixo"
+ },
+ "corrida_ataque": {
+  "quadros": [
+   [
+    "corrida_gpt",
+    0
+   ],
+   [
+    "corrida_gpt",
+    1
+   ],
+   [
+    "corrida_gpt",
+    2
+   ],
+   [
+    "corrida_gpt",
+    3
+   ],
+   [
+    "corrida_gpt",
+    4
+   ],
+   [
+    "corrida_gpt",
+    5
+   ]
+  ],
+  "fps": 13,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 192
+ },
+ "bote": {
+  "quadros": [
+   [
+    "bote_gpt",
+    1
+   ],
+   [
+    "bote_gpt",
+    2
+   ],
+   [
+    "bote_gpt",
+    3
+   ],
+   [
+    "bote_gpt",
+    4
+   ],
+   [
+    "bote_gpt",
+    5
+   ]
+  ],
+  "fps": 13,
+  "repetir": false,
+  "chao": "fixo"
+ },
+ "giro_baixo": {
+  "quadros": [
+   [
+    "giro_gpt",
+    0
+   ],
+   [
+    "giro_gpt",
+    1
+   ],
+   [
+    "giro_gpt",
+    2
+   ],
+   [
+    "giro_gpt",
+    3
+   ],
+   [
+    "giro_gpt",
+    4
+   ],
+   [
+    "giro_gpt",
+    5
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 192
+ },
+ "chute_forte": {
+  "quadros": [
+   [
+    "chute_gpt",
+    0
+   ],
+   [
+    "chute_gpt",
+    1
+   ],
+   [
+    "chute_gpt",
+    2
+   ],
+   [
+    "chute_gpt",
+    3
+   ],
+   [
+    "chute_gpt",
+    4
+   ],
+   [
+    "chute_gpt",
+    5
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 192
+ },
+ "braco_areia": {
+  "quadros": [
+   [
+    "ataque3_gpt",
+    1
+   ],
+   [
+    "ataque3_gpt",
+    2
+   ],
+   [
+    "ataque3_gpt",
+    3
+   ],
+   [
+    "ataque3_gpt",
+    4
+   ],
+   [
+    "ataque3_gpt",
+    5
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "fixo",
+  "segurar": {
+   "2": 100
+  }
+ },
+ "aereo": {
+  "quadros": [
+   [
+    "pulo",
+    3
+   ]
+  ],
+  "fps": 1,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "ko": {
+  "quadros": [
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 1,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "_antigo_ataque3_braco_erguido": {
+  "quadros": [
+   [
+    "ataque3_gpt",
+    1
+   ],
+   [
+    "ataque3_gpt",
+    2
+   ],
+   [
+    "ataque3_gpt",
+    3
+   ],
+   [
+    "ataque3_gpt",
+    4
+   ],
+   [
+    "ataque3_gpt",
+    5
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "fixo",
+  "segurar": {
+   "2": 100
+  }
+ },
+ "_antigo_ataque3_punho_baixo": {
+  "quadros": [
+   [
+    "ataque3_punho_gpt",
+    1
+   ],
+   [
+    "ataque3_punho_gpt",
+    2
+   ],
+   [
+    "ataque3_punho_gpt",
+    3
+   ],
+   [
+    "ataque3_punho_gpt",
+    4
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "fixo",
+  "segurar": {
+   "0": 150,
+   "2": 117
+  },
+  "_nota": "2026-12-07 punho de areia para baixo (ChatGPT folha_284), diferente do braço erguido do ataque2",
+  "deslocar": {
+   "0": [
+    -12,
+    0
+   ],
+   "1": [
+    -12,
+    0
+   ],
+   "2": [
+    -12,
+    0
+   ],
+   "3": [
+    -12,
+    0
+   ]
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "fluxo": "folha de 4 vistas (ChatGPT) → image_to_pixelart da folha inteira (contorno escuro, como o Naruto) → perfil direito recortado em quadro 176 → animate_image_pixminimax (1 geração por animação; quadro inicial = guarda, final = guarda quando fecha) → tools/personagens/montar_soltos.py com tools/personagens/mapa_mizuki.json",
+ "ref": "efeitos personagens/ref_inimigo_mizuki.png",
+ "folha_px": "d40005db-ce2f-4f6b-a909-b9943065e758",
+ "guarda": "7ef12bb3-8f84-4b12-9bea-c218d11263c4",
+ "anims": {
+  "parado": "8a76907d-605a-4f33-8a33-ab9d3829d11d",
+  "andar": "86206ae1-9d3d-4f06-93ea-4ac486c94b63",
+  "ataque1": "ca3d1a08-872e-47f1-8a9f-7a76c5dd594e",
+  "ataque2": "1b72f492-6f80-4648-b37e-57d0ae078c45",
+  "defesa": "ef4e8dcb-b26a-41fb-91ee-b7bc9ef0d69b",
+  "dano": "ba469887-fb67-4f59-b69d-3cb946baacc6",
+  "caido": "0e4c5aa3-7472-40c4-913c-67ccc1fadf91",
+  "pulo": "b508902c-2e2d-450c-b153-ed75ec76613e",
+  "jutsu": "998ea93f-8643-49b6-8807-225cf6f9f440",
+  "levantando": "f9736096-6b4d-4ed4-991d-aec77001a417"
+ },
+ "quadros_brutos": "_referencia/quadros/<animacao>_<i>.png (índice 0 = quadro inicial enviado)"
+}

@@ -1,0 +1,67 @@
+{
+  "_leia": "Lote 22 (docs/SPEC_ia_floresta.md): dados de combate da Floresta da Morte, mesclados por cima de data/characters/aranha_gigante.json. Valores provisórios. 2026-12-12 (Frente 2 apontou): ataque2 toca a tira própria `ataque2` (início 23 = quadro da mordida/golpe na tira); sem `animAtraso` (as tiras de golpe já têm a preparação desenhada, o atraso jogava a batida para depois do acerto). ataque1.proximo = ataque2: o combo de 2 golpes da IA agora sai ataque1 → ataque2.",
+  "id": "aranha_gigante",
+  "golpes": {
+    "jutsu": {
+      "nome": "Teia",
+      "anim": "teia",
+      "provisorio": true,
+      "cooldown": 7,
+      "inicio": 14,
+      "ativo": 3,
+      "recuperacao": 20,
+      "dano": 6,
+      "empurrao": 2,
+      "pausa": 3,
+      "custoChakra": 0,
+      "ganhoChakra": 0,
+      "status": [
+        {
+          "tipo": "amarrado",
+          "duracao": 1.2
+        }
+      ],
+      "aviso": {
+        "quadros": 14,
+        "pisca": true
+      },
+      "projetil": {
+        "forma": "teia",
+        "sprite": "fx:teia",
+        "escala": 0.5,
+        "velocidade": 260,
+        "alcance": 200,
+        "raio": 10,
+        "altura": 30,
+        "profundidade": 14,
+        "alturaMax": 50,
+        "saidaX": 24
+      }
+    },
+    "ataque2": {
+      "anim": "ataque2",
+      "inicio": 23
+    },
+    "ataque1": {
+      "proximo": "ataque2"
+    }
+  },
+  "ia": {
+    "distanciaTiro": 150,
+    "tiroSoPronto": true,
+    "puneControle": true,
+    "repertorio": [
+      {
+        "golpe": "jutsu",
+        "dist": [
+          90,
+          200
+        ],
+        "alinhado": 14,
+        "chance": 0.85,
+        "recarga": 7,
+        "condicao": "alvoLivre"
+      }
+    ]
+  }
+}

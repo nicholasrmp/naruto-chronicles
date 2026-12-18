@@ -1,0 +1,984 @@
+{
+ "id": "kidomaru",
+ "escalaFx": 1,
+ "rastros": {
+  "soco": "fx:kido_rastro",
+  "chute": "fx:kido_rastro",
+  "subida": "fx:kido_rastro",
+  "giro": "fx:kido_rastro",
+  "_nota": "Rodada 7: rastro dourado com teia (folha do ChatGPT)."
+ },
+ "_nota": "Frente 4, 2026-12-15 (docs/quarteto_som_kimimaro_golpes.md §2). Slots: U especial (Kumo Shibari, teia), L jutsu (Kunai de Ouro), FJ sequencia (Chuva de Ouro), CJ sequencia_cima (Salto da Aranha + teia aérea), BJ sequencia_baixo (Armadura de Ouro), FK sequencia_pulo (Agarrão de seis braços). Selo 2: J×6, U arco Suzaku. Efeitos de ouro/teia/flecha provisórios em código (TecnicasKidomaru.js); a aranha do secreto usa a arte do inimigo aranha_gigante.",
+ "atributos": {
+  "vida": 1050,
+  "ataque": 110,
+  "defesa": 20,
+  "velocidade": 104,
+  "chakra": 150,
+  "regenChakra": 5
+ },
+ "golpes": {
+  "ataque1": {
+   "nome": "Socos de seis braços",
+   "anim": "ataque1",
+   "inicio": 4,
+   "ativo": 13,
+   "recuperacao": 13,
+   "dano": 22,
+   "acertos": 2,
+   "intervaloAcerto": 11,
+   "empurrao": 4,
+   "caixa": {
+    "x": 10,
+    "largura": 48,
+    "profundidade": 22
+   },
+   "proximo": "ataque2",
+   "rastro": "soco",
+   "derruba": false,
+   "fxAcerto": "kido_acerto"
+  },
+  "ataque2": {
+   "nome": "Socos cruzados",
+   "anim": "ataque2",
+   "inicio": 4,
+   "ativo": 10,
+   "recuperacao": 16,
+   "dano": 24,
+   "acertos": 2,
+   "intervaloAcerto": 8,
+   "empurrao": 5,
+   "caixa": {
+    "x": 10,
+    "largura": 48,
+    "profundidade": 22
+   },
+   "proximo": "ataque3",
+   "rastro": "soco",
+   "derruba": false,
+   "fxAcerto": "kido_acerto"
+  },
+  "ataque3": {
+   "nome": "Ganchos",
+   "anim": "ataque3",
+   "inicio": 5,
+   "ativo": 8,
+   "recuperacao": 13,
+   "dano": 26,
+   "acertos": 2,
+   "intervaloAcerto": 5,
+   "empurrao": 6,
+   "atordoamento": 24,
+   "caixa": {
+    "x": 8,
+    "largura": 46,
+    "profundidade": 22,
+    "alturaMax": 90
+   },
+   "proximo": "ataque4",
+   "pausa": 5,
+   "derruba": false,
+   "fxAcerto": "kido_acerto"
+  },
+  "ataque4": {
+   "nome": "Chute giratório",
+   "anim": "ataque4",
+   "inicio": 3,
+   "ativo": 8,
+   "recuperacao": 20,
+   "dano": 38,
+   "derruba": true,
+   "empurrao": 30,
+   "lanca": 170,
+   "caixa": {
+    "x": 8,
+    "largura": 58,
+    "profundidade": 22,
+    "alturaMax": 80
+   },
+   "pausa": 7,
+   "tremor": 0.008,
+   "fxAcerto": "kido_acerto"
+  },
+  "corrida": {
+   "nome": "Investida de seis braços",
+   "anim": "corrida_ataque",
+   "inicio": 5,
+   "ativo": 10,
+   "recuperacao": 20,
+   "dano": 32,
+   "derruba": true,
+   "empurrao": 36,
+   "avanco": 22,
+   "caixa": {
+    "x": 8,
+    "largura": 52,
+    "profundidade": 22
+   },
+   "pausa": 6,
+   "fxAcerto": "kido_acerto"
+  },
+  "especial": {
+   "nome": "Kumo Shibari",
+   "anim": "teia",
+   "inicio": 15,
+   "ativo": 8,
+   "recuperacao": 43,
+   "dano": 8,
+   "tipoDano": "jutsu",
+   "custoChakra": 15,
+   "cooldown": 6,
+   "empurrao": 2,
+   "pausa": 4,
+   "ganhoChakra": 0,
+   "caixa": null,
+   "status": [
+    {
+     "tipo": "amarrado",
+     "duracao": 2
+    }
+   ],
+   "projetil": {
+    "forma": "teia",
+    "sprite": "fx:kido_teia",
+    "escala": 0.6,
+    "velocidade": 300,
+    "alcance": 260,
+    "raio": 12,
+    "altura": 55,
+    "profundidade": 16,
+    "alturaMax": 60,
+    "saidaX": 24,
+    "reserva": "fx:teia",
+    "trecho": {
+     "entra": [
+      0,
+      1
+     ],
+     "laco": [
+      2,
+      5
+     ]
+    },
+    "saida": "boca"
+   },
+   "derruba": false,
+   "quebraDefesa": false,
+   "_nota": "Rodada 6 (2026-12-16): cospe no tique 15 (q3); a teia nasce na boca (24 px à frente, 55 acima dos pés).",
+   "fxGolpe": [
+    {
+     "chave": "fx:kido_cuspe_ouro",
+     "quadro": 15,
+     "x": 24,
+     "y": 55,
+     "_nota": "2026-12-16: jato de ouro na boca junto da saída da teia (folha da Frente 1, 5×56×32, 16 fps)"
+    }
+   ]
+  },
+  "jutsu": {
+   "nome": "Kunai de Ouro",
+   "anim": "kunai_ouro",
+   "inicio": 49,
+   "ativo": 3,
+   "recuperacao": 18,
+   "dano": 22,
+   "tipoDano": "jutsu",
+   "custoChakra": 10,
+   "cooldown": 2.5,
+   "empurrao": 8,
+   "pausa": 4,
+   "ganhoChakra": 0,
+   "caixa": null,
+   "projetil": {
+    "forma": "kunai",
+    "cor": "#f2c23a",
+    "raio": 6,
+    "quantidade": 3,
+    "espalhamento": 24,
+    "velocidade": 460,
+    "alcance": 300,
+    "altura": 55,
+    "saidaX": 43,
+    "profundidade": 14,
+    "alturaMax": 50,
+    "sprite": "fx:kido_kunai_ouro",
+    "saida": "mao"
+   },
+   "derruba": false,
+   "quebraDefesa": false,
+   "_nota": "Rodada 6: ouro na palma q4-6, kunai forma q7-9, joga no tique 49 (q10) da mão estendida (43, 55)."
+  },
+  "sequencia": {
+   "nome": "Chuva de Ouro",
+   "anim": "chuva_ouro",
+   "inicio": 46,
+   "ativo": 3,
+   "recuperacao": 22,
+   "dano": 40,
+   "tipoDano": "jutsu",
+   "custoChakra": 18,
+   "cooldown": 4,
+   "empurrao": 16,
+   "atordoamento": 26,
+   "pausa": 6,
+   "ganhoChakra": 0,
+   "caixa": null,
+   "projetil": {
+    "forma": "kunai",
+    "cor": "#f2c23a",
+    "raio": 6,
+    "quantidade": 6,
+    "espalhamento": 12,
+    "velocidade": 480,
+    "alcance": 320,
+    "altura": 52,
+    "saidaX": 45,
+    "profundidade": 14,
+    "alturaMax": 50,
+    "sprite": "fx:kido_kunai_ouro",
+    "saida": "mao",
+    "variantes": [
+     {
+      "indice": 0,
+      "altura": 35,
+      "saidaX": 40
+     },
+     {
+      "indice": 1,
+      "altura": 42,
+      "saidaX": 42
+     },
+     {
+      "indice": 2,
+      "altura": 49,
+      "saidaX": 44
+     },
+     {
+      "indice": 3,
+      "altura": 56,
+      "saidaX": 46
+     },
+     {
+      "indice": 4,
+      "altura": 63,
+      "saidaX": 48
+     },
+     {
+      "indice": 5,
+      "altura": 70,
+      "saidaX": 50
+     }
+    ]
+   },
+   "derruba": false,
+   "quebraDefesa": false,
+   "_nota": "Rodada 6: 6 kunais erguidas q5-8, disparam todas no tique 46 (q9) em leque vertical 35-70 px."
+  },
+  "sequencia_cima": {
+   "nome": "Salto da Aranha",
+   "anim": "teia_aerea",
+   "inicio": 20,
+   "ativo": 4,
+   "recuperacao": 21,
+   "dano": 14,
+   "tipoDano": "jutsu",
+   "custoChakra": 14,
+   "cooldown": 4,
+   "empurrao": 2,
+   "pausa": 4,
+   "ganhoChakra": 0,
+   "caixa": null,
+   "salto": {
+    "vz": 420,
+    "vx": 0,
+    "vxFrente": 40
+   },
+   "status": [
+    {
+     "tipo": "amarrado",
+     "duracao": 1.5
+    }
+   ],
+   "projetil": {
+    "forma": "teia",
+    "sprite": "fx:kido_teia",
+    "escala": 0.55,
+    "velocidade": 240,
+    "alcance": 170,
+    "vz": -360,
+    "raio": 12,
+    "altura": 10,
+    "profundidade": 20,
+    "alturaMax": 60,
+    "saidaX": 20,
+    "reserva": "fx:teia",
+    "trecho": {
+     "entra": [
+      0,
+      1
+     ],
+     "laco": [
+      2,
+      5
+     ]
+    }
+   },
+   "derruba": false,
+   "quebraDefesa": false
+  },
+  "sequencia_baixo": {
+   "nome": "Armadura de Ouro",
+   "anim": "armadura",
+   "inicio": 30,
+   "ativo": 2,
+   "recuperacao": 28,
+   "dano": 0,
+   "tipoDano": "jutsu",
+   "custoChakra": 25,
+   "cooldown": 14,
+   "ganhoChakra": 0,
+   "caixa": null,
+   "superarmadura": true,
+   "armaduraOuro": "armadura_ouro",
+   "derruba": false,
+   "quebraDefesa": false
+  },
+  "sequencia_pulo": {
+   "nome": "Agarrão de seis braços",
+   "anim": "agarrar",
+   "inicio": 10,
+   "ativo": 22,
+   "recuperacao": 8,
+   "dano": 34,
+   "custoChakra": 10,
+   "cooldown": 3,
+   "acertos": 3,
+   "intervaloAcerto": 10,
+   "parcial": {
+    "dano": 10,
+    "atordoamento": 30
+   },
+   "derruba": true,
+   "empurrao": 34,
+   "lanca": 150,
+   "deslizeInicial": {
+    "ate": 8,
+    "distancia": 80,
+    "parar": 12
+   },
+   "caixa": {
+    "x": 6,
+    "largura": 44,
+    "profundidade": 22
+   },
+   "pausa": 6,
+   "paraNoAcerto": true
+  }
+ },
+ "amplificacoes": {
+  "armadura_ouro": {
+   "nome": "Armadura de Ouro",
+   "_nota": "Ligada só pelo BJ (sequencia_baixo, campo armaduraOuro): não tem passos próprios.",
+   "duracao": 8,
+   "armadura": 45,
+   "buffs": {
+    "resistencia": 1.4
+   },
+   "tinta": [
+    "#f2c23a",
+    "#ffe08a"
+   ],
+   "fx": null,
+   "labaredas": false
+  }
+ },
+ "transformacoes": {
+  "selo1": {
+   "nome": "Selo Amaldiçoado nível 1",
+   "passos": [
+    "baixo"
+   ],
+   "comando": "{defesa}+{chakra}, {baixo}",
+   "vidaMaxima": 0.6,
+   "custoChakra": 20,
+   "duracao": 45,
+   "cooldown": 45,
+   "buffs": {
+    "danoFisico": 1.12,
+    "danoJutsu": 1.15,
+    "resistencia": 1.08,
+    "movimento": 1.05,
+    "velAtaque": 1.08
+   },
+   "prefixo": "selo1_",
+   "animEntrada": "selo1_transformar",
+   "quadrosEntrada": 48,
+   "invencivelEntrada": 48,
+   "animSaida": "selo1_fim",
+   "quadrosSaida": 30,
+   "cor": "#6a46b0",
+   "fx": null,
+   "chakraCheio": false,
+   "dicaFim": "As marcas do selo recuaram",
+   "golpes": {
+    "ataque1": {
+     "base": "ataque1",
+     "nome": "Socos de seis braços",
+     "anim": "selo1_c1",
+     "dano": 25,
+     "proximo": "ataque2",
+     "derruba": false,
+     "lanca": null,
+     "fxAcerto": "kido_acerto"
+    },
+    "ataque2": {
+     "base": "ataque2",
+     "nome": "Socos cruzados",
+     "anim": "selo1_c2",
+     "dano": 28,
+     "proximo": "ataque3",
+     "derruba": false,
+     "lanca": null,
+     "fxAcerto": "kido_acerto"
+    },
+    "ataque3": {
+     "base": "ataque3",
+     "nome": "Ganchos",
+     "anim": "selo1_c3",
+     "dano": 30,
+     "proximo": "ataque4",
+     "derruba": false,
+     "lanca": null,
+     "fxAcerto": "kido_acerto"
+    },
+    "ataque4": {
+     "base": "ataque2",
+     "nome": "Garra de teia",
+     "anim": "selo1_c4",
+     "dano": 28,
+     "proximo": "ataque5",
+     "derruba": false,
+     "lanca": null,
+     "fxAcerto": "kido_acerto"
+    },
+    "ataque5": {
+     "base": "ataque4",
+     "nome": "Chute giratório",
+     "anim": "selo1_c5",
+     "dano": 44,
+     "proximo": null,
+     "derruba": true,
+     "lanca": 200,
+     "empurrao": 40,
+     "pausa": 9,
+     "tremor": 0.01,
+     "fxAcerto": "kido_acerto"
+    }
+   },
+   "_nota": "Rodada 2 (2026-12-15, pedido do usuário): forma entre o normal e o Selo 2: as marcas do selo se espalham pela pele, corpo igual. Ativa com Defesa+Chakra, ↓ (o Selo 2 é ↓↓ e pode ser ligado direto do Selo 1). Tiras esperadas: selo1_transformar (48 q), selo1_fim (30 q), selo1_c1..c5 e, se quiser, selo1_parado/andar/correr/... com as marcas; sem elas valem as normais (FALLBACK_ANIM em Lutador.js).",
+   "semDesgaste": true
+  },
+  "selo2": {
+   "nome": "Selo Amaldiçoado 2",
+   "passos": [
+    "baixo",
+    "baixo"
+   ],
+   "comando": "{defesa}+{chakra}, {baixo}, {baixo}",
+   "vidaMaxima": 0.3,
+   "custoChakra": 40,
+   "duracao": 60,
+   "buffs": {
+    "danoFisico": 1.3,
+    "danoJutsu": 1.3,
+    "resistencia": 1.2,
+    "movimento": 1.12,
+    "velAtaque": 1.12
+   },
+   "prefixo": "selo2_",
+   "animEntrada": "transformar",
+   "quadrosEntrada": 72,
+   "invencivelEntrada": 72,
+   "cor": "#a07ad8",
+   "fx": null,
+   "chakraCheio": false,
+   "dicaFim": "O selo se acalmou",
+   "golpes": {
+    "ataque1": {
+     "nome": "Garra",
+     "anim": "selo2_c1",
+     "inicio": 5,
+     "ativo": 6,
+     "recuperacao": 19,
+     "dano": 26,
+     "empurrao": 5,
+     "caixa": {
+      "x": 10,
+      "largura": 50,
+      "profundidade": 22
+     },
+     "proximo": "ataque2",
+     "rastro": "soco",
+     "fxAcerto": "kido_acerto"
+    },
+    "ataque2": {
+     "nome": "Flecha rápida",
+     "anim": "selo2_c2",
+     "inicio": 15,
+     "ativo": 2,
+     "recuperacao": 9,
+     "dano": 0,
+     "empurrao": 5,
+     "caixa": null,
+     "proximo": "ataque3",
+     "flecha": {
+      "velocidade": 700,
+      "alcance": 460,
+      "altura": 75,
+      "saidaX": 25,
+      "faixa": 22,
+      "derruba": false,
+      "lanca": 0,
+      "empurrao": 10,
+      "escala": 0.8,
+      "dano": 26
+     },
+     "fxAcerto": "kido_acerto"
+    },
+    "ataque3": {
+     "nome": "Flecha dupla",
+     "anim": "selo2_c3",
+     "inicio": 15,
+     "ativo": 32,
+     "recuperacao": 17,
+     "dano": 0,
+     "empurrao": 8,
+     "atordoamento": 26,
+     "caixa": null,
+     "proximo": "ataque4",
+     "pausa": 6,
+     "flecha": {
+      "velocidade": 700,
+      "alcance": 460,
+      "altura": 75,
+      "saidaX": 25,
+      "faixa": 22,
+      "derruba": false,
+      "lanca": 0,
+      "empurrao": 10,
+      "escala": 0.8,
+      "dano": 22,
+      "tiros": [
+       0,
+       30
+      ]
+     },
+     "_nota": "Rodada 6: dois tiros retos, tiques 15 e 45 da tira.",
+     "fxAcerto": "kido_acerto"
+    },
+    "ataque4": {
+     "nome": "Roda de seis braços",
+     "anim": "selo2_c4",
+     "inicio": 4,
+     "ativo": 12,
+     "recuperacao": 14,
+     "dano": 30,
+     "acertos": 3,
+     "intervaloAcerto": 4,
+     "empurrao": 6,
+     "atordoamento": 24,
+     "caixa": {
+      "x": -6,
+      "largura": 64,
+      "profundidade": 24,
+      "alturaMax": 90
+     },
+     "proximo": "ataque5",
+     "pausa": 5,
+     "fxAcerto": "kido_acerto",
+     "rastro": "giro"
+    },
+    "ataque5": {
+     "nome": "Flecha alta",
+     "anim": "selo2_c5",
+     "inicio": 38,
+     "ativo": 2,
+     "recuperacao": 24,
+     "dano": 0,
+     "empurrao": 8,
+     "atordoamento": 28,
+     "caixa": null,
+     "proximo": "ataque6",
+     "pausa": 6,
+     "flecha": {
+      "velocidade": 700,
+      "alcance": 420,
+      "altura": 75,
+      "saidaX": 25,
+      "faixa": 22,
+      "derruba": false,
+      "lanca": 0,
+      "empurrao": 10,
+      "escala": 0.8,
+      "dano": 32,
+      "arco": true,
+      "atordoamento": 28
+     },
+     "_nota": "Rodada 6: tiro diagonal para cima no tique 38 que cai em arco no alvo.",
+     "fxAcerto": "kido_acerto"
+    },
+    "ataque6": {
+     "nome": "Flecha de ouro",
+     "anim": "selo2_c6",
+     "inicio": 17,
+     "ativo": 5,
+     "recuperacao": 15,
+     "dano": 0,
+     "derruba": true,
+     "empurrao": 44,
+     "lanca": 220,
+     "caixa": null,
+     "pausa": 9,
+     "fxGolpe": [],
+     "flecha": {
+      "velocidade": 700,
+      "alcance": 520,
+      "altura": 72,
+      "saidaX": 40,
+      "faixa": 22,
+      "dano": 52,
+      "derruba": true,
+      "lanca": 240,
+      "empurrao": 40,
+      "escala": 1.1
+     },
+     "fxAcerto": "kido_acerto"
+    },
+    "corrida": {
+     "nome": "Investida do Selo",
+     "anim": "selo2_corrida_ataque",
+     "inicio": 8,
+     "ativo": 10,
+     "recuperacao": 16,
+     "dano": 42,
+     "derruba": true,
+     "empurrao": 44,
+     "avanco": 26,
+     "caixa": {
+      "x": 8,
+      "largura": 56,
+      "profundidade": 22
+     },
+     "pausa": 7,
+     "fxAcerto": "kido_acerto"
+    },
+    "especial": {
+     "nome": "Kumosenkyū: Suzaku",
+     "anim": "selo2_arco",
+     "inicio": 61,
+     "ativo": 2,
+     "recuperacao": 22,
+     "dano": 0,
+     "tipoDano": "jutsu",
+     "custoChakra": 30,
+     "cooldown": 6,
+     "ganhoChakra": 0,
+     "caixa": null,
+     "superarmadura": true,
+     "flecha": {
+      "velocidade": 760,
+      "alcance": 620,
+      "altura": 75,
+      "saidaX": 60,
+      "faixa": 22,
+      "dano": 80,
+      "derruba": true,
+      "lanca": 240,
+      "empurrao": 40
+     }
+    },
+    "jutsu": {
+     "base": "jutsu",
+     "nome": "Flecha de ouro rápida",
+     "anim": "selo2_c2",
+     "inicio": 15,
+     "ativo": 2,
+     "recuperacao": 9,
+     "projetil": null,
+     "flecha": {
+      "velocidade": 700,
+      "alcance": 520,
+      "altura": 75,
+      "saidaX": 25,
+      "faixa": 22,
+      "derruba": false,
+      "lanca": 0,
+      "empurrao": 10,
+      "escala": 0.9,
+      "dano": 30
+     }
+    },
+    "sequencia": {
+     "base": "sequencia",
+     "nome": "Chuva de flechas",
+     "anim": "selo2_c5",
+     "inicio": 38,
+     "ativo": 2,
+     "recuperacao": 24,
+     "projetil": null,
+     "flecha": {
+      "velocidade": 700,
+      "alcance": 420,
+      "altura": 75,
+      "saidaX": 25,
+      "faixa": 22,
+      "derruba": false,
+      "lanca": 0,
+      "empurrao": 10,
+      "escala": 0.8,
+      "dano": 22,
+      "arco": true,
+      "leque": 3
+     },
+     "_nota": "Rodada 6: com a tira do tiro alto (selo2_c5): três flechas sobem e caem em arco sobre o alvo."
+    },
+    "sequencia_cima": {
+     "base": "sequencia_cima",
+     "anim": "selo2_aereo",
+     "inicio": 14,
+     "recuperacao": 20
+    },
+    "sequencia_baixo": {
+     "base": "sequencia_baixo",
+     "anim": "selo2_defesa",
+     "inicio": 10,
+     "recuperacao": 14
+    },
+    "sequencia_pulo": {
+     "base": "sequencia_pulo",
+     "anim": "selo2_corrida_ataque",
+     "inicio": 10,
+     "ativo": 20,
+     "recuperacao": 6,
+     "dano": 40,
+     "acertos": 3,
+     "intervaloAcerto": 8
+    },
+    "_nota_combo": "Rodada 2 (pedido do usuário): no Selo 2 a maioria do combo é à distância com o arco: c2, c3, c5 e c6 disparam flechas de ouro (Flecha de TecnicasKidomaru.js, atravessam); c1 (garra) e c4 (roda de braços) continuam corpo a corpo. As tiras selo2_c2/c3/c5/c6 precisam virar disparos de arco (o tiro sai no quadro `inicio`)."
+   },
+   "animSaida": "selo2_fim",
+   "quadrosSaida": 80,
+   "semDesgaste": true
+  }
+ },
+ "secretos": {
+  "aranha": {
+   "nome": "Invocação: Aranha Gigante",
+   "passos": [
+    "cima",
+    "baixo",
+    "jutsu"
+   ],
+   "comando": "{defesa}+{chakra}, {cima}, {baixo}, {jutsu}",
+   "secreto": true,
+   "tipo": "golpe",
+   "proibe": [
+    "selo2"
+   ],
+   "custoChakra": 60,
+   "cooldown": 90,
+   "golpe": "aranha",
+   "golpes": {
+    "aranha": {
+     "nome": "Invocação: Aranha Gigante",
+     "anim": "secreto",
+     "inicio": 36,
+     "ativo": 4,
+     "recuperacao": 44,
+     "dano": 0,
+     "tipoDano": "jutsu",
+     "ganhoChakra": 0,
+     "naoCopiavel": true,
+     "superarmadura": true,
+     "caixa": null,
+     "aranha": {
+      "distancia": 40,
+      "escala": 1.5,
+      "raioTeia": 90,
+      "alcance": 300,
+      "faixa": 60,
+      "danoTeia": 30,
+      "preso": 150,
+      "filhotes": 9,
+      "danoFilhote": 9,
+      "danoFinal": 40,
+      "fica": 600,
+      "ciclo": 100,
+      "filhotesCiclo": 5,
+      "anda": true,
+      "velocidade": 70,
+      "alcancePerto": 80,
+      "danoGarra": 24,
+      "teiaLonge": 150,
+      "recargaTeia": 150,
+      "recargaGarra": 50
+     },
+     "_nota": "Rodada 6: a aranha fica 10 s andando até o inimigo mais perto: garras (ataque1/ataque2) de perto, teia de longe."
+    }
+   },
+   "escurece": {
+    "alpha": 0.6
+   }
+  },
+  "flecha_guiada": {
+   "nome": "Kumosenkyū: Flecha Carregada",
+   "passos": [
+    "cima",
+    "cima",
+    "jutsu"
+   ],
+   "comando": "{defesa}+{chakra}, {cima}, {cima}, {jutsu} (no Selo 2)",
+   "secreto": true,
+   "tipo": "golpe",
+   "requer": [
+    "selo2"
+   ],
+   "custoChakra": 60,
+   "cooldown": 90,
+   "golpe": "flecha_guiada",
+   "golpes": {
+    "flecha_guiada": {
+     "nome": "Flecha Guiada",
+     "anim": "selo2_secreto",
+     "inicio": 10,
+     "ativo": 125,
+     "recuperacao": 11,
+     "dano": 0,
+     "tipoDano": "jutsu",
+     "ganhoChakra": 0,
+     "naoCopiavel": true,
+     "superarmadura": true,
+     "caixa": null,
+     "flechaCarregada": {
+      "carga": 120,
+      "dano": 170,
+      "faixa": 110,
+      "alcance": 1500,
+      "raioExplosao": 220,
+      "danoExplosao": 100,
+      "lanca": 340,
+      "escala": 3.2,
+      "solta": 131,
+      "velocidade": 1150,
+      "altura": 75,
+      "saidaX": 25
+     },
+     "_nota": "Rodada 6 (pedido: muito mais grandioso): puxa a corda q2-17 (t10-85), carga automática até o t126, solta no t131 (q19); tela 72% escura; flecha 3,2x que atravessa ~1500 px (quase a fase) em linha e explode no fim."
+    }
+   },
+   "escurece": {
+    "alpha": 0.72
+   }
+  }
+ },
+ "ia": {
+  "_nota": "Repertório como inimigo: ágil, fica longe, prende com teia e atira ouro.",
+  "tipo": "agressivo",
+  "reacao": 480,
+  "distancia": 44,
+  "distanciaTiro": 170,
+  "chanceJutsu": 0.2,
+  "chanceDefesa": 0.2,
+  "comboMax": 4,
+  "custoChakra": 0.5,
+  "repertorio": [
+   {
+    "golpe": "especial",
+    "dist": [
+     90,
+     250
+    ],
+    "alinhado": 16,
+    "chance": 0.4,
+    "recarga": 6,
+    "condicao": "alvoLivre"
+   },
+   {
+    "golpe": "jutsu",
+    "dist": [
+     110,
+     300
+    ],
+    "alinhado": 18,
+    "chance": 0.4,
+    "recarga": 3,
+    "reposiciona": 0.5
+   },
+   {
+    "golpe": "sequencia",
+    "dist": [
+     80,
+     300
+    ],
+    "alinhado": 30,
+    "chance": 0.3,
+    "recarga": 5
+   },
+   {
+    "golpe": "sequencia_cima",
+    "dist": [
+     40,
+     150
+    ],
+    "alinhado": 18,
+    "chance": 0.25,
+    "recarga": 5
+   },
+   {
+    "golpe": "sequencia_baixo",
+    "dist": [
+     0,
+     160
+    ],
+    "chance": 0.15,
+    "recarga": 15
+   },
+   {
+    "golpe": "sequencia_pulo",
+    "dist": [
+     50,
+     120
+    ],
+    "alinhado": 14,
+    "chance": 0.3,
+    "recarga": 4,
+    "condicao": "alvoPreso"
+   }
+  ]
+ },
+ "comoChefe": {
+  "_nota": "Chefe (Quarteto do Som). Aos 30% vira o Selo 2 e volta com a vida cheia (`ia.segundaForma`, IAInimigo.js).",
+  "atributos": {
+   "vida": 1300,
+   "chakra": 170,
+   "regenChakra": 10
+  },
+  "ia": {
+   "segundaForma": {
+    "vida": 0.3,
+    "forma": "selo2",
+    "curaTotal": true
+   },
+   "reacao": 440
+  },
+  "golpes": {
+   "sequencia": {
+    "aviso": {
+     "quadros": 16,
+     "pisca": true
+    }
+   }
+  }
+ },
+ "_nota_rodada6": "Frente 4, 2026-12-16: tiras novas (teia, kunai_ouro, chuva_ouro, arco do Selo 2 c2/c3/c5, selo2_secreto, selo2_fim) e aranha que caça por 10 s."
+}

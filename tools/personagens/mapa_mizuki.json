@@ -1,0 +1,699 @@
+{
+ "_sobre": "mizuki no estilo do Naruto (2026-12-04): quadros n<anim>_<k> (tela 192x176, pés y=166) redesenhados por esqueleto a partir das animações antigas. Montar: python tools/personagens/montar_soltos.py mizuki --json. Mapa antigo em mapa_mizuki_antigo.json",
+ "_quadro": {
+  "largura": 224,
+  "altura": 136,
+  "chao": 132,
+  "centroBruto": 80,
+  "peBruto": 166,
+  "semVermelho": false,
+  "semAmarelo": false
+ },
+ "parado": {
+  "quadros": [
+   [
+    "nparado",
+    0
+   ],
+   [
+    "nparado",
+    1
+   ],
+   [
+    "nparado",
+    2
+   ],
+   [
+    "nparado",
+    3
+   ],
+   [
+    "nparado",
+    4
+   ],
+   [
+    "nparado",
+    5
+   ],
+   [
+    "nparado",
+    6
+   ],
+   [
+    "nparado",
+    7
+   ]
+  ],
+  "fps": 6,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "andar": {
+  "quadros": [
+   [
+    "nandar",
+    0
+   ],
+   [
+    "nandar",
+    1
+   ],
+   [
+    "nandar",
+    2
+   ],
+   [
+    "nandar",
+    3
+   ],
+   [
+    "nandar",
+    5
+   ],
+   [
+    "nandar",
+    6
+   ],
+   [
+    "nandar",
+    7
+   ]
+  ],
+  "fps": 10,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "ataque12_gpt",
+    1
+   ],
+   [
+    "ataque12_gpt",
+    2
+   ],
+   [
+    "ataque12_gpt",
+    3
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "segurar": {
+   "1": 17
+  },
+  "chao": "fixo",
+  "_nota": "2026-12-07 combo próprio: gancho baixo no estômago (ChatGPT 274)"
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "ataque12_gpt",
+    4
+   ],
+   [
+    "ataque12_gpt",
+    5
+   ],
+   [
+    "ataque12_gpt",
+    6
+   ],
+   [
+    "ataque12_gpt",
+    7
+   ]
+  ],
+  "fps": 15,
+  "repetir": false,
+  "segurar": {
+   "2": 33
+  },
+  "chao": "fixo",
+  "_nota": "2026-12-07 combo próprio: agarra e joelhada (ChatGPT 274)"
+ },
+ "jutsu": {
+  "quadros": [
+   [
+    "jutsu_r2_gpt",
+    0
+   ],
+   [
+    "jutsu_r2_gpt",
+    1
+   ],
+   [
+    "jutsu_r2_gpt",
+    2
+   ],
+   [
+    "jutsu_r2_gpt",
+    3
+   ],
+   [
+    "jutsu_r2_gpt",
+    4
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "fixo",
+  "segurar": {
+   "3": 110,
+   "4": 120
+  },
+  "manterSoltos": true
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "defesa_r2_gpt",
+    1
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "fixo"
+ },
+ "dano": {
+  "quadros": [
+   [
+    "ndano",
+    0
+   ],
+   [
+    "ndano",
+    1
+   ],
+   [
+    "ndano",
+    2
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "caido": {
+  "quadros": [
+   [
+    "ncaido",
+    0
+   ],
+   [
+    "ncaido",
+    1
+   ],
+   [
+    "ncaido",
+    2
+   ]
+  ],
+  "fps": 9,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "nlevantando",
+    0
+   ],
+   [
+    "nlevantando",
+    1
+   ],
+   [
+    "nlevantando",
+    2
+   ],
+   [
+    "nlevantando",
+    3
+   ],
+   [
+    "nlevantando",
+    5
+   ],
+   [
+    "nlevantando",
+    6
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "npulo",
+    0
+   ],
+   [
+    "npulo",
+    1
+   ],
+   [
+    "npulo",
+    2
+   ],
+   [
+    "npulo",
+    3
+   ]
+  ],
+  "fps": 8,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "pouso": {
+  "quadros": [
+   [
+    "npouso",
+    0
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "ko": {
+  "quadros": [
+   [
+    "ncaido",
+    2
+   ]
+  ],
+  "fps": 1,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "combo_impiedoso": {
+  "quadros": [
+   [
+    "combo_impiedoso_gpt",
+    0
+   ],
+   [
+    "combo_impiedoso_gpt",
+    1
+   ],
+   [
+    "combo_impiedoso_gpt",
+    2
+   ],
+   [
+    "combo_impiedoso_gpt",
+    3
+   ],
+   [
+    "combo_impiedoso_gpt",
+    4
+   ],
+   [
+    "combo_impiedoso_gpt",
+    5
+   ],
+   [
+    "combo_impiedoso_gpt",
+    6
+   ],
+   [
+    "combo_impiedoso_gpt",
+    7
+   ],
+   [
+    "combo_impiedoso_gpt",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "fixo"
+ },
+ "pancada_fuma": {
+  "quadros": [
+   [
+    "pancada_fuma_r3_gpt",
+    0
+   ],
+   [
+    "pancada_fuma_r3_gpt",
+    1
+   ],
+   [
+    "pancada_fuma_r3_gpt",
+    2
+   ],
+   [
+    "pancada_fuma_r3_gpt",
+    3
+   ],
+   [
+    "pancada_fuma_r3_gpt",
+    4
+   ],
+   [
+    "pancada_fuma_r3_gpt",
+    5
+   ]
+  ],
+  "fps": 15,
+  "repetir": false,
+  "chao": "fixo",
+  "segurar": {
+   "3": 117,
+   "4": 50
+  },
+  "manterSoltos": true,
+  "_nota": "2026-12-07 rev. do usuário (shuriken das costas sumia, fraca): ChatGPT 265",
+  "altura": 168
+ },
+ "corte_brutal": {
+  "quadros": [
+   [
+    "corte_brutal_r3_gpt",
+    0
+   ],
+   [
+    "corte_brutal_r3_gpt",
+    1
+   ],
+   [
+    "corte_brutal_r3_gpt",
+    2
+   ],
+   [
+    "corte_brutal_r3_gpt",
+    3
+   ],
+   [
+    "corte_brutal_r3_gpt",
+    4
+   ],
+   [
+    "corte_brutal_r3_gpt",
+    5
+   ],
+   [
+    "corte_brutal_r3_gpt",
+    6
+   ]
+  ],
+  "fps": 18,
+  "repetir": false,
+  "chao": "fixo",
+  "segurar": {
+   "3": 100,
+   "4": 90,
+   "5": 60,
+   "6": 60
+  },
+  "manterSoltos": true,
+  "costasShuriken": [
+   1,
+   3,
+   4,
+   5
+  ]
+ },
+ "fuma_arco": {
+  "quadros": [
+   [
+    "fuma_arco_r2_gpt",
+    0
+   ],
+   [
+    "fuma_arco_r2_gpt",
+    1
+   ],
+   [
+    "fuma_arco_r2_gpt",
+    2
+   ],
+   [
+    "fuma_arco_r2_gpt",
+    3
+   ],
+   [
+    "fuma_arco_r2_gpt",
+    4
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "fixo",
+  "segurar": {
+   "4": 130
+  },
+  "manterSoltos": true,
+  "altura": 148,
+  "costasShuriken": [
+   3,
+   4
+  ]
+ },
+ "makibishi": {
+  "quadros": [
+   [
+    "makibishi_gpt",
+    0
+   ],
+   [
+    "makibishi_gpt",
+    1
+   ],
+   [
+    "makibishi_gpt",
+    2
+   ],
+   [
+    "makibishi_gpt",
+    3
+   ],
+   [
+    "makibishi_gpt",
+    4
+   ],
+   [
+    "makibishi_gpt",
+    5
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "fixo"
+ },
+ "fuma_dupla": {
+  "quadros": [
+   [
+    "fuma_dupla_r3_gpt",
+    0
+   ],
+   [
+    "fuma_dupla_r3_gpt",
+    1
+   ],
+   [
+    "fuma_dupla_r3_gpt",
+    2
+   ],
+   [
+    "fuma_dupla_r3_gpt",
+    3
+   ],
+   [
+    "fuma_dupla_r3_gpt",
+    4
+   ],
+   [
+    "fuma_dupla_r3_gpt",
+    5
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "fixo",
+  "segurar": {
+   "2": 120
+  },
+  "manterSoltos": true,
+  "altura": 148
+ },
+ "henge": {
+  "quadros": [
+   [
+    "henge_gpt",
+    0
+   ],
+   [
+    "henge_gpt",
+    1
+   ],
+   [
+    "henge_gpt",
+    2
+   ],
+   [
+    "henge_gpt",
+    3
+   ],
+   [
+    "henge_gpt",
+    4
+   ],
+   [
+    "henge_gpt",
+    5
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "fixo",
+  "segurar": {
+   "3": 200
+  }
+ },
+ "investida_selvagem": {
+  "quadros": [
+   [
+    "investida_selvagem_r2_gpt",
+    0
+   ],
+   [
+    "investida_selvagem_r2_gpt",
+    1
+   ],
+   [
+    "investida_selvagem_r2_gpt",
+    2
+   ],
+   [
+    "investida_selvagem_r2_gpt",
+    3
+   ],
+   [
+    "investida_selvagem_r2_gpt",
+    4
+   ],
+   [
+    "investida_selvagem_r2_gpt",
+    5
+   ],
+   [
+    "investida_selvagem_r2_gpt",
+    6
+   ]
+  ],
+  "fps": 15,
+  "repetir": false,
+  "chao": "fixo",
+  "segurar": {
+   "4": 30
+  },
+  "manterSoltos": true
+ },
+ "correr": {
+  "quadros": [
+   [
+    "correr_gpt",
+    1
+   ],
+   [
+    "correr_gpt",
+    2
+   ],
+   [
+    "correr_gpt",
+    3
+   ],
+   [
+    "correr_gpt",
+    4
+   ],
+   [
+    "correr_gpt",
+    5
+   ],
+   [
+    "correr_gpt",
+    6
+   ]
+  ],
+  "fps": 13,
+  "repetir": true,
+  "chao": "fixo"
+ },
+ "aereo": {
+  "quadros": [
+   [
+    "aereo_gpt",
+    3
+   ],
+   [
+    "aereo_gpt",
+    4
+   ],
+   [
+    "aereo_gpt",
+    5
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "fixo",
+  "segurar": {
+   "1": 120
+  }
+ },
+ "carregar": {
+  "quadros": [
+   [
+    "carregar_vitoria_gpt",
+    2
+   ],
+   [
+    "carregar_vitoria_gpt",
+    3
+   ],
+   [
+    "carregar_vitoria_gpt",
+    4
+   ]
+  ],
+  "fps": 6,
+  "repetir": true,
+  "chao": "fixo",
+  "segurar": {
+   "2": 170
+  }
+ },
+ "vitoria": {
+  "quadros": [
+   [
+    "vitoria_r2_gpt",
+    0
+   ],
+   [
+    "vitoria_r2_gpt",
+    1
+   ],
+   [
+    "vitoria_r2_gpt",
+    2
+   ],
+   [
+    "vitoria_r2_gpt",
+    3
+   ]
+  ],
+  "fps": 6,
+  "repetir": false,
+  "chao": "fixo",
+  "segurar": {
+   "3": 500
+  }
+ }
+}

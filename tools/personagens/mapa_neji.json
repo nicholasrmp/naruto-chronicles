@@ -1,0 +1,1091 @@
+{
+ "_sobre": "Neji Hyūga (2026-12-13): guarda única do ChatGPT (folha 283) + básicos do PixelLab (pixminimax a partir do quadro 0 da guarda, 160x128, pé y=120, centro x=72). Brutos em assets/characters/neji/_referencia/quadros. Jobs: efeitos personagens/neji/pl/jobs.txt",
+ "_quadro": {
+  "largura": 160,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 72,
+  "peBruto": 120
+ },
+ "parado": {
+  "quadros": [
+   [
+    "guarda",
+    0
+   ],
+   [
+    "guarda",
+    1
+   ],
+   [
+    "guarda",
+    2
+   ],
+   [
+    "guarda",
+    3
+   ]
+  ],
+  "fps": 5,
+  "repetir": true,
+  "escala": 1.15
+ },
+ "andar": {
+  "quadros": [
+   [
+    "andar_v2",
+    1
+   ],
+   [
+    "andar_v2",
+    2
+   ],
+   [
+    "andar_v2",
+    3
+   ],
+   [
+    "andar_v2",
+    4
+   ],
+   [
+    "andar_v2",
+    5
+   ],
+   [
+    "andar_v2",
+    6
+   ],
+   [
+    "andar_v2",
+    7
+   ],
+   [
+    "andar_v2",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": true,
+  "escala": 1.15
+ },
+ "correr": {
+  "quadros": [
+   [
+    "correr_v2",
+    2
+   ],
+   [
+    "correr_v2",
+    3
+   ],
+   [
+    "correr_v2",
+    4
+   ],
+   [
+    "correr_v2",
+    5
+   ],
+   [
+    "correr_v2",
+    6
+   ],
+   [
+    "correr_v2",
+    7
+   ],
+   [
+    "correr_v2",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": true,
+  "escala": 1.15
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "pulo",
+    1
+   ],
+   [
+    "pulo",
+    2
+   ],
+   [
+    "pulo",
+    3
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro",
+  "escala": 1.15
+ },
+ "pouso": {
+  "quadros": [
+   [
+    "pulo",
+    1
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "escala": 1.15
+ },
+ "aereo": {
+  "quadros": [
+   [
+    "aereo_v2",
+    3
+   ],
+   [
+    "aereo_v2",
+    5
+   ],
+   [
+    "aereo_v2",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "por_quadro",
+  "escala": 1.15
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "ataque1",
+    1
+   ],
+   [
+    "ataque1",
+    2
+   ],
+   [
+    "ataque1",
+    3
+   ],
+   [
+    "ataque1",
+    4
+   ],
+   [
+    "ataque1",
+    5
+   ],
+   [
+    "ataque1",
+    7
+   ],
+   [
+    "ataque1",
+    8
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "3": 67
+  },
+  "escala": 1.15
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "aereo",
+    1
+   ],
+   [
+    "aereo",
+    2
+   ],
+   [
+    "aereo",
+    3
+   ],
+   [
+    "aereo",
+    4
+   ],
+   [
+    "aereo",
+    1
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "segurar": {
+   "2": 83
+  },
+  "escala": 1.15
+ },
+ "ataque3": {
+  "quadros": [
+   [
+    "ataque3",
+    1
+   ],
+   [
+    "ataque3",
+    2
+   ],
+   [
+    "ataque3",
+    4
+   ],
+   [
+    "ataque3",
+    5
+   ],
+   [
+    "ataque3",
+    6
+   ],
+   [
+    "ataque3",
+    7
+   ],
+   [
+    "ataque3",
+    8
+   ]
+  ],
+  "fps": 18,
+  "repetir": false,
+  "segurar": {
+   "3": 67
+  },
+  "escala": 1.15
+ },
+ "ataque4": {
+  "quadros": [
+   [
+    "ataque4_v2",
+    1
+   ],
+   [
+    "ataque4_v2",
+    2
+   ],
+   [
+    "ataque4_v2",
+    3
+   ],
+   [
+    "ataque4_v2",
+    4
+   ],
+   [
+    "ataque4_v2",
+    5
+   ],
+   [
+    "ataque4_v2",
+    6
+   ],
+   [
+    "ataque4_v2",
+    8
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "segurar": {
+   "3": 100
+  },
+  "escala": 1.15
+ },
+ "corrida_ataque": {
+  "quadros": [
+   [
+    "corrida_ataque",
+    2
+   ],
+   [
+    "corrida_ataque",
+    3
+   ],
+   [
+    "corrida_ataque",
+    5
+   ],
+   [
+    "corrida_ataque",
+    6
+   ],
+   [
+    "corrida_ataque",
+    7
+   ],
+   [
+    "corrida_ataque",
+    8
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "segurar": {
+   "4": 83
+  },
+  "escala": 1.15
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "defesa",
+    3
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "escala": 1.15
+ },
+ "dano": {
+  "quadros": [
+   [
+    "dano_v2",
+    1
+   ],
+   [
+    "dano_v2",
+    2
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "escala": 1.15
+ },
+ "caido": {
+  "quadros": [
+   [
+    "dano_v2",
+    2
+   ],
+   [
+    "caidolimpo",
+    3
+   ],
+   [
+    "caidolimpo",
+    5
+   ],
+   [
+    "caidolimpo",
+    6
+   ],
+   [
+    "caidolimpo",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro",
+  "escala": 1.15
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "levantando",
+    1
+   ],
+   [
+    "levantando",
+    2
+   ],
+   [
+    "levantando",
+    3
+   ],
+   [
+    "levantando",
+    4
+   ],
+   [
+    "levantando",
+    5
+   ],
+   [
+    "levantando",
+    6
+   ],
+   [
+    "levantando",
+    7
+   ],
+   [
+    "levantando",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro",
+  "escala": 1.15
+ },
+ "ko": {
+  "quadros": [
+   [
+    "caidolimpo",
+    8
+   ]
+  ],
+  "fps": 1,
+  "repetir": false,
+  "chao": "por_quadro",
+  "escala": 1.15
+ },
+ "carregar": {
+  "quadros": [
+   [
+    "carregar",
+    2
+   ],
+   [
+    "carregar",
+    3
+   ],
+   [
+    "carregar",
+    4
+   ],
+   [
+    "carregar",
+    3
+   ]
+  ],
+  "fps": 8,
+  "repetir": true,
+  "escala": 1.15
+ },
+ "vitoria": {
+  "quadros": [
+   [
+    "vitoria",
+    2
+   ],
+   [
+    "vitoria",
+    3
+   ],
+   [
+    "vitoria",
+    4
+   ],
+   [
+    "vitoria",
+    5
+   ],
+   [
+    "vitoria",
+    6
+   ],
+   [
+    "vitoria",
+    7
+   ],
+   [
+    "vitoria",
+    8
+   ]
+  ],
+  "fps": 8,
+  "repetir": false,
+  "chao": "por_quadro",
+  "escala": 1.15
+ },
+ "jutsu": {
+  "quadros": [
+   [
+    "jutsu",
+    2
+   ],
+   [
+    "jutsu",
+    3
+   ],
+   [
+    "jutsu",
+    4
+   ],
+   [
+    "jutsu",
+    5
+   ],
+   [
+    "jutsu",
+    6
+   ],
+   [
+    "jutsu",
+    7
+   ],
+   [
+    "jutsu",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "segurar": {
+   "6": 200
+  },
+  "escala": 1.15
+ },
+ "especial": {
+  "quadros": [
+   [
+    "jutsu",
+    2
+   ],
+   [
+    "jutsu",
+    3
+   ],
+   [
+    "jutsu",
+    4
+   ],
+   [
+    "jutsu",
+    5
+   ],
+   [
+    "jutsu",
+    6
+   ],
+   [
+    "jutsu",
+    7
+   ],
+   [
+    "jutsu",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "segurar": {
+   "6": 200
+  },
+  "escala": 1.15
+ },
+ "_revisao": "2026-12-13: revisor de anatomia (APROVADO COM AJUSTES) -> andar/correr/dano refeitos (v2), queda sem o quadro invertido, aereo sem repetição, levantando/vitoria com pé na linha",
+ "kaiten": {
+  "quadros": [
+   [
+    "kaiten",
+    1
+   ],
+   [
+    "kaiten",
+    2
+   ],
+   [
+    "kaiten",
+    3
+   ],
+   [
+    "kaiten",
+    4
+   ],
+   [
+    "kaiten",
+    5
+   ],
+   [
+    "kaiten",
+    6
+   ],
+   [
+    "kaiten",
+    7
+   ],
+   [
+    "kaiten",
+    8
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "chao": "fixo",
+  "escala": 1.15
+ },
+ "palmas4": {
+  "quadros": [
+   [
+    "palmas4",
+    3
+   ],
+   [
+    "palmas4",
+    1
+   ],
+   [
+    "palmas4",
+    4
+   ],
+   [
+    "palmas4",
+    2
+   ],
+   [
+    "palmas4",
+    3
+   ],
+   [
+    "palmas4",
+    1
+   ],
+   [
+    "palmas4",
+    4
+   ],
+   [
+    "palmas4",
+    2
+   ],
+   [
+    "palmas4",
+    8
+   ]
+  ],
+  "fps": 18,
+  "repetir": false,
+  "chao": "fixo",
+  "escala": 1.15
+ },
+ "palmas16": {
+  "quadros": [
+   [
+    "palmas16",
+    3
+   ],
+   [
+    "palmas16",
+    1
+   ],
+   [
+    "palmas16",
+    4
+   ],
+   [
+    "palmas16",
+    2
+   ],
+   [
+    "palmas16",
+    5
+   ],
+   [
+    "palmas16",
+    6
+   ],
+   [
+    "palmas16",
+    3
+   ],
+   [
+    "palmas16",
+    7
+   ],
+   [
+    "palmas16",
+    4
+   ],
+   [
+    "palmas16",
+    1
+   ],
+   [
+    "palmas16",
+    5
+   ],
+   [
+    "palmas16",
+    2
+   ],
+   [
+    "palmas16",
+    8
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "chao": "fixo",
+  "escala": 1.15
+ },
+ "palma_ascendente": {
+  "quadros": [
+   [
+    "ascendente_v4",
+    1
+   ],
+   [
+    "ascendente_v4",
+    2
+   ],
+   [
+    "ascendente_v4",
+    3
+   ],
+   [
+    "ascendente_v4",
+    4
+   ],
+   [
+    "ascendente_v4",
+    5
+   ],
+   [
+    "ascendente_v4",
+    6
+   ],
+   [
+    "ascendente_v4",
+    8
+   ]
+  ],
+  "fps": 14,
+  "segurar": {
+   "4": 160
+  },
+  "repetir": false,
+  "chao": "fixo",
+  "escala": 1.15,
+  "deslocar": {
+   "3": [
+    0,
+    6
+   ],
+   "4": [
+    0,
+    7
+   ],
+   "5": [
+    0,
+    8
+   ]
+  }
+ },
+ "ruptura": {
+  "quadros": [
+   [
+    "ruptura_v2",
+    1
+   ],
+   [
+    "ruptura_v2",
+    2
+   ],
+   [
+    "ruptura_v2",
+    3
+   ],
+   [
+    "ruptura_v2",
+    4
+   ],
+   [
+    "ruptura_v2",
+    6
+   ],
+   [
+    "ruptura_v2",
+    8
+   ]
+  ],
+  "fps": 14,
+  "segurar": {
+   "3": 200
+  },
+  "repetir": false,
+  "chao": "fixo",
+  "escala": 1.15
+ },
+ "investida_trigramas": {
+  "quadros": [
+   [
+    "investida_v3",
+    1
+   ],
+   [
+    "investida_v3",
+    2
+   ],
+   [
+    "investida_v3",
+    3
+   ],
+   [
+    "investida_v3",
+    4
+   ],
+   [
+    "investida_v3",
+    5
+   ],
+   [
+    "investida_v3",
+    7
+   ],
+   [
+    "investida_v3",
+    8
+   ]
+  ],
+  "fps": 14,
+  "segurar": {
+   "3": 140
+  },
+  "repetir": false,
+  "chao": "fixo",
+  "escala": 1.15,
+  "ajusteX": -6
+ },
+ "kusho": {
+  "quadros": [
+   [
+    "kusho",
+    1
+   ],
+   [
+    "kusho",
+    2
+   ],
+   [
+    "kusho",
+    3
+   ],
+   [
+    "kusho",
+    4
+   ],
+   [
+    "kusho",
+    6
+   ],
+   [
+    "kusho",
+    8
+   ]
+  ],
+  "fps": 14,
+  "segurar": {
+   "3": 150
+  },
+  "repetir": false,
+  "chao": "fixo",
+  "escala": 1.15
+ },
+ "palmas64": {
+  "quadros": [
+   [
+    "palmas64_v2",
+    5
+   ],
+   [
+    "palmas64_v2",
+    2
+   ],
+   [
+    "palmas64_v2",
+    6
+   ],
+   [
+    "palmas64_v2",
+    9
+   ],
+   [
+    "palmas64_v2",
+    7
+   ],
+   [
+    "palmas64_v2",
+    3
+   ],
+   [
+    "palmas64_v2",
+    5
+   ],
+   [
+    "palmas64_v2",
+    10
+   ],
+   [
+    "palmas64_v2",
+    6
+   ],
+   [
+    "palmas64_v2",
+    2
+   ],
+   [
+    "palmas64_v2",
+    7
+   ],
+   [
+    "palmas64_v2",
+    9
+   ],
+   [
+    "palmas64_v2",
+    12
+   ],
+   [
+    "palmas64_v2",
+    11
+   ]
+  ],
+  "fps": 20,
+  "segurar": {
+   "13": 250
+  },
+  "repetir": false,
+  "chao": "fixo",
+  "escala": 1.15
+ },
+ "palmas128": {
+  "quadros": [
+   [
+    "palmas128_v2",
+    1
+   ],
+   [
+    "palmas128_v2",
+    3
+   ],
+   [
+    "palmas128_v2",
+    4
+   ],
+   [
+    "palmas128_v2",
+    6
+   ],
+   [
+    "palmas128_v2",
+    5
+   ],
+   [
+    "palmas128_v2",
+    10
+   ],
+   [
+    "palmas128_v2",
+    7
+   ],
+   [
+    "palmas128_v2",
+    3
+   ],
+   [
+    "palmas128_v2",
+    8
+   ],
+   [
+    "palmas128_v2",
+    6
+   ],
+   [
+    "palmas128_v2",
+    9
+   ],
+   [
+    "palmas128_v2",
+    11
+   ],
+   [
+    "palmas128_v2",
+    5
+   ],
+   [
+    "palmas128_v2",
+    12
+   ]
+  ],
+  "fps": 22,
+  "segurar": {
+   "13": 300
+  },
+  "repetir": false,
+  "chao": "fixo",
+  "escala": 1.15
+ },
+ "_tamanho": "2026-12-13: escala 1.15 em todas as tiras (usuário: \"o Neji está menor que os outros ninjas jovens\"); anda com ~86 px, Naruto 84.",
+ "byakugan": {
+  "quadros": [
+   [
+    "byakugan",
+    1
+   ],
+   [
+    "byakugan",
+    2
+   ],
+   [
+    "byakugan",
+    3
+   ],
+   [
+    "byakugan",
+    4
+   ],
+   [
+    "byakugan",
+    6
+   ],
+   [
+    "byakugan",
+    8
+   ]
+  ],
+  "fps": 12,
+  "segurar": {
+   "3": 450
+  },
+  "repetir": false,
+  "chao": "fixo",
+  "escala": 1.15
+ },
+ "palmas_final": {
+  "quadros": [
+   [
+    "investida_v3",
+    2
+   ],
+   [
+    "investida_v3",
+    3
+   ],
+   [
+    "investida_v3",
+    4
+   ],
+   [
+    "investida_v3",
+    5
+   ],
+   [
+    "investida_v3",
+    7
+   ],
+   [
+    "investida_v3",
+    8
+   ]
+  ],
+  "fps": 16,
+  "segurar": {
+   "2": 260
+  },
+  "repetir": false,
+  "chao": "fixo",
+  "escala": 1.15,
+  "ajusteX": -6
+ }
+}

@@ -1,0 +1,9 @@
+{
+  "_sobre": "Boneco de treino (objeto: não anda nem ataca). Quadros soltos em assets/characters/boneco_treino/_referencia/quadros/. Montar: python tools/personagens/montar_soltos.py boneco_treino --json. Os quadros dano_1/2 e caido_1/2 têm clarão e faíscas amarelas por cima das cordas douradas e não são usados.",
+  "_quadro": { "largura": 160, "altura": 128, "chao": 124, "centroBruto": 88, "peBruto": 150, "semAmarelo": false },
+  "parado": { "quadros": [["dano", 0]], "fps": 1, "repetir": false },
+  "dano": { "quadros": [["dano", 3], ["dano", 0]], "fps": 8, "repetir": false, "apagar": { "0": [[62, 125, 72, 143]] } },
+  "caido": { "quadros": [["dano", 3], ["caido", 3], ["caido", 5], ["caido", 8]], "fps": 10, "repetir": false, "chao": "por_quadro", "apagar": { "0": [[62, 125, 72, 143]] } },
+  "ko": { "quadros": [["caido", 8]], "fps": 1, "repetir": false, "chao": "por_quadro" },
+  "levantando": { "quadros": [["caido", 8], ["caido", 5], ["caido", 3], ["dano", 3], ["dano", 0]], "fps": 10, "repetir": false, "chao": "por_quadro", "apagar": { "3": [[62, 125, 72, 143]] } }
+}

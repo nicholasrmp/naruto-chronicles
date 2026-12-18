@@ -1,0 +1,1306 @@
+{
+  "id": "choji",
+  "_nota": "Frente 4 (2026-12-13): Chōji jogável (DESIGN_v0.2 §4.11). Técnicas em src/combat/TecnicasChoji.js (Nikudan guiado, Baika, braço gigante, asas). Pílulas em sequência (verde → amarela → vermelha/Borboleta), uma vez por fase cada. Sem secreto. Tempos medidos nas tiras (nota choji_arte_para_frente4.md).",
+  "atributos": {
+    "vida": 1100,
+    "ataque": 106,
+    "defesa": 24,
+    "velocidade": 100,
+    "chakra": 100,
+    "regenChakra": 4
+  },
+  "golpes": {
+    "ataque1": {
+      "nome": "Soco Akimichi",
+      "anim": "ataque1",
+      "inicio": 2,
+      "ativo": 6,
+      "recuperacao": 13,
+      "dano": 22,
+      "empurrao": 3,
+      "caixa": {
+        "x": 10,
+        "largura": 40,
+        "profundidade": 20
+      },
+      "proximo": "ataque2"
+    },
+    "ataque2": {
+      "nome": "Soco Pesado",
+      "anim": "ataque2",
+      "inicio": 2,
+      "ativo": 8,
+      "recuperacao": 14,
+      "dano": 26,
+      "empurrao": 4,
+      "caixa": {
+        "x": 10,
+        "largura": 44,
+        "profundidade": 20
+      },
+      "proximo": "ataque3"
+    },
+    "ataque3": {
+      "nome": "Barrigada",
+      "anim": "ataque3",
+      "inicio": 4,
+      "ativo": 10,
+      "recuperacao": 16,
+      "dano": 38,
+      "empurrao": 38,
+      "derruba": true,
+      "pausa": 6,
+      "caixa": {
+        "x": 12,
+        "largura": 46,
+        "profundidade": 20,
+        "alturaMax": 80
+      }
+    },
+    "corrida": {
+      "nome": "Investida de Ombro",
+      "anim": "corrida_ataque",
+      "inicio": 2,
+      "ativo": 12,
+      "recuperacao": 12,
+      "dano": 40,
+      "avanco": 30,
+      "derruba": true,
+      "empurrao": 40,
+      "caixa": {
+        "x": 8,
+        "largura": 46,
+        "profundidade": 20
+      }
+    },
+    "aereo": {
+      "nome": "Queda Pesada",
+      "anim": "aereo",
+      "inicio": 18,
+      "ativo": 12,
+      "recuperacao": 3,
+      "dano": 34,
+      "derruba": true,
+      "caixa": {
+        "x": 4,
+        "largura": 46,
+        "profundidade": 20,
+        "alturaMax": 80
+      }
+    },
+    "especial": {
+      "nome": "Esmagamento Akimichi",
+      "anim": "esmagamento",
+      "inicio": 20,
+      "ativo": 6,
+      "recuperacao": 20,
+      "dano": 52,
+      "custoChakra": 15,
+      "cooldown": 3,
+      "tipoDano": "fisico",
+      "derruba": true,
+      "empurrao": 40,
+      "empurraRadial": true,
+      "lanca": 240,
+      "pausa": 7,
+      "tremor": 0.014,
+      "ganhoChakra": 0,
+      "fxAcerto": false,
+      "caixa": {
+        "x": -30,
+        "largura": 100,
+        "profundidade": 26,
+        "alturaMax": 50
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:rachadura",
+          "quadro": 20,
+          "x": 34,
+          "y": 0,
+          "chao": true,
+          "escala": 1
+        },
+        {
+          "chave": "fx:onda_choque",
+          "quadro": 20,
+          "x": 34,
+          "y": 0,
+          "chao": true,
+          "escala": 1.1
+        }
+      ]
+    },
+    "jutsu": {
+      "nome": "Nikudan Sensha",
+      "anim": "nikudan_entrada",
+      "animFinal": {
+        "em": 18,
+        "anim": "nikudan_rolar"
+      },
+      "inicio": 18,
+      "ativo": 180,
+      "recuperacao": 10,
+      "dano": 0,
+      "custoChakra": 20,
+      "cooldown": 5,
+      "tipoDano": "fisico",
+      "ganhoChakra": 0,
+      "superarmadura": true,
+      "naoCopiavel": true,
+      "caixa": null,
+      "nikudan": {
+        "velocidade": 230,
+        "duracao": 180,
+        "dano": 30,
+        "intervalo": 20
+      }
+    },
+    "sequencia": {
+      "nome": "Combo Akimichi",
+      "anim": "combo_akimichi",
+      "inicio": 2,
+      "ativo": 34,
+      "recuperacao": 11,
+      "dano": 40,
+      "custoChakra": 10,
+      "cooldown": 3,
+      "tipoDano": "fisico",
+      "acertos": 5,
+      "temposAcerto": [
+        2,
+        6,
+        17,
+        25,
+        35
+      ],
+      "parcial": {
+        "dano": 14
+      },
+      "empurraoParcial": 2,
+      "derruba": true,
+      "empurrao": 42,
+      "avanco": 16,
+      "pausa": 5,
+      "ganhoChakra": 0,
+      "caixa": {
+        "x": 6,
+        "largura": 52,
+        "profundidade": 20,
+        "alturaMax": 80
+      }
+    },
+    "sequencia_cima": {
+      "nome": "Bubun Baika: Punho Gigante",
+      "anim": "bubun_punho",
+      "inicio": 17,
+      "ativo": 16,
+      "recuperacao": 22,
+      "dano": 50,
+      "custoChakra": 20,
+      "cooldown": 4,
+      "tipoDano": "fisico",
+      "derruba": true,
+      "lanca": 420,
+      "empurrao": 30,
+      "pausa": 8,
+      "tremor": 0.012,
+      "ganhoChakra": 0,
+      "naoCopiavel": true,
+      "caixa": {
+        "x": 20,
+        "largura": 75,
+        "profundidade": 24,
+        "alturaMax": 80
+      }
+    },
+    "sequencia_baixo": {
+      "nome": "Salto e Esmagamento",
+      "anim": "salto_esmagamento",
+      "inicio": 20,
+      "ativo": 6,
+      "recuperacao": 18,
+      "dano": 55,
+      "custoChakra": 15,
+      "cooldown": 3,
+      "tipoDano": "fisico",
+      "derruba": true,
+      "empurrao": 40,
+      "empurraRadial": true,
+      "lanca": 260,
+      "pausa": 7,
+      "tremor": 0.016,
+      "ganhoChakra": 0,
+      "fxAcerto": false,
+      "caixa": {
+        "x": -40,
+        "largura": 90,
+        "profundidade": 26,
+        "alturaMax": 50
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:onda_choque",
+          "quadro": 20,
+          "x": 4,
+          "y": 0,
+          "chao": true,
+          "escala": 1.2
+        }
+      ]
+    },
+    "sequencia_pulo": {
+      "nome": "Nikudan Hari Sensha",
+      "anim": "nikudan_entrada",
+      "animFinal": {
+        "em": 18,
+        "anim": "nikudan_hari_rolar"
+      },
+      "inicio": 18,
+      "ativo": 150,
+      "recuperacao": 10,
+      "dano": 0,
+      "custoChakra": 30,
+      "cooldown": 6,
+      "tipoDano": "fisico",
+      "ganhoChakra": 0,
+      "superarmadura": true,
+      "naoCopiavel": true,
+      "caixa": null,
+      "nikudan": {
+        "velocidade": 250,
+        "duracao": 150,
+        "dano": 42,
+        "intervalo": 16,
+        "espinhos": true,
+        "lanca": 340
+      }
+    },
+    "sequencia_cima_pulo": {
+      "nome": "Bubun Baika: Braço que Varre",
+      "anim": "bubun_varrer",
+      "inicio": 17,
+      "ativo": 10,
+      "recuperacao": 23,
+      "dano": 48,
+      "custoChakra": 25,
+      "cooldown": 5,
+      "tipoDano": "fisico",
+      "derruba": true,
+      "lanca": 300,
+      "empurrao": 50,
+      "pausa": 7,
+      "tremor": 0.012,
+      "ganhoChakra": 0,
+      "naoCopiavel": true,
+      "caixa": {
+        "x": 10,
+        "largura": 76,
+        "profundidade": 34,
+        "alturaMax": 110
+      }
+    },
+    "sequencia_baixo_pulo": {
+      "nome": "Baika no Jutsu",
+      "anim": "jutsu",
+      "animTroca": [
+        {
+          "quadro": 14,
+          "anim": "ataque1"
+        },
+        {
+          "quadro": 36,
+          "anim": "ataque2"
+        },
+        {
+          "quadro": 62,
+          "anim": "salto_esmagamento"
+        }
+      ],
+      "inicio": 17,
+      "ativo": 66,
+      "recuperacao": 23,
+      "dano": 80,
+      "custoChakra": 40,
+      "cooldown": 10,
+      "tipoDano": "fisico",
+      "acertos": 3,
+      "temposAcerto": [
+        17,
+        40,
+        82
+      ],
+      "parcial": {
+        "dano": 34
+      },
+      "empurraoParcial": 14,
+      "derruba": true,
+      "lanca": 380,
+      "empurrao": 60,
+      "empurraRadial": true,
+      "pausa": 9,
+      "tremor": 0.02,
+      "superarmadura": true,
+      "ganhoChakra": 0,
+      "naoCopiavel": true,
+      "caixa": {
+        "x": -50,
+        "largura": 170,
+        "profundidade": 32,
+        "alturaMax": 180
+      },
+      "baika": {
+        "escala": 2
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:onda_choque",
+          "quadro": 82,
+          "x": 10,
+          "y": 0,
+          "chao": true,
+          "escala": 2
+        }
+      ]
+    }
+  },
+  "amplificacoes": {
+    "pilula_verde": {
+      "nome": "Pílula Verde",
+      "passos": [],
+      "comando": "{defesa}+{chakra}",
+      "custoChakra": 10,
+      "duracao": 30,
+      "cooldown": 1,
+      "umaVezPorFase": true,
+      "marcas": [
+        "pilula"
+      ],
+      "buffs": {
+        "danoFisico": 1.2,
+        "resistencia": 1.1
+      },
+      "fxAura": {
+        "chave": "fx:choji_pilula_verde",
+        "alpha": 0.95
+      },
+      "fx": null,
+      "labaredas": false,
+      "cor": "#3fbf4a",
+      "animEntrada": "comer_pilula",
+      "quadrosEntrada": 57,
+      "golpes": {
+        "ataque1": {
+          "nome": "Soco pesado do Espinafre",
+          "anim": "verde_c1",
+          "inicio": 17,
+          "ativo": 9,
+          "recuperacao": 8,
+          "dano": 24,
+          "empurrao": 6,
+          "caixa": {
+            "x": 8,
+            "largura": 52,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "proximo": "ataque2"
+        },
+        "ataque2": {
+          "nome": "Barrigada",
+          "anim": "verde_c2",
+          "inicio": 17,
+          "ativo": 9,
+          "recuperacao": 8,
+          "dano": 26,
+          "empurrao": 8,
+          "caixa": {
+            "x": 2,
+            "largura": 56,
+            "profundidade": 18,
+            "alturaMax": 80
+          },
+          "proximo": "ataque3"
+        },
+        "ataque3": {
+          "nome": "Gancho do Espinafre",
+          "anim": "verde_c3",
+          "inicio": 9,
+          "ativo": 8,
+          "recuperacao": 13,
+          "dano": 26,
+          "empurrao": 5,
+          "caixa": {
+            "x": 6,
+            "largura": 52,
+            "profundidade": 16,
+            "alturaMax": 100
+          },
+          "proximo": "ataque4"
+        },
+        "ataque4": {
+          "nome": "Chute empurrão",
+          "anim": "verde_c4",
+          "inicio": 13,
+          "ativo": 8,
+          "recuperacao": 9,
+          "dano": 28,
+          "empurrao": 10,
+          "caixa": {
+            "x": 4,
+            "largura": 58,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "proximo": "ataque5"
+        },
+        "ataque5": {
+          "nome": "Martelo duplo do Espinafre",
+          "anim": "verde_c5",
+          "inicio": 15,
+          "ativo": 12,
+          "recuperacao": 10,
+          "dano": 54,
+          "derruba": true,
+          "empurrao": 40,
+          "pausa": 10,
+          "tremor": 0.02,
+          "caixa": {
+            "x": 6,
+            "largura": 60,
+            "profundidade": 18,
+            "alturaMax": 90
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:onda_choque",
+              "quando": "acerto",
+              "x": 46,
+              "chao": true
+            }
+          ]
+        }
+      }
+    },
+    "pilula_amarela": {
+      "nome": "Pílula Amarela",
+      "passos": [
+        "baixo"
+      ],
+      "comando": "{defesa}+{chakra}, {baixo}",
+      "requerUsado": [
+        "pilula_verde"
+      ],
+      "vidaMaxima": 0.6,
+      "custoChakra": 20,
+      "duracao": 45,
+      "cooldown": 1,
+      "umaVezPorFase": true,
+      "marcas": [
+        "pilula"
+      ],
+      "buffs": {
+        "danoFisico": 1.4,
+        "resistencia": 1.2,
+        "movimento": 1.1
+      },
+      "fxAura": {
+        "chave": "fx:choji_pilula_amarela",
+        "alpha": 0.95
+      },
+      "fx": null,
+      "labaredas": false,
+      "cor": "#f2c230",
+      "animEntrada": "comer_pilula",
+      "quadrosEntrada": 57,
+      "golpes": {
+        "ataque1": {
+          "nome": "Soco da pílula amarela",
+          "anim": "amarela_c1",
+          "inicio": 19,
+          "ativo": 7,
+          "recuperacao": 4,
+          "dano": 24,
+          "empurrao": 4,
+          "caixa": {
+            "x": 8,
+            "largura": 52,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "proximo": "ataque2"
+        },
+        "ataque2": {
+          "nome": "Ombrada",
+          "anim": "amarela_c2",
+          "inicio": 17,
+          "ativo": 9,
+          "recuperacao": 8,
+          "dano": 26,
+          "empurrao": 6,
+          "caixa": {
+            "x": 2,
+            "largura": 56,
+            "profundidade": 18,
+            "alturaMax": 80
+          },
+          "proximo": "ataque3"
+        },
+        "ataque3": {
+          "nome": "Gancho subindo",
+          "anim": "amarela_c3",
+          "inicio": 9,
+          "ativo": 9,
+          "recuperacao": 8,
+          "dano": 26,
+          "empurrao": 3,
+          "atordoamento": 30,
+          "caixa": {
+            "x": 6,
+            "largura": 52,
+            "profundidade": 16,
+            "alturaMax": 100
+          },
+          "proximo": "ataque4"
+        },
+        "ataque4": {
+          "nome": "Backfist do punho crescido",
+          "anim": "amarela_c4",
+          "inicio": 17,
+          "ativo": 9,
+          "recuperacao": 8,
+          "dano": 30,
+          "empurrao": 8,
+          "caixa": {
+            "x": 4,
+            "largura": 78,
+            "profundidade": 20,
+            "alturaMax": 100
+          },
+          "proximo": "ataque5"
+        },
+        "ataque5": {
+          "nome": "Giro da pílula amarela",
+          "anim": "amarela_c5",
+          "inicio": 17,
+          "ativo": 9,
+          "recuperacao": 9,
+          "dano": 28,
+          "empurrao": 6,
+          "caixa": {
+            "x": -20,
+            "largura": 84,
+            "profundidade": 18,
+            "alturaMax": 90
+          },
+          "proximo": "ataque6"
+        },
+        "ataque6": {
+          "nome": "Expansão Parcial: punho gigante",
+          "anim": "amarela_c6",
+          "inicio": 20,
+          "ativo": 14,
+          "recuperacao": 10,
+          "dano": 60,
+          "derruba": true,
+          "empurrao": 60,
+          "pausa": 12,
+          "tremor": 0.024,
+          "caixa": {
+            "x": 4,
+            "largura": 96,
+            "profundidade": 24,
+            "alturaMax": 130
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:impacto_forte",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 1.2
+            },
+            {
+              "chave": "fx:onda_choque",
+              "quando": "acerto",
+              "x": 60,
+              "chao": true
+            }
+          ]
+        }
+      }
+    }
+  },
+  "transformacoes": {
+    "borboleta": {
+      "nome": "Pílula Vermelha: Borboleta",
+      "passos": [
+        "baixo",
+        "baixo"
+      ],
+      "comando": "{defesa}+{chakra}, {baixo}, {baixo}",
+      "requerUsado": [
+        "pilula_amarela"
+      ],
+      "vidaMaxima": 0.3,
+      "custoChakra": 40,
+      "duracao": 60,
+      "umaVezPorFase": true,
+      "marcas": [
+        "pilula"
+      ],
+      "buffs": {
+        "danoFisico": 1.8,
+        "resistencia": 1.15,
+        "movimento": 1.45,
+        "corrida": 1.1,
+        "salto": 1.1
+      },
+      "prefixo": "borboleta_",
+      "animEntrada": "borboleta_transformar",
+      "quadrosEntrada": 102,
+      "invencivelEntrada": 102,
+      "cor": "#5ab4ff",
+      "fx": null,
+      "chakraCheio": false,
+      "bolhas": false,
+      "dicaFim": "O efeito da pílula vermelha passou",
+      "exaustao": {
+        "duracao": 5,
+        "movimento": 0.5
+      },
+      "golpes": {
+        "ataque1": {
+          "nome": "Soco da Borboleta",
+          "anim": "borboleta_combo1",
+          "inicio": 1,
+          "ativo": 10,
+          "recuperacao": 14,
+          "dano": 20,
+          "empurrao": 3,
+          "caixa": {
+            "x": 8,
+            "largura": 48,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:choji_borboleta_punho_chakra",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 0.6
+            }
+          ],
+          "proximo": "ataque2"
+        },
+        "ataque2": {
+          "nome": "Chute frontal da Borboleta",
+          "anim": "borboleta_combo2",
+          "inicio": 11,
+          "ativo": 11,
+          "recuperacao": 8,
+          "dano": 22,
+          "empurrao": 4,
+          "caixa": {
+            "x": 6,
+            "largura": 54,
+            "profundidade": 16,
+            "alturaMax": 90
+          },
+          "surge": {
+            "quadro": 0,
+            "lado": "costas",
+            "distancia": 32,
+            "alcance": 200,
+            "qualquerLado": true,
+            "cores": [
+              "#5ab4ff",
+              "#ffffff"
+            ]
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:choji_borboleta_braco_chakra",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 56,
+              "escala": 0.6
+            }
+          ],
+          "proximo": "ataque3"
+        },
+        "ataque3": {
+          "nome": "Chute de costas duplo",
+          "anim": "borboleta_combo3",
+          "inicio": 4,
+          "ativo": 15,
+          "recuperacao": 7,
+          "dano": 12,
+          "acertos": 2,
+          "intervaloAcerto": 8,
+          "empurrao": 4,
+          "caixa": {
+            "x": 4,
+            "largura": 54,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:choji_borboleta_braco_chakra",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 56,
+              "escala": 0.6
+            }
+          ],
+          "proximo": "ataque4"
+        },
+        "corrida": {
+          "nome": "Investida da Borboleta",
+          "anim": "corrida_ataque",
+          "inicio": 2,
+          "ativo": 11,
+          "recuperacao": 13,
+          "dano": 60,
+          "avanco": 40,
+          "derruba": true,
+          "empurrao": 65,
+          "caixa": {
+            "x": 8,
+            "largura": 50,
+            "profundidade": 20,
+            "alturaMax": 90
+          },
+          "pausa": 11,
+          "tremor": 0.01,
+          "rastro": "soco",
+          "fxAcerto": "impacto_forte",
+          "fxAcertoMatiz": 180,
+          "fxAcertoEscala": 1.6
+        },
+        "aereo": {
+          "nome": "Queda da Borboleta",
+          "anim": "aereo",
+          "inicio": 8,
+          "ativo": 9,
+          "recuperacao": 5,
+          "dano": 48,
+          "derruba": true,
+          "caixa": {
+            "x": 4,
+            "largura": 50,
+            "profundidade": 20,
+            "alturaMax": 90
+          },
+          "pausa": 11,
+          "tremor": 0.01,
+          "fxAcerto": "impacto_forte",
+          "fxAcertoMatiz": 180,
+          "fxAcertoEscala": 1.6
+        },
+        "especial": {
+          "nome": "Explosão de Chakra",
+          "anim": "explosao",
+          "inicio": 18,
+          "ativo": 4,
+          "recuperacao": 16,
+          "dano": 72,
+          "custoChakra": 15,
+          "cooldown": 3,
+          "tipoDano": "fisico",
+          "derruba": true,
+          "lanca": 360,
+          "empurrao": 78,
+          "empurraRadial": true,
+          "pausa": 11,
+          "tremor": 0.024,
+          "ganhoChakra": 0,
+          "fxAcerto": false,
+          "caixa": {
+            "x": -70,
+            "largura": 140,
+            "profundidade": 34,
+            "alturaMax": 120
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:choji_chodan_impacto",
+              "quadro": 18,
+              "x": 0,
+              "y": 0,
+              "chao": true,
+              "escala": 0.6
+            }
+          ]
+        },
+        "jutsu": {
+          "nome": "Punho da Borboleta",
+          "anim": "punho",
+          "inicio": 14,
+          "ativo": 9,
+          "recuperacao": 12,
+          "dano": 84,
+          "custoChakra": 20,
+          "cooldown": 4,
+          "tipoDano": "fisico",
+          "derruba": true,
+          "lanca": 480,
+          "empurrao": 52,
+          "pausa": 12,
+          "tremor": 0.024,
+          "ganhoChakra": 0,
+          "naoCopiavel": true,
+          "caixa": {
+            "x": 20,
+            "largura": 120,
+            "profundidade": 26,
+            "alturaMax": 110
+          },
+          "bracoGigante": {
+            "chave": "fx:choji_borboleta_punho_chakra",
+            "de": 12,
+            "x": 62,
+            "y": 56
+          },
+          "fxAcerto": "impacto_forte",
+          "fxAcertoMatiz": 180,
+          "fxAcertoEscala": 1.6
+        },
+        "sequencia": {
+          "nome": "Cinco Socos e Explosão",
+          "anim": "cinco_socos",
+          "inicio": 2,
+          "ativo": 30,
+          "recuperacao": 5,
+          "dano": 60,
+          "custoChakra": 10,
+          "cooldown": 3,
+          "tipoDano": "fisico",
+          "acertos": 5,
+          "temposAcerto": [
+            2,
+            12,
+            24,
+            27,
+            30
+          ],
+          "parcial": {
+            "dano": 19
+          },
+          "empurraoParcial": 2,
+          "derruba": true,
+          "lanca": 380,
+          "empurrao": 65,
+          "pausa": 10,
+          "ganhoChakra": 0,
+          "caixa": {
+            "x": 8,
+            "largura": 56,
+            "profundidade": 20,
+            "alturaMax": 90
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:choji_chodan_impacto",
+              "quadro": 30,
+              "x": 52,
+              "y": 0,
+              "chao": true,
+              "escala": 0.45
+            }
+          ],
+          "tremor": 0.01,
+          "rastro": "soco",
+          "fxAcerto": "impacto_forte",
+          "fxAcertoMatiz": 180,
+          "fxAcertoEscala": 1.6
+        },
+        "sequencia_cima": {
+          "nome": "Punho Ascendente de Chakra",
+          "anim": "ataque3",
+          "inicio": 6,
+          "ativo": 5,
+          "recuperacao": 11,
+          "dano": 70,
+          "custoChakra": 15,
+          "cooldown": 3,
+          "tipoDano": "fisico",
+          "derruba": true,
+          "lanca": 560,
+          "empurrao": 10,
+          "pausa": 12,
+          "tremor": 0.021,
+          "ganhoChakra": 0,
+          "caixa": {
+            "x": 6,
+            "largura": 52,
+            "profundidade": 24,
+            "alturaMax": 130
+          },
+          "rastro": "subida",
+          "fxAcerto": "impacto_forte",
+          "fxAcertoMatiz": 180,
+          "fxAcertoEscala": 1.6
+        },
+        "sequencia_baixo": {
+          "nome": "Esmagamento de Chakra",
+          "anim": "esmagamento",
+          "inicio": 15,
+          "ativo": 4,
+          "recuperacao": 15,
+          "dano": 79,
+          "custoChakra": 15,
+          "cooldown": 3,
+          "tipoDano": "fisico",
+          "derruba": true,
+          "lanca": 300,
+          "empurrao": 65,
+          "empurraRadial": true,
+          "pausa": 11,
+          "tremor": 0.027,
+          "ganhoChakra": 0,
+          "fxAcerto": false,
+          "caixa": {
+            "x": -50,
+            "largura": 120,
+            "profundidade": 30,
+            "alturaMax": 60
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:rachadura",
+              "quadro": 15,
+              "x": 34,
+              "y": 0,
+              "chao": true,
+              "escala": 1.2
+            },
+            {
+              "chave": "fx:onda_choque",
+              "quadro": 15,
+              "x": 34,
+              "y": 0,
+              "chao": true,
+              "escala": 1.4
+            }
+          ]
+        },
+        "sequencia_pulo": {
+          "nome": "Investida Explosiva",
+          "anim": "corrida_ataque",
+          "inicio": 2,
+          "ativo": 11,
+          "recuperacao": 13,
+          "dano": 74,
+          "custoChakra": 20,
+          "cooldown": 4,
+          "tipoDano": "fisico",
+          "avanco": 70,
+          "invencivelAte": 6,
+          "derruba": true,
+          "lanca": 380,
+          "empurrao": 78,
+          "pausa": 11,
+          "ganhoChakra": 0,
+          "caixa": {
+            "x": 8,
+            "largura": 54,
+            "profundidade": 20,
+            "alturaMax": 100
+          },
+          "tremor": 0.01,
+          "rastro": "soco",
+          "fxAcerto": "impacto_forte",
+          "fxAcertoMatiz": 180,
+          "fxAcertoEscala": 1.6
+        },
+        "sequencia_cima_pulo": {
+          "nome": "Braços de Chakra",
+          "anim": "varrer",
+          "inicio": 8,
+          "ativo": 6,
+          "recuperacao": 11,
+          "dano": 72,
+          "custoChakra": 25,
+          "cooldown": 5,
+          "tipoDano": "fisico",
+          "derruba": true,
+          "lanca": 340,
+          "empurrao": 78,
+          "pausa": 11,
+          "tremor": 0.021,
+          "ganhoChakra": 0,
+          "naoCopiavel": true,
+          "caixa": {
+            "x": 0,
+            "largura": 140,
+            "profundidade": 36,
+            "alturaMax": 130
+          },
+          "bracoGigante": {
+            "chave": "fx:choji_borboleta_braco_chakra",
+            "de": 2,
+            "x": 14,
+            "y": 64
+          },
+          "fxAcerto": "impacto_forte",
+          "fxAcertoMatiz": 180,
+          "fxAcertoEscala": 1.6
+        },
+        "sequencia_baixo_pulo": {
+          "nome": "Chōdan Bakugeki",
+          "anim": "chodan",
+          "inicio": 22,
+          "ativo": 5,
+          "recuperacao": 16,
+          "dano": 144,
+          "custoChakra": 35,
+          "cooldown": 8,
+          "tipoDano": "fisico",
+          "derruba": true,
+          "lanca": 520,
+          "empurrao": 91,
+          "empurraRadial": true,
+          "pausa": 15,
+          "tremor": 0.036,
+          "superarmadura": true,
+          "ganhoChakra": 0,
+          "naoCopiavel": true,
+          "fxAcerto": false,
+          "caixa": {
+            "x": -30,
+            "largura": 150,
+            "profundidade": 40,
+            "alturaMax": 120
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:choji_chodan_impacto",
+              "quadro": 22,
+              "x": 42,
+              "y": 0,
+              "chao": true,
+              "escala": 1
+            }
+          ]
+        },
+        "ataque4": {
+          "nome": "Gancho da Borboleta",
+          "anim": "borboleta_combo4",
+          "inicio": 8,
+          "ativo": 3,
+          "recuperacao": 19,
+          "dano": 24,
+          "empurrao": 4,
+          "caixa": {
+            "x": 8,
+            "largura": 48,
+            "profundidade": 16,
+            "alturaMax": 100
+          },
+          "surge": {
+            "quadro": 0,
+            "lado": "costas",
+            "distancia": 32,
+            "alcance": 200,
+            "qualquerLado": true,
+            "cores": [
+              "#5ab4ff",
+              "#ffffff"
+            ]
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:choji_borboleta_punho_chakra",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 0.6
+            }
+          ],
+          "proximo": "ataque5"
+        },
+        "ataque5": {
+          "nome": "Chute alto da Borboleta",
+          "anim": "borboleta_combo5",
+          "inicio": 11,
+          "ativo": 15,
+          "recuperacao": 4,
+          "dano": 24,
+          "empurrao": 5,
+          "caixa": {
+            "x": 6,
+            "largura": 56,
+            "profundidade": 16,
+            "alturaMax": 100
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:choji_borboleta_braco_chakra",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 56,
+              "escala": 0.6
+            }
+          ],
+          "proximo": "ataque6"
+        },
+        "ataque6": {
+          "nome": "Cotovelada e soco",
+          "anim": "borboleta_combo6",
+          "inicio": 8,
+          "ativo": 11,
+          "recuperacao": 7,
+          "dano": 24,
+          "empurrao": 4,
+          "caixa": {
+            "x": 8,
+            "largura": 46,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "surge": {
+            "quadro": 0,
+            "lado": "costas",
+            "distancia": 32,
+            "alcance": 200,
+            "qualquerLado": true,
+            "cores": [
+              "#5ab4ff",
+              "#ffffff"
+            ]
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:choji_borboleta_punho_chakra",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 0.6
+            }
+          ],
+          "proximo": "ataque7"
+        },
+        "ataque7": {
+          "nome": "Rasteira da Borboleta",
+          "anim": "borboleta_combo7",
+          "inicio": 4,
+          "ativo": 15,
+          "recuperacao": 8,
+          "dano": 24,
+          "empurrao": 4,
+          "caixa": {
+            "x": 4,
+            "largura": 58,
+            "profundidade": 18,
+            "alturaMax": 36
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:choji_borboleta_braco_chakra",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 56,
+              "escala": 0.6
+            }
+          ],
+          "proximo": "ataque8"
+        },
+        "ataque8": {
+          "nome": "Chute de subida da Borboleta",
+          "anim": "borboleta_combo8",
+          "inicio": 9,
+          "ativo": 17,
+          "recuperacao": 9,
+          "dano": 30,
+          "empurrao": 3,
+          "caixa": {
+            "x": 4,
+            "largura": 52,
+            "profundidade": 18,
+            "alturaMax": 130
+          },
+          "surge": {
+            "quadro": 0,
+            "lado": "costas",
+            "distancia": 32,
+            "alcance": 200,
+            "qualquerLado": true,
+            "cores": [
+              "#5ab4ff",
+              "#ffffff"
+            ]
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:choji_borboleta_braco_chakra",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 56,
+              "escala": 0.6
+            }
+          ],
+          "proximo": "ataque9",
+          "atordoamento": 45
+        },
+        "ataque9": {
+          "nome": "Soco-bomba da Borboleta",
+          "anim": "borboleta_combo9",
+          "inicio": 30,
+          "ativo": 20,
+          "recuperacao": 10,
+          "dano": 56,
+          "derruba": true,
+          "lanca": 380,
+          "empurrao": 40,
+          "pausa": 12,
+          "tremor": 0.026,
+          "rastro": false,
+          "caixa": {
+            "x": 0,
+            "largura": 80,
+            "profundidade": 24,
+            "alturaMax": 120
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:choji_borboleta_punho_chakra",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 40,
+              "escala": 0.9
+            },
+            {
+              "chave": "fx:choji_borboleta_explosao_chao",
+              "quando": "acerto",
+              "x": 40,
+              "chao": true
+            }
+          ]
+        }
+      },
+      "animSaida": "borboleta_fim",
+      "quadrosSaida": 87,
+      "fxEntradaQuadros": [
+        {
+          "chave": "fx:choji_borboleta_explosao_chao",
+          "quadro": 39
+        },
+        {
+          "chave": "fx:choji_borboleta_explosao_chao",
+          "quadro": 69,
+          "escala": 1.2
+        }
+      ],
+      "semDesgaste": true,
+      "cancelaGolpes": true,
+      "auraChakra": {
+        "cor": "#5ab4ff",
+        "clara": "#cfeaff"
+      }
+    }
+  }
+}

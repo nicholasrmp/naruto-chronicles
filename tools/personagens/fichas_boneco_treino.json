@@ -1,0 +1,11 @@
+{
+ "parado": "boneco de madeira parado (1 quadro; é um objeto)",
+ "andar": "anda para a direita mantendo a guarda (laço)",
+ "defesa": "bloqueio (pose segurada enquanto defende)",
+ "dano": "treme ao levar o golpe: o boneco inteiro sacode para os lados (1 a 3 px) sem girar e volta ao lugar; objeto rígido, o desenho não muda",
+ "caido": "tomba para trás como um poste e fica deitado (objeto rígido)",
+ "ko": "deitado no chão",
+ "levantando": "volta a ficar de pé (mola): deitado, inclinado, em pé",
+ "pulo": "no ar: sobe esticado, encolhe os joelhos no alto e estica as pernas para pousar (a altura vem do jogo)",
+ "pouso": "toca o chão agachado (1 quadro) antes de voltar à guarda"
+}

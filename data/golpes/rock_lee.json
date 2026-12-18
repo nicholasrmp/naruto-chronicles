@@ -1,0 +1,1761 @@
+{
+  "id": "rock_lee",
+  "atributos": {
+    "vida": 1050,
+    "ataque": 115,
+    "velocidade": 125,
+    "chakra": 60
+  },
+  "rastros": {
+    "soco": {
+      "chave": "fx:lee_rastro_soco",
+      "origemX": 0,
+      "x": 14
+    },
+    "chute": "fx:lee_rastro_chute",
+    "giro": {
+      "chave": "fx:lee_rastro_giro",
+      "y": 30
+    },
+    "subida": "fx:lee_rastro_subida"
+  },
+  "fxCarga": "fx:lee_poeira_carga",
+  "fxBloqueio": "fx:impacto",
+  "golpes": {
+    "ataque1": {
+      "nome": "Jab rápido",
+      "anim": "ataque1",
+      "inicio": 3,
+      "ativo": 3,
+      "recuperacao": 7,
+      "dano": 20,
+      "empurrao": 3,
+      "caixa": {
+        "x": 8,
+        "largura": 32
+      },
+      "proximo": "ataque2"
+    },
+    "ataque2": {
+      "nome": "Chute baixo",
+      "anim": "ataque2",
+      "inicio": 4,
+      "ativo": 14,
+      "recuperacao": 12,
+      "dano": 22,
+      "empurrao": 3,
+      "caixa": {
+        "x": 8,
+        "largura": 38,
+        "alturaMax": 40
+      },
+      "proximo": "ataque3",
+      "rastro": {
+        "tipo": "chute",
+        "atras": true
+      }
+    },
+    "ataque3": {
+      "nome": "Chute lateral",
+      "anim": "ataque3",
+      "inicio": 6,
+      "ativo": 5,
+      "recuperacao": 6,
+      "dano": 26,
+      "empurrao": 5,
+      "caixa": {
+        "x": 6,
+        "largura": 42
+      },
+      "proximo": "ataque4",
+      "rastro": "chute"
+    },
+    "ataque4": {
+      "nome": "Furacão da Folha",
+      "anim": "ataque4",
+      "inicio": 13,
+      "ativo": 10,
+      "recuperacao": 7,
+      "dano": 46,
+      "empurrao": 30,
+      "derruba": true,
+      "tremor": 0.008,
+      "pausa": 6,
+      "caixa": {
+        "x": 0,
+        "largura": 50,
+        "alturaMax": 80
+      },
+      "rastro": {
+        "tipo": "giro",
+        "x": 0
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:folhas_konoha",
+          "x": 0,
+          "y": 0,
+          "chao": true,
+          "escala": 1.4
+        }
+      ]
+    },
+    "especial": {
+      "provisorio": true,
+      "cooldown": 5,
+      "nome": "Konoha Daisenpū",
+      "anim": "daisenpu",
+      "naoCopiavel": true,
+      "inicio": 12,
+      "ativo": 27,
+      "recuperacao": 14,
+      "dano": 45,
+      "custoChakra": 50,
+      "acertos": 3,
+      "intervaloAcerto": 9,
+      "derruba": true,
+      "superarmadura": true,
+      "empurrao": 40,
+      "empurraoParcial": 2,
+      "empurraRadial": true,
+      "pausa": 6,
+      "tremor": 0.014,
+      "ganhoChakra": 0,
+      "parcial": [
+        {
+          "dano": 25
+        },
+        {
+          "dano": 25
+        }
+      ],
+      "caixa": {
+        "x": -50,
+        "largura": 124,
+        "profundidade": 26,
+        "alturaMax": 80
+      },
+      "rastro": false,
+      "fxGolpe": [
+        {
+          "chave": "fx:lee_tornado",
+          "x": 0,
+          "y": 0,
+          "chao": true,
+          "laco": true,
+          "segue": true,
+          "atras": true
+        },
+        {
+          "chave": "fx:lee_tornado",
+          "x": 0,
+          "y": 0,
+          "chao": true,
+          "laco": true,
+          "segue": true,
+          "alpha": 0.5
+        },
+        {
+          "chave": "fx:folhas_konoha",
+          "x": 0,
+          "y": 0,
+          "chao": true,
+          "escala": 1.4
+        }
+      ],
+      "fxAcerto": false
+    },
+    "jutsu": {
+      "provisorio": true,
+      "cooldown": 3,
+      "nome": "Konoha Senpū",
+      "anim": "senpu",
+      "naoCopiavel": true,
+      "inicio": 15,
+      "ativo": 12,
+      "recuperacao": 13,
+      "dano": 30,
+      "custoChakra": 15,
+      "acertos": 2,
+      "intervaloAcerto": 10,
+      "derruba": true,
+      "empurrao": 24,
+      "empurraoParcial": 2,
+      "pausa": 5,
+      "tremor": 0.008,
+      "ganhoChakra": 0,
+      "parcial": [
+        {
+          "dano": 20
+        }
+      ],
+      "caixa": {
+        "x": 0,
+        "largura": 54,
+        "profundidade": 20,
+        "alturaMax": 70
+      },
+      "rastro": {
+        "tipo": "giro",
+        "x": 0,
+        "y": 58
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:folhas_konoha",
+          "x": 0,
+          "y": 0,
+          "chao": true,
+          "quadro": 10
+        },
+        {
+          "chave": "fx:lee_folhas_redemoinho",
+          "x": 0,
+          "y": 16,
+          "laco": true,
+          "segue": true,
+          "atras": true,
+          "quadro": 10
+        },
+        {
+          "chave": "fx:lee_folhas_redemoinho",
+          "x": 0,
+          "y": 16,
+          "laco": true,
+          "segue": true,
+          "alpha": 0.6,
+          "quadro": 10
+        }
+      ]
+    },
+    "sequencia": {
+      "provisorio": true,
+      "cooldown": 3,
+      "nome": "Combo da Juventude",
+      "anim": "combo_juventude",
+      "naoCopiavel": true,
+      "inicio": 4,
+      "ativo": 28,
+      "recuperacao": 7,
+      "dano": 34,
+      "custoChakra": 10,
+      "acertos": 5,
+      "intervaloAcerto": 6,
+      "derruba": true,
+      "empurrao": 26,
+      "empurraoParcial": 0,
+      "avanco": 60,
+      "investida": {
+        "recuperacaoErro": 10,
+        "desliza": 0
+      },
+      "pausa": 4,
+      "tremor": 0.008,
+      "ganhoChakra": 1,
+      "parcial": [
+        {
+          "dano": 14
+        },
+        {
+          "dano": 14
+        },
+        {
+          "dano": 16
+        },
+        {
+          "dano": 16
+        }
+      ],
+      "caixa": {
+        "x": 4,
+        "largura": 44,
+        "profundidade": 20,
+        "alturaMax": 70
+      }
+    },
+    "sequencia_cima": {
+      "provisorio": true,
+      "cooldown": 3,
+      "nome": "Konoha Shōfū",
+      "anim": "shofu",
+      "naoCopiavel": true,
+      "inicio": 7,
+      "ativo": 6,
+      "recuperacao": 19,
+      "dano": 40,
+      "custoChakra": 10,
+      "derruba": true,
+      "lanca": 480,
+      "empurrao": 6,
+      "pausa": 10,
+      "tremor": 0.018,
+      "ganhoChakra": 1,
+      "caixa": {
+        "x": 6,
+        "largura": 40,
+        "profundidade": 18,
+        "alturaMax": 90
+      },
+      "rastro": {
+        "tipo": "subida"
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:folhas_konoha",
+          "x": 8,
+          "y": 0,
+          "chao": true
+        }
+      ]
+    },
+    "sequencia_baixo": {
+      "provisorio": true,
+      "cooldown": 3,
+      "nome": "Rasteira 360",
+      "anim": "rasteira_360",
+      "naoCopiavel": true,
+      "inicio": 6,
+      "ativo": 10,
+      "recuperacao": 14,
+      "dano": 36,
+      "custoChakra": 10,
+      "derruba": true,
+      "empurrao": 14,
+      "empurraRadial": true,
+      "pausa": 5,
+      "tremor": 0.008,
+      "ganhoChakra": 1,
+      "caixa": {
+        "x": -44,
+        "largura": 96,
+        "profundidade": 24,
+        "alturaMax": 30
+      }
+    },
+    "sequencia_pulo": {
+      "provisorio": true,
+      "cooldown": 3,
+      "nome": "Investida da Folha",
+      "anim": "investida_relampago",
+      "naoCopiavel": true,
+      "inicio": 4,
+      "ativo": 10,
+      "recuperacao": 9,
+      "dano": 50,
+      "custoChakra": 15,
+      "derruba": true,
+      "empurrao": 30,
+      "avanco": 150,
+      "avancoExato": true,
+      "investida": {
+        "recuperacaoErro": 14,
+        "desliza": 0
+      },
+      "pausa": 7,
+      "tremor": 0.012,
+      "ganhoChakra": 0,
+      "caixa": {
+        "x": 4,
+        "largura": 44,
+        "profundidade": 18,
+        "alturaMax": 80
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:lee_velocidade",
+          "quadro": 0,
+          "x": -40,
+          "y": 46,
+          "laco": true,
+          "segue": true,
+          "atras": true
+        }
+      ]
+    },
+    "sequencia_cima_pulo": {
+      "provisorio": true,
+      "cooldown": 5,
+      "nome": "Kage Buyō",
+      "anim": "kage_buyo",
+      "naoCopiavel": true,
+      "inicio": 12,
+      "ativo": 30,
+      "recuperacao": 21,
+      "dano": 40,
+      "custoChakra": 20,
+      "acertos": 2,
+      "intervaloAcerto": 18,
+      "derruba": true,
+      "empurrao": 10,
+      "empurraoParcial": 0,
+      "pausa": 6,
+      "tremor": 0.012,
+      "ganhoChakra": 0,
+      "parcial": [
+        {
+          "dano": 25,
+          "lanca": 380,
+          "derruba": true
+        }
+      ],
+      "caixa": {
+        "x": 0,
+        "largura": 48,
+        "profundidade": 20,
+        "alturaMax": 170
+      },
+      "esmaga": 480,
+      "sobe": 460,
+      "gravidade": 2200,
+      "avanco": 36
+    },
+    "sequencia_baixo_pulo": {
+      "provisorio": true,
+      "cooldown": 7,
+      "nome": "Omote Renge",
+      "anim": "omote_renge",
+      "naoCopiavel": true,
+      "inicio": 15,
+      "ativo": 40,
+      "recuperacao": 8,
+      "dano": 80,
+      "custoChakra": 35,
+      "acertos": 3,
+      "intervaloAcerto": 18,
+      "derruba": true,
+      "quebraDefesa": true,
+      "superarmadura": true,
+      "empurrao": 20,
+      "empurraoParcial": 0,
+      "pausa": 10,
+      "tremor": 0.03,
+      "ganhoChakra": 0,
+      "parcial": [
+        {
+          "dano": 20,
+          "lanca": 380,
+          "derruba": true,
+          "fxAcerto": null,
+          "fxChao": null,
+          "tremor": 0.008
+        },
+        {
+          "dano": 20,
+          "noAr": true,
+          "fxAcerto": null,
+          "fxChao": null,
+          "tremor": 0.008
+        }
+      ],
+      "contraChefe": {
+        "lanca": 0
+      },
+      "caixa": {
+        "x": 0,
+        "largura": 56,
+        "profundidade": 20,
+        "alturaMax": 170
+      },
+      "esmaga": 480,
+      "avanco": 60,
+      "sobe": 740,
+      "gravidade": 2450,
+      "carrega": {
+        "x": 16,
+        "dz": 6
+      },
+      "fxAcerto": false,
+      "fxChao": "lee_impacto_chao",
+      "fxGolpe": [
+        {
+          "chave": "fx:lee_faixas",
+          "quadro": 20,
+          "noAlvo": true,
+          "y": 14,
+          "angulo": 90,
+          "escala": 0.85,
+          "segura": "tudo",
+          "fecha": false,
+          "soltaEm": 51
+        }
+      ],
+      "fxChaoEscala": 1.3
+    },
+    "bote": {
+      "nome": "Bote",
+      "anim": "bote",
+      "inicio": 6,
+      "ativo": 7,
+      "recuperacao": 10,
+      "dano": 40,
+      "derruba": true,
+      "empurrao": 22,
+      "pausa": 6,
+      "tremor": 0.005,
+      "avanco": 46,
+      "caixa": {
+        "x": 6,
+        "largura": 48,
+        "profundidade": 16,
+        "alturaMax": 60
+      },
+      "rastro": {
+        "tipo": "soco"
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:lee_velocidade",
+          "quadro": 0,
+          "x": -40,
+          "y": 46,
+          "laco": true,
+          "segue": true,
+          "atras": true
+        }
+      ]
+    },
+    "corrida": {
+      "nome": "Investida",
+      "anim": "corrida_ataque",
+      "inicio": 4,
+      "ativo": 8,
+      "recuperacao": 16,
+      "dano": 50,
+      "avanco": 30,
+      "derruba": true,
+      "caixa": {
+        "x": 4,
+        "largura": 34
+      },
+      "rastro": {
+        "tipo": "soco"
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:lee_velocidade",
+          "quadro": 0,
+          "x": -40,
+          "y": 46,
+          "laco": true,
+          "segue": true,
+          "atras": true
+        }
+      ]
+    },
+    "aereo": {
+      "nome": "Chute voador",
+      "anim": "aereo",
+      "inicio": 3,
+      "ativo": 14,
+      "recuperacao": 6,
+      "dano": 40,
+      "derruba": true,
+      "avanco": 24,
+      "caixa": {
+        "x": -12,
+        "largura": 46,
+        "profundidade": 18,
+        "alturaMax": 110
+      },
+      "rastro": {
+        "tipo": "chute",
+        "y": 30
+      }
+    }
+  },
+  "amplificacoes": {
+    "pesos": {
+      "nome": "Sem os pesos",
+      "passos": [],
+      "comando": "{defesa}+{chakra}",
+      "permanente": true,
+      "buffs": {
+        "movimento": 1.3,
+        "velAtaque": 1.25,
+        "salto": 1.2,
+        "danoFisico": 1.1
+      },
+      "cor": "#3fbf4a",
+      "fx": null,
+      "labaredas": false,
+      "golpes": {
+        "ataque1": {
+          "nome": "Soco pesado sem pesos",
+          "anim": "pesos_c1",
+          "inicio": 13,
+          "ativo": 7,
+          "recuperacao": 6,
+          "dano": 20,
+          "empurrao": 4,
+          "caixa": {
+            "x": 8,
+            "largura": 48,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "proximo": "ataque2"
+        },
+        "ataque2": {
+          "nome": "Rasteira sem pesos",
+          "anim": "pesos_c2",
+          "inicio": 10,
+          "ativo": 6,
+          "recuperacao": 7,
+          "dano": 20,
+          "empurrao": 3,
+          "caixa": {
+            "x": 4,
+            "largura": 58,
+            "profundidade": 18,
+            "alturaMax": 36
+          },
+          "proximo": "ataque3"
+        },
+        "ataque3": {
+          "nome": "Chute alto sem pesos",
+          "anim": "pesos_c3",
+          "inicio": 10,
+          "ativo": 6,
+          "recuperacao": 10,
+          "dano": 22,
+          "empurrao": 5,
+          "caixa": {
+            "x": 4,
+            "largura": 56,
+            "profundidade": 16,
+            "alturaMax": 100
+          },
+          "proximo": "ataque4"
+        },
+        "ataque4": {
+          "nome": "Cotovelo e revés",
+          "anim": "pesos_c4",
+          "inicio": 10,
+          "ativo": 10,
+          "recuperacao": 6,
+          "dano": 12,
+          "acertos": 2,
+          "intervaloAcerto": 3,
+          "empurrao": 4,
+          "caixa": {
+            "x": 6,
+            "largura": 50,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "proximo": "ataque5"
+        },
+        "ataque5": {
+          "nome": "Chute circular sem pesos",
+          "anim": "pesos_c5",
+          "inicio": 11,
+          "ativo": 8,
+          "recuperacao": 8,
+          "dano": 44,
+          "derruba": true,
+          "empurrao": 44,
+          "pausa": 8,
+          "tremor": 0.012,
+          "caixa": {
+            "x": 4,
+            "largura": 58,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:impacto_forte",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 0.8
+            }
+          ]
+        }
+      }
+    },
+    "portao1": {
+      "nome": "Primeiro Portão",
+      "passos": [
+        "cima"
+      ],
+      "comando": "{defesa}+{chakra}, {cima}",
+      "requer": [
+        "pesos"
+      ],
+      "custoChakra": 20,
+      "duracao": 30,
+      "cooldown": 30,
+      "marcas": [
+        "portao"
+      ],
+      "buffs": {
+        "danoFisico": 1.25,
+        "movimento": 1.4,
+        "velAtaque": 1.35,
+        "salto": 1.2
+      },
+      "cor": "#3fbf4a",
+      "fx": null,
+      "golpes": {
+        "ataque1": {
+          "nome": "Jab-jab-direto do Portão",
+          "anim": "portao1_c1",
+          "inicio": 3,
+          "ativo": 20,
+          "recuperacao": 3,
+          "dano": 9,
+          "acertos": 3,
+          "intervaloAcerto": 7,
+          "empurrao": 3,
+          "caixa": {
+            "x": 8,
+            "largura": 50,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "proximo": "ataque2"
+        },
+        "ataque2": {
+          "nome": "Chute lateral do Portão",
+          "anim": "portao1_c2",
+          "inicio": 7,
+          "ativo": 6,
+          "recuperacao": 10,
+          "dano": 24,
+          "empurrao": 5,
+          "caixa": {
+            "x": 4,
+            "largura": 58,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "proximo": "ataque3"
+        },
+        "ataque3": {
+          "nome": "Uppercut com mortal",
+          "anim": "portao1_c3",
+          "inicio": 15,
+          "ativo": 7,
+          "recuperacao": 8,
+          "dano": 28,
+          "empurrao": 2,
+          "atordoamento": 40,
+          "caixa": {
+            "x": 4,
+            "largura": 50,
+            "profundidade": 18,
+            "alturaMax": 110
+          },
+          "proximo": "ataque4"
+        },
+        "ataque4": {
+          "nome": "Chute duplo no ar",
+          "anim": "portao1_c4",
+          "inicio": 11,
+          "ativo": 11,
+          "recuperacao": 8,
+          "dano": 13,
+          "acertos": 2,
+          "intervaloAcerto": 4,
+          "empurrao": 4,
+          "caixa": {
+            "x": 4,
+            "largura": 56,
+            "profundidade": 18,
+            "alturaMax": 110
+          },
+          "proximo": "ataque5"
+        },
+        "ataque5": {
+          "nome": "Chute de costas do Portão",
+          "anim": "portao1_c5",
+          "inicio": 11,
+          "ativo": 8,
+          "recuperacao": 7,
+          "dano": 26,
+          "empurrao": 5,
+          "caixa": {
+            "x": 4,
+            "largura": 56,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "proximo": "ataque6"
+        },
+        "ataque6": {
+          "nome": "Chute machado do Portão",
+          "anim": "portao1_c6",
+          "inicio": 17,
+          "ativo": 10,
+          "recuperacao": 5,
+          "dano": 50,
+          "derruba": true,
+          "empurrao": 30,
+          "pausa": 10,
+          "tremor": 0.018,
+          "caixa": {
+            "x": 4,
+            "largura": 56,
+            "profundidade": 18,
+            "alturaMax": 110
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:rachadura",
+              "quando": "acerto",
+              "x": 40,
+              "chao": true,
+              "escala": 0.7
+            },
+            {
+              "chave": "fx:impacto_forte",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 40,
+              "escala": 0.8
+            }
+          ]
+        }
+      }
+    }
+  },
+  "transformacoes": {
+    "portoes": {
+      "nome": "Quinto Portão",
+      "passos": [
+        "cima",
+        "cima"
+      ],
+      "comando": "{defesa}+{chakra}, {cima}, {cima}",
+      "requer": [
+        "portao1"
+      ],
+      "vidaMaxima": 0.3,
+      "custoChakra": 40,
+      "duracao": 60,
+      "marcas": [
+        "portao"
+      ],
+      "buffs": {
+        "danoFisico": 1.6,
+        "movimento": 1.7,
+        "velAtaque": 1.65,
+        "salto": 1.5,
+        "corrida": 1.5
+      },
+      "prefixo": "p5_",
+      "animEntrada": "transformar",
+      "quadrosEntrada": 48,
+      "invencivelEntrada": 48,
+      "cor": "#3fdc5a",
+      "fx": null,
+      "chakraCheio": false,
+      "dicaFim": "Os portões se fecharam",
+      "fxEntrada": "fx:lee_portoes_ativar",
+      "bolhas": false,
+      "golpes": {
+        "sequencia_cima": {
+          "base": "sequencia_cima",
+          "nome": "Chute Ascendente Extremo",
+          "inicio": 6,
+          "ativo": 6,
+          "recuperacao": 16,
+          "dano": 50,
+          "lanca": 640,
+          "quedaReta": true,
+          "empurrao": 0,
+          "pausa": 13,
+          "tremor": 0.028,
+          "caixa": {
+            "x": 4,
+            "largura": 42,
+            "profundidade": 18,
+            "alturaMax": 120
+          },
+          "fxAcerto": "lee_impacto_p5"
+        },
+        "sequencia_baixo": {
+          "base": "sequencia_baixo",
+          "nome": "Impacto no Solo",
+          "inicio": 22,
+          "ativo": 6,
+          "recuperacao": 8,
+          "dano": 46,
+          "derruba": true,
+          "lanca": 260,
+          "empurrao": 30,
+          "empurraRadial": true,
+          "pausa": 8,
+          "tremor": 0.022,
+          "caixa": {
+            "x": -56,
+            "largura": 112,
+            "profundidade": 28,
+            "alturaMax": 40
+          },
+          "fxAcerto": false,
+          "fxGolpe": [
+            {
+              "chave": "fx:cratera",
+              "quadro": 20,
+              "x": 6,
+              "y": 0,
+              "chao": true,
+              "escala": 0.8,
+              "fps": 20
+            },
+            {
+              "chave": "fx:lee_impacto_chao",
+              "quadro": 20,
+              "x": -30,
+              "y": 0,
+              "chao": true,
+              "escala": 0.5,
+              "fps": 22
+            },
+            {
+              "chave": "fx:lee_impacto_chao",
+              "quadro": 20,
+              "x": 40,
+              "y": 0,
+              "chao": true,
+              "escala": 0.5,
+              "fps": 22
+            }
+          ]
+        },
+        "sequencia_pulo": {
+          "base": "sequencia_pulo",
+          "nome": "Deslocamento Instantâneo",
+          "inicio": 3,
+          "ativo": 11,
+          "recuperacao": 8,
+          "dano": 60,
+          "derruba": true,
+          "lanca": 480,
+          "empurrao": 30,
+          "pausa": 12,
+          "tremor": 0.028,
+          "avanco": 0,
+          "avancoExato": false,
+          "ocultoEntre": [
+            4,
+            7
+          ],
+          "caixas": [
+            {
+              "de": 10,
+              "caixa": {
+                "x": 4,
+                "largura": 50,
+                "profundidade": 20,
+                "alturaMax": 90
+              }
+            }
+          ],
+          "fxGolpe": [
+            {
+              "chave": "fx:lee_velocidade",
+              "quadro": 3,
+              "x": -40,
+              "y": 46,
+              "laco": false,
+              "segue": true,
+              "atras": true
+            }
+          ],
+          "fxAcerto": "lee_impacto_p5",
+          "surge": {
+            "quadro": 4,
+            "lado": "costas",
+            "distancia": 30,
+            "alcance": 230,
+            "semAlvo": 120
+          }
+        },
+        "sequencia_cima_pulo": {
+          "base": "sequencia_cima_pulo",
+          "nome": "Kage Buyō Extremo",
+          "inicio": 6,
+          "ativo": 19,
+          "recuperacao": 11,
+          "acertos": 3,
+          "temposAcerto": [
+            6,
+            10,
+            22
+          ],
+          "dano": 50,
+          "sobe": 0,
+          "avanco": 20,
+          "derruba": true,
+          "esmaga": 520,
+          "empurrao": 14,
+          "empurraoParcial": 0,
+          "pausa": 12,
+          "tremor": 0.031,
+          "parcial": [
+            {
+              "dano": 16,
+              "lanca": 300,
+              "derruba": true,
+              "fxAcerto": null
+            },
+            {
+              "dano": 18,
+              "noAr": true,
+              "fxAcerto": null
+            }
+          ],
+          "caixa": {
+            "x": 0,
+            "largura": 50,
+            "profundidade": 20,
+            "alturaMax": 120
+          },
+          "fxAcerto": "lee_impacto_p5",
+          "surge": {
+            "quadro": 3,
+            "lado": "frente",
+            "distancia": 24,
+            "alcance": 160
+          }
+        },
+        "sequencia_baixo_pulo": {
+          "base": "sequencia_baixo_pulo",
+          "nome": "Ura Renge",
+          "inicio": 7,
+          "ativo": 30,
+          "recuperacao": 28,
+          "acertos": 4,
+          "temposAcerto": [
+            7,
+            12,
+            22,
+            33
+          ],
+          "dano": 70,
+          "sobe": 0,
+          "avanco": 30,
+          "carrega": {
+            "x": 34,
+            "dz": 38
+          },
+          "parcial": [
+            {
+              "dano": 18,
+              "lanca": 300,
+              "fxChao": null,
+              "tremor": 0.008
+            },
+            {
+              "dano": 18,
+              "noAr": true,
+              "fxChao": null,
+              "tremor": 0.008
+            },
+            {
+              "dano": 14,
+              "noAr": true,
+              "fxChao": null,
+              "tremor": 0.01
+            }
+          ],
+          "fxAcerto": null,
+          "fxGolpe": [
+            {
+              "chave": "fx:lee_faixas",
+              "quadro": 17,
+              "noAlvo": true,
+              "y": 14,
+              "escala": 0.85,
+              "segura": "tudo",
+              "fecha": false,
+              "soltaEm": 33
+            }
+          ],
+          "fxChaoEscala": 0.55
+        },
+        "sequencia": {
+          "base": "sequencia",
+          "nome": "Combo Velocidade Absoluta",
+          "inicio": 5,
+          "ativo": 17,
+          "recuperacao": 8,
+          "acertos": 4,
+          "temposAcerto": [
+            5,
+            10,
+            15,
+            20
+          ],
+          "dano": 40,
+          "derruba": true,
+          "empurrao": 34,
+          "avanco": 40,
+          "pausa": 9,
+          "tremor": 0.02,
+          "parcial": [
+            {
+              "dano": 16,
+              "fxAcerto": null
+            },
+            {
+              "dano": 16,
+              "fxAcerto": null
+            },
+            {
+              "dano": 18,
+              "fxAcerto": null
+            }
+          ],
+          "caixa": {
+            "x": 4,
+            "largura": 46,
+            "profundidade": 20,
+            "alturaMax": 80
+          },
+          "fxAcerto": "lee_impacto_p5"
+        },
+        "especial": {
+          "base": "especial",
+          "nome": "Explosão dos Portões",
+          "inicio": 10,
+          "ativo": 26,
+          "recuperacao": 12,
+          "acertos": 2,
+          "temposAcerto": [
+            10,
+            30
+          ],
+          "dano": 70,
+          "derruba": true,
+          "lanca": 420,
+          "empurrao": 40,
+          "empurraoParcial": 22,
+          "empurraRadial": true,
+          "pausa": 11,
+          "tremor": 0.035,
+          "avanco": 30,
+          "parcial": [
+            {
+              "dano": 20,
+              "tremor": 0.015,
+              "fxAcerto": null
+            }
+          ],
+          "caixas": [
+            {
+              "de": 0,
+              "ate": 20,
+              "caixa": {
+                "x": -50,
+                "largura": 100,
+                "profundidade": 28,
+                "alturaMax": 90
+              }
+            },
+            {
+              "de": 29,
+              "caixa": {
+                "x": 4,
+                "largura": 54,
+                "profundidade": 20,
+                "alturaMax": 90
+              }
+            }
+          ],
+          "fxAcerto": "lee_impacto_p5",
+          "rastro": false,
+          "fxGolpe": [
+            {
+              "chave": "fx:lee_portoes_ativar",
+              "quadro": 9,
+              "x": 0,
+              "y": 0,
+              "chao": true,
+              "atras": true
+            }
+          ],
+          "surge": {
+            "quadro": 24,
+            "lado": "frente",
+            "distancia": 28,
+            "alcance": 200,
+            "ultimoAcerto": true
+          }
+        },
+        "jutsu": {
+          "base": "jutsu",
+          "nome": "Redemoinho Extremo",
+          "inicio": 5,
+          "ativo": 20,
+          "recuperacao": 7,
+          "acertos": 3,
+          "temposAcerto": [
+            5,
+            13,
+            21
+          ],
+          "dano": 40,
+          "derruba": true,
+          "lanca": 480,
+          "empurrao": 20,
+          "empurraoParcial": 2,
+          "pausa": 9,
+          "tremor": 0.02,
+          "parcial": [
+            {
+              "dano": 18,
+              "fxAcerto": null
+            },
+            {
+              "dano": 18,
+              "fxAcerto": null
+            }
+          ],
+          "caixa": {
+            "x": 0,
+            "largura": 56,
+            "profundidade": 20,
+            "alturaMax": 90
+          },
+          "rastro": {
+            "tipo": "giro",
+            "x": 0
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:folhas_konoha",
+              "x": 0,
+              "y": 0,
+              "chao": true,
+              "quadro": 2
+            },
+            {
+              "chave": "fx:lee_folhas_redemoinho",
+              "x": 0,
+              "y": 0,
+              "laco": true,
+              "segue": true,
+              "atras": true,
+              "quadro": 2
+            },
+            {
+              "chave": "fx:lee_folhas_redemoinho",
+              "x": 0,
+              "y": 0,
+              "laco": true,
+              "segue": true,
+              "alpha": 0.6,
+              "quadro": 2
+            }
+          ],
+          "fxAcerto": "lee_impacto_p5"
+        },
+        "corrida": {
+          "base": "corrida",
+          "inicio": 10,
+          "ativo": 4,
+          "recuperacao": 14
+        },
+        "ataque1": {
+          "nome": "Soco relâmpago",
+          "anim": "p5_combo1",
+          "inicio": 6,
+          "ativo": 6,
+          "recuperacao": 9,
+          "dano": 20,
+          "empurrao": 3,
+          "caixa": {
+            "x": 8,
+            "largura": 48,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "rastro": "soco",
+          "fxAcerto": "lee_impacto_p5",
+          "proximo": "ataque2"
+        },
+        "ataque2": {
+          "nome": "Chute de costas",
+          "anim": "p5_combo2",
+          "inicio": 7,
+          "ativo": 13,
+          "recuperacao": 6,
+          "dano": 22,
+          "empurrao": 4,
+          "caixa": {
+            "x": 6,
+            "largura": 52,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "rastro": "chute",
+          "surge": {
+            "quadro": 0,
+            "lado": "costas",
+            "distancia": 30,
+            "alcance": 200,
+            "qualquerLado": true
+          },
+          "fxAcerto": "lee_impacto_p5",
+          "proximo": "ataque3"
+        },
+        "ataque3": {
+          "nome": "Joelhada e chute",
+          "anim": "p5_combo3",
+          "inicio": 10,
+          "ativo": 13,
+          "recuperacao": 3,
+          "dano": 12,
+          "acertos": 2,
+          "empurrao": 4,
+          "caixa": {
+            "x": 6,
+            "largura": 50,
+            "profundidade": 16,
+            "alturaMax": 100
+          },
+          "rastro": "chute",
+          "fxAcerto": "lee_impacto_p5",
+          "proximo": "ataque4",
+          "intervaloAcerto": 10
+        },
+        "ataque4": {
+          "nome": "Chute giratório de calcanhar",
+          "anim": "p5_combo4",
+          "inicio": 1,
+          "ativo": 20,
+          "recuperacao": 3,
+          "dano": 13,
+          "acertos": 2,
+          "empurrao": 4,
+          "caixa": {
+            "x": -10,
+            "largura": 66,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "rastro": "giro",
+          "surge": {
+            "quadro": 0,
+            "lado": "costas",
+            "distancia": 30,
+            "alcance": 200,
+            "qualquerLado": true
+          },
+          "fxAcerto": "lee_impacto_p5",
+          "proximo": "ataque5",
+          "intervaloAcerto": 10
+        },
+        "ataque5": {
+          "nome": "Cotovelada veloz",
+          "anim": "p5_combo5",
+          "inicio": 7,
+          "ativo": 9,
+          "recuperacao": 7,
+          "dano": 24,
+          "empurrao": 4,
+          "caixa": {
+            "x": 8,
+            "largura": 44,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "rastro": "soco",
+          "fxAcerto": "lee_impacto_p5",
+          "proximo": "ataque6"
+        },
+        "ataque6": {
+          "nome": "Rasteira veloz",
+          "anim": "p5_combo6",
+          "inicio": 3,
+          "ativo": 17,
+          "recuperacao": 3,
+          "dano": 24,
+          "empurrao": 4,
+          "caixa": {
+            "x": 4,
+            "largura": 56,
+            "profundidade": 18,
+            "alturaMax": 36
+          },
+          "rastro": "giro",
+          "surge": {
+            "quadro": 0,
+            "lado": "costas",
+            "distancia": 30,
+            "alcance": 200,
+            "qualquerLado": true
+          },
+          "fxAcerto": "lee_impacto_p5",
+          "proximo": "ataque7"
+        },
+        "ataque7": {
+          "nome": "Palma dupla",
+          "anim": "p5_combo7",
+          "inicio": 3,
+          "ativo": 13,
+          "recuperacao": 10,
+          "dano": 26,
+          "empurrao": 6,
+          "caixa": {
+            "x": 8,
+            "largura": 50,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "rastro": "soco",
+          "fxAcerto": "lee_impacto_p5",
+          "proximo": "ataque8"
+        },
+        "ataque8": {
+          "nome": "Chute de subida",
+          "anim": "p5_combo8",
+          "inicio": 1,
+          "ativo": 20,
+          "recuperacao": 7,
+          "dano": 30,
+          "derruba": true,
+          "lanca": 360,
+          "quedaReta": true,
+          "empurrao": 2,
+          "caixa": {
+            "x": 4,
+            "largura": 50,
+            "profundidade": 18,
+            "alturaMax": 130
+          },
+          "rastro": {
+            "tipo": "subida"
+          },
+          "surge": {
+            "quadro": 0,
+            "lado": "costas",
+            "distancia": 30,
+            "alcance": 200,
+            "qualquerLado": true
+          },
+          "fxAcerto": "lee_impacto_p5",
+          "proximo": "ataque9"
+        },
+        "ataque9": {
+          "nome": "Martelo dos Portões",
+          "anim": "p5_combo9",
+          "inicio": 19,
+          "ativo": 16,
+          "recuperacao": 9,
+          "dano": 54,
+          "derruba": true,
+          "esmaga": 460,
+          "lanca": 260,
+          "empurrao": 30,
+          "pausa": 12,
+          "tremor": 0.024,
+          "caixa": {
+            "x": 0,
+            "largura": 80,
+            "profundidade": 24,
+            "alturaMax": 220
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:lee_impacto_chao",
+              "quando": "acerto",
+              "x": 30,
+              "chao": true
+            }
+          ],
+          "fxAcerto": "lee_impacto_p5"
+        }
+      },
+      "shunshin": {
+        "distancia": 200,
+        "custo": 6,
+        "recarga": 18,
+        "invencivel": 14
+      }
+    }
+  },
+  "secretos": {
+    "juventude_sem_limites": {
+      "nome": "Juventude Sem Limites",
+      "passos": [
+        "baixo",
+        "frente",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {baixo}, {frente}, {jutsu}",
+      "secreto": true,
+      "tipo": "estado",
+      "requer": [
+        "portoes"
+      ],
+      "duracao": 10,
+      "custoChakra": 50,
+      "cooldown": 90,
+      "encerraForma": true,
+      "invencivelEntrada": 30,
+      "armadura": 60,
+      "buffs": {
+        "danoFisico": 2.4,
+        "movimento": 2.55,
+        "velAtaque": 1.65,
+        "salto": 1.5,
+        "alcance": 1.3,
+        "custo": 0.5,
+        "corrida": 1.24
+      },
+      "shunshin": {
+        "distancia": 240,
+        "custo": 3,
+        "recarga": 12,
+        "invencivel": 16
+      },
+      "golpeEntrada": "juventude_ativar",
+      "final": {
+        "golpe": "juventude_elo0",
+        "noBotao": "especial"
+      },
+      "exaustao": {
+        "duracao": 5,
+        "anim": "p5_exausto",
+        "movimento": 0.5
+      },
+      "golpes": {
+        "juventude_ativar": {
+          "nome": "Juventude Sem Limites!",
+          "anim": "secreto_ativar",
+          "inicio": 14,
+          "ativo": 6,
+          "recuperacao": 14,
+          "dano": 10,
+          "empurrao": 40,
+          "empurraRadial": true,
+          "pausa": 6,
+          "tremor": 0.025,
+          "invencivelAte": 34,
+          "ganhoChakra": 0,
+          "fxAcerto": false,
+          "caixa": {
+            "x": -56,
+            "largura": 112,
+            "profundidade": 30,
+            "alturaMax": 90
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:lee_portoes_ativar",
+              "quadro": 4,
+              "x": 0,
+              "y": 0,
+              "chao": true,
+              "atras": true
+            }
+          ]
+        },
+        "juventude_elo0": {
+          "base": "juventude_ativar",
+          "nome": "Juventude Sem Limites: Golpe Final",
+          "recuperacao": 26,
+          "invencivelAte": 999,
+          "corteTela": {
+            "chave": "fx:lee_corte_juventude",
+            "cor": 10103304,
+            "alpha": 0.55,
+            "duracao": 300,
+            "fade": 150,
+            "quadro": 1
+          },
+          "escurece": {
+            "alpha": 0.45
+          },
+          "encadeia": "juventude_elo1"
+        },
+        "juventude_elo1": {
+          "base": "sequencia_cima",
+          "nome": "Juventude: Chute do Dragão",
+          "recuperacao": 4,
+          "dano": 30,
+          "derruba": null,
+          "lanca": null,
+          "atordoamento": 40,
+          "empurrao": 6,
+          "invencivelAte": 999,
+          "surge": {
+            "quadro": 1,
+            "lado": "frente",
+            "distancia": 26,
+            "alcance": 260,
+            "qualquerLado": true,
+            "prende": 40
+          },
+          "escurece": {
+            "alpha": 0.45
+          },
+          "encadeia": "juventude_elo2"
+        },
+        "juventude_elo2": {
+          "base": "sequencia_cima_pulo",
+          "nome": "Juventude: Kage Buyō",
+          "recuperacao": 6,
+          "invencivelAte": 999,
+          "surge": {
+            "quadro": 1,
+            "lado": "costas",
+            "distancia": 26,
+            "alcance": 260,
+            "qualquerLado": true,
+            "prende": 40
+          },
+          "escurece": {
+            "alpha": 0.45
+          },
+          "encadeia": "juventude_elo3"
+        },
+        "juventude_elo3": {
+          "base": "sequencia",
+          "nome": "Juventude: Rajada",
+          "recuperacao": 4,
+          "derruba": null,
+          "atordoamento": 40,
+          "empurrao": 8,
+          "avanco": 10,
+          "dano": 24,
+          "parcial": [
+            {
+              "dano": 14,
+              "fxAcerto": null
+            },
+            {
+              "dano": 14,
+              "fxAcerto": null
+            },
+            {
+              "dano": 14,
+              "fxAcerto": null
+            }
+          ],
+          "invencivelAte": 999,
+          "surge": {
+            "quadro": 1,
+            "lado": "frente",
+            "distancia": 26,
+            "alcance": 260,
+            "qualquerLado": true,
+            "prende": 40
+          },
+          "escurece": {
+            "alpha": 0.45
+          },
+          "encadeia": "juventude_elo4"
+        },
+        "juventude_elo4": {
+          "base": "jutsu",
+          "nome": "Juventude: Furacão",
+          "recuperacao": 4,
+          "derruba": null,
+          "lanca": null,
+          "atordoamento": 40,
+          "empurrao": 8,
+          "empurraoParcial": 2,
+          "dano": 24,
+          "invencivelAte": 999,
+          "surge": {
+            "quadro": 1,
+            "lado": "costas",
+            "distancia": 26,
+            "alcance": 260,
+            "qualquerLado": true,
+            "prende": 40
+          },
+          "escurece": {
+            "alpha": 0.45
+          },
+          "encadeia": "juventude_final"
+        },
+        "juventude_final": {
+          "nome": "Juventude Sem Limites: Golpe Final",
+          "anim": "secreto_final",
+          "inicio": 10,
+          "ativo": 32,
+          "recuperacao": 18,
+          "acertos": 6,
+          "intervaloAcerto": 6,
+          "dano": 90,
+          "derruba": true,
+          "lanca": 620,
+          "empurrao": 40,
+          "empurraoParcial": 2,
+          "avanco": 8,
+          "pausa": 14,
+          "tremor": 0.035,
+          "invencivelAte": 999,
+          "ganhoChakra": 0,
+          "fxAcerto": "lee_impacto_p5",
+          "parcial": [
+            {
+              "dano": 14,
+              "fxAcerto": null,
+              "pausa": 4
+            },
+            {
+              "dano": 14,
+              "fxAcerto": null,
+              "pausa": 4
+            },
+            {
+              "dano": 14,
+              "fxAcerto": null,
+              "pausa": 4
+            },
+            {
+              "dano": 14,
+              "fxAcerto": null,
+              "pausa": 4
+            },
+            {
+              "dano": 14,
+              "fxAcerto": null,
+              "pausa": 4
+            }
+          ],
+          "surge": {
+            "quadro": 3,
+            "lado": "frente",
+            "distancia": 26,
+            "alcance": 260,
+            "qualquerLado": true,
+            "prende": 40
+          },
+          "caixa": {
+            "x": 0,
+            "largura": 60,
+            "profundidade": 22,
+            "alturaMax": 110
+          },
+          "temposAcerto": [
+            10,
+            16,
+            22,
+            28,
+            33,
+            40
+          ],
+          "escurece": {
+            "alpha": 0.45
+          }
+        }
+      },
+      "corteTela": {
+        "chave": "fx:lee_corte_juventude",
+        "cor": 10103304,
+        "alpha": 0.55,
+        "duracao": 420,
+        "fade": 200
+      }
+    }
+  }
+}

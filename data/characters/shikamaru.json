@@ -1,0 +1,608 @@
+{
+  "id": "shikamaru",
+  "herda": "genin",
+  "nome": "Shikamaru Nara",
+  "nomeCurto": "Shikamaru",
+  "cor": "#5f6e4f",
+  "descricao": "Do clã Nara, preguiçoso e genial. Prende os inimigos com a própria sombra (Kagemane), arma armadilhas e planeja cada jogada.",
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.5,
+    "origemY": 0.96875,
+    "olhaEsquerda": false
+  },
+  "retrato": "assets/characters/shikamaru/retrato.png",
+  "skins": {
+    "chunin": {
+      "nome": "Colete de chūnin",
+      "pasta": "skins/chunin"
+    }
+  },
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/shikamaru/parado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "andar": {
+      "imagem": "assets/characters/shikamaru/andar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "correr": {
+      "imagem": "assets/characters/shikamaru/correr.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pulo": {
+      "imagem": "assets/characters/shikamaru/pulo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pouso": {
+      "imagem": "assets/characters/shikamaru/pouso.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "aereo": {
+      "imagem": "assets/characters/shikamaru/aereo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque1": {
+      "imagem": "assets/characters/shikamaru/ataque1.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque2": {
+      "imagem": "assets/characters/shikamaru/ataque2.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque3": {
+      "imagem": "assets/characters/shikamaru/ataque3.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "corrida_ataque": {
+      "imagem": "assets/characters/shikamaru/corrida_ataque.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "jutsu": {
+      "imagem": "assets/characters/shikamaru/jutsu.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "defesa": {
+      "imagem": "assets/characters/shikamaru/defesa.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "dano": {
+      "imagem": "assets/characters/shikamaru/dano.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "caido": {
+      "imagem": "assets/characters/shikamaru/caido.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "levantando": {
+      "imagem": "assets/characters/shikamaru/levantando.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ko": {
+      "imagem": "assets/characters/shikamaru/ko.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "carregar": {
+      "imagem": "assets/characters/shikamaru/carregar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "vitoria": {
+      "imagem": "assets/characters/shikamaru/vitoria.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "kagemane": {
+      "imagem": "assets/characters/shikamaru/kagemane.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "kagemane_manter": {
+      "imagem": "assets/characters/shikamaru/kagemane_manter.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "chute_giro": {
+      "imagem": "assets/characters/shikamaru/chute_giro.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "combo_tatico": {
+      "imagem": "assets/characters/shikamaru/combo_tatico.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "arremesso": {
+      "imagem": "assets/characters/shikamaru/arremesso.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "armadilha": {
+      "imagem": "assets/characters/shikamaru/armadilha.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "concentracao": {
+      "imagem": "assets/characters/shikamaru/concentracao.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "concentracao_manter": {
+      "imagem": "assets/characters/shikamaru/concentracao_manter.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "concentracao_c1": {
+      "imagem": "assets/characters/shikamaru/concentracao_c1.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "concentracao_c2": {
+      "imagem": "assets/characters/shikamaru/concentracao_c2.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "concentracao_c3": {
+      "imagem": "assets/characters/shikamaru/concentracao_c3.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "concentracao_c4": {
+      "imagem": "assets/characters/shikamaru/concentracao_c4.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "concentracao_c5": {
+      "imagem": "assets/characters/shikamaru/concentracao_c5.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 5,
+      "repetir": true
+    },
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "correr": {
+      "folha": "correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": true
+    },
+    "pulo": {
+      "folha": "pulo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "pouso": {
+      "folha": "pouso",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "aereo": {
+      "folha": "aereo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "2": 80
+      }
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "1": 67
+      }
+    },
+    "ataque2": {
+      "folha": "ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "1": 67
+      }
+    },
+    "ataque3": {
+      "folha": "ataque3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "1": 100
+      }
+    },
+    "corrida_ataque": {
+      "folha": "corrida_ataque",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "2": 100
+      }
+    },
+    "jutsu": {
+      "folha": "jutsu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "3": 200
+      }
+    },
+    "defesa": {
+      "folha": "defesa",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "caido": {
+      "folha": "caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "levantando": {
+      "folha": "levantando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "ko": {
+      "folha": "ko",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "carregar": {
+      "folha": "carregar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 8,
+      "repetir": true
+    },
+    "vitoria": {
+      "folha": "vitoria",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 8,
+      "repetir": false
+    },
+    "kagemane": {
+      "folha": "kagemane",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "kagemane_manter": {
+      "folha": "kagemane_manter",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 6,
+      "repetir": true
+    },
+    "chute_giro": {
+      "folha": "chute_giro",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "4": 100
+      }
+    },
+    "combo_tatico": {
+      "folha": "combo_tatico",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "arremesso": {
+      "folha": "arremesso",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "5": 100
+      }
+    },
+    "armadilha": {
+      "folha": "armadilha",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "4": 200
+      }
+    },
+    "concentracao": {
+      "folha": "concentracao",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "concentracao_manter": {
+      "folha": "concentracao_manter",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 5,
+      "repetir": true
+    },
+    "concentracao_c1": {
+      "folha": "concentracao_c1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "3": 60
+      }
+    },
+    "concentracao_c2": {
+      "folha": "concentracao_c2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "3": 60
+      }
+    },
+    "concentracao_c3": {
+      "folha": "concentracao_c3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "3": 60
+      }
+    },
+    "concentracao_c4": {
+      "folha": "concentracao_c4",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "2": 60
+      }
+    },
+    "concentracao_c5": {
+      "folha": "concentracao_c5",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "3": 90
+      }
+    }
+  }
+}

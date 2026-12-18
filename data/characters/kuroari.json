@@ -1,0 +1,96 @@
+{
+  "id": "kuroari",
+  "nome": "Kuroari",
+  "nomeCurto": "Kuroari",
+  "herda": "inimigo_comum",
+  "cor": "#3e3a36",
+  "descricao": "Marionete de captura do Kankurō (CK e secreto). Quadro 224x160; âncora no chão (x=112, y=156).",
+  "invocacao": true,
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/kuroari/parado.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 160
+    },
+    "prender": {
+      "imagem": "assets/characters/kuroari/prender.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 160
+    },
+    "preso": {
+      "imagem": "assets/characters/kuroari/preso.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 160
+    },
+    "kiki_ippatsu": {
+      "imagem": "assets/characters/kuroari/kiki_ippatsu.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 192,
+      "origemX": 0.6696,
+      "origemY": 0.97917
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "prender": {
+      "folha": "prender",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "3": 200
+      }
+    },
+    "preso": {
+      "folha": "preso",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "kiki_ippatsu": {
+      "folha": "kiki_ippatsu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": false,
+      "segurar": {
+        "1": 150,
+        "4": 350,
+        "5": 500
+      }
+    }
+  },
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.5,
+    "origemY": 0.975,
+    "olhaEsquerda": false
+  }
+}

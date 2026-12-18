@@ -1,0 +1,732 @@
+{
+  "id": "tsunade",
+  "_nota": "Frente 4 (2026-12-15): golpes da Tsunade + forma Byakugō. Arte e pontos: nota tsunade_para_frente4.md da Frente 1. Katsuyu e Tsūtenkyaku em src/combat/TecnicasTsunade.js. Rodada 2 (2026-12-15, tsunade_rodada2_pedido_frente4.md): Chute do Céu alto, combo Byakugō de 5, Tsūtenkyaku com invocação, secreto do Byakugō = Rajada. Rodada 3 (tsunade_rodada3_secretos_frente4.md): os dois secretos comandam a tira quadro a quadro (roteiro em TecnicasTsunade.js).",
+  "atributos": {
+    "vida": 1050,
+    "ataque": 118,
+    "defesa": 24,
+    "velocidade": 100,
+    "chakra": 150,
+    "regenChakra": 5
+  },
+  "golpes": {
+    "ataque1": {
+      "nome": "Jab",
+      "anim": "ataque1",
+      "inicio": 4,
+      "ativo": 11,
+      "recuperacao": 11,
+      "dano": 24,
+      "empurrao": 4,
+      "caixa": {
+        "x": 10,
+        "largura": 46,
+        "profundidade": 20
+      },
+      "proximo": "ataque2",
+      "rastro": "soco"
+    },
+    "ataque2": {
+      "nome": "Chute giratório",
+      "anim": "ataque2",
+      "inicio": 4,
+      "ativo": 13,
+      "recuperacao": 9,
+      "dano": 28,
+      "empurrao": 8,
+      "caixa": {
+        "x": 6,
+        "largura": 58,
+        "profundidade": 20,
+        "alturaMax": 100
+      },
+      "proximo": "ataque3",
+      "rastro": "chute"
+    },
+    "ataque3": {
+      "nome": "Soco no chão",
+      "anim": "ataque3",
+      "inicio": 13,
+      "ativo": 5,
+      "recuperacao": 16,
+      "dano": 42,
+      "derruba": true,
+      "empurrao": 26,
+      "caixa": {
+        "x": -10,
+        "largura": 90,
+        "profundidade": 26,
+        "alturaMax": 50
+      },
+      "pausa": 7,
+      "tremor": 0.01,
+      "fxGolpe": [
+        {
+          "chave": "fx:tsunade_okasho",
+          "quadro": 13,
+          "x": 28,
+          "y": 0,
+          "chao": true,
+          "escala": 0.6
+        }
+      ]
+    },
+    "corrida": {
+      "nome": "Ombrada",
+      "anim": "corrida_ataque",
+      "inicio": 2,
+      "ativo": 14,
+      "recuperacao": 10,
+      "dano": 40,
+      "derruba": true,
+      "empurrao": 40,
+      "avanco": 26,
+      "caixa": {
+        "x": 6,
+        "largura": 50,
+        "profundidade": 20
+      },
+      "pausa": 6
+    },
+    "aereo": {
+      "nome": "Chute descendente",
+      "anim": "aereo",
+      "inicio": 2,
+      "ativo": 14,
+      "recuperacao": 10,
+      "dano": 34,
+      "caixa": {
+        "x": 8,
+        "largura": 48,
+        "profundidade": 20,
+        "alturaMax": 90
+      }
+    },
+    "especial": {
+      "nome": "Ōkashō",
+      "anim": "okasho",
+      "inicio": 15,
+      "ativo": 12,
+      "recuperacao": 24,
+      "dano": 70,
+      "custoChakra": 20,
+      "cooldown": 4,
+      "derruba": true,
+      "empurrao": 40,
+      "lanca": 160,
+      "caixa": {
+        "x": 0,
+        "largura": 190,
+        "profundidade": 24,
+        "alturaMax": 60
+      },
+      "pausa": 8,
+      "tremor": 0.016,
+      "fxAcerto": "impacto",
+      "fxGolpe": [
+        {
+          "chave": "fx:tsunade_okasho",
+          "quadro": 17,
+          "x": 70,
+          "y": 0,
+          "chao": true,
+          "escala": 1
+        },
+        {
+          "chave": "fx:tsunade_fenda",
+          "quadro": 17,
+          "x": 30,
+          "y": -2,
+          "chao": true,
+          "origemX": 0,
+          "escala": 1
+        }
+      ]
+    },
+    "jutsu": {
+      "nome": "Kuchiyose: Katsuyu",
+      "anim": "katsuyu",
+      "inicio": 15,
+      "ativo": 1,
+      "recuperacao": 25,
+      "dano": 0,
+      "custoChakra": 30,
+      "cooldown": 10,
+      "caixa": null,
+      "fxGolpe": [
+        {
+          "chave": "fx:fumaca",
+          "quadro": 13,
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "katsuyu": {}
+    },
+    "sequencia": {
+      "nome": "Investida de Chakra",
+      "anim": "corrida_ataque",
+      "inicio": 8,
+      "ativo": 14,
+      "recuperacao": 14,
+      "dano": 52,
+      "custoChakra": 12,
+      "cooldown": 3,
+      "derruba": true,
+      "empurrao": 46,
+      "deslizeInicial": {
+        "ate": 10,
+        "distancia": 90,
+        "parar": 24
+      },
+      "caixa": {
+        "x": 4,
+        "largura": 54,
+        "profundidade": 20
+      },
+      "pausa": 7,
+      "tremor": 0.01,
+      "fxGolpe": [
+        {
+          "chave": "fx:tsunade_okasho",
+          "quando": "acerto",
+          "noAlvo": true,
+          "x": 0,
+          "y": 0,
+          "chao": true,
+          "escala": 0.5
+        }
+      ]
+    },
+    "sequencia_cima": {
+      "nome": "Chute do Céu",
+      "anim": "chute_ceu",
+      "inicio": 32,
+      "ativo": 8,
+      "recuperacao": 27,
+      "dano": 64,
+      "custoChakra": 15,
+      "cooldown": 4,
+      "derruba": true,
+      "empurrao": 30,
+      "alturaGolpe": [
+        [
+          0,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          12,
+          55
+        ],
+        [
+          18,
+          70
+        ],
+        [
+          24,
+          70
+        ],
+        [
+          29,
+          40
+        ],
+        [
+          32,
+          0
+        ]
+      ],
+      "caixa": {
+        "x": -10,
+        "largura": 110,
+        "profundidade": 28,
+        "alturaMax": 60
+      },
+      "pausa": 9,
+      "tremor": 0.02,
+      "fxGolpe": [
+        {
+          "chave": "fx:cratera",
+          "quadro": 32,
+          "x": 30,
+          "y": 0,
+          "chao": true,
+          "escala": 1.6
+        },
+        {
+          "chave": "fx:tsunade_okasho",
+          "quadro": 32,
+          "x": 30,
+          "y": 0,
+          "chao": true,
+          "escala": 1.6
+        },
+        {
+          "chave": "fx:tsunade_fenda",
+          "quadro": 33,
+          "x": 10,
+          "y": -2,
+          "chao": true,
+          "origemX": 0,
+          "escala": 2
+        }
+      ],
+      "seguraTira": {
+        "quadro": 2,
+        "de": 10,
+        "ate": 22
+      }
+    },
+    "sequencia_baixo": {
+      "nome": "Shōsen: Cura",
+      "anim": "cura",
+      "inicio": 12,
+      "ativo": 1,
+      "recuperacao": 35,
+      "dano": 0,
+      "custoChakra": 25,
+      "cooldown": 8,
+      "caixa": null,
+      "shosen": {
+        "cura": 0.15,
+        "raio": 140,
+        "fx": "fx:sem_folha"
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:tsunade_cura",
+          "quadro": 4,
+          "x": 26,
+          "y": 58,
+          "laco": true
+        }
+      ]
+    }
+  },
+  "transformacoes": {
+    "byakugo": {
+      "nome": "Byakugō no In",
+      "passos": [
+        "baixo",
+        "baixo"
+      ],
+      "comando": "{defesa}+{chakra}, {baixo}, {baixo}",
+      "custoChakra": 60,
+      "cooldown": 45,
+      "duracao": 15,
+      "regen": 25,
+      "armadura": 40,
+      "buffs": {
+        "danoFisico": 1.25,
+        "resistencia": 1.2
+      },
+      "prefixo": "byakugo_",
+      "animEntrada": "transformar",
+      "quadrosEntrada": 60,
+      "invencivelEntrada": 60,
+      "animSaida": "byakugo_fim",
+      "quadrosSaida": 51,
+      "cor": "#b366d9",
+      "fx": null,
+      "chakraCheio": false,
+      "dicaFim": "O Selo Byakugō se fechou",
+      "golpes": {
+        "ataque1": {
+          "nome": "Jab e direto Byakugō",
+          "anim": "ataque1",
+          "inicio": 8,
+          "ativo": 12,
+          "recuperacao": 10,
+          "dano": 28,
+          "empurrao": 6,
+          "caixa": {
+            "x": 10,
+            "largura": 52,
+            "profundidade": 22
+          },
+          "proximo": "ataque2",
+          "rastro": "soco"
+        },
+        "ataque2": {
+          "nome": "Joelhada Byakugō",
+          "anim": "ataque2",
+          "inicio": 11,
+          "ativo": 10,
+          "recuperacao": 13,
+          "dano": 30,
+          "empurrao": 8,
+          "caixa": {
+            "x": 6,
+            "largura": 50,
+            "profundidade": 22,
+            "alturaMax": 90
+          },
+          "proximo": "ataque3",
+          "rastro": "chute"
+        },
+        "ataque3": {
+          "nome": "Uppercut Byakugō",
+          "anim": "ataque3",
+          "inicio": 9,
+          "ativo": 10,
+          "recuperacao": 11,
+          "dano": 36,
+          "empurrao": 10,
+          "caixa": {
+            "x": 8,
+            "largura": 50,
+            "profundidade": 22,
+            "alturaMax": 120
+          },
+          "proximo": "ataque4",
+          "rastro": "soco"
+        },
+        "corrida": {
+          "nome": "Joelhada voadora Byakugō",
+          "anim": "corrida_ataque",
+          "inicio": 6,
+          "ativo": 14,
+          "recuperacao": 14,
+          "dano": 50,
+          "derruba": true,
+          "empurrao": 46,
+          "avanco": 30,
+          "caixa": {
+            "x": 6,
+            "largura": 54,
+            "profundidade": 22,
+            "alturaMax": 90
+          },
+          "pausa": 6
+        },
+        "aereo": {
+          "nome": "Martelo aéreo Byakugō",
+          "anim": "aereo",
+          "inicio": 13,
+          "ativo": 10,
+          "recuperacao": 3,
+          "dano": 44,
+          "derruba": true,
+          "empurrao": 20,
+          "caixa": {
+            "x": 6,
+            "largura": 56,
+            "profundidade": 22,
+            "alturaMax": 100
+          },
+          "pausa": 7
+        },
+        "especial": {
+          "nome": "Ōkashō ascendente",
+          "anim": "especial",
+          "inicio": 17,
+          "ativo": 14,
+          "recuperacao": 20,
+          "dano": 95,
+          "custoChakra": 20,
+          "cooldown": 4,
+          "derruba": true,
+          "empurrao": 40,
+          "lanca": 220,
+          "caixa": {
+            "x": 0,
+            "largura": 150,
+            "profundidade": 26,
+            "alturaMax": 140
+          },
+          "pausa": 8,
+          "tremor": 0.016,
+          "fxAcerto": "impacto",
+          "fxGolpe": [
+            {
+              "chave": "fx:tsunade_okasho",
+              "quadro": 17,
+              "x": 30,
+              "y": 0,
+              "chao": true,
+              "escala": 1.3
+            },
+            {
+              "chave": "fx:tsunade_fenda",
+              "quadro": 17,
+              "x": 20,
+              "y": -2,
+              "chao": true,
+              "origemX": 0,
+              "escala": 1.5
+            },
+            {
+              "chave": "fx:tsunade_okasho",
+              "quadro": 39,
+              "x": 20,
+              "y": 0,
+              "chao": true,
+              "escala": 0.8
+            }
+          ],
+          "alturaGolpe": [
+            [
+              0,
+              0
+            ],
+            [
+              17,
+              0
+            ],
+            [
+              23,
+              55
+            ],
+            [
+              29,
+              70
+            ],
+            [
+              35,
+              50
+            ],
+            [
+              39,
+              0
+            ]
+          ]
+        },
+        "ataque4": {
+          "nome": "Cotovelada Byakugō",
+          "anim": "ataque4",
+          "inicio": 11,
+          "ativo": 10,
+          "recuperacao": 13,
+          "dano": 38,
+          "empurrao": 12,
+          "avanco": 20,
+          "caixa": {
+            "x": 6,
+            "largura": 54,
+            "profundidade": 22
+          },
+          "proximo": "ataque5",
+          "rastro": "soco"
+        },
+        "ataque5": {
+          "nome": "Martelo no chão Byakugō",
+          "anim": "ataque5",
+          "inicio": 13,
+          "ativo": 6,
+          "recuperacao": 32,
+          "dano": 64,
+          "derruba": false,
+          "empurrao": 8,
+          "caixa": {
+            "x": -14,
+            "largura": 112,
+            "profundidade": 28,
+            "alturaMax": 50
+          },
+          "pausa": 9,
+          "tremor": 0.016,
+          "fxGolpe": [
+            {
+              "chave": "fx:cratera",
+              "quadro": 13,
+              "x": 34,
+              "y": 0,
+              "chao": true,
+              "escala": 1.2
+            },
+            {
+              "chave": "fx:tsunade_okasho",
+              "quadro": 13,
+              "x": 34,
+              "y": 0,
+              "chao": true,
+              "escala": 0.8
+            }
+          ],
+          "proximo": "ataque6"
+        },
+        "ataque6": {
+          "nome": "Byakugō: chute reto",
+          "anim": "byakugo_c6",
+          "inicio": 13,
+          "ativo": 10,
+          "recuperacao": 12,
+          "dano": 40,
+          "empurrao": 6,
+          "caixa": {
+            "x": 4,
+            "largura": 62,
+            "profundidade": 18,
+            "alturaMax": 100
+          },
+          "proximo": "ataque7"
+        },
+        "ataque7": {
+          "nome": "Byakugō: soco gigante",
+          "anim": "byakugo_c7",
+          "inicio": 20,
+          "ativo": 12,
+          "recuperacao": 10,
+          "dano": 80,
+          "derruba": true,
+          "empurrao": 70,
+          "pausa": 14,
+          "tremor": 0.03,
+          "caixa": {
+            "x": 4,
+            "largura": 80,
+            "profundidade": 24,
+            "alturaMax": 140
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:impacto_forte",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 1.3
+            },
+            {
+              "chave": "fx:rachadura",
+              "quando": "acerto",
+              "x": 50,
+              "chao": true,
+              "escala": 1.4
+            }
+          ]
+        }
+      }
+    }
+  },
+  "secretos": {
+    "tsutenkyaku": {
+      "nome": "Tsūtenkyaku",
+      "passos": [
+        "frente",
+        "baixo",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {frente}, {baixo}, {jutsu}",
+      "secreto": true,
+      "tipo": "golpe",
+      "proibe": [
+        "byakugo"
+      ],
+      "custoChakra": 60,
+      "cooldown": 90,
+      "golpe": "tsutenkyaku",
+      "escurece": {
+        "alpha": 0.55
+      },
+      "golpes": {
+        "tsutenkyaku": {
+          "nome": "Tsūtenkyaku",
+          "anim": "secreto",
+          "inicio": 1,
+          "ativo": 304,
+          "recuperacao": 4,
+          "dano": 0,
+          "tipoDano": "jutsu",
+          "ganhoChakra": 0,
+          "naoCopiavel": true,
+          "superarmadura": true,
+          "invencivelAte": 310,
+          "caixa": null,
+          "tsutenkyaku": {},
+          "alturaGolpe": [
+            [
+              0,
+              0
+            ],
+            [
+              147,
+              0
+            ],
+            [
+              153,
+              160
+            ],
+            [
+              159,
+              420
+            ],
+            [
+              195,
+              420
+            ],
+            [
+              219,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "rajada_byakugo": {
+      "nome": "Rajada do Byakugō",
+      "passos": [
+        "baixo",
+        "frente",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {baixo}, {frente}, {jutsu} (no Byakugō)",
+      "secreto": true,
+      "tipo": "golpe",
+      "requer": [
+        "byakugo"
+      ],
+      "custoChakra": 60,
+      "cooldown": 90,
+      "golpe": "rajada_byakugo",
+      "escurece": {
+        "alpha": 0.55
+      },
+      "golpes": {
+        "rajada_byakugo": {
+          "nome": "Rajada do Byakugō",
+          "anim": "secreto",
+          "inicio": 1,
+          "ativo": 273,
+          "recuperacao": 4,
+          "dano": 0,
+          "tipoDano": "jutsu",
+          "ganhoChakra": 0,
+          "naoCopiavel": true,
+          "superarmadura": true,
+          "invencivelAte": 280,
+          "caixa": null,
+          "rajada": {},
+          "alturaGolpe": [
+            [
+              0,
+              0
+            ],
+            [
+              143,
+              0
+            ],
+            [
+              155,
+              130
+            ],
+            [
+              167,
+              170
+            ],
+            [
+              182,
+              170
+            ],
+            [
+              188,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+ "personagem": "77d3d0f8-ae88-4f85-9a91-03fac1d78e3e",
+ "nome": "Itachi clássico",
+ "origem": "efeitos personagens/55. ref_itachi.png -> image_to_pixelart (job 5f3150ca-3a9d-401f-9ee1-a5df4bdfe457) -> 4 vistas importadas",
+ "animacoes": {
+  "parado": {
+   "grupo": "28a1c543-f47f-4e6b-98b8-7efecb426edf",
+   "modo": "skeleton-v3 move guard (east), energy 0.8"
+  }
+ }
+}

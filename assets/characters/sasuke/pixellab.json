@@ -1,0 +1,17 @@
+{
+ "personagem": "bb1961de-eb4f-46a1-91cb-418f0830d1ef",
+ "nome": "Sasuke clássico",
+ "origem": "efeitos personagens/41. ref_sasuke.png -> image_to_pixelart (sheet) -> create_character v3 importado (4 direções)",
+ "animacoes": {
+  "parado": {
+   "grupo": "885ee863-b6a9-4d3a-98fe-7ca36de8643d",
+   "pixellab": "parado_guard",
+   "modo": "skeleton-v3 move guard energy 1.1 (direção east)",
+   "quadros": "todos",
+   "quadro_tamanho": [
+    160,
+    160
+   ]
+  }
+ }
+}

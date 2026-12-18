@@ -1,0 +1,17 @@
+{
+ "personagem": "4ba9f9be-282d-4eaf-84cd-3354af79c440",
+ "nome": "Rock Lee clássico",
+ "origem": "efeitos personagens/45. ref_rock_lee.png -> image_to_pixelart (sheet) -> create_character v3 importado (4 direções)",
+ "animacoes": {
+  "parado": {
+   "grupo": "ecabc695-5e58-4c8a-9afb-adf10ec2c4ac",
+   "pixellab": "parado_guard",
+   "modo": "skeleton-v3 move guard energy 1.1 (direção east)",
+   "quadros": "todos",
+   "quadro_tamanho": [
+    160,
+    160
+   ]
+  }
+ }
+}

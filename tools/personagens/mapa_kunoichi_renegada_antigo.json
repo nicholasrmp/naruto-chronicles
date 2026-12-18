@@ -1,0 +1,852 @@
+{
+ "_sobre": "Kunoichi Renegada (inimigo comum). Quadros soltos do PixelLab em assets/characters/kunoichi_renegada/_referencia/quadros/. Montar: python tools/personagens/montar_soltos.py kunoichi_renegada --json",
+ "_quadro": {
+  "largura": 160,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 85,
+  "peBruto": 151,
+  "semVermelho": false,
+  "semCor": [
+   [
+    0,
+    140,
+    150,
+    130,
+    255,
+    255
+   ]
+  ]
+ },
+ "parado": {
+  "quadros": [
+   [
+    "parado",
+    0
+   ],
+   [
+    "parado",
+    1
+   ],
+   [
+    "parado",
+    2
+   ],
+   [
+    "parado",
+    3
+   ]
+  ],
+  "fps": 6,
+  "repetir": true
+ },
+ "andar": {
+  "quadros": [
+   [
+    "andar",
+    1
+   ],
+   [
+    "andar",
+    2
+   ],
+   [
+    "andar",
+    3
+   ],
+   [
+    "andar",
+    4
+   ],
+   [
+    "andar",
+    5
+   ],
+   [
+    "andar",
+    6
+   ],
+   [
+    "andar",
+    7
+   ],
+   [
+    "andar",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "ataque1b",
+    1
+   ],
+   [
+    "ataque1b",
+    3
+   ],
+   [
+    "ataque1b",
+    4
+   ],
+   [
+    "ataque1b",
+    6
+   ],
+   [
+    "ataque1b",
+    7
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 67,
+   "1": 83,
+   "2": 33,
+   "3": 67
+  },
+  "semBrancoChao": 141,
+  "trocarCor": {
+   "3": [
+    {
+     "ret": [
+      60,
+      120,
+      150,
+      153
+     ],
+     "de": [
+      200,
+      90,
+      0,
+      255,
+      255,
+      170
+     ],
+     "para": null
+    },
+    {
+     "ret": [
+      113,
+      128,
+      170,
+      155
+     ],
+     "de": [
+      165,
+      165,
+      150,
+      255,
+      255,
+      255
+     ],
+     "para": null
+    },
+    {
+     "ret": [
+      113,
+      125,
+      170,
+      155
+     ],
+     "de": [
+      120,
+      90,
+      40,
+      255,
+      255,
+      255
+     ],
+     "para": null
+    }
+   ],
+   "4": [
+    {
+     "ret": [
+      118,
+      122,
+      170,
+      155
+     ],
+     "de": [
+      165,
+      165,
+      150,
+      255,
+      255,
+      255
+     ],
+     "para": null
+    },
+    {
+     "ret": [
+      118,
+      122,
+      170,
+      155
+     ],
+     "de": [
+      120,
+      90,
+      40,
+      255,
+      255,
+      255
+     ],
+     "para": null
+    }
+   ],
+   "0": [
+    {
+     "ret": [
+      0,
+      80,
+      75,
+      125
+     ],
+     "de": [
+      90,
+      150,
+      160,
+      255,
+      255,
+      255
+     ],
+     "para": null
+    }
+   ]
+  }
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "ataque2",
+    1
+   ],
+   [
+    "ataque2",
+    2
+   ],
+   [
+    "ataque2",
+    3
+   ],
+   [
+    "ataque2",
+    4
+   ],
+   [
+    "ataque2",
+    5
+   ],
+   [
+    "ataque2",
+    6
+   ],
+   [
+    "ataque2",
+    7
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "2": 50,
+   "3": 67,
+   "4": 33
+  },
+  "trocarCor": {
+   "1": [
+    {
+     "ret": [
+      150,
+      12,
+      176,
+      78
+     ],
+     "de": [
+      200,
+      190,
+      150,
+      255,
+      255,
+      255
+     ],
+     "para": null
+    },
+    {
+     "ret": [
+      158,
+      78,
+      176,
+      122
+     ],
+     "de": [
+      200,
+      190,
+      150,
+      255,
+      255,
+      255
+     ],
+     "para": null
+    },
+    {
+     "ret": [
+      100,
+      97,
+      158,
+      122
+     ],
+     "de": [
+      200,
+      190,
+      150,
+      255,
+      255,
+      255
+     ],
+     "para": null
+    },
+    {
+     "ret": [
+      160,
+      84,
+      176,
+      100
+     ],
+     "de": [
+      200,
+      190,
+      150,
+      255,
+      255,
+      255
+     ],
+     "para": null
+    }
+   ]
+  },
+  "apagar": {
+   "1": [
+    [
+     109,
+     101,
+     160,
+     122
+    ],
+    [
+     80,
+     110,
+     95,
+     120
+    ]
+   ]
+  }
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "defesa",
+    4
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "dano": {
+  "quadros": [
+   [
+    "dano",
+    3
+   ],
+   [
+    "dano",
+    4
+   ],
+   [
+    "dano",
+    6
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "caido": {
+  "quadros": [
+   [
+    "caido2",
+    4
+   ],
+   [
+    "caido2",
+    5
+   ],
+   [
+    "caido2",
+    6
+   ],
+   [
+    "caido2",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "pulo2",
+    2
+   ],
+   [
+    "pulo2",
+    3
+   ],
+   [
+    "pulo2",
+    5
+   ]
+  ],
+  "fps": 8,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "pouso": {
+  "quadros": [
+   [
+    "pulo2",
+    6
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "semBrancoChao": 141
+ },
+ "jutsu": {
+  "quadros": [
+   [
+    "especial2",
+    1
+   ],
+   [
+    "especial2",
+    2
+   ],
+   [
+    "especial2",
+    4
+   ],
+   [
+    "especial2",
+    5
+   ],
+   [
+    "especial2",
+    6
+   ],
+   [
+    "especial2",
+    7
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 50,
+   "1": 50,
+   "2": 100,
+   "3": 50
+  },
+  "semBrancoChao": 141,
+  "largura": 200,
+  "trocarCor": {
+   "2": [
+    {
+     "ret": [
+      0,
+      125,
+      60,
+      153
+     ],
+     "de": [
+      150,
+      150,
+      140,
+      255,
+      255,
+      255
+     ],
+     "para": null
+    }
+   ]
+  }
+ },
+ "ko": {
+  "quadros": [
+   [
+    "caido2",
+    8
+   ]
+  ],
+  "fps": 1,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "levantando",
+    1
+   ],
+   [
+    "levantando",
+    2
+   ],
+   [
+    "levantando",
+    3
+   ],
+   [
+    "levantando",
+    4
+   ],
+   [
+    "levantando",
+    5
+   ],
+   [
+    "levantando",
+    6
+   ],
+   [
+    "levantando",
+    7
+   ],
+   [
+    "levantando",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "_antigo_pulo": {
+  "quadros": [
+   [
+    "pulo",
+    2
+   ],
+   [
+    "pulo",
+    4
+   ],
+   [
+    "pulo",
+    6
+   ]
+  ],
+  "fps": 8,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "_antigo_ataque1": {
+  "quadros": [
+   [
+    "ataque1",
+    1
+   ],
+   [
+    "ataque1",
+    2
+   ],
+   [
+    "ataque1",
+    3
+   ],
+   [
+    "ataque1",
+    4
+   ],
+   [
+    "ataque1",
+    5
+   ],
+   [
+    "ataque1",
+    6
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 33,
+   "1": 33,
+   "2": 67,
+   "3": 17,
+   "4": 33
+  },
+  "semBrancoChao": 141,
+  "apagar": {
+   "0": [
+    [
+     113,
+     20,
+     152,
+     87
+    ],
+    [
+     139,
+     87,
+     152,
+     104
+    ]
+   ],
+   "1": [
+    [
+     30,
+     20,
+     62,
+     88
+    ],
+    [
+     30,
+     88,
+     48,
+     104
+    ],
+    [
+     38,
+     149,
+     62,
+     153
+    ]
+   ],
+   "2": [
+    [
+     18,
+     138,
+     54,
+     153
+    ]
+   ]
+  },
+  "trocarCor": {
+   "1": [
+    {
+     "ret": [
+      40,
+      141,
+      86,
+      153
+     ],
+     "de": [
+      105,
+      105,
+      95,
+      255,
+      255,
+      255
+     ],
+     "para": null
+    }
+   ],
+   "2": [
+    {
+     "ret": [
+      15,
+      115,
+      106,
+      153
+     ],
+     "de": [
+      200,
+      90,
+      0,
+      255,
+      235,
+      150
+     ],
+     "para": null
+    },
+    {
+     "ret": [
+      15,
+      115,
+      106,
+      153
+     ],
+     "de": [
+      200,
+      150,
+      0,
+      255,
+      255,
+      120
+     ],
+     "para": null
+    },
+    {
+     "ret": [
+      30,
+      141,
+      90,
+      153
+     ],
+     "de": [
+      170,
+      170,
+      170,
+      255,
+      255,
+      255
+     ],
+     "para": null
+    },
+    {
+     "ret": [
+      18,
+      139,
+      100,
+      153
+     ],
+     "de": [
+      105,
+      105,
+      95,
+      255,
+      255,
+      255
+     ],
+     "para": null
+    }
+   ]
+  }
+ },
+ "_antigo_jutsu": {
+  "quadros": [
+   [
+    "especial",
+    1
+   ],
+   [
+    "especial",
+    4
+   ],
+   [
+    "especial",
+    5
+   ],
+   [
+    "especial",
+    6
+   ],
+   [
+    "especial",
+    7
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "1": 100,
+   "2": 50
+  },
+  "semBrancoChao": 141,
+  "largura": 200,
+  "trocarCor": {
+   "1": [
+    {
+     "ret": [
+      16,
+      126,
+      44,
+      153
+     ],
+     "de": [
+      150,
+      150,
+      140,
+      255,
+      255,
+      255
+     ],
+     "para": null
+    },
+    {
+     "ret": [
+      50,
+      143,
+      66,
+      153
+     ],
+     "de": [
+      170,
+      170,
+      170,
+      255,
+      255,
+      255
+     ],
+     "para": null
+    }
+   ]
+  }
+ },
+ "_antigo_pouso": {
+  "quadros": [
+   [
+    "pulo",
+    7
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "_antigo_caido": {
+  "quadros": [
+   [
+    "caido",
+    4
+   ],
+   [
+    "caido",
+    5
+   ],
+   [
+    "caido",
+    6
+   ],
+   [
+    "caido",
+    7
+   ],
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "_antigo_ko": {
+  "quadros": [
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 1,
+  "repetir": false,
+  "chao": "por_quadro"
+ }
+}

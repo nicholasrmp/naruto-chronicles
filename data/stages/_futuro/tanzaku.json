@@ -1,0 +1,168 @@
+{
+  "id": "tanzaku",
+  "nome": "Cidade de Tanzaku",
+  "subtitulo": "Ruas de cassino ao entardecer. Tem alguém de olho em você.",
+  "largura": 2400,
+  "chao": {
+    "yMin": 250,
+    "yMax": 345
+  },
+  "ceu": [
+    "#e8964a",
+    "#ffe0a0"
+  ],
+  "camadas": [],
+  "corLonge": "#b0704a",
+  "corPerto": "#8a5238",
+  "corChao": "#6a5a4a",
+  "musica": "assets/audio/musica/fases/cidade.mp3",
+  "miniatura": null,
+  "tempoPar": 340,
+  "recompensa": {
+    "ryo": 800,
+    "bonusPrimeiraVez": 900
+  },
+  "requisito": {
+    "fase": "telhados_konoha"
+  },
+  "ondas": [
+    {
+      "gatilhoX": 340,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 3,
+          "lado": "ambos",
+          "multVida": 1.44
+        }
+      ]
+    },
+    {
+      "gatilhoX": 740,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 3,
+          "lado": "ambos",
+          "multVida": 1.44
+        },
+        {
+          "id": "ninja_nevoa",
+          "qtd": 2
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1130,
+      "inimigos": [
+        {
+          "id": "irmao_demonio",
+          "qtd": 2,
+          "lado": "ambos",
+          "multVida": 1.27
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1500,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 4,
+          "lado": "ambos",
+          "multVida": 1.5
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1850,
+      "inimigos": [
+        {
+          "id": "irmao_demonio",
+          "qtd": 2,
+          "lado": "ambos",
+          "multVida": 1.33
+        },
+        {
+          "id": "ninja_renegado",
+          "qtd": 3,
+          "lado": "ambos",
+          "multVida": 1.55
+        }
+      ]
+    },
+    {
+      "gatilhoX": 2090,
+      "inimigos": [
+        {
+          "id": "haku",
+          "qtd": 1,
+          "multVida": 1.9
+        },
+        {
+          "id": "ninja_nevoa",
+          "qtd": 2,
+          "lado": "ambos",
+          "multVida": 1.33
+        }
+      ],
+      "chefe": true,
+      "_chefePlanejado": "kabuto",
+      "fala": {
+        "quem": "Kabuto",
+        "texto": "Que desperdício... mas vou testar a sua força."
+      }
+    }
+  ],
+  "clima": {
+    "folhas": {
+      "qtd": 3,
+      "cores": [
+        "#e8a050",
+        "#f0c070"
+      ]
+    },
+    "tom": {
+      "cor": "#ff9a3a",
+      "alfa": 0.1
+    }
+  },
+  "objetos": [
+    {
+      "tipo": "lanterna",
+      "x": 560,
+      "y": 272,
+      "conteudo": "ryo"
+    },
+    {
+      "tipo": "barril",
+      "x": 900,
+      "y": 318,
+      "conteudo": "aleatorio"
+    },
+    {
+      "tipo": "lanterna",
+      "x": 1250,
+      "y": 266,
+      "conteudo": "pilula"
+    },
+    {
+      "tipo": "caixote",
+      "x": 1620,
+      "y": 324,
+      "conteudo": "ryo"
+    },
+    {
+      "tipo": "barril",
+      "x": 1980,
+      "y": 300,
+      "conteudo": "ramen"
+    },
+    {
+      "tipo": "barril",
+      "x": 1250,
+      "y": 312,
+      "conteudo": "ramen"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+ "fluxo": "estilo Naruto (2026-12-04, receita RECEITA_moveset_estilo_naruto): edit_image sobre adulto_q0 com ref de perfil -> estimate_skeleton dos quadros antigos -> retargetar -> animate_with_skeleton_v3 (tela 224x160, cx 88) -> montar_soltos",
+ "ref": "efeitos personagens/ref_inimigo_kunoichi_renegada.png",
+ "anims": {
+  "parado": "0a1a9b32-3da6-410a-836b-6872e5b60d31",
+  "andar": "40a2aeab-151f-40b1-a453-1bce692ca5fd",
+  "ataque1": "2ab65e90-062b-4da9-ab68-85a930c8f383",
+  "ataque2": "c63f7427-7704-4de0-beba-3498e6bd2aca",
+  "jutsu": "0ac92013-2f9f-4b9a-bdf2-612ca639678f",
+  "defesa": "9c10a1a6-d965-4b7e-8159-d0e661b414a9",
+  "dano": "9d7d7801-20ec-47dd-b8cb-21ec55f20489",
+  "caido": "3d412485-a32f-418c-aaeb-d2df4db89d0b",
+  "levantando": "70144ffd-5712-416a-9267-39e23136027c",
+  "pulo": "91aaf1e8-d6ff-405b-8fa9-9b3da474bb8d",
+  "pouso": "2d7507f1-3a13-4f4d-8cdd-267422dfe2eb"
+ },
+ "quadros_brutos": "_referencia/quadros/<animacao>_<i>.png (índice 0 = quadro inicial enviado)",
+ "_antigo_pixminimax": {
+  "fluxo": "folha de 4 vistas (ChatGPT, gerada pela Frente 2 em 2026-12-04) → image_to_pixelart da folha → perfil direito em quadro 176 → guarda 3/4 → animate_image_pixminimax (quadro inicial = guarda; levantando = caído alinhado → guarda) → tools/personagens/montar_soltos.py com tools/personagens/mapa_kunoichi_renegada.json",
+  "anims": {
+   "parado": "1d5dfc08-2a19-4a0f-9c93-8a30df5c3242",
+   "andar": "b7766937-2dae-4fbf-b9e1-4a10a580fd30",
+   "ataque1": "cea98ff7-33d1-4533-9644-6af1d6bdbf50",
+   "ataque2": "629d629c-fba5-4ce5-95b5-e68426a22468",
+   "especial": "b1a76c86-3ba4-43b0-a788-48f78fe32460",
+   "defesa": "3edd009b-6d8c-4e0b-afb8-0fcd5ceb98a2",
+   "dano": "d8b4d2e6-f52a-4690-bbcd-8577a5a8ecda",
+   "caido": "9d8991ea-b5ce-4b33-a011-464628cbce5c",
+   "pulo": "4d79d185-2c01-44f2-933b-deba54a5f80f",
+   "levantando": "456ce884-496c-4cf1-b7b5-001e051ebf04"
+  }
+ },
+ "edit_image_job": "80eb17d8-581c-4b96-a1c8-76234f748244",
+ "anims_r18": {
+  "ataque2": "5ff3cfdf-81cc-4e80-b672-d6b6829fc95a",
+  "ataque1": "a87f58c1-7e2b-4fe2-b2b9-2123cce8bc39",
+  "jutsu": "1a99fde2-3673-4845-afba-43432c1358b5",
+  "dano": "b8ef2695-ffdc-4cbe-bb0a-c37c83bfb5bb",
+  "caido": "f9c82e73-066e-45fa-bcc2-a3acb9f4ef69",
+  "levantando": "9f81fd70-c590-4bbe-9ed1-f11ab9216d7c",
+  "pulo": "33cbeed4-9ea6-48c7-b41c-9de7080f5ab9"
+ },
+ "nota_r18": "2026-12-04: 7 animacoes refeitas com esqueletos corrigidos (secao 6 da receita); 21 geracoes, 1 seed cada"
+}

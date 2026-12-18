@@ -1,0 +1,285 @@
+{
+  "id": "arqueiro_gato",
+  "herda": "inimigo_comum",
+  "nome": "Arqueiro do Gatō",
+  "nomeCurto": "Arqueiro",
+  "cor": "#7a3424",
+  "descricao": "Mercenário do Gatō de chapéu de palha: atira flechas de longe e, se cercado, bate com o arco.",
+  "atributos": {
+    "vida": 120,
+    "ataque": 70,
+    "defesa": 8,
+    "velocidade": 66,
+    "chakra": 60,
+    "regenChakra": 5,
+    "pulo": 360
+  },
+  "golpes": {
+    "ataque1": {
+      "nome": "Golpe de arco",
+      "caixa": {
+        "x": 6,
+        "largura": 48,
+        "alturaMax": 60
+      }
+    },
+    "ataque2": {
+      "nome": "Chute",
+      "caixa": {
+        "x": 6,
+        "largura": 42,
+        "alturaMax": 70
+      }
+    },
+    "jutsu": {
+      "nome": "Flecha",
+      "anim": "jutsu",
+      "inicio": 12,
+      "ativo": 4,
+      "recuperacao": 20,
+      "dano": 24,
+      "empurrao": 10,
+      "custoChakra": 15,
+      "projetil": {
+        "forma": "kunai",
+        "cor": "#7a5a32",
+        "raio": 8,
+        "velocidade": 540,
+        "alcance": 380,
+        "quantidade": 1,
+        "altura": 56,
+        "profundidade": 10,
+        "alturaMax": 50,
+        "saidaX": 34
+      }
+    }
+  },
+  "ia": {
+    "reacao": 620,
+    "distancia": 32,
+    "chanceJutsu": 0.08,
+    "chanceDefesa": 0.06,
+    "distanciaTiro": 180
+  },
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/arqueiro_gato/parado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "andar": {
+      "imagem": "assets/characters/arqueiro_gato/andar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque1": {
+      "imagem": "assets/characters/arqueiro_gato/ataque1.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque2": {
+      "imagem": "assets/characters/arqueiro_gato/ataque2.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "jutsu": {
+      "imagem": "assets/characters/arqueiro_gato/jutsu.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "defesa": {
+      "imagem": "assets/characters/arqueiro_gato/defesa.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "dano": {
+      "imagem": "assets/characters/arqueiro_gato/dano.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "caido": {
+      "imagem": "assets/characters/arqueiro_gato/caido.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "levantando": {
+      "imagem": "assets/characters/arqueiro_gato/levantando.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pulo": {
+      "imagem": "assets/characters/arqueiro_gato/pulo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pouso": {
+      "imagem": "assets/characters/arqueiro_gato/pouso.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ko": {
+      "imagem": "assets/characters/arqueiro_gato/ko.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 6,
+      "repetir": true
+    },
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "0": 50,
+        "1": 50,
+        "2": 50,
+        "3": 100
+      }
+    },
+    "ataque2": {
+      "folha": "ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "2": 50,
+        "3": 67,
+        "4": 33
+      }
+    },
+    "jutsu": {
+      "folha": "jutsu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "2": 100,
+        "3": 100
+      }
+    },
+    "defesa": {
+      "folha": "defesa",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "caido": {
+      "folha": "caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "levantando": {
+      "folha": "levantando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "pulo": {
+      "folha": "pulo",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 8,
+      "repetir": false
+    },
+    "pouso": {
+      "folha": "pouso",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "ko": {
+      "folha": "ko",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    }
+  },
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.5,
+    "origemY": 0.96875,
+    "olhaEsquerda": false
+  }
+}

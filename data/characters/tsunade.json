@@ -1,0 +1,976 @@
+{
+  "id": "tsunade",
+  "herda": "genin",
+  "nome": "Tsunade",
+  "nomeCurto": "Tsunade",
+  "cor": "#4f7a4a",
+  "descricao": "Uma dos três Sannin lendários e a maior ninja médica do mundo. Força monstruosa que racha o chão (Ōkashō, Tsūtenkyaku), cura com as mãos, invoca a Katsuyu e, ao soltar o Selo Byakugō, regenera qualquer ferida.",
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/tsunade/parado.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "andar": {
+      "imagem": "assets/characters/tsunade/andar.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "correr": {
+      "imagem": "assets/characters/tsunade/correr.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "pulo": {
+      "imagem": "assets/characters/tsunade/pulo.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "pouso": {
+      "imagem": "assets/characters/tsunade/pouso.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "aereo": {
+      "imagem": "assets/characters/tsunade/aereo.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "ataque1": {
+      "imagem": "assets/characters/tsunade/ataque1.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "ataque2": {
+      "imagem": "assets/characters/tsunade/ataque2.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "ataque3": {
+      "imagem": "assets/characters/tsunade/ataque3.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "corrida_ataque": {
+      "imagem": "assets/characters/tsunade/corrida_ataque.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "defesa": {
+      "imagem": "assets/characters/tsunade/defesa.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "dano": {
+      "imagem": "assets/characters/tsunade/dano.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "caido": {
+      "imagem": "assets/characters/tsunade/caido.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "levantando": {
+      "imagem": "assets/characters/tsunade/levantando.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "ko": {
+      "imagem": "assets/characters/tsunade/ko.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "jutsu": {
+      "imagem": "assets/characters/tsunade/jutsu.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "byakugo_parado": {
+      "imagem": "assets/characters/tsunade/byakugo_parado.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "byakugo_andar": {
+      "imagem": "assets/characters/tsunade/byakugo_andar.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "byakugo_correr": {
+      "imagem": "assets/characters/tsunade/byakugo_correr.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "byakugo_pulo": {
+      "imagem": "assets/characters/tsunade/byakugo_pulo.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "byakugo_pouso": {
+      "imagem": "assets/characters/tsunade/byakugo_pouso.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "byakugo_aereo": {
+      "imagem": "assets/characters/tsunade/byakugo_aereo.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "byakugo_ataque1": {
+      "imagem": "assets/characters/tsunade/byakugo_ataque1.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "byakugo_ataque2": {
+      "imagem": "assets/characters/tsunade/byakugo_ataque2.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "byakugo_ataque3": {
+      "imagem": "assets/characters/tsunade/byakugo_ataque3.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "byakugo_corrida_ataque": {
+      "imagem": "assets/characters/tsunade/byakugo_corrida_ataque.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "byakugo_defesa": {
+      "imagem": "assets/characters/tsunade/byakugo_defesa.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "byakugo_dano": {
+      "imagem": "assets/characters/tsunade/byakugo_dano.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "byakugo_caido": {
+      "imagem": "assets/characters/tsunade/byakugo_caido.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "byakugo_levantando": {
+      "imagem": "assets/characters/tsunade/byakugo_levantando.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "byakugo_ko": {
+      "imagem": "assets/characters/tsunade/byakugo_ko.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "byakugo_jutsu": {
+      "imagem": "assets/characters/tsunade/byakugo_jutsu.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "okasho": {
+      "imagem": "assets/characters/tsunade/okasho.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "katsuyu": {
+      "imagem": "assets/characters/tsunade/katsuyu.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "cura": {
+      "imagem": "assets/characters/tsunade/cura.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "especial": {
+      "imagem": "assets/characters/tsunade/especial.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "transformar": {
+      "imagem": "assets/characters/tsunade/transformar.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "secreto": {
+      "imagem": "assets/characters/tsunade/secreto.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "vitoria": {
+      "imagem": "assets/characters/tsunade/vitoria.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "byakugo_especial": {
+      "imagem": "assets/characters/tsunade/byakugo_especial.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "byakugo_secreto": {
+      "imagem": "assets/characters/tsunade/byakugo_secreto.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "byakugo_fim": {
+      "imagem": "assets/characters/tsunade/byakugo_fim.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "byakugo_ataque4": {
+      "imagem": "assets/characters/tsunade/byakugo_ataque4.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "byakugo_ataque5": {
+      "imagem": "assets/characters/tsunade/byakugo_ataque5.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "chute_ceu": {
+      "imagem": "assets/characters/tsunade/chute_ceu.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "byakugo_c7": {
+      "imagem": "assets/characters/tsunade/byakugo_c7.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "byakugo_c6": {
+      "imagem": "assets/characters/tsunade/byakugo_c6.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 6,
+      "repetir": true
+    },
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "correr": {
+      "folha": "correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": true
+    },
+    "pulo": {
+      "folha": "pulo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "pouso": {
+      "folha": "pouso",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "aereo": {
+      "folha": "aereo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "ataque2": {
+      "folha": "ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "ataque3": {
+      "folha": "ataque3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "corrida_ataque": {
+      "folha": "corrida_ataque",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "defesa": {
+      "folha": "defesa",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "caido": {
+      "folha": "caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "levantando": {
+      "folha": "levantando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "ko": {
+      "folha": "ko",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "jutsu": {
+      "folha": "jutsu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "byakugo_parado": {
+      "folha": "byakugo_parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 6,
+      "repetir": true
+    },
+    "byakugo_andar": {
+      "folha": "byakugo_andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "byakugo_correr": {
+      "folha": "byakugo_correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 12,
+      "repetir": true
+    },
+    "byakugo_pulo": {
+      "folha": "byakugo_pulo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "byakugo_pouso": {
+      "folha": "byakugo_pouso",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "byakugo_aereo": {
+      "folha": "byakugo_aereo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "byakugo_ataque1": {
+      "folha": "byakugo_ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "byakugo_ataque2": {
+      "folha": "byakugo_ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "byakugo_ataque3": {
+      "folha": "byakugo_ataque3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "byakugo_corrida_ataque": {
+      "folha": "byakugo_corrida_ataque",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "byakugo_defesa": {
+      "folha": "byakugo_defesa",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "byakugo_dano": {
+      "folha": "byakugo_dano",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "byakugo_caido": {
+      "folha": "byakugo_caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "byakugo_levantando": {
+      "folha": "byakugo_levantando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "byakugo_ko": {
+      "folha": "byakugo_ko",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "byakugo_jutsu": {
+      "folha": "byakugo_jutsu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "okasho": {
+      "folha": "okasho",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "katsuyu": {
+      "folha": "katsuyu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "cura": {
+      "folha": "cura",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "especial": {
+      "folha": "especial",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "transformar": {
+      "folha": "transformar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "secreto": {
+      "folha": "secreto",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "vitoria": {
+      "folha": "vitoria",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": false
+    },
+    "byakugo_especial": {
+      "folha": "byakugo_especial",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "byakugo_secreto": {
+      "folha": "byakugo_secreto",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "byakugo_fim": {
+      "folha": "byakugo_fim",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "byakugo_ataque4": {
+      "folha": "byakugo_ataque4",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "byakugo_ataque5": {
+      "folha": "byakugo_ataque5",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "chute_ceu": {
+      "folha": "chute_ceu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "byakugo_c7": {
+      "folha": "byakugo_c7",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "4": 120
+      }
+    },
+    "byakugo_c6": {
+      "folha": "byakugo_c6",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "3": 90
+      }
+    }
+  },
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.5,
+    "origemY": 0.975,
+    "olhaEsquerda": false
+  },
+  "retrato": "assets/characters/tsunade/retrato.png"
+}

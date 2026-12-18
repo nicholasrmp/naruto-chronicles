@@ -1,0 +1,318 @@
+{
+ "_sobre": "ninja_nevoa no estilo do Naruto (2026-12-04): quadros n<anim>_<k> (tela 192x160, pés y=150) redesenhados por esqueleto a partir das animações antigas. Montar: python tools/personagens/montar_soltos.py ninja_nevoa --json. Mapa antigo em mapa_ninja_nevoa_antigo.json",
+ "_quadro": {
+  "largura": 160,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 80,
+  "peBruto": 150,
+  "semVermelho": false,
+  "semAmarelo": false
+ },
+ "parado": {
+  "quadros": [
+   [
+    "nparado",
+    0
+   ],
+   [
+    "nparado",
+    1
+   ],
+   [
+    "nparado",
+    2
+   ],
+   [
+    "nparado",
+    3
+   ],
+   [
+    "nparado",
+    4
+   ],
+   [
+    "nparado",
+    5
+   ],
+   [
+    "nparado",
+    6
+   ],
+   [
+    "nparado",
+    7
+   ]
+  ],
+  "fps": 6,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "andar": {
+  "quadros": [
+   [
+    "nandar",
+    0
+   ],
+   [
+    "nandar",
+    1
+   ],
+   [
+    "nandar",
+    2
+   ],
+   [
+    "nandar",
+    3
+   ],
+   [
+    "nandar",
+    4
+   ],
+   [
+    "nandar",
+    5
+   ],
+   [
+    "nandar",
+    6
+   ],
+   [
+    "nandar",
+    7
+   ]
+  ],
+  "fps": 10,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "nataque1",
+    0
+   ],
+   [
+    "nataque1",
+    1
+   ],
+   [
+    "nataque1",
+    2
+   ],
+   [
+    "nataque1",
+    3
+   ],
+   [
+    "nataque1",
+    4
+   ],
+   [
+    "nataque1",
+    5
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 33,
+   "1": 33,
+   "2": 33,
+   "3": 67,
+   "4": 33
+  },
+  "chao": "por_quadro"
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "nataque2",
+    0
+   ],
+   [
+    "nataque2",
+    1
+   ],
+   [
+    "nataque2",
+    2
+   ],
+   [
+    "nataque2",
+    3
+   ],
+   [
+    "nataque2",
+    4
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 33,
+   "1": 33,
+   "2": 100,
+   "4": 50
+  },
+  "chao": "por_quadro"
+ },
+ "jutsu": {
+  "quadros": [
+   [
+    "njutsu",
+    0
+   ],
+   [
+    "njutsu",
+    1
+   ],
+   [
+    "njutsu",
+    2
+   ],
+   [
+    "njutsu",
+    3
+   ],
+   [
+    "njutsu",
+    4
+   ],
+   [
+    "njutsu",
+    5
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 33,
+   "1": 17,
+   "3": 133,
+   "4": 50
+  },
+  "chao": "por_quadro"
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "ndefesa",
+    0
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "dano": {
+  "quadros": [
+   [
+    "ndano",
+    0
+   ],
+   [
+    "ndano",
+    1
+   ],
+   [
+    "ndano",
+    2
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "caido": {
+  "quadros": [
+   [
+    "ncaido",
+    0
+   ],
+   [
+    "ncaido",
+    1
+   ],
+   [
+    "ncaido",
+    2
+   ],
+   [
+    "ncaido",
+    3
+   ]
+  ],
+  "fps": 9,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "nlevantando",
+    0
+   ],
+   [
+    "nlevantando",
+    1
+   ],
+   [
+    "nlevantando",
+    2
+   ],
+   [
+    "nlevantando",
+    3
+   ],
+   [
+    "nlevantando",
+    4
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "npulo",
+    0
+   ],
+   [
+    "npulo",
+    1
+   ]
+  ],
+  "fps": 8,
+  "repetir": false,
+  "segurar": {
+   "0": 63
+  },
+  "chao": "por_quadro"
+ },
+ "pouso": {
+  "quadros": [
+   [
+    "npouso",
+    0
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "ko": {
+  "quadros": [
+   [
+    "ncaido",
+    3
+   ]
+  ],
+  "fps": 1,
+  "repetir": false,
+  "chao": "por_quadro"
+ }
+}

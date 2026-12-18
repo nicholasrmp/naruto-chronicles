@@ -1,0 +1,9 @@
+{
+  "estilo": "ancora/mureta_3.png (escolhida pelo usuário); paleta em paleta.json",
+  "camadas_base": "longe.png, mureta.png, chao.png — tiradas da âncora por tools/cenarios/kit_ponte_base.py (0 gerações)",
+  "objetos_de_obra": {"ferramenta": "create_1_direction_object (4 itens, estilo = _estilo_160.png)", "object_id": "968fae25-0349-43d0-b77c-ab86481a2b00", "geracoes": 15,
+    "arquivos": {"madeira.png": "frame 0", "caixas.png": "frame 1", "poste.png": "frame 2", "ferros.png": "frame 3"}, "pos": "recorte do fundo que veio junto (cores de mar/mureta/chão) e de riscos de 1 px; brutos em _bruto/"},
+  "andaime.png": {"ferramenta": "create_image_pro 144x192 + style_image (âncora)", "job": "06078c1b-7788-4966-83e0-aaf057d6aba9", "asset": "6743613f-380c-538a-9751-f875d2791c21", "geracoes": 10},
+  "barraca.png": {"ferramenta": "create_image_pro 192x128 + style_image (âncora)", "job": "f51b9019-30e4-40cb-a88b-99401b1b9bd6", "asset": "3c87fa00-944b-5a4f-93ec-26677770efcc", "geracoes": 10, "pos": "tirado o bloco de mureta e o chão que vieram junto"},
+  "geracoes_total_kit": 35
+}

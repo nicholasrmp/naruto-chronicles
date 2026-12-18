@@ -1,0 +1,144 @@
+{
+ "_quadro": {
+  "largura": 192,
+  "altura": 160,
+  "chao": 156,
+  "centroBruto": 128,
+  "peBruto": 184,
+  "semAmarelo": false,
+  "semVermelho": false
+ },
+ "tubarao_c4": {
+  "quadros": [
+   [
+    "cfkt1",
+    1
+   ],
+   [
+    "cfkt1",
+    2
+   ],
+   [
+    "cfkt1",
+    3
+   ],
+   [
+    "cfkt1",
+    4
+   ],
+   [
+    "cfkt1",
+    5
+   ],
+   [
+    "cfkt1",
+    6
+   ],
+   [
+    "cfkt1",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "largura": 256,
+  "segurar": {
+   "3": 70
+  }
+ },
+ "tubarao_c5": {
+  "quadros": [
+   [
+    "cfkt2",
+    1
+   ],
+   [
+    "cfkt2",
+    2
+   ],
+   [
+    "cfkt2",
+    5
+   ],
+   [
+    "cfkt2",
+    6
+   ],
+   [
+    "cfkt2",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "largura": 256,
+  "segurar": {
+   "2": 80
+  }
+ },
+ "tubarao_c6": {
+  "quadros": [
+   [
+    "cfkt3",
+    1
+   ],
+   [
+    "cfkt3",
+    2
+   ],
+   [
+    "cfkt3",
+    5
+   ],
+   [
+    "cfkt3",
+    6
+   ],
+   [
+    "cfkt3",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "largura": 256,
+  "segurar": {
+   "2": 70
+  }
+ },
+ "tubarao_c7": {
+  "quadros": [
+   [
+    "cfkt4",
+    1
+   ],
+   [
+    "cfkt4",
+    2
+   ],
+   [
+    "cfkt4",
+    3
+   ],
+   [
+    "cfkt4",
+    4
+   ],
+   [
+    "cfkt4L",
+    6
+   ],
+   [
+    "cfkt4L",
+    7
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "largura": 256,
+  "segurar": {
+   "4": 130
+  },
+  "altura": 192
+ }
+}

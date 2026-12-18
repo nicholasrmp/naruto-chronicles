@@ -1,0 +1,575 @@
+{
+  "id": "shino",
+  "herda": "genin",
+  "nome": "Shino Aburame",
+  "nomeCurto": "Shino",
+  "cor": "#9aa38c",
+  "descricao": "Do clã Aburame. Quase não encosta no inimigo: os insetos kikaichū perseguem, prendem e drenam o chakra.",
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.5,
+    "origemY": 0.96875,
+    "olhaEsquerda": false
+  },
+  "retrato": "assets/characters/shino/retrato.png",
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/shino/parado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "andar": {
+      "imagem": "assets/characters/shino/andar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "correr": {
+      "imagem": "assets/characters/shino/correr.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pulo": {
+      "imagem": "assets/characters/shino/pulo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pouso": {
+      "imagem": "assets/characters/shino/pouso.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "aereo": {
+      "imagem": "assets/characters/shino/aereo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque1": {
+      "imagem": "assets/characters/shino/ataque1.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque2": {
+      "imagem": "assets/characters/shino/ataque2.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque3": {
+      "imagem": "assets/characters/shino/ataque3.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "corrida_ataque": {
+      "imagem": "assets/characters/shino/corrida_ataque.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "defesa": {
+      "imagem": "assets/characters/shino/defesa.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "dano": {
+      "imagem": "assets/characters/shino/dano.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "caido": {
+      "imagem": "assets/characters/shino/caido.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "levantando": {
+      "imagem": "assets/characters/shino/levantando.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ko": {
+      "imagem": "assets/characters/shino/ko.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "carregar": {
+      "imagem": "assets/characters/shino/carregar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "vitoria": {
+      "imagem": "assets/characters/shino/vitoria.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "jutsu": {
+      "imagem": "assets/characters/shino/jutsu.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "especial": {
+      "imagem": "assets/characters/shino/especial.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "explosao_insetos": {
+      "imagem": "assets/characters/shino/explosao_insetos.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "enxame": {
+      "imagem": "assets/characters/shino/enxame.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "combo_aburame": {
+      "imagem": "assets/characters/shino/combo_aburame.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "coluna": {
+      "imagem": "assets/characters/shino/coluna.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "armadilha": {
+      "imagem": "assets/characters/shino/armadilha.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "mushi_bunshin": {
+      "imagem": "assets/characters/shino/mushi_bunshin.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "nuvem": {
+      "imagem": "assets/characters/shino/nuvem.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "mushi_dama": {
+      "imagem": "assets/characters/shino/mushi_dama.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "infestacao": {
+      "imagem": "assets/characters/shino/infestacao.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 5,
+      "repetir": true
+    },
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "correr": {
+      "folha": "correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": true
+    },
+    "pulo": {
+      "folha": "pulo",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "pouso": {
+      "folha": "pouso",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "aereo": {
+      "folha": "aereo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "2": 67
+      }
+    },
+    "ataque2": {
+      "folha": "ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "3": 67
+      }
+    },
+    "ataque3": {
+      "folha": "ataque3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "2": 120
+      }
+    },
+    "corrida_ataque": {
+      "folha": "corrida_ataque",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "4": 83
+      }
+    },
+    "defesa": {
+      "folha": "defesa",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "caido": {
+      "folha": "caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "levantando": {
+      "folha": "levantando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "ko": {
+      "folha": "ko",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "carregar": {
+      "folha": "carregar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 8,
+      "repetir": true
+    },
+    "vitoria": {
+      "folha": "vitoria",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 8,
+      "repetir": false
+    },
+    "jutsu": {
+      "folha": "jutsu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "5": 200
+      }
+    },
+    "especial": {
+      "folha": "especial",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "5": 200
+      }
+    },
+    "explosao_insetos": {
+      "folha": "explosao_insetos",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "4": 300
+      }
+    },
+    "enxame": {
+      "folha": "enxame",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "3": 220
+      }
+    },
+    "combo_aburame": {
+      "folha": "combo_aburame",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "1": 60,
+        "4": 60,
+        "7": 90,
+        "10": 120
+      }
+    },
+    "coluna": {
+      "folha": "coluna",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "2": 260
+      }
+    },
+    "armadilha": {
+      "folha": "armadilha",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "3": 260
+      }
+    },
+    "mushi_bunshin": {
+      "folha": "mushi_bunshin",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "5": 160
+      }
+    },
+    "nuvem": {
+      "folha": "nuvem",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "2": 240
+      }
+    },
+    "mushi_dama": {
+      "folha": "mushi_dama",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "4": 280
+      }
+    },
+    "infestacao": {
+      "folha": "infestacao",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "3": 200,
+        "6": 600
+      }
+    }
+  }
+}

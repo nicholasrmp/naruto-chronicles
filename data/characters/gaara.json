@@ -1,0 +1,572 @@
+{
+  "id": "gaara",
+  "herda": "genin",
+  "nome": "Gaara",
+  "nomeCurto": "Gaara",
+  "cor": "#b5442f",
+  "descricao": "A areia o protege sozinha. Lento, defesa altíssima.",
+  "folhas": {
+    "andar": {
+      "imagem": "assets/characters/gaara/andar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "correr": {
+      "imagem": "assets/characters/gaara/correr.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pulo": {
+      "imagem": "assets/characters/gaara/pulo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pouso": {
+      "imagem": "assets/characters/gaara/pouso.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque1": {
+      "imagem": "assets/characters/gaara/ataque1.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque2": {
+      "imagem": "assets/characters/gaara/ataque2.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque3": {
+      "imagem": "assets/characters/gaara/ataque3.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "defesa": {
+      "imagem": "assets/characters/gaara/defesa.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "dano": {
+      "imagem": "assets/characters/gaara/dano.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "caido": {
+      "imagem": "assets/characters/gaara/caido.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "levantando": {
+      "imagem": "assets/characters/gaara/levantando.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "carregar": {
+      "imagem": "assets/characters/gaara/carregar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "parado": {
+      "imagem": "assets/characters/gaara/parado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "vitoria": {
+      "imagem": "assets/characters/gaara/vitoria.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "jutsu": {
+      "imagem": "assets/characters/gaara/jutsu.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "especial": {
+      "imagem": "assets/characters/gaara/especial.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "defesa_absoluta": {
+      "imagem": "assets/characters/gaara/defesa_absoluta.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "rajada_areia": {
+      "imagem": "assets/characters/gaara/rajada_areia.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pilar_areia": {
+      "imagem": "assets/characters/gaara/pilar_areia.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "sabaku_kyu": {
+      "imagem": "assets/characters/gaara/sabaku_kyu.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "investida_areia": {
+      "imagem": "assets/characters/gaara/investida_areia.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "sabaku_soso": {
+      "imagem": "assets/characters/gaara/sabaku_soso.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ryusa_bakuryu": {
+      "imagem": "assets/characters/gaara/ryusa_bakuryu.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "corrida_ataque": {
+      "imagem": "assets/characters/gaara/corrida_ataque.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "bote": {
+      "imagem": "assets/characters/gaara/bote.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "giro_baixo": {
+      "imagem": "assets/characters/gaara/giro_baixo.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "chute_forte": {
+      "imagem": "assets/characters/gaara/chute_forte.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "braco_areia": {
+      "imagem": "assets/characters/gaara/braco_areia.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "aereo": {
+      "imagem": "assets/characters/gaara/aereo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ko": {
+      "imagem": "assets/characters/gaara/ko.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    }
+  },
+  "animacoes": {
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "correr": {
+      "folha": "correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 10.5,
+      "repetir": true
+    },
+    "pulo": {
+      "folha": "pulo",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "2": 83
+      }
+    },
+    "pouso": {
+      "folha": "pouso",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 30,
+      "repetir": false,
+      "segurar": {
+        "1": 33
+      }
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 10,
+      "repetir": false,
+      "segurar": {
+        "2": 33
+      }
+    },
+    "ataque2": {
+      "folha": "ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "2": 67
+      }
+    },
+    "ataque3": {
+      "folha": "ataque3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "0": 150,
+        "2": 117
+      }
+    },
+    "defesa": {
+      "folha": "defesa",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 24,
+      "repetir": false
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 22,
+      "repetir": false,
+      "segurar": {
+        "0": 33
+      }
+    },
+    "caido": {
+      "folha": "caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 13,
+      "repetir": false
+    },
+    "levantando": {
+      "folha": "levantando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 26,
+      "repetir": false
+    },
+    "carregar": {
+      "folha": "carregar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 9,
+      "repetir": true
+    },
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 6,
+      "repetir": true
+    },
+    "vitoria": {
+      "folha": "vitoria",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 7,
+      "repetir": false
+    },
+    "jutsu": {
+      "folha": "jutsu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "especial": {
+      "folha": "especial",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "defesa_absoluta": {
+      "folha": "defesa_absoluta",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 8,
+      "repetir": false
+    },
+    "rajada_areia": {
+      "folha": "rajada_areia",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "pilar_areia": {
+      "folha": "pilar_areia",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 11,
+      "repetir": false
+    },
+    "sabaku_kyu": {
+      "folha": "sabaku_kyu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "investida_areia": {
+      "folha": "investida_areia",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "sabaku_soso": {
+      "folha": "sabaku_soso",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "ryusa_bakuryu": {
+      "folha": "ryusa_bakuryu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "corrida_ataque": {
+      "folha": "corrida_ataque",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 13,
+      "repetir": false
+    },
+    "bote": {
+      "folha": "bote",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 13,
+      "repetir": false
+    },
+    "giro_baixo": {
+      "folha": "giro_baixo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "chute_forte": {
+      "folha": "chute_forte",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "braco_areia": {
+      "folha": "braco_areia",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "2": 100
+      }
+    },
+    "aereo": {
+      "folha": "aereo",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "ko": {
+      "folha": "ko",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    }
+  },
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.5,
+    "origemY": 0.96875,
+    "olhaEsquerda": false
+  },
+  "retrato": "assets/characters/gaara/retrato.png"
+}

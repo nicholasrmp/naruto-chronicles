@@ -1,0 +1,343 @@
+{
+ "_sobre": "Ninja da Névoa (inimigo comum). Quadros soltos em assets/characters/ninja_nevoa/_referencia/quadros/. Montar: python tools/personagens/montar_soltos.py ninja_nevoa --json",
+ "_quadro": {
+  "largura": 160,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 88,
+  "peBruto": 150,
+  "semCor": [
+   [
+    95,
+    0,
+    0,
+    255,
+    75,
+    85
+   ]
+  ],
+  "semRosa": 126
+ },
+ "parado": {
+  "quadros": [
+   [
+    "parado",
+    0
+   ],
+   [
+    "parado",
+    1
+   ],
+   [
+    "parado",
+    2
+   ],
+   [
+    "parado",
+    3
+   ]
+  ],
+  "fps": 6,
+  "repetir": true
+ },
+ "andar": {
+  "quadros": [
+   [
+    "andar",
+    1
+   ],
+   [
+    "andar",
+    2
+   ],
+   [
+    "andar",
+    3
+   ],
+   [
+    "andar",
+    4
+   ],
+   [
+    "andar",
+    5
+   ],
+   [
+    "andar",
+    6
+   ],
+   [
+    "andar",
+    7
+   ],
+   [
+    "andar",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "jab",
+    1
+   ],
+   [
+    "jab",
+    2
+   ],
+   [
+    "jab",
+    4
+   ],
+   [
+    "jab",
+    5
+   ],
+   [
+    "jab",
+    7
+   ],
+   [
+    "jab",
+    8
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 33,
+   "1": 33,
+   "2": 67,
+   "3": 17,
+   "4": 33
+  },
+  "semCor": [
+   [
+    0,
+    150,
+    150,
+    160,
+    255,
+    255
+   ]
+  ],
+  "semBrancoChao": 141
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "ataque2b",
+    1
+   ],
+   [
+    "ataque2b",
+    2
+   ],
+   [
+    "ataque2b",
+    5
+   ],
+   [
+    "ataque2b",
+    6
+   ],
+   [
+    "ataque2b",
+    7
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 33,
+   "1": 33,
+   "2": 100,
+   "4": 50
+  }
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "defesa_r",
+    1
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "dano": {
+  "quadros": [
+   [
+    "dano3",
+    3
+   ],
+   [
+    "dano3",
+    4
+   ],
+   [
+    "dano3",
+    6
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "semCor": [
+   [
+    95,
+    0,
+    0,
+    255,
+    75,
+    85
+   ],
+   [
+    215,
+    105,
+    70,
+    235,
+    125,
+    95
+   ],
+   [
+    155,
+    80,
+    70,
+    195,
+    120,
+    95
+   ]
+  ]
+ },
+ "caido": {
+  "quadros": [
+   [
+    "caido",
+    3
+   ],
+   [
+    "caido",
+    4
+   ],
+   [
+    "caido",
+    5
+   ],
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 9,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "ko": {
+  "quadros": [
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 1,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "levantando",
+    1
+   ],
+   [
+    "levantando",
+    2
+   ],
+   [
+    "levantando",
+    6
+   ],
+   [
+    "levantando",
+    7
+   ],
+   [
+    "levantando",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "pulo2",
+    3
+   ],
+   [
+    "pulo2",
+    4
+   ]
+  ],
+  "fps": 8,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "0": 63
+  }
+ },
+ "pouso": {
+  "quadros": [
+   [
+    "pulo",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "jutsu": {
+  "quadros": [
+   [
+    "especial",
+    1
+   ],
+   [
+    "especial",
+    2
+   ],
+   [
+    "especial",
+    4
+   ],
+   [
+    "especial",
+    5
+   ],
+   [
+    "especial",
+    6
+   ],
+   [
+    "especial",
+    8
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 50,
+   "1": 50,
+   "2": 83,
+   "4": 50
+  },
+  "semBrancoChao": 141,
+  "semCor": []
+ }
+}

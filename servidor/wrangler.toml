@@ -1,0 +1,15 @@
+# Cloudflare Worker das salas do multiplayer (ver LEIAME.md).
+name = "nc-salas"
+main = "salas-worker.js"
+compatibility_date = "2026-12-01"
+
+[[durable_objects.bindings]]
+name = "SALAS"
+class_name = "Sala"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Sala"]
+
+[vars]
+ORIGEM = "*"   # depois de publicar o jogo, trocar pelo endereço dele

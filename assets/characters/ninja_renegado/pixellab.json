@@ -1,0 +1,21 @@
+{
+ "fluxo": "folha de 4 vistas (ChatGPT) → image_to_pixelart da folha inteira (contorno escuro, como o Naruto) → perfil direito recortado em quadro 176 → animate_image_pixminimax (1 geração por animação; quadro inicial = guarda, final = guarda quando fecha) → tools/personagens/montar_soltos.py com tools/personagens/mapa_ninja_renegado.json",
+ "ref": "efeitos personagens/ref_inimigo_ninja_renegado.png",
+ "folha_px": "d6ac1828-d1fb-4ded-84ef-16003dc1c872",
+ "guarda": "d762ec82-1791-41ae-9fa6-f793ca9fa8dd",
+ "anims": {
+  "parado": "bfb551a2-ffea-4b55-b500-f6e1d740c6c3",
+  "andar": "99a4f71c-5163-4f8c-9697-df8e71fca037",
+  "ataque1 (antiga)": "20f31b4a-c581-4fcc-8e92-45ef025df896",
+  "ataque1b (em uso)": "753175a2-3bc2-4d3a-8ed4-aaa5bfe92f26",
+  "ataque2": "87394d41-cbc8-49cf-81a5-3159a0543197",
+  "defesa": "c3ab234d-9b3e-413f-be6e-fd30071e6f22",
+  "dano (descartada)": "05c843a5-b70a-4a7c-95d0-20a5e4eeec04",
+  "dano2 (em uso)": "2e5e83af-5b48-41ca-8228-5b814201e992",
+  "caido": "f52f61b8-1939-433a-befd-67438ed996c7",
+  "pulo": "a29ed484-272f-41d7-a3b8-bb88b65f22e3",
+  "levantando": "f5fa351c-a68c-45ee-971a-56195f7a612b"
+ },
+ "descartado": "conversões sem contorno (91e3bad4…, 58333e9b…, 3cb95771…) e 1ª guarda baixa demais (edb8c0af…)",
+ "quadros_brutos": "_referencia/quadros/<animacao>_<i>.png (índice 0 = quadro inicial enviado)"
+}

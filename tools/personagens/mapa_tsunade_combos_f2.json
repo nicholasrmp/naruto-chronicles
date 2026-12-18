@@ -1,0 +1,87 @@
+{
+ "_quadro": {
+  "largura": 192,
+  "altura": 160,
+  "chao": 156,
+  "centroBruto": 96,
+  "peBruto": 152,
+  "semAmarelo": false,
+  "semVermelho": false
+ },
+ "byakugo_c7": {
+  "quadros": [
+   [
+    "cfty2",
+    1
+   ],
+   [
+    "cfty2",
+    2
+   ],
+   [
+    "cfty2",
+    3
+   ],
+   [
+    "cfty2",
+    4
+   ],
+   [
+    "cfty2",
+    5
+   ],
+   [
+    "cfty2",
+    6
+   ],
+   [
+    "cfty2",
+    7
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "4": 120
+  }
+ },
+ "byakugo_c6": {
+  "quadros": [
+   [
+    "cfty3",
+    1
+   ],
+   [
+    "cfty3",
+    2
+   ],
+   [
+    "cfty3M",
+    3
+   ],
+   [
+    "cfty3M",
+    4
+   ],
+   [
+    "cfty3L",
+    5
+   ],
+   [
+    "cfty3",
+    6
+   ],
+   [
+    "cfty3",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "3": 90
+  }
+ }
+}

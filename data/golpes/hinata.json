@@ -1,0 +1,774 @@
+{
+  "id": "hinata",
+  "_nota": "Frente 4 (2026-12-13): Hinata jogável (DESIGN_v0.2 §4.14). inicio = início do quadro de contato da tira (nota hinata_arte_para_frente4.md); inicio+ativo+recuperacao = duração da tira (segurar incluído). Sem secreto e sem forma.",
+  "atributos": {
+    "vida": 950,
+    "ataque": 100,
+    "defesa": 20,
+    "velocidade": 112,
+    "chakra": 100,
+    "regenChakra": 4
+  },
+  "amplificacoes": {
+    "byakugan": {
+      "nome": "Byakugan",
+      "passos": [],
+      "comando": "{defesa}+{chakra}",
+      "custoChakra": 15,
+      "duracao": 30,
+      "cooldown": 10,
+      "marcas": [
+        "byakugan"
+      ],
+      "veias": {
+        "y": 62,
+        "dx": 1
+      },
+      "fx": null,
+      "labaredas": false,
+      "cor": "#e8e4ff",
+      "buffs": {
+        "danoFisico": 1.2,
+        "velAtaque": 1.15,
+        "janelaDefesa": 1.3,
+        "duracaoStatus": 1.3
+      },
+      "animEntrada": "byakugan",
+      "quadrosEntrada": 56,
+      "fxCabeca": {
+        "chave": "fx:hinata_byakugan",
+        "x": 8,
+        "y": 68,
+        "atraso": 250
+      },
+      "golpes": {
+        "ataque1": {
+          "nome": "Punho Gentil: palma",
+          "anim": "byakugan_c1",
+          "inicio": 15,
+          "ativo": 7,
+          "recuperacao": 8,
+          "dano": 20,
+          "empurrao": 3,
+          "caixa": {
+            "x": 8,
+            "largura": 50,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:hinata_palma_impacto",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 0.8
+            }
+          ],
+          "proximo": "ataque2"
+        },
+        "ataque2": {
+          "nome": "Punho Gentil: duas palmas",
+          "anim": "byakugan_c2",
+          "inicio": 8,
+          "ativo": 11,
+          "recuperacao": 11,
+          "dano": 12,
+          "acertos": 2,
+          "intervaloAcerto": 4,
+          "empurrao": 3,
+          "caixa": {
+            "x": 8,
+            "largura": 50,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:hinata_palma_impacto",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 0.7,
+              "cadaAcerto": true
+            }
+          ],
+          "proximo": "ataque3"
+        },
+        "ataque3": {
+          "nome": "Punho Gentil: palma baixa",
+          "anim": "byakugan_c3",
+          "inicio": 17,
+          "ativo": 9,
+          "recuperacao": 8,
+          "dano": 22,
+          "empurrao": 4,
+          "caixa": {
+            "x": 8,
+            "largura": 52,
+            "profundidade": 16,
+            "alturaMax": 60
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:hinata_palma_impacto",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 34,
+              "escala": 0.8
+            }
+          ],
+          "proximo": "ataque4"
+        },
+        "ataque4": {
+          "nome": "Punho Gentil: palma girando",
+          "anim": "byakugan_c4",
+          "inicio": 17,
+          "ativo": 8,
+          "recuperacao": 4,
+          "dano": 24,
+          "empurrao": 5,
+          "caixa": {
+            "x": 4,
+            "largura": 56,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:hinata_palma_impacto",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 0.9
+            }
+          ],
+          "proximo": "ataque5"
+        },
+        "ataque5": {
+          "nome": "Punho Gentil: palma dupla",
+          "anim": "byakugan_c5",
+          "inicio": 4,
+          "ativo": 10,
+          "recuperacao": 13,
+          "dano": 50,
+          "derruba": true,
+          "empurrao": 70,
+          "pausa": 9,
+          "tremor": 0.014,
+          "caixa": {
+            "x": 6,
+            "largura": 58,
+            "profundidade": 18,
+            "alturaMax": 90
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:hinata_palma_impacto",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 1.5
+            }
+          ]
+        }
+      }
+    }
+  },
+  "golpes": {
+    "ataque1": {
+      "nome": "Palma do Jūken",
+      "anim": "ataque1",
+      "inicio": 6,
+      "ativo": 4,
+      "recuperacao": 12,
+      "dano": 22,
+      "empurrao": 3,
+      "caixa": {
+        "x": 8,
+        "largura": 40
+      },
+      "fxAcerto": "hinata_palma_impacto",
+      "proximo": "ataque2"
+    },
+    "ataque2": {
+      "nome": "Segunda palma",
+      "anim": "ataque2",
+      "inicio": 4,
+      "ativo": 5,
+      "recuperacao": 15,
+      "dano": 24,
+      "empurrao": 3,
+      "caixa": {
+        "x": 8,
+        "largura": 40
+      },
+      "fxAcerto": "hinata_palma_impacto",
+      "proximo": "ataque3"
+    },
+    "ataque3": {
+      "nome": "Palma final (fecha os pontos do braço)",
+      "anim": "ataque3",
+      "inicio": 8,
+      "ativo": 14,
+      "recuperacao": 8,
+      "dano": 34,
+      "empurrao": 26,
+      "pausa": 5,
+      "tremor": 0.006,
+      "caixa": {
+        "x": 8,
+        "largura": 46
+      },
+      "fxAcerto": "hinata_palma_impacto",
+      "status": [
+        {
+          "tipo": "surdez",
+          "duracao": 3,
+          "valor": 0.75,
+          "semFx": true
+        }
+      ]
+    },
+    "corrida": {
+      "nome": "Palma em investida",
+      "anim": "corrida_ataque",
+      "inicio": 8,
+      "ativo": 8,
+      "recuperacao": 13,
+      "dano": 40,
+      "avanco": 30,
+      "derruba": true,
+      "caixa": {
+        "x": 6,
+        "largura": 44
+      },
+      "fxAcerto": "hinata_palma_impacto"
+    },
+    "aereo": {
+      "nome": "Palma aérea",
+      "anim": "aereo",
+      "inicio": 4,
+      "ativo": 13,
+      "recuperacao": 4,
+      "dano": 34,
+      "derruba": true,
+      "caixa": {
+        "x": 0,
+        "largura": 50,
+        "alturaMax": 80
+      },
+      "fxAcerto": "hinata_palma_impacto"
+    },
+    "especial": {
+      "nome": "Palma Dupla em Área",
+      "anim": "palma_area",
+      "inicio": 15,
+      "ativo": 25,
+      "recuperacao": 9,
+      "dano": 48,
+      "custoChakra": 25,
+      "cooldown": 4,
+      "derruba": true,
+      "empurrao": 40,
+      "pausa": 5,
+      "tremor": 0.008,
+      "ganhoChakra": 0,
+      "caixa": {
+        "x": 10,
+        "largura": 110,
+        "profundidade": 28,
+        "alturaMax": 70
+      },
+      "fxAcerto": "hinata_palma_impacto",
+      "fxGolpe": [
+        {
+          "chave": "fx:hinata_onda_palmas",
+          "quadro": 15,
+          "x": 40,
+          "y": 0,
+          "chao": true
+        }
+      ]
+    },
+    "jutsu": {
+      "nome": "Jūken: Palma Dupla",
+      "anim": "palma_dupla",
+      "inicio": 1,
+      "ativo": 22,
+      "recuperacao": 18,
+      "dano": 30,
+      "custoChakra": 10,
+      "cooldown": 3,
+      "acertos": 2,
+      "temposAcerto": [
+        1,
+        20
+      ],
+      "parcial": {
+        "dano": 18
+      },
+      "atordoamento": 36,
+      "empurrao": 18,
+      "empurraoParcial": 2,
+      "pausa": 4,
+      "ganhoChakra": 0,
+      "caixa": {
+        "x": 8,
+        "largura": 44,
+        "profundidade": 20
+      },
+      "fxAcerto": "hinata_palma_impacto"
+    },
+    "sequencia": {
+      "nome": "Seis Golpes do Punho Gentil",
+      "anim": "palmas6",
+      "inicio": 4,
+      "ativo": 47,
+      "recuperacao": 12,
+      "dano": 36,
+      "custoChakra": 20,
+      "cooldown": 3,
+      "acertos": 6,
+      "temposAcerto": [
+        4,
+        17,
+        30,
+        34,
+        47,
+        50
+      ],
+      "parcial": {
+        "dano": 12
+      },
+      "derruba": true,
+      "empurrao": 34,
+      "empurraoParcial": 2,
+      "avanco": 30,
+      "pausa": 4,
+      "ganhoChakra": 0,
+      "caixa": {
+        "x": 6,
+        "largura": 44,
+        "profundidade": 20
+      },
+      "fxAcerto": "hinata_palma_impacto"
+    },
+    "sequencia_cima": {
+      "nome": "Palma Ascendente",
+      "anim": "palma_ascendente",
+      "inicio": 13,
+      "ativo": 12,
+      "recuperacao": 19,
+      "dano": 46,
+      "custoChakra": 20,
+      "cooldown": 3,
+      "derruba": true,
+      "lanca": 400,
+      "empurrao": 10,
+      "pausa": 6,
+      "tremor": 0.008,
+      "ganhoChakra": 0,
+      "caixa": {
+        "x": 0,
+        "largura": 42,
+        "profundidade": 20,
+        "alturaMax": 120
+      },
+      "fxAcerto": "hinata_palma_impacto",
+      "fxGolpe": [
+        {
+          "chave": "fx:hinata_palma_ascendente",
+          "quando": "acerto",
+          "noAlvo": true,
+          "chao": true,
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "sequencia_baixo": {
+      "nome": "Bloqueio dos Tenketsu",
+      "anim": "tenketsu",
+      "inicio": 4,
+      "ativo": 20,
+      "recuperacao": 13,
+      "dano": 22,
+      "custoChakra": 25,
+      "cooldown": 6,
+      "acertos": 3,
+      "temposAcerto": [
+        4,
+        15,
+        23
+      ],
+      "parcial": {
+        "dano": 8
+      },
+      "empurrao": 6,
+      "empurraoParcial": 0,
+      "pausa": 6,
+      "ganhoChakra": 0,
+      "status": [
+        {
+          "tipo": "bloqueio_chakra",
+          "duracao": 3
+        }
+      ],
+      "caixa": {
+        "x": 8,
+        "largura": 42,
+        "profundidade": 20
+      },
+      "fxAcerto": "hinata_palma_impacto",
+      "fxGolpe": [
+        {
+          "chave": "fx:hinata_tenketsu",
+          "quando": "acerto",
+          "acerto": 3,
+          "noAlvo": true,
+          "x": 0,
+          "y": 50,
+          "segura": [
+            5,
+            5
+          ],
+          "enquantoStatus": "bloqueio_chakra",
+          "alpha": 0.85
+        }
+      ]
+    },
+    "sequencia_pulo": {
+      "nome": "Investida com Esquiva",
+      "anim": "investida",
+      "inicio": 26,
+      "ativo": 5,
+      "recuperacao": 8,
+      "dano": 50,
+      "custoChakra": 20,
+      "cooldown": 3,
+      "derruba": true,
+      "empurrao": 40,
+      "avanco": 90,
+      "paraNoAcerto": true,
+      "invencivelAte": 24,
+      "pausa": 6,
+      "tremor": 0.008,
+      "ganhoChakra": 0,
+      "caixa": {
+        "x": 8,
+        "largura": 46,
+        "profundidade": 22
+      },
+      "fxAcerto": "hinata_palma_impacto",
+      "rastroImagens": {
+        "cada": 3
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:hinata_investida",
+          "quadro": 12,
+          "x": 10,
+          "y": 45,
+          "segue": true
+        }
+      ]
+    },
+    "sequencia_cima_pulo": {
+      "nome": "Defesa Circular",
+      "anim": "defesa_circular",
+      "inicio": 4,
+      "ativo": 22,
+      "recuperacao": 4,
+      "dano": 30,
+      "custoChakra": 25,
+      "cooldown": 5,
+      "derruba": true,
+      "empurrao": 44,
+      "pausa": 5,
+      "tremor": 0.006,
+      "ganhoChakra": 0,
+      "invencivelAte": 26,
+      "kaiten": {
+        "raio": 84
+      },
+      "caixa": {
+        "x": -60,
+        "largura": 120,
+        "profundidade": 28,
+        "alturaMax": 110
+      },
+      "fxAcerto": "hinata_palma_impacto",
+      "fxGolpe": [
+        {
+          "chave": "fx:hinata_defesa_circular",
+          "quadro": 4,
+          "x": 0,
+          "y": 45,
+          "segura": [
+            2,
+            4
+          ],
+          "soltaEm": 24
+        }
+      ]
+    },
+    "sequencia_baixo_pulo": {
+      "nome": "Shugo Hakke Rokujūyon Shō",
+      "anim": "rokujuyon",
+      "inicio": 19,
+      "ativo": 160,
+      "recuperacao": 12,
+      "dano": 40,
+      "custoChakra": 45,
+      "cooldown": 8,
+      "derruba": true,
+      "empurrao": 50,
+      "pausa": 6,
+      "tremor": 0.012,
+      "ganhoChakra": 0,
+      "caixa": null,
+      "kaiten": {
+        "raio": 90
+      },
+      "rajada": {
+        "total": 16,
+        "de": 19,
+        "duracao": 150,
+        "expoente": 1,
+        "alcance": [
+          -75,
+          80
+        ],
+        "prof": 26,
+        "alturaMax": 110,
+        "danoPalma": 9,
+        "fxPalma": "fx:hinata_palma_impacto",
+        "laco": [
+          5,
+          10
+        ],
+        "lacoAte": 160,
+        "final": {
+          "dano": 40,
+          "derruba": true,
+          "empurrao": 50,
+          "tremor": 0.012
+        }
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:hinata_rokujuyon",
+          "quadro": 12,
+          "x": 0,
+          "y": 0,
+          "chao": true,
+          "segura": [
+            3,
+            5
+          ],
+          "soltaEm": 172
+        }
+      ]
+    }
+  },
+  "maos": {
+    "secreto": [
+      [
+        32,
+        43
+      ],
+      [
+        32,
+        43
+      ],
+      [
+        30,
+        44
+      ],
+      [
+        32,
+        43
+      ],
+      [
+        34,
+        42
+      ],
+      [
+        36,
+        43
+      ],
+      [
+        36,
+        44
+      ],
+      [
+        36,
+        44
+      ],
+      [
+        42,
+        46
+      ],
+      [
+        44,
+        47
+      ],
+      [
+        47,
+        48
+      ],
+      [
+        50,
+        48
+      ],
+      [
+        48,
+        47
+      ],
+      [
+        27,
+        44
+      ],
+      [
+        40,
+        49
+      ],
+      [
+        51,
+        51
+      ]
+    ]
+  },
+  "secretos": {
+    "leoes_gemeos": {
+      "nome": "Jūho Sōshiken: Punhos dos Leões Gêmeos",
+      "passos": [
+        "baixo",
+        "frente",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {baixo}, {frente}, {jutsu}",
+      "secreto": true,
+      "tipo": "golpe",
+      "custoChakra": 50,
+      "cooldown": 90,
+      "golpe": "leoes_gemeos",
+      "escurece": {
+        "alpha": 0.6,
+        "cor": "#0a0820"
+      },
+      "golpes": {
+        "leoes_gemeos": {
+          "nome": "Punhos dos Leões Gêmeos",
+          "anim": "secreto",
+          "ritmo": {
+            "2": 160,
+            "3": 160,
+            "4": 160,
+            "5": 160,
+            "6": 160,
+            "7": 160,
+            "15": 500
+          },
+          "inicio": 98,
+          "ativo": 38,
+          "recuperacao": 32,
+          "avanco": 110,
+          "avancoAte": 14,
+          "paraNoAcerto": true,
+          "dano": 170,
+          "acertos": 4,
+          "temposAcerto": [
+            114,
+            117,
+            120,
+            134
+          ],
+          "parcial": {
+            "dano": 30,
+            "atordoamento": 30
+          },
+          "derruba": true,
+          "lanca": 420,
+          "empurrao": 70,
+          "empurraoParcial": 1,
+          "pausa": 10,
+          "tremor": 0.02,
+          "ganhoChakra": 0,
+          "naoCopiavel": true,
+          "superarmadura": true,
+          "caixa": {
+            "x": 8,
+            "largura": 64,
+            "profundidade": 24,
+            "alturaMax": 100
+          },
+          "fxAcerto": "hinata_palma_impacto",
+          "fxGolpe": [
+            {
+              "chave": "fx:hinata_leoes_forma",
+              "quadro": 10,
+              "naMao": true,
+              "segue": true,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "chave": "fx:hinata_leoes_forma",
+              "quadro": 10,
+              "naMao": true,
+              "segue": true,
+              "dx": -8,
+              "dy": 5,
+              "atras": true,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "chave": "fx:hinata_leao",
+              "quadro": 40,
+              "naMao": true,
+              "segue": true,
+              "dx": 10,
+              "segura": "tudo",
+              "x": 0,
+              "y": 0
+            },
+            {
+              "chave": "fx:hinata_leao",
+              "quadro": 40,
+              "naMao": true,
+              "segue": true,
+              "dx": 2,
+              "dy": 5,
+              "atras": true,
+              "segura": "tudo",
+              "escala": 0.9,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "chave": "fx:hinata_leoes_impacto",
+              "quando": "acerto",
+              "acerto": 1,
+              "noAlvo": true,
+              "x": 0,
+              "y": 45,
+              "escala": 0.6
+            },
+            {
+              "chave": "fx:hinata_leoes_impacto",
+              "quando": "acerto",
+              "acerto": 4,
+              "noAlvo": true,
+              "x": 0,
+              "y": 45
+            }
+          ],
+          "acertaDe": 114
+        }
+      }
+    }
+  }
+}

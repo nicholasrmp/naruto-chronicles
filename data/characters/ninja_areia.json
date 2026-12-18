@@ -1,0 +1,368 @@
+{
+  "id": "ninja_areia",
+  "herda": "inimigo_comum",
+  "nome": "Ninja da Areia",
+  "nomeCurto": "Areia",
+  "cor": "#b8a888",
+  "atributos": {
+    "vida": 160,
+    "ataque": 72,
+    "velocidade": 70
+  },
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.5,
+    "origemY": 0.96875,
+    "olhaEsquerda": false
+  },
+  "descricao": "Ninja de Sunagakure da invasão: fica a meia distância, empurra com rajadas de vento da palma e joga areia nos olhos.",
+  "pontos": {
+    "palma": {
+      "x": 50,
+      "y": -66,
+      "_quadros": "rajada_vento 3-6"
+    },
+    "mao_arremesso": {
+      "x": 48,
+      "y": -92,
+      "_quadros": "areia_olhos 3"
+    }
+  },
+  "golpes": {
+    "ataque1": {
+      "nome": "Estocada de kunai",
+      "inicio": 11,
+      "ativo": 5,
+      "recuperacao": 18,
+      "caixa": {
+        "x": 8,
+        "largura": 60,
+        "alturaMax": 60
+      }
+    },
+    "ataque2": {
+      "nome": "Palma",
+      "inicio": 11,
+      "ativo": 5,
+      "recuperacao": 22,
+      "caixa": {
+        "x": 6,
+        "largura": 50,
+        "alturaMax": 70
+      }
+    },
+    "jutsu": {
+      "nome": "Rajada de vento",
+      "anim": "rajada_vento",
+      "inicio": 15,
+      "ativo": 18,
+      "recuperacao": 16,
+      "dano": 14,
+      "empurrao": 60,
+      "custoChakra": 20,
+      "caixa": {
+        "x": 20,
+        "largura": 110,
+        "alturaMax": 80
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:areia_vento_rajada",
+          "quadro": 15,
+          "x": 48,
+          "y": 66,
+          "origemX": 0,
+          "segue": true
+        }
+      ]
+    },
+    "especial": {
+      "nome": "Areia nos olhos",
+      "anim": "areia_olhos",
+      "inicio": 13,
+      "ativo": 8,
+      "recuperacao": 20,
+      "dano": 6,
+      "empurrao": 4,
+      "custoChakra": 0,
+      "caixa": {
+        "x": 20,
+        "largura": 80,
+        "alturaMax": 90
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:areia_punhado",
+          "quadro": 13,
+          "x": 46,
+          "y": 84,
+          "origemX": 0
+        },
+        {
+          "chave": "fx:areia_cegueira",
+          "quando": "acerto",
+          "noAlvo": true,
+          "x": 0,
+          "y": 92
+        }
+      ],
+      "status": [
+        {
+          "tipo": "lentidao",
+          "duracao": 3
+        }
+      ]
+    }
+  },
+  "ia": {
+    "chanceJutsu": 0.12
+  },
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/ninja_areia/parado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "andar": {
+      "imagem": "assets/characters/ninja_areia/andar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque1": {
+      "imagem": "assets/characters/ninja_areia/ataque1.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque2": {
+      "imagem": "assets/characters/ninja_areia/ataque2.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "jutsu": {
+      "imagem": "assets/characters/ninja_areia/jutsu.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "rajada_vento": {
+      "imagem": "assets/characters/ninja_areia/rajada_vento.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "areia_olhos": {
+      "imagem": "assets/characters/ninja_areia/areia_olhos.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "defesa": {
+      "imagem": "assets/characters/ninja_areia/defesa.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "dano": {
+      "imagem": "assets/characters/ninja_areia/dano.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "caido": {
+      "imagem": "assets/characters/ninja_areia/caido.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "levantando": {
+      "imagem": "assets/characters/ninja_areia/levantando.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pulo": {
+      "imagem": "assets/characters/ninja_areia/pulo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pouso": {
+      "imagem": "assets/characters/ninja_areia/pouso.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ko": {
+      "imagem": "assets/characters/ninja_areia/ko.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 5,
+      "repetir": true
+    },
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "ataque2": {
+      "folha": "ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "jutsu": {
+      "folha": "jutsu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "rajada_vento": {
+      "folha": "rajada_vento",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "areia_olhos": {
+      "folha": "areia_olhos",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "defesa": {
+      "folha": "defesa",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "caido": {
+      "folha": "caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "levantando": {
+      "folha": "levantando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "pulo": {
+      "folha": "pulo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "pouso": {
+      "folha": "pouso",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "ko": {
+      "folha": "ko",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    }
+  }
+}

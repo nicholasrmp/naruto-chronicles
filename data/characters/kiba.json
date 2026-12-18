@@ -1,0 +1,783 @@
+{
+  "id": "kiba",
+  "herda": "genin",
+  "nome": "Kiba Inuzuka",
+  "nomeCurto": "Kiba",
+  "cor": "#b8323a",
+  "descricao": "Do clã Inuzuka, luta junto com o cão ninja Akamaru. Rápido e selvagem: garras, Tsūga e o Gatsūga em dupla.",
+  "companheiro": "akamaru",
+  "desenho": {
+    "escala": 1.04,
+    "origemX": 0.5,
+    "origemY": 0.96875,
+    "olhaEsquerda": false
+  },
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/kiba/parado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "andar": {
+      "imagem": "assets/characters/kiba/andar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "correr": {
+      "imagem": "assets/characters/kiba/correr.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pulo": {
+      "imagem": "assets/characters/kiba/pulo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pouso": {
+      "imagem": "assets/characters/kiba/pouso.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "aereo": {
+      "imagem": "assets/characters/kiba/aereo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque1": {
+      "imagem": "assets/characters/kiba/ataque1.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque2": {
+      "imagem": "assets/characters/kiba/ataque2.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque3": {
+      "imagem": "assets/characters/kiba/ataque3.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "corrida_ataque": {
+      "imagem": "assets/characters/kiba/corrida_ataque.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "jutsu": {
+      "imagem": "assets/characters/kiba/jutsu.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "defesa": {
+      "imagem": "assets/characters/kiba/defesa.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "dano": {
+      "imagem": "assets/characters/kiba/dano.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "caido": {
+      "imagem": "assets/characters/kiba/caido.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "levantando": {
+      "imagem": "assets/characters/kiba/levantando.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ko": {
+      "imagem": "assets/characters/kiba/ko.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "carregar": {
+      "imagem": "assets/characters/kiba/carregar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "vitoria": {
+      "imagem": "assets/characters/kiba/vitoria.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "comando": {
+      "imagem": "assets/characters/kiba/comando.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "garra_cruzada": {
+      "imagem": "assets/characters/kiba/garra_cruzada.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "combo_presas": {
+      "imagem": "assets/characters/kiba/combo_presas.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "garra_ascendente": {
+      "imagem": "assets/characters/kiba/garra_ascendente.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "tsuga_entrada": {
+      "imagem": "assets/characters/kiba/tsuga_entrada.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "tsuga_giro": {
+      "imagem": "assets/characters/kiba/tsuga_giro.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque_aereo": {
+      "imagem": "assets/characters/kiba/ataque_aereo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "shikyaku": {
+      "imagem": "assets/characters/kiba/shikyaku.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "parado_fera": {
+      "imagem": "assets/characters/kiba/parado_fera.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "correr_fera": {
+      "imagem": "assets/characters/kiba/correr_fera.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque4": {
+      "imagem": "assets/characters/kiba/ataque4.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "shikyaku_c1": {
+      "imagem": "assets/characters/kiba/shikyaku_c1.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "shikyaku_c2": {
+      "imagem": "assets/characters/kiba/shikyaku_c2.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "shikyaku_c3": {
+      "imagem": "assets/characters/kiba/shikyaku_c3.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "shikyaku_c4": {
+      "imagem": "assets/characters/kiba/shikyaku_c4.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "jujin_c2": {
+      "imagem": "assets/characters/kiba/jujin_c2.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "jujin_c3": {
+      "imagem": "assets/characters/kiba/jujin_c3.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "jujin_c4": {
+      "imagem": "assets/characters/kiba/jujin_c4.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "jujin_c5": {
+      "imagem": "assets/characters/kiba/jujin_c5.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "jujin_c6": {
+      "imagem": "assets/characters/kiba/jujin_c6.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "shikyaku_c5": {
+      "imagem": "assets/characters/kiba/shikyaku_c5.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "jujin_c1": {
+      "imagem": "assets/characters/kiba/jujin_c1.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 5,
+      "repetir": true
+    },
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "correr": {
+      "folha": "correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": true
+    },
+    "pulo": {
+      "folha": "pulo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "pouso": {
+      "folha": "pouso",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "aereo": {
+      "folha": "aereo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "2": 80
+      }
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "1": 67
+      }
+    },
+    "ataque2": {
+      "folha": "ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "2": 67
+      }
+    },
+    "ataque3": {
+      "folha": "ataque3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "0": 100
+      }
+    },
+    "corrida_ataque": {
+      "folha": "corrida_ataque",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "2": 100
+      }
+    },
+    "jutsu": {
+      "folha": "jutsu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "3": 200
+      }
+    },
+    "defesa": {
+      "folha": "defesa",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "caido": {
+      "folha": "caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "levantando": {
+      "folha": "levantando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "ko": {
+      "folha": "ko",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "carregar": {
+      "folha": "carregar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 8,
+      "repetir": true
+    },
+    "vitoria": {
+      "folha": "vitoria",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 8,
+      "repetir": false
+    },
+    "comando": {
+      "folha": "comando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "3": 150
+      }
+    },
+    "garra_cruzada": {
+      "folha": "garra_cruzada",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "2": 120
+      }
+    },
+    "combo_presas": {
+      "folha": "combo_presas",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "garra_ascendente": {
+      "folha": "garra_ascendente",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "2": 100
+      }
+    },
+    "tsuga_entrada": {
+      "folha": "tsuga_entrada",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "tsuga_giro": {
+      "folha": "tsuga_giro",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 18,
+      "repetir": true
+    },
+    "ataque_aereo": {
+      "folha": "ataque_aereo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "shikyaku": {
+      "folha": "shikyaku",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "1": 150
+      }
+    },
+    "parado_fera": {
+      "folha": "parado_fera",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 6,
+      "repetir": true
+    },
+    "correr_fera": {
+      "folha": "correr_fera",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": true
+    },
+    "ataque4": {
+      "folha": "ataque4",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "3": 120
+      }
+    },
+    "shikyaku_c1": {
+      "folha": "shikyaku_c1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "3": 60
+      }
+    },
+    "shikyaku_c2": {
+      "folha": "shikyaku_c2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "1": 80
+      }
+    },
+    "shikyaku_c3": {
+      "folha": "shikyaku_c3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "3": 70
+      }
+    },
+    "shikyaku_c4": {
+      "folha": "shikyaku_c4",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "3": 60
+      }
+    },
+    "jujin_c2": {
+      "folha": "jujin_c2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "2": 70
+      }
+    },
+    "jujin_c3": {
+      "folha": "jujin_c3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "1": 60
+      }
+    },
+    "jujin_c4": {
+      "folha": "jujin_c4",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "1": 70
+      }
+    },
+    "jujin_c5": {
+      "folha": "jujin_c5",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "3": 70
+      }
+    },
+    "jujin_c6": {
+      "folha": "jujin_c6",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "2": 150
+      }
+    },
+    "shikyaku_c5": {
+      "folha": "shikyaku_c5",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "4": 60
+      }
+    },
+    "jujin_c1": {
+      "folha": "jujin_c1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "1": 80
+      }
+    }
+  },
+  "retrato": "assets/characters/kiba/retrato.png"
+}

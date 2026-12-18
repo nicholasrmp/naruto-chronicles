@@ -1,0 +1,1625 @@
+{
+  "id": "naruto",
+  "atributos": {
+    "vida": 1050,
+    "ataque": 95,
+    "chakra": 130,
+    "regenChakra": 4,
+    "velocidade": 100
+  },
+  "golpes": {
+    "jutsu": {
+      "cooldown": 4,
+      "nome": "Kage Bunshin",
+      "inicio": 27,
+      "ativo": 4,
+      "recuperacao": 12,
+      "dano": 50,
+      "pausa": 6,
+      "tremor": 0.008,
+      "clones": {
+        "quantidade": 2,
+        "velocidade": 260,
+        "duracao": 480,
+        "afastamento": 14,
+        "intervalo": 5,
+        "anim": "correr",
+        "alcance": 30,
+        "profundidade": 16,
+        "golpe": {
+          "derruba": false,
+          "atordoamento": 26
+        },
+        "modo": "lutar",
+        "investida": 30,
+        "passo": 110,
+        "alcanceBusca": 280,
+        "maxVivos": 2,
+        "atingivel": true,
+        "golpeLuta": {
+          "dano": 12,
+          "atordoamento": 14,
+          "pausa": 3,
+          "ganhoChakra": 1
+        }
+      }
+    },
+    "especial": {
+      "cooldown": 5,
+      "nome": "Uzumaki Naruto Rendan",
+      "anim": "jutsu_curto",
+      "inicio": 62,
+      "ativo": 6,
+      "recuperacao": 30,
+      "dano": 110,
+      "derruba": true,
+      "avanco": 0,
+      "pausa": 10,
+      "tremor": 0.024,
+      "caixa": {
+        "x": -16,
+        "largura": 76,
+        "profundidade": 30,
+        "alturaMax": 50
+      },
+      "clones": {
+        "modo": "cerco",
+        "quantidade": 4,
+        "anim": "chute_cima",
+        "intervalo": 4,
+        "acertoEm": 14,
+        "duracao": 40,
+        "distancia": 30,
+        "alcanceBusca": 110,
+        "alcance": 40,
+        "profundidade": 20,
+        "golpe": {
+          "dano": 22,
+          "derruba": true,
+          "lanca": 430,
+          "noAr": true,
+          "atordoamento": 0,
+          "empurrao": 0,
+          "pausa": 4,
+          "tremor": 0.006,
+          "esmaga": null,
+          "fxChao": null
+        }
+      },
+      "contraChefe": {
+        "frontal": true,
+        "lanca": 0,
+        "derruba": false
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:onda_choque",
+          "quando": "pouso",
+          "x": 0,
+          "y": 0,
+          "chao": true
+        }
+      ],
+      "esmaga": 650,
+      "alturaGolpe": [
+        [
+          0,
+          0
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          30,
+          110
+        ],
+        [
+          41,
+          130
+        ],
+        [
+          50,
+          110
+        ],
+        [
+          57,
+          50
+        ],
+        [
+          62,
+          0
+        ]
+      ],
+      "fxChao": "cratera",
+      "animTroca": [
+        {
+          "quadro": 4,
+          "anim": "rendan_salto"
+        },
+        {
+          "quadro": 41,
+          "anim": "rendan_queda"
+        }
+      ]
+    },
+    "sequencia": {
+      "cooldown": 3,
+      "nome": "Fūma Shuriken",
+      "anim": "fuuma",
+      "inicio": 16,
+      "ativo": 2,
+      "recuperacao": 10,
+      "dano": 60,
+      "custoChakra": 20,
+      "derruba": true,
+      "empurrao": 16,
+      "pausa": 6,
+      "tremor": 0.01,
+      "ganhoChakra": 0,
+      "quebraFrageis": true,
+      "projetil": {
+        "forma": "fuuma",
+        "velocidade": 300,
+        "alcance": 300,
+        "altura": 34,
+        "raio": 16,
+        "atravessa": true,
+        "profundidade": 16,
+        "alturaMax": 50,
+        "sprite": "fx:fuuma"
+      }
+    },
+    "sequencia_pulo": {
+      "cooldown": 3,
+      "nome": "Arremesso de Clone",
+      "anim": "arremessar_clone",
+      "fxGolpe": [
+        {
+          "chave": "fx:fumaca",
+          "quadro": 2,
+          "x": 25,
+          "y": 40
+        }
+      ],
+      "inicio": 27,
+      "ativo": 2,
+      "recuperacao": 11,
+      "dano": 45,
+      "custoChakra": 20,
+      "derruba": true,
+      "empurrao": 18,
+      "pausa": 6,
+      "tremor": 0.01,
+      "ganhoChakra": 0,
+      "quebraFrageis": true,
+      "projetil": {
+        "forma": "clone",
+        "anim": "aereo",
+        "quadro": 3,
+        "velocidade": 330,
+        "alcance": 260,
+        "altura": 18,
+        "raio": 14,
+        "atravessa": true,
+        "profundidade": 18,
+        "alturaMax": 50
+      }
+    },
+    "sequencia_baixo": {
+      "cooldown": 6,
+      "nome": "Oiroke no Jutsu",
+      "anim": "henge",
+      "fumaca": false,
+      "inicio": 14,
+      "ativo": 50,
+      "recuperacao": 22,
+      "dano": 0,
+      "custoChakra": 20,
+      "ganhoChakra": 0,
+      "empurrao": 0,
+      "pausa": 0,
+      "status": [
+        {
+          "tipo": "distracao",
+          "duracao": 2,
+          "valor": 1.15
+        }
+      ],
+      "caixa": {
+        "x": 0,
+        "largura": 70,
+        "profundidade": 30,
+        "alturaMax": 90
+      },
+      "fumacaFim": 79,
+      "fxNoInicio": {
+        "chave": "fx:oiroke",
+        "x": 16,
+        "y": 0
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:fumaca",
+          "quadro": 9,
+          "x": 0,
+          "y": 40
+        }
+      ]
+    },
+    "sequencia_cima": {
+      "cooldown": 3,
+      "nome": "Clone Subterrâneo e Uppercut",
+      "anim": "jutsu_curto",
+      "inicio": 14,
+      "ativo": 2,
+      "recuperacao": 16,
+      "dano": 70,
+      "custoChakra": 25,
+      "derruba": true,
+      "empurrao": 0,
+      "pausa": 8,
+      "tremor": 0.014,
+      "ganhoChakra": 0,
+      "clones": {
+        "modo": "cerco",
+        "embaixo": true,
+        "quantidade": 1,
+        "anim": "gancho",
+        "acertoEm": 14,
+        "duracao": 42,
+        "alcance": 34,
+        "profundidade": 20,
+        "alcanceBusca": 150,
+        "golpe": {
+          "dano": 70,
+          "derruba": true,
+          "lanca": 430,
+          "empurrao": 0,
+          "pausa": 8,
+          "tremor": 0.014
+        }
+      }
+    },
+    "sequencia_cima_pulo": {
+      "cooldown": 7,
+      "nome": "Kuchiyose: Sapo",
+      "anim": "invocar",
+      "inicio": 42,
+      "ativo": 2,
+      "recuperacao": 20,
+      "dano": 0,
+      "custoChakra": 70,
+      "ganhoChakra": 0,
+      "invocacao": {
+        "tipo": "sapo",
+        "distancia": 70,
+        "salto": 140,
+        "alturaSalto": 60,
+        "espera": 20,
+        "tempoMax": 480,
+        "saltosMax": 4,
+        "intervalo": 14,
+        "altura": 1.32,
+        "raio": 70,
+        "profundidade": 36,
+        "dano": 130,
+        "golpe": {
+          "derruba": true,
+          "quebraDefesa": true,
+          "empurrao": 18,
+          "pausa": 8,
+          "lanca": 320
+        }
+      },
+      "secreto": true
+    },
+    "sequencia_baixo_pulo": {
+      "cooldown": 7,
+      "nome": "Rasengan",
+      "anim": "rasengan",
+      "inicio": 20,
+      "ativo": 14,
+      "recuperacao": 10,
+      "dano": 30,
+      "acertos": 3,
+      "intervaloAcerto": 5,
+      "custoChakra": 25,
+      "quebraDefesa": true,
+      "derruba": true,
+      "empurrao": 22,
+      "avanco": 40,
+      "pausa": 8,
+      "tremor": 0.012,
+      "ganhoChakra": 0,
+      "caixa": {
+        "x": 20,
+        "largura": 42,
+        "profundidade": 16
+      },
+      "brilho": {
+        "tipo": "rasengan",
+        "raio": 7,
+        "pontos": [
+          [
+            11,
+            60
+          ],
+          [
+            19,
+            54
+          ],
+          [
+            16,
+            47
+          ],
+          [
+            24,
+            43
+          ],
+          [
+            25,
+            43
+          ],
+          [
+            51,
+            52
+          ]
+        ],
+        "oculto": [
+          0,
+          1
+        ],
+        "vortice": {
+          "raio": 16,
+          "achatado": 0.6
+        }
+      },
+      "fxAcerto": "rasengan_impacto",
+      "ajudante": {
+        "anim": "rasengan_ajuda",
+        "x": 44,
+        "ate": 16
+      },
+      "corrida": {
+        "anim": "rasengan_correr",
+        "maxQuadros": 75,
+        "alcanceGatilho": 60,
+        "ponto": [
+          51,
+          48
+        ],
+        "pontos": [
+          [
+            51,
+            49
+          ],
+          [
+            51,
+            46
+          ],
+          [
+            51,
+            48
+          ],
+          [
+            51,
+            49
+          ],
+          [
+            51,
+            46
+          ],
+          [
+            51,
+            48
+          ],
+          [
+            51,
+            50
+          ],
+          [
+            51,
+            46
+          ]
+        ],
+        "escalaMax": 1.1,
+        "estocadaDe": 5
+      },
+      "carga": {
+        "de": 12,
+        "max": 90,
+        "limite": 240,
+        "danoMax": 1.6,
+        "empurraoMax": 1.5,
+        "raioMax": 1.5
+      }
+    },
+    "ataque1": {
+      "nome": "Soco direto",
+      "inicio": 8,
+      "ativo": 6,
+      "recuperacao": 6,
+      "caixa": {
+        "x": 10,
+        "largura": 42
+      }
+    },
+    "ataque2": {
+      "nome": "Soco de esquerda",
+      "inicio": 8,
+      "ativo": 8,
+      "recuperacao": 4,
+      "caixa": {
+        "x": 10,
+        "largura": 40
+      }
+    },
+    "ataque3": {
+      "nome": "Chute alto",
+      "inicio": 9,
+      "ativo": 10,
+      "recuperacao": 9,
+      "caixa": {
+        "x": 8,
+        "largura": 42
+      }
+    },
+    "corrida": {
+      "nome": "Investida voadora",
+      "anim": "corrida_ataque",
+      "inicio": 6,
+      "ativo": 11,
+      "recuperacao": 10,
+      "caixa": {
+        "x": 0,
+        "largura": 46,
+        "alturaMax": 60
+      }
+    },
+    "aereo_longo": {
+      "nome": "Voadora dupla",
+      "anim": "pulo_longo_ataque",
+      "inicio": 10,
+      "ativo": 15,
+      "recuperacao": 5,
+      "dano": 60,
+      "derruba": true,
+      "empurrao": 24,
+      "pausa": 6,
+      "tremor": 0.006,
+      "caixa": {
+        "x": 4,
+        "largura": 54,
+        "alturaMax": 80
+      }
+    },
+    "aereo": {
+      "nome": "Voadora",
+      "inicio": 7,
+      "ativo": 16,
+      "recuperacao": 4,
+      "caixa": {
+        "x": 2,
+        "largura": 44,
+        "alturaMax": 80
+      }
+    },
+    "agarrar_golpe": {
+      "nome": "Joelhada",
+      "anim": "agarrar_golpe",
+      "inicio": 10,
+      "ativo": 4,
+      "recuperacao": 8,
+      "dano": 22,
+      "empurrao": 0,
+      "pausa": 4,
+      "ganhoChakra": 2,
+      "caixa": {
+        "x": 0,
+        "largura": 40,
+        "profundidade": 14,
+        "alturaMax": 60
+      }
+    },
+    "aereo_soco": {
+      "nome": "Soco no ar",
+      "anim": "aereo_soco",
+      "comando": "{pulo}, {cima} + {ataque}",
+      "inicio": 6,
+      "ativo": 8,
+      "recuperacao": 6,
+      "dano": 34,
+      "empurrao": 8,
+      "pausa": 4,
+      "atordoamento": 18,
+      "caixa": {
+        "x": 8,
+        "largura": 32,
+        "profundidade": 14,
+        "alturaMax": 72
+      }
+    },
+    "giro_ar": {
+      "nome": "Giro no ar",
+      "anim": "giro_ar",
+      "comando": "{ataque} de novo no ar",
+      "inicio": 3,
+      "ativo": 21,
+      "recuperacao": 6,
+      "dano": 35,
+      "derruba": true,
+      "empurrao": 14,
+      "pausa": 5,
+      "tremor": 0.004,
+      "caixa": {
+        "x": -12,
+        "largura": 56,
+        "profundidade": 16,
+        "alturaMax": 70
+      }
+    },
+    "bote": {
+      "nome": "Bote",
+      "anim": "bote",
+      "comando": "{ataque} {ataque} {cima} + {ataque}",
+      "inicio": 7,
+      "ativo": 8,
+      "recuperacao": 12,
+      "dano": 40,
+      "derruba": true,
+      "empurrao": 22,
+      "pausa": 6,
+      "tremor": 0.005,
+      "avanco": 46,
+      "caixa": {
+        "x": 6,
+        "largura": 48,
+        "profundidade": 16,
+        "alturaMax": 60
+      }
+    },
+    "giro_baixo": {
+      "nome": "Giro baixo",
+      "anim": "giro_baixo",
+      "comando": "{ataque} {ataque} {baixo} + {ataque}",
+      "inicio": 8,
+      "ativo": 10,
+      "recuperacao": 12,
+      "dano": 38,
+      "derruba": true,
+      "empurrao": 18,
+      "pausa": 6,
+      "tremor": 0.005,
+      "avanco": 30,
+      "caixa": {
+        "x": -14,
+        "largura": 72,
+        "profundidade": 20,
+        "alturaMax": 30
+      },
+      "rastro": false,
+      "fxGolpe": [
+        {
+          "chave": "fx:naruto_rasteira",
+          "quadro": 8,
+          "x": 0,
+          "y": 0,
+          "chao": true
+        }
+      ]
+    },
+    "gamabunta_invocar": {
+      "nome": "Kuchiyose (Gamabunta)",
+      "anim": "invocar_grande",
+      "inicio": 86,
+      "ativo": 4,
+      "recuperacao": 35,
+      "dano": 0,
+      "caixa": null,
+      "ganhoChakra": 0,
+      "naoCopiavel": true,
+      "superarmadura": true,
+      "fxGolpe": [
+        {
+          "chave": "fx:fumaca",
+          "quadro": 86,
+          "x": 30,
+          "y": 0,
+          "chao": true
+        }
+      ]
+    }
+  },
+  "amplificacoes": {
+    "kyubi": {
+      "nome": "Chakra da Kyūbi",
+      "passos": [],
+      "comando": "{defesa}+{chakra}",
+      "custoChakra": 15,
+      "cooldown": 45,
+      "duracao": 30,
+      "buffs": {
+        "danoFisico": 1.2,
+        "danoJutsu": 1.2,
+        "movimento": 1.3,
+        "resistencia": 1.15,
+        "velAtaque": 1.2
+      },
+      "cor": "#ff3a1a",
+      "fxAura": {
+        "chave": "fx:naruto_aura_kyubi",
+        "alpha": 0.75
+      },
+      "animEntrada": "kyubi_ativar",
+      "quadrosEntrada": 49,
+      "golpes": {
+        "ataque1": {
+          "nome": "Garra da Kyūbi",
+          "anim": "kyubi_c1",
+          "inicio": 11,
+          "ativo": 8,
+          "recuperacao": 11,
+          "dano": 26,
+          "empurrao": 5,
+          "caixa": {
+            "x": 6,
+            "largura": 52,
+            "profundidade": 16,
+            "alturaMax": 90
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:manto_corte_x",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 0.6
+            }
+          ],
+          "proximo": "ataque2"
+        },
+        "ataque2": {
+          "nome": "Garra de revés da Kyūbi",
+          "anim": "kyubi_c2",
+          "inicio": 11,
+          "ativo": 8,
+          "recuperacao": 7,
+          "dano": 28,
+          "empurrao": 6,
+          "caixa": {
+            "x": 6,
+            "largura": 54,
+            "profundidade": 16,
+            "alturaMax": 90
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:manto_corte_x",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 0.6
+            }
+          ],
+          "proximo": "ataque3"
+        },
+        "ataque3": {
+          "nome": "Chute giratório",
+          "anim": "ataque4",
+          "inicio": 10,
+          "ativo": 5,
+          "recuperacao": 13,
+          "dano": 40,
+          "empurrao": 8,
+          "pausa": 5,
+          "tremor": 0.006,
+          "caixa": {
+            "x": 4,
+            "largura": 48,
+            "profundidade": 16,
+            "alturaMax": 70
+          },
+          "avanco": 12,
+          "atordoamento": 30,
+          "proximo": "ataque4"
+        },
+        "ataque4": {
+          "nome": "Garra dupla da Kyūbi",
+          "anim": "kyubi_c4",
+          "inicio": 4,
+          "ativo": 15,
+          "recuperacao": 4,
+          "dano": 28,
+          "empurrao": 5,
+          "atordoamento": 30,
+          "avanco": 16,
+          "caixa": {
+            "x": 6,
+            "largura": 64,
+            "profundidade": 16,
+            "alturaMax": 90
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:manto_corte_x",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 0.8
+            }
+          ],
+          "proximo": "ataque5"
+        },
+        "ataque5": {
+          "nome": "Garra ascendente da Kyūbi",
+          "anim": "kyubi_c3",
+          "inicio": 9,
+          "ativo": 9,
+          "recuperacao": 8,
+          "dano": 56,
+          "derruba": true,
+          "lanca": 380,
+          "empurrao": 14,
+          "pausa": 9,
+          "tremor": 0.014,
+          "avanco": 18,
+          "caixa": {
+            "x": 4,
+            "largura": 56,
+            "profundidade": 18,
+            "alturaMax": 110
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:manto_corte_x",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 56,
+              "escala": 1.0
+            }
+          ]
+        }
+      },
+      "corFx": {
+        "cinza": true,
+        "brilho": 1.5,
+        "tint": "#ff6a33"
+      }
+    }
+  },
+  "transformacoes": {
+    "k1": {
+      "nome": "Manto da Raposa",
+      "animEntrada": "transformar",
+      "quadrosEntrada": 52,
+      "invencivelEntrada": 52,
+      "animSaida": "k1_destransformar",
+      "quadrosSaida": 46,
+      "passos": [
+        "baixo",
+        "baixo"
+      ],
+      "comando": "{defesa}+{chakra}, {baixo}, {baixo}",
+      "secreto": true,
+      "desbloqueio": "naruto_kyuubi",
+      "vidaMaxima": 0.3,
+      "duracao": 60,
+      "buffs": {
+        "danoFisico": 1.4,
+        "movimento": 1.3,
+        "velAtaque": 1.2,
+        "resistencia": 1.25,
+        "alcance": 1.35
+      },
+      "armadura": 40,
+      "regen": 4,
+      "golpes": {
+        "ataque1": {
+          "base": "ataque1",
+          "fxNoInicio": {
+            "chave": "fx:garra_kyuubi_corte",
+            "x": 62,
+            "y": 48
+          },
+          "nome": "Garra direita",
+          "caixa": {
+            "x": 10,
+            "largura": 52
+          }
+        },
+        "ataque2": {
+          "fxGolpe": [
+            {
+              "chave": "fx:manto_corte_crescente",
+              "quadro": 8,
+              "x": 40,
+              "y": 45
+            }
+          ],
+          "base": "ataque2",
+          "nome": "Garra esquerda",
+          "recuperacao": 8
+        },
+        "ataque3": {
+          "fxGolpe": [
+            {
+              "chave": "fx:manto_corte_x",
+              "quadro": 9,
+              "x": 44,
+              "y": 64
+            }
+          ],
+          "base": "ataque3",
+          "nome": "Garra dupla",
+          "derruba": false,
+          "empurrao": 8,
+          "caixa": {
+            "x": 8,
+            "largura": 53
+          },
+          "proximo": "ataque4"
+        },
+        "corrida": {
+          "base": "corrida",
+          "nome": "Bote da raposa",
+          "dano": 55,
+          "derruba": true,
+          "empurrao": 26,
+          "avanco": 30,
+          "caixa": {
+            "x": 0,
+            "largura": 50,
+            "alturaMax": 60
+          }
+        },
+        "aereo": {
+          "fxGolpe": [
+            {
+              "chave": "fx:manto_impacto_chao",
+              "quando": "pouso",
+              "x": 30,
+              "y": 0,
+              "chao": true
+            }
+          ],
+          "base": "aereo",
+          "nome": "Mergulho de garras",
+          "dano": 50,
+          "derruba": true,
+          "caixa": {
+            "x": 2,
+            "largura": 47,
+            "alturaMax": 80
+          }
+        },
+        "especial": {
+          "fxGolpe": [
+            {
+              "chave": "fx:manto_anel_choque",
+              "quadro": 14,
+              "x": 0,
+              "y": 40
+            }
+          ],
+          "cooldown": 5,
+          "nome": "Rugido da Raposa",
+          "anim": "rugido",
+          "inicio": 14,
+          "ativo": 10,
+          "recuperacao": 18,
+          "dano": 20,
+          "custoChakra": 20,
+          "derruba": true,
+          "quebraDefesa": true,
+          "empurrao": 44,
+          "pausa": 4,
+          "tremor": 0.02,
+          "ganhoChakra": 0,
+          "caixa": {
+            "x": -63,
+            "largura": 99,
+            "profundidade": 40,
+            "alturaMax": 100
+          }
+        },
+        "jutsu": {
+          "cooldown": 4,
+          "nome": "Braço da Raposa",
+          "anim": "garra_chakra",
+          "inicio": 12,
+          "ativo": 10,
+          "recuperacao": 14,
+          "dano": 30,
+          "custoChakra": 20,
+          "puxar": 34,
+          "atordoamento": 44,
+          "empurrao": 0,
+          "pausa": 6,
+          "tremor": 0.006,
+          "ganhoChakra": 0,
+          "caixa": {
+            "x": 20,
+            "largura": 69,
+            "profundidade": 18,
+            "alturaMax": 70
+          }
+        },
+        "sequencia": {
+          "cooldown": 3,
+          "nome": "Fúria das Garras",
+          "anim": "furia_raposa",
+          "inicio": 6,
+          "ativo": 22,
+          "recuperacao": 14,
+          "dano": 35,
+          "custoChakra": 60,
+          "acertos": 3,
+          "intervaloAcerto": 9,
+          "derruba": true,
+          "empurrao": 30,
+          "avanco": 55,
+          "pausa": 4,
+          "tremor": 0.012,
+          "ganhoChakra": 0,
+          "caixa": {
+            "x": 0,
+            "largura": 84,
+            "profundidade": 20,
+            "alturaMax": 85
+          }
+        },
+        "sequencia_cima": {
+          "fxGolpe": [
+            {
+              "chave": "fx:manto_soco_chao",
+              "quadro": 12,
+              "x": 33,
+              "y": 0,
+              "chao": true
+            }
+          ],
+          "cooldown": 3,
+          "nome": "Garra Subterrânea",
+          "anim": "garra_chao",
+          "inicio": 12,
+          "ativo": 2,
+          "recuperacao": 26,
+          "dano": 70,
+          "custoChakra": 25,
+          "derruba": true,
+          "empurrao": 0,
+          "pausa": 8,
+          "tremor": 0.014,
+          "ganhoChakra": 0,
+          "clones": {
+            "modo": "cerco",
+            "embaixo": true,
+            "semClone": true,
+            "fx": "garra_subterranea",
+            "atraso": 14,
+            "quantidade": 1,
+            "acertoEm": 16,
+            "duracao": 22,
+            "alcance": 34,
+            "profundidade": 20,
+            "alcanceBusca": 140,
+            "golpe": {
+              "dano": 70,
+              "derruba": true,
+              "lanca": 430,
+              "empurrao": 0,
+              "pausa": 8,
+              "tremor": 0.014
+            }
+          }
+        },
+        "sequencia_baixo": {
+          "cooldown": 6,
+          "nome": "Varredura da Cauda",
+          "anim": "varredura_cauda",
+          "inicio": 9,
+          "ativo": 13,
+          "recuperacao": 10,
+          "dano": 55,
+          "custoChakra": 30,
+          "quebraDefesa": true,
+          "derruba": true,
+          "empurrao": 34,
+          "pausa": 8,
+          "tremor": 0.016,
+          "ganhoChakra": 0,
+          "caixa": {
+            "x": -4,
+            "largura": 39,
+            "profundidade": 36,
+            "alturaMax": 40
+          },
+          "caixas": [
+            {
+              "de": 9,
+              "ate": 15,
+              "caixa": {
+                "x": -4,
+                "largura": 39,
+                "profundidade": 36,
+                "alturaMax": 40
+              }
+            },
+            {
+              "de": 15,
+              "ate": 22,
+              "caixa": {
+                "x": -49,
+                "largura": 36,
+                "profundidade": 36,
+                "alturaMax": 40
+              }
+            }
+          ]
+        },
+        "sequencia_pulo": {
+          "fxGolpe": [
+            {
+              "chave": "fx:manto_estouro_cabecada",
+              "quando": "acerto",
+              "x": 80,
+              "y": 38
+            }
+          ],
+          "cooldown": 3,
+          "nome": "Investida Bestial",
+          "anim": "investida",
+          "inicio": 6,
+          "ativo": 30,
+          "recuperacao": 20,
+          "dano": 70,
+          "custoChakra": 20,
+          "derruba": true,
+          "empurrao": 30,
+          "avanco": 180,
+          "pausa": 8,
+          "tremor": 0.016,
+          "ganhoChakra": 0,
+          "fxAcerto": "impacto",
+          "caixa": {
+            "x": 0,
+            "largura": 34,
+            "profundidade": 20,
+            "alturaMax": 60
+          },
+          "investida": {
+            "recuperacaoErro": 50,
+            "desliza": 36,
+            "deslizaQuadros": 21,
+            "animErro": "investida_deslize",
+            "quadroAcerto": 7
+          }
+        },
+        "sequencia_cima_pulo": {
+          "fxGolpe": [
+            {
+              "chave": "fx:manto_arco_subida",
+              "quadro": 9,
+              "x": 30,
+              "y": 0,
+              "segue": true
+            },
+            {
+              "chave": "fx:manto_explosao_chao",
+              "quando": "acerto",
+              "acerto": 2,
+              "x": 20,
+              "y": 0,
+              "chao": true
+            }
+          ],
+          "cooldown": 7,
+          "nome": "Ascensão da Raposa",
+          "anim": "ascensao",
+          "inicio": 9,
+          "ativo": 27,
+          "recuperacao": 11,
+          "dano": 40,
+          "custoChakra": 40,
+          "acertos": 2,
+          "intervaloAcerto": 22,
+          "derruba": true,
+          "esmaga": 520,
+          "sobe": 476,
+          "avanco": 28,
+          "gravidade": 2600,
+          "empurrao": 8,
+          "pausa": 8,
+          "tremor": 0.016,
+          "ganhoChakra": 0,
+          "parcial": {
+            "derruba": true,
+            "lanca": 330,
+            "empurrao": 4,
+            "dano": 55
+          },
+          "caixa": {
+            "x": 0,
+            "largura": 27,
+            "profundidade": 22,
+            "alturaMax": 85
+          },
+          "caixas": [
+            {
+              "de": 9,
+              "ate": 15,
+              "caixa": {
+                "x": 0,
+                "largura": 27,
+                "profundidade": 22,
+                "alturaMax": 85
+              }
+            },
+            {
+              "de": 30,
+              "ate": 37,
+              "caixa": {
+                "x": -51,
+                "largura": 71,
+                "profundidade": 22,
+                "alturaMax": 45
+              }
+            }
+          ]
+        },
+        "sequencia_baixo_pulo": {
+          "base": "sequencia_baixo_pulo",
+          "nome": "Rasengan Carmesim",
+          "ajudante": null,
+          "dano": 33,
+          "inicio": 19,
+          "ativo": 14,
+          "recuperacao": 15,
+          "fxAcerto": "rasengan_kyuubi_impacto",
+          "brilho": {
+            "tipo": "rasengan",
+            "folha": "rasengan_kyuubi",
+            "raio": 7,
+            "pontos": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                16,
+                31
+              ],
+              [
+                9,
+                30
+              ],
+              [
+                11,
+                40
+              ],
+              [
+                43,
+                43
+              ],
+              [
+                26,
+                17
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "oculto": [
+              0,
+              1,
+              7
+            ],
+            "vortice": {
+              "raio": 16,
+              "achatado": 0.6,
+              "cores": [
+                "#FF6A9A",
+                "#FF2A1A",
+                "#7A0008"
+              ],
+              "faiscas": [
+                "#E00010",
+                "#FF6A9A"
+              ]
+            }
+          },
+          "corrida": {
+            "anim": "rasengan_correr",
+            "maxQuadros": 75,
+            "alcanceGatilho": 60,
+            "ponto": [
+              -13,
+              31
+            ],
+            "pontos": [
+              [
+                -13,
+                31
+              ],
+              [
+                -12,
+                34
+              ],
+              [
+                -14,
+                38
+              ],
+              [
+                -12,
+                33
+              ],
+              [
+                -16,
+                35
+              ],
+              [
+                -13,
+                30
+              ]
+            ],
+            "escalaMax": 1.1,
+            "estocadaDe": 5
+          }
+        },
+        "ataque4": {
+          "nome": "Garra ascendente",
+          "anim": "garra_subida",
+          "inicio": 9,
+          "ativo": 6,
+          "recuperacao": 17,
+          "dano": 42,
+          "empurrao": 8,
+          "pausa": 5,
+          "tremor": 0.006,
+          "avanco": 10,
+          "rastro": false,
+          "fxGolpe": [
+            {
+              "chave": "fx:manto_arco_subida",
+              "quadro": 8,
+              "x": 34,
+              "y": 0,
+              "chao": true
+            }
+          ],
+          "caixa": {
+            "x": 6,
+            "largura": 50,
+            "profundidade": 18,
+            "alturaMax": 90
+          },
+          "proximo": "ataque5"
+        },
+        "ataque5": {
+          "nome": "Varredura da cauda",
+          "anim": "giro_cauda",
+          "inicio": 11,
+          "ativo": 11,
+          "recuperacao": 8,
+          "dano": 44,
+          "empurrao": 8,
+          "pausa": 5,
+          "tremor": 0.006,
+          "avanco": 10,
+          "rastro": false,
+          "caixa": {
+            "x": -10,
+            "largura": 82,
+            "profundidade": 30,
+            "alturaMax": 60
+          },
+          "proximo": "ataque6"
+        },
+        "ataque6": {
+          "nome": "Empurrão da raposa",
+          "anim": "empurrao",
+          "inicio": 9,
+          "ativo": 12,
+          "recuperacao": 11,
+          "dano": 48,
+          "empurrao": 10,
+          "pausa": 7,
+          "tremor": 0.01,
+          "avanco": 12,
+          "rastro": false,
+          "fxGolpe": [
+            {
+              "chave": "fx:manto_estouro_cabecada",
+              "quadro": 9,
+              "x": 44,
+              "y": 46
+            }
+          ],
+          "caixa": {
+            "x": 8,
+            "largura": 54,
+            "profundidade": 22,
+            "alturaMax": 80
+          },
+          "proximo": "ataque7"
+        },
+        "ataque7": {
+          "nome": "Esmagamento da raposa",
+          "anim": "esmagar",
+          "inicio": 29,
+          "ativo": 5,
+          "recuperacao": 13,
+          "dano": 75,
+          "derruba": true,
+          "lanca": 420,
+          "empurrao": 16,
+          "pausa": 10,
+          "tremor": 0.02,
+          "avanco": 8,
+          "rastro": false,
+          "fxGolpe": [
+            {
+              "chave": "fx:manto_explosao_chao",
+              "quadro": 29,
+              "x": 40,
+              "y": 0,
+              "chao": true
+            },
+            {
+              "chave": "fx:manto_impacto_chao",
+              "quadro": 29,
+              "x": 40,
+              "y": 0,
+              "chao": true
+            }
+          ],
+          "caixa": {
+            "x": 0,
+            "largura": 70,
+            "profundidade": 28,
+            "alturaMax": 80
+          }
+        }
+      }
+    }
+  },
+  "secretos": {
+    "gamabunta": {
+      "nome": "Kuchiyose: Gamabunta",
+      "passos": [
+        "baixo",
+        "cima",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {baixo}, {cima}, {jutsu}",
+      "secreto": true,
+      "tipo": "invocacao",
+      "custoChakra": 50,
+      "cooldown": 90,
+      "duracao": 10,
+      "proibe": [
+        "k1"
+      ],
+      "invocacao": {
+        "tipo": "autonoma",
+        "altura": 320,
+        "linhaTempo": [
+          {
+            "de": -1.45,
+            "donoGolpe": "gamabunta_invocar"
+          },
+          {
+            "de": 0,
+            "fx": "fx:fumaca_grande"
+          },
+          {
+            "de": 2,
+            "visual": "corte",
+            "golpe": {
+              "nome": "Corte",
+              "dano": 60,
+              "derruba": true,
+              "empurrao": 20,
+              "area": {
+                "largura": 320,
+                "profundidade": 40
+              }
+            }
+          },
+          {
+            "de": 4,
+            "visual": "jato",
+            "golpe": {
+              "nome": "Jato de água",
+              "dano": 40,
+              "empurrao": 30,
+              "elemento": "agua",
+              "area": {
+                "largura": 400,
+                "profundidade": 60
+              }
+            }
+          },
+          {
+            "de": 6,
+            "visual": "corte",
+            "golpe": {
+              "nome": "Corte",
+              "dano": 60,
+              "derruba": true,
+              "empurrao": 20,
+              "area": {
+                "largura": 320,
+                "profundidade": 40
+              }
+            }
+          },
+          {
+            "de": 8,
+            "visual": "salto",
+            "telegrafo": 36,
+            "golpe": {
+              "nome": "Salto final",
+              "dano": 130,
+              "derruba": true,
+              "quebraDefesa": true,
+              "lanca": 320,
+              "empurrao": 30,
+              "area": {
+                "largura": 640,
+                "profundidade": 80
+              }
+            },
+            "corteTela": {
+              "chave": null,
+              "cor": 16777215,
+              "alpha": 0.6,
+              "duracao": 50,
+              "fade": 160
+            }
+          }
+        ],
+        "alturaPose": 1.37,
+        "folgaHud": 40,
+        "atraso": 1.45
+      },
+      "escurece": {
+        "alpha": 0.45,
+        "atras": true
+      }
+    },
+    "furia_kyubi": {
+      "nome": "Fúria da Kyūbi",
+      "passos": [
+        "cima",
+        "baixo",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {cima}, {baixo}, {jutsu}",
+      "secreto": true,
+      "tipo": "golpe",
+      "requer": [
+        "k1"
+      ],
+      "encerraForma": true,
+      "custoChakra": 40,
+      "cooldown": 90,
+      "golpe": "furia_1",
+      "golpes": {
+        "furia_1": {
+          "nome": "Garras",
+          "anim": "furia_raposa",
+          "inicio": 6,
+          "ativo": 28,
+          "recuperacao": 2,
+          "dano": 34,
+          "acertos": 4,
+          "intervaloAcerto": 9,
+          "derruba": false,
+          "empurrao": 10,
+          "avanco": 70,
+          "pausa": 4,
+          "tremor": 0.018,
+          "caixa": {
+            "x": 0,
+            "largura": 52,
+            "profundidade": 20,
+            "alturaMax": 70
+          },
+          "encadeia": "furia_2",
+          "atordoamento": 30,
+          "paraNoAcerto": true
+        },
+        "furia_2": {
+          "nome": "Braços gigantes",
+          "anim": "braco_chakra",
+          "inicio": 10,
+          "ativo": 8,
+          "recuperacao": 4,
+          "dano": 85,
+          "puxar": 34,
+          "atordoamento": 50,
+          "derruba": false,
+          "quebraDefesa": true,
+          "empurrao": 32,
+          "pausa": 10,
+          "tremor": 0.022,
+          "caixa": {
+            "x": 24,
+            "largura": 150,
+            "profundidade": 24,
+            "alturaMax": 70
+          },
+          "bracoChakra": {
+            "alcance": 130,
+            "altura": 44,
+            "ombro": 12
+          },
+          "encadeia": "furia_3",
+          "fxGolpe": [
+            {
+              "chave": "fx:kyubi_rugido",
+              "quadro": 2,
+              "x": -8,
+              "y": 52,
+              "atras": true,
+              "escala": 1.3
+            }
+          ]
+        },
+        "furia_3": {
+          "base": "sequencia_baixo_pulo",
+          "nome": "Rasengan final",
+          "ajudante": null,
+          "carga": null,
+          "corrida": null,
+          "acertos": null,
+          "intervaloAcerto": null,
+          "ativo": 10,
+          "dano": 220,
+          "derruba": true,
+          "quebraDefesa": true,
+          "corteTela": {
+            "chave": null,
+            "cor": 16777215,
+            "alpha": 0.7,
+            "duracao": 120,
+            "fade": 220,
+            "quadro": 22
+          },
+          "tremor": 0.04,
+          "pausa": 16,
+          "fxChao": "cratera",
+          "fxChaoEscala": 1.5,
+          "fxGolpe": [
+            {
+              "chave": "fx:kyubi_rugido",
+              "quadro": 0,
+              "x": -8,
+              "y": 56,
+              "atras": true,
+              "escala": 1.5
+            },
+            {
+              "chave": "fx:kyubi_explosao_suprema",
+              "quando": "acerto",
+              "noAlvo": true,
+              "chao": true,
+              "escala": 1.5
+            }
+          ]
+        }
+      },
+      "escurece": {
+        "alpha": 0.55,
+        "cor": "#5a0000"
+      }
+    }
+  }
+}

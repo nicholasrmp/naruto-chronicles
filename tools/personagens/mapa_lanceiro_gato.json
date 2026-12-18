@@ -1,0 +1,315 @@
+{
+ "_sobre": "lanceiro_gato no estilo do Naruto (2026-12-04): quadros n<anim>_<k> (tela 256x176, pÃ©s y=166) redesenhados por esqueleto a partir das animaÃ§Ãµes antigas. Montar: python tools/personagens/montar_soltos.py lanceiro_gato --json. Mapa antigo em mapa_lanceiro_gato_antigo.json",
+ "_quadro": {
+  "largura": 180,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 100,
+  "peBruto": 166,
+  "semVermelho": false,
+  "semAmarelo": false
+ },
+ "parado": {
+  "quadros": [
+   [
+    "nparado",
+    0
+   ],
+   [
+    "nparado",
+    1
+   ],
+   [
+    "nparado",
+    2
+   ],
+   [
+    "nparado",
+    3
+   ],
+   [
+    "nparado",
+    4
+   ],
+   [
+    "nparado",
+    5
+   ]
+  ],
+  "fps": 6,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "andar": {
+  "quadros": [
+   [
+    "nandar",
+    0
+   ],
+   [
+    "nandar",
+    1
+   ],
+   [
+    "nandar",
+    2
+   ],
+   [
+    "nandar",
+    3
+   ],
+   [
+    "nandar",
+    4
+   ],
+   [
+    "nandar",
+    5
+   ],
+   [
+    "nandar",
+    6
+   ],
+   [
+    "nandar",
+    7
+   ]
+  ],
+  "fps": 10,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "nataque1",
+    0
+   ],
+   [
+    "nataque1",
+    1
+   ],
+   [
+    "nataque1",
+    2
+   ],
+   [
+    "nataque1",
+    3
+   ],
+   [
+    "nataque1",
+    4
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 33,
+   "1": 50,
+   "2": 83,
+   "3": 33
+  },
+  "largura": 220,
+  "chao": "por_quadro"
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "nataque2",
+    0
+   ],
+   [
+    "nataque2",
+    1
+   ],
+   [
+    "nataque2",
+    2
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 83,
+   "1": 150,
+   "2": 150
+  },
+  "altura": 176,
+  "chao": "por_quadro",
+  "largura": 210
+ },
+ "jutsu": {
+  "quadros": [
+   [
+    "njutsu",
+    0
+   ],
+   [
+    "njutsu",
+    1
+   ],
+   [
+    "njutsu",
+    2
+   ],
+   [
+    "njutsu",
+    3
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 100,
+   "1": 117,
+   "2": 50
+  },
+  "largura": 270,
+  "altura": 136,
+  "chao": "por_quadro"
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "ndefesa",
+    0
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "altura": 152,
+  "chao": "por_quadro"
+ },
+ "dano": {
+  "quadros": [
+   [
+    "ndano",
+    0
+   ],
+   [
+    "ndano",
+    1
+   ],
+   [
+    "ndano",
+    2
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "altura": 152,
+  "chao": "por_quadro"
+ },
+ "caido": {
+  "quadros": [
+   [
+    "ncaido",
+    0
+   ],
+   [
+    "ncaido",
+    1
+   ],
+   [
+    "ncaido",
+    2
+   ],
+   [
+    "ncaido",
+    3
+   ],
+   [
+    "ncaido",
+    4
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "nlevantando",
+    0
+   ],
+   [
+    "nlevantando",
+    1
+   ],
+   [
+    "nlevantando",
+    2
+   ],
+   [
+    "nlevantando",
+    3
+   ],
+   [
+    "nlevantando",
+    4
+   ],
+   [
+    "nlevantando",
+    5
+   ],
+   [
+    "nlevantando",
+    6
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "altura": 162,
+  "chao": "por_quadro",
+  "largura": 220
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "npulo",
+    0
+   ],
+   [
+    "npulo",
+    1
+   ],
+   [
+    "npulo",
+    2
+   ],
+   [
+    "npulo",
+    3
+   ]
+  ],
+  "fps": 8,
+  "repetir": false,
+  "chao": "por_quadro",
+  "altura": 150
+ },
+ "pouso": {
+  "quadros": [
+   [
+    "npouso",
+    0
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "ko": {
+  "quadros": [
+   [
+    "nlevantando",
+    0
+   ]
+  ],
+  "fps": 1,
+  "repetir": false,
+  "chao": "por_quadro",
+  "largura": 220
+ }
+}

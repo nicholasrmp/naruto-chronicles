@@ -1,0 +1,758 @@
+{
+ "parado": {
+  "quadros": [
+   [
+    "parado",
+    1
+   ],
+   [
+    "parado",
+    2
+   ],
+   [
+    "parado",
+    3
+   ],
+   [
+    "parado",
+    4
+   ],
+   [
+    "parado",
+    5
+   ],
+   [
+    "parado",
+    6
+   ],
+   [
+    "parado",
+    7
+   ],
+   [
+    "parado",
+    8
+   ]
+  ],
+  "fps": 8,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "andar": {
+  "quadros": [
+   [
+    "andar",
+    1
+   ],
+   [
+    "andar",
+    2
+   ],
+   [
+    "andar",
+    3
+   ],
+   [
+    "andar",
+    4
+   ],
+   [
+    "andar",
+    5
+   ],
+   [
+    "andar",
+    6
+   ],
+   [
+    "andar",
+    7
+   ],
+   [
+    "andar",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "correr": {
+  "quadros": [
+   [
+    "correr",
+    1
+   ],
+   [
+    "correr",
+    2
+   ],
+   [
+    "correr",
+    3
+   ],
+   [
+    "correr",
+    4
+   ],
+   [
+    "correr",
+    5
+   ],
+   [
+    "correr",
+    6
+   ],
+   [
+    "correr",
+    7
+   ],
+   [
+    "correr",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "ataque12_gpt",
+    1
+   ],
+   [
+    "ataque12_gpt",
+    2
+   ],
+   [
+    "ataque12_gpt",
+    3
+   ]
+  ],
+  "fps": 15,
+  "repetir": false,
+  "chao": "fixo",
+  "segurar": {
+   "1": 33
+  },
+  "_nota": "2026-12-07 combo próprio (ChatGPT folha_271_kin_ataque12_gpt.png); importado com centroBruto 68 e montado com 88",
+  "ajusteX": 6
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "ataque12_gpt",
+    4
+   ],
+   [
+    "ataque12_gpt",
+    5
+   ],
+   [
+    "ataque12_gpt",
+    6
+   ],
+   [
+    "ataque12_gpt",
+    7
+   ]
+  ],
+  "fps": 15,
+  "repetir": false,
+  "chao": "fixo",
+  "segurar": {
+   "1": 33
+  },
+  "_nota": "2026-12-07 combo próprio (ChatGPT folha_271_kin_ataque12_gpt.png); importado com centroBruto 68 e montado com 88",
+  "ajusteX": 6
+ },
+ "ataque3": {
+  "quadros": [
+   [
+    "ataque3",
+    1
+   ],
+   [
+    "ataque3",
+    4
+   ],
+   [
+    "ataque3",
+    5
+   ],
+   [
+    "ataque3",
+    6
+   ],
+   [
+    "ataque3",
+    7
+   ],
+   [
+    "ataque3",
+    8
+   ]
+  ],
+  "fps": 18,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "defesa",
+    1
+   ],
+   [
+    "defesa",
+    3
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "dano": {
+  "quadros": [
+   [
+    "dano",
+    1
+   ],
+   [
+    "dano",
+    2
+   ],
+   [
+    "dano",
+    3
+   ],
+   [
+    "dano",
+    4
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro",
+  "semVermelho": true
+ },
+ "caido": {
+  "quadros": [
+   [
+    "caido",
+    1
+   ],
+   [
+    "caido",
+    2
+   ],
+   [
+    "caido",
+    3
+   ],
+   [
+    "caido",
+    4
+   ],
+   [
+    "caido",
+    5
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "levantando",
+    1
+   ],
+   [
+    "levantando",
+    2
+   ],
+   [
+    "levantando",
+    3
+   ],
+   [
+    "levantando",
+    4
+   ],
+   [
+    "levantando",
+    5
+   ],
+   [
+    "levantando",
+    6
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "pulo",
+    2
+   ],
+   [
+    "pulo",
+    4
+   ],
+   [
+    "pulo",
+    6
+   ]
+  ],
+  "fps": 8,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "0": 63
+  }
+ },
+ "pouso": {
+  "quadros": [
+   [
+    "pouso",
+    2
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "ilusao_sinos": {
+  "quadros": [
+   [
+    "ilusao_sinos",
+    1
+   ],
+   [
+    "ilusao_sinos",
+    2
+   ],
+   [
+    "ilusao_sinos",
+    3
+   ],
+   [
+    "ilusao_sinos",
+    4
+   ],
+   [
+    "ilusao_sinos",
+    5
+   ],
+   [
+    "ilusao_sinos",
+    6
+   ],
+   [
+    "ilusao_sinos",
+    7
+   ],
+   [
+    "ilusao_sinos",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 352,
+  "altura": 160,
+  "semLimpeza": true
+ },
+ "senbons_leque": {
+  "quadros": [
+   [
+    "senbons_leque",
+    1
+   ],
+   [
+    "senbons_leque",
+    2
+   ],
+   [
+    "senbons_leque",
+    3
+   ],
+   [
+    "senbons_leque",
+    4
+   ],
+   [
+    "senbons_leque",
+    5
+   ],
+   [
+    "senbons_leque",
+    6
+   ],
+   [
+    "senbons_leque",
+    7
+   ],
+   [
+    "senbons_leque",
+    8
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 352,
+  "altura": 160,
+  "semLimpeza": true
+ },
+ "danca_agulhas": {
+  "quadros": [
+   [
+    "danca_agulhas",
+    1
+   ],
+   [
+    "danca_agulhas",
+    2
+   ],
+   [
+    "danca_agulhas",
+    3
+   ],
+   [
+    "danca_agulhas",
+    4
+   ],
+   [
+    "danca_agulhas",
+    5
+   ],
+   [
+    "danca_agulhas",
+    6
+   ],
+   [
+    "danca_agulhas",
+    7
+   ],
+   [
+    "danca_agulhas",
+    8
+   ],
+   [
+    "danca_agulhas",
+    9
+   ],
+   [
+    "danca_agulhas",
+    10
+   ],
+   [
+    "danca_agulhas",
+    11
+   ],
+   [
+    "danca_agulhas",
+    12
+   ],
+   [
+    "danca_agulhas",
+    13
+   ],
+   [
+    "danca_agulhas",
+    14
+   ],
+   [
+    "danca_agulhas",
+    15
+   ],
+   [
+    "danca_agulhas",
+    16
+   ]
+  ],
+  "fps": 18,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 256,
+  "altura": 160,
+  "semLimpeza": true
+ },
+ "chuva_senbons": {
+  "quadros": [
+   [
+    "chuva_senbons",
+    1
+   ],
+   [
+    "chuva_senbons",
+    2
+   ],
+   [
+    "chuva_senbons",
+    3
+   ],
+   [
+    "chuva_senbons",
+    4
+   ],
+   [
+    "chuva_senbons",
+    5
+   ],
+   [
+    "chuva_senbons",
+    6
+   ],
+   [
+    "chuva_senbons",
+    7
+   ],
+   [
+    "chuva_senbons",
+    8
+   ],
+   [
+    "chuva_senbons",
+    9
+   ],
+   [
+    "chuva_senbons",
+    10
+   ],
+   [
+    "chuva_senbons",
+    11
+   ],
+   [
+    "chuva_senbons",
+    12
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 384,
+  "altura": 160,
+  "semLimpeza": true
+ },
+ "armadilha_fios": {
+  "quadros": [
+   [
+    "armadilha_fios",
+    1
+   ],
+   [
+    "armadilha_fios",
+    2
+   ],
+   [
+    "armadilha_fios",
+    3
+   ],
+   [
+    "armadilha_fios",
+    4
+   ],
+   [
+    "armadilha_fios",
+    5
+   ],
+   [
+    "armadilha_fios",
+    6
+   ],
+   [
+    "armadilha_fios",
+    7
+   ],
+   [
+    "armadilha_fios",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 256,
+  "altura": 160,
+  "semLimpeza": true
+ },
+ "deslocamento_silencioso": {
+  "quadros": [
+   [
+    "deslocamento",
+    1
+   ],
+   [
+    "deslocamento",
+    2
+   ],
+   [
+    "deslocamento",
+    3
+   ],
+   [
+    "deslocamento",
+    4
+   ],
+   [
+    "deslocamento",
+    5
+   ],
+   [
+    "deslocamento",
+    6
+   ],
+   [
+    "deslocamento",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 352,
+  "altura": 160,
+  "semLimpeza": true
+ },
+ "ds_senbons": {
+  "quadros": [
+   [
+    "deslocamento",
+    8
+   ],
+   [
+    "deslocamento",
+    9
+   ],
+   [
+    "deslocamento",
+    10
+   ],
+   [
+    "deslocamento",
+    11
+   ],
+   [
+    "deslocamento",
+    12
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 352,
+  "altura": 160,
+  "semLimpeza": true
+ },
+ "senbons_sonoros": {
+  "quadros": [
+   [
+    "senbons_sonoros",
+    1
+   ],
+   [
+    "senbons_sonoros",
+    2
+   ],
+   [
+    "senbons_sonoros",
+    3
+   ],
+   [
+    "senbons_sonoros",
+    4
+   ],
+   [
+    "senbons_sonoros",
+    5
+   ],
+   [
+    "senbons_sonoros",
+    6
+   ],
+   [
+    "senbons_sonoros",
+    7
+   ],
+   [
+    "senbons_sonoros",
+    8
+   ],
+   [
+    "senbons_sonoros",
+    9
+   ],
+   [
+    "senbons_sonoros",
+    10
+   ],
+   [
+    "senbons_sonoros",
+    11
+   ],
+   [
+    "senbons_sonoros",
+    12
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 384,
+  "altura": 160,
+  "semLimpeza": true
+ },
+ "prisao_sonora": {
+  "quadros": [
+   [
+    "prisao_sonora",
+    1
+   ],
+   [
+    "prisao_sonora",
+    2
+   ],
+   [
+    "prisao_sonora",
+    3
+   ],
+   [
+    "prisao_sonora",
+    4
+   ],
+   [
+    "prisao_sonora",
+    5
+   ],
+   [
+    "prisao_sonora",
+    6
+   ],
+   [
+    "prisao_sonora",
+    7
+   ],
+   [
+    "prisao_sonora",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 352,
+  "altura": 160,
+  "semLimpeza": true
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "base": "assets/characters/ninja_renegado/_referencia/quadros/levantando_6.png",
+ "saida": "assets/characters/ninja_renegado/_referencia/quadros/levantandoL_6.png",
+ "apagar_cinza": [
+  [
+   40,
+   128,
+   67,
+   158
+  ]
+ ],
+ "apagar": [
+  [
+   40,
+   128,
+   64,
+   158
+  ]
+ ]
+}

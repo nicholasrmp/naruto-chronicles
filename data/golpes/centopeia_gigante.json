@@ -1,0 +1,55 @@
+{
+  "_leia": "Lote 22 (docs/SPEC_ia_floresta.md): dados de combate da Floresta da Morte, mesclados por cima de data/characters/centopeia_gigante.json. Valores provisórios.",
+  "id": "centopeia_gigante",
+  "golpes": {
+    "ataque1": {
+      "nome": "Mordida",
+      "status": [
+        {
+          "tipo": "veneno",
+          "duracao": 5,
+          "stacks": 1
+        }
+      ]
+    },
+    "ataque2": {
+      "nome": "Enrolar",
+      "anim": "enrolar",
+      "provisorio": true,
+      "inicio": 18,
+      "ativo": 22,
+      "recuperacao": 16,
+      "dano": 9,
+      "acertos": 3,
+      "intervaloAcerto": 8,
+      "derruba": true,
+      "empurrao": 8,
+      "empurraoParcial": 2,
+      "pausa": 3,
+      "caixa": {
+        "x": 6,
+        "largura": 44,
+        "profundidade": 12
+      },
+      "aviso": {
+        "quadros": 18,
+        "pisca": true
+      }
+    }
+  },
+  "ia": {
+    "zigue": true,
+    "repertorio": [
+      {
+        "golpe": "ataque2",
+        "dist": [
+          0,
+          56
+        ],
+        "alinhado": 10,
+        "chance": 0.45,
+        "recarga": 4
+      }
+    ]
+  }
+}

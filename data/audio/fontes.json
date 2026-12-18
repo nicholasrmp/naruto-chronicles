@@ -1,0 +1,2541 @@
+{
+  "descricao": "Arquivos derivados dos repositórios indicados pelo usuário; não são CC0. WAV/MP3 convertidos para OGG mono 44.1 kHz, Vorbis qualidade 4, sem metadados. Originais antigos preservados no disco.",
+  "repositorios": {
+    "nirajmchauhan/naruto": {
+      "commit": "e30346cd8aa344d5bef736f15f61fe487b581de5",
+      "url": "https://github.com/nirajmchauhan/naruto"
+    },
+    "kumaranpsk/naruto-ultimate": {
+      "commit": "fb6e08271e25916d85cf71ca7a2ca088d9a3ab2f",
+      "url": "https://github.com/kumaranpsk/naruto-ultimate"
+    },
+    "5DPLAY-Game-Studio/BleachVsNaruto_TagAssets": {
+      "commit": "5db3eed89a5c317b85994fa99cb60c96ffbec04c",
+      "url": "https://github.com/5DPLAY-Game-Studio/BleachVsNaruto_TagAssets"
+    },
+    "5DPLAY-Game-Studio/BleachVsNaruto_FlashSrc": {
+      "commit": "fc62fa6dad0aa28cad2c5d7b19ef44fc9ce4d8b6",
+      "url": "https://github.com/5DPLAY-Game-Studio/BleachVsNaruto_FlashSrc"
+    },
+    "wowlocal/ntsd-2.4": {
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4"
+    }
+  },
+  "arquivos": [
+    {
+      "key": "repo_agua",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/089.wav",
+      "file": "ntsd/089.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/089.ogg",
+      "sha256": "4d1dea49d0a087ecf1ef016452089208ae460d5aeebb2911d59770173bc64612",
+      "sha256Original": "0ac777d030726089c19c4957cc8a4c229ba264ac564c938f9f431e479c4bf579",
+      "bytes": 12300,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/089.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/water.dat",
+          "quadro": 56,
+          "acao": "dragon"
+        }
+      ]
+    },
+    {
+      "key": "repo_arremesso",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/008.wav",
+      "file": "ntsd/008.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/008.ogg",
+      "sha256": "6e22ccff87e8ddf26c8584a69e4b3fd8b96f630262c2bd8c64b04fa3c29da74a",
+      "sha256Original": "1e766a858e5177db7078674db7749e37aca8bd6b5ab93093385328d04c36837b",
+      "bytes": 4676,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/008.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 46,
+          "acao": "light_weapon_thw"
+        },
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 53,
+          "acao": "sky_lgt_wp_thw"
+        },
+        {
+          "arquivo": "chars/wind.dat",
+          "quadro": 211,
+          "acao": "flying"
+        },
+        {
+          "arquivo": "chars/wind.dat",
+          "quadro": 213,
+          "acao": "flying"
+        },
+        {
+          "arquivo": "chars/kidomaru.dat",
+          "quadro": 46,
+          "acao": "light_weapon_thw"
+        },
+        {
+          "arquivo": "chars/kidomaru.dat",
+          "quadro": 53,
+          "acao": "sky_lgt_wp_thw"
+        },
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 46,
+          "acao": "light_weapon_thw"
+        },
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 53,
+          "acao": "sky_lgt_wp_thw"
+        },
+        {
+          "arquivo": "chars/jiroubou.dat",
+          "quadro": 46,
+          "acao": "light_weapon_thw"
+        },
+        {
+          "arquivo": "chars/jiroubou.dat",
+          "quadro": 53,
+          "acao": "sky_lgt_wp_thw"
+        },
+        {
+          "arquivo": "chars/shadow.dat",
+          "quadro": 230,
+          "acao": "shadow_upspike"
+        },
+        {
+          "arquivo": "chars/sasuke.dat",
+          "quadro": 46,
+          "acao": "light_weapon_thw"
+        }
+      ]
+    },
+    {
+      "key": "repo_chakra",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/052.wav",
+      "file": "ntsd/052.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/052.ogg",
+      "sha256": "6e038d98789d0bd6125ef888378c7f2167c2a714a0e55d353b593b4ebc4c6b0b",
+      "sha256Original": "0e4c3158ac18f99b66a34c1f33dd20c1510370766f49e72a2b492889978676b8",
+      "bytes": 7896,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/052.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/jiraiya.dat",
+          "quadro": 367,
+          "acao": "ultimate_rasengan"
+        },
+        {
+          "arquivo": "chars/jiraiya.dat",
+          "quadro": 380,
+          "acao": "sage_hair"
+        },
+        {
+          "arquivo": "chars/kabuto.dat",
+          "quadro": 242,
+          "acao": "chakra_scapal_nerv"
+        },
+        {
+          "arquivo": "chars/kabuto.dat",
+          "quadro": 302,
+          "acao": "chakra_scapal_nerv"
+        },
+        {
+          "arquivo": "chars/itachi.dat",
+          "quadro": 370,
+          "acao": "kunai2"
+        },
+        {
+          "arquivo": "chars/sakura.dat",
+          "quadro": 241,
+          "acao": "heal"
+        }
+      ]
+    },
+    {
+      "key": "repo_chidori",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/103.wav",
+      "file": "ntsd/103.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/103.ogg",
+      "sha256": "dc97fa66f7c200de1d99443073afbf8c112a2bc947b07978c101d5a7e5281264",
+      "sha256Original": "7ab5867700240a53414ae817ff0b307deaa9b66488e9a455441c5d2f69156097",
+      "bytes": 12635,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/103.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/chidori.dat",
+          "quadro": 70,
+          "acao": "col"
+        },
+        {
+          "arquivo": "chars/chidori.dat",
+          "quadro": 100,
+          "acao": "ground_chidori"
+        },
+        {
+          "arquivo": "chars/chidori.dat",
+          "quadro": 123,
+          "acao": "col"
+        },
+        {
+          "arquivo": "chars/chidori.dat",
+          "quadro": 132,
+          "acao": "smite"
+        },
+        {
+          "arquivo": "chars/sasuke.dat",
+          "quadro": 125,
+          "acao": "catching"
+        },
+        {
+          "arquivo": "chars/sasuke.dat",
+          "quadro": 127,
+          "acao": "catching"
+        },
+        {
+          "arquivo": "chars/sasuke.dat",
+          "quadro": 237,
+          "acao": "chidori current"
+        },
+        {
+          "arquivo": "chars/sasuke.dat",
+          "quadro": 251,
+          "acao": "chidori_blade"
+        },
+        {
+          "arquivo": "chars/sasuke.dat",
+          "quadro": 253,
+          "acao": "chidori_blade"
+        },
+        {
+          "arquivo": "chars/sasuke.dat",
+          "quadro": 334,
+          "acao": "chidori_run"
+        },
+        {
+          "arquivo": "chars/sasuke.dat",
+          "quadro": 348,
+          "acao": "catching"
+        },
+        {
+          "arquivo": "chars/orochimaru.dat",
+          "quadro": 123,
+          "acao": "catching"
+        }
+      ]
+    },
+    {
+      "key": "repo_cura",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/052.wav",
+      "file": "ntsd/052.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/052.ogg",
+      "sha256": "6e038d98789d0bd6125ef888378c7f2167c2a714a0e55d353b593b4ebc4c6b0b",
+      "sha256Original": "0e4c3158ac18f99b66a34c1f33dd20c1510370766f49e72a2b492889978676b8",
+      "bytes": 7896,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/052.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/jiraiya.dat",
+          "quadro": 367,
+          "acao": "ultimate_rasengan"
+        },
+        {
+          "arquivo": "chars/jiraiya.dat",
+          "quadro": 380,
+          "acao": "sage_hair"
+        },
+        {
+          "arquivo": "chars/kabuto.dat",
+          "quadro": 242,
+          "acao": "chakra_scapal_nerv"
+        },
+        {
+          "arquivo": "chars/kabuto.dat",
+          "quadro": 302,
+          "acao": "chakra_scapal_nerv"
+        },
+        {
+          "arquivo": "chars/itachi.dat",
+          "quadro": 370,
+          "acao": "kunai2"
+        },
+        {
+          "arquivo": "chars/sakura.dat",
+          "quadro": 241,
+          "acao": "heal"
+        }
+      ]
+    },
+    {
+      "key": "repo_domo",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/092.wav",
+      "file": "ntsd/092.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/092.ogg",
+      "sha256": "95393e1c20191deb8ec78a33fac4882948b38ef730b76f2b5567c62277089823",
+      "sha256Original": "862374ed4358e56755e8a643c6ea269eccf6246574a3fbf9562e0c907eebecaf",
+      "bytes": 10513,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/092.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/jiroubou.dat",
+          "quadro": 370,
+          "acao": "cave"
+        },
+        {
+          "arquivo": "chars/shadow.dat",
+          "quadro": 5,
+          "acao": "paralyze"
+        }
+      ]
+    },
+    {
+      "key": "repo_espada",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/059.wav",
+      "file": "ntsd/059.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/059.ogg",
+      "sha256": "de6fd1b19049a20fa71c8768467e2639bff176a2804dfd55c3aaa2aaf0ddd5b4",
+      "sha256Original": "5028058364ec91f05630fa6116bbf586c6ede39d9fae5defcfb8ba52011bc8ca",
+      "bytes": 11915,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/059.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/orochimaru.dat",
+          "quadro": 237,
+          "acao": "sword"
+        }
+      ]
+    },
+    {
+      "key": "repo_flauta1",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/101.wav",
+      "file": "ntsd/101.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/101.ogg",
+      "sha256": "4608a1c769b3b3823a3f0dc6b52d26456d622102b839a369ce08159439ac49d1",
+      "sha256Original": "632a7ad94f5225f82f190f1119724440afa3a9f3c8e35b668d7958b6b0880d2f",
+      "bytes": 6927,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/101.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 246,
+          "acao": "flute"
+        },
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 302,
+          "acao": "flute5"
+        }
+      ]
+    },
+    {
+      "key": "repo_flauta2",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/102.wav",
+      "file": "ntsd/102.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/102.ogg",
+      "sha256": "f81a21f46b235a1abeb77b3e68e8dcc701a700485300ed0c3bfd5330457ae700",
+      "sha256Original": "779645e6daefb350106b87edce10d6daca7976f8beeeae9070b79941a22d4c74",
+      "bytes": 18605,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/102.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 244,
+          "acao": "flute"
+        },
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 247,
+          "acao": "flute"
+        },
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 301,
+          "acao": "flute5"
+        },
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 303,
+          "acao": "flute5"
+        }
+      ]
+    },
+    {
+      "key": "repo_flauta3",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/058.wav",
+      "file": "ntsd/058.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/058.ogg",
+      "sha256": "63e857004ecfa87e19f15afd48487aa854d87ef3c0e48052e1877a649c2efeb2",
+      "sha256Original": "4b9047cda21292135119168d61b5d75a15cd5607b6aea329e6416c46c55a6135",
+      "bytes": 10544,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/058.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 299,
+          "acao": "flute5"
+        },
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 304,
+          "acao": "flute5"
+        }
+      ]
+    },
+    {
+      "key": "repo_flecha",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/060.wav",
+      "file": "ntsd/060.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/060.ogg",
+      "sha256": "f7756a0fddff523b94133d3cfd40baf745bfab7d73477485d06c891c1bab27b5",
+      "sha256Original": "fcd5d8c13951d38864ba0b8037be38dd6fec7ee5f56ec3b884c19fa3b4acb83f",
+      "bytes": 6855,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/060.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/kidomaru.dat",
+          "quadro": 282,
+          "acao": "arrow"
+        },
+        {
+          "arquivo": "chars/kidomaru.dat",
+          "quadro": 303,
+          "acao": "arrow"
+        },
+        {
+          "arquivo": "chars/shadow.dat",
+          "quadro": 154,
+          "acao": "shadow4"
+        }
+      ]
+    },
+    {
+      "key": "repo_fumaca",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/061.wav",
+      "file": "ntsd/061.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/061.ogg",
+      "sha256": "0e0801b8bff6d93bcbf0c16682db3052d9d626f48616ac0e2611beec0d1eee0b",
+      "sha256Original": "635177bafc1935fa76df526883e1d5e03d21e48cd28af95474fe79cd9154e7df",
+      "bytes": 6783,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/061.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/wind.dat",
+          "quadro": 60,
+          "acao": "rodulf_smoke"
+        },
+        {
+          "arquivo": "chars/wind.dat",
+          "quadro": 144,
+          "acao": "rodulf_smoke"
+        },
+        {
+          "arquivo": "chars/wind.dat",
+          "quadro": 150,
+          "acao": "replacement"
+        },
+        {
+          "arquivo": "chars/wind.dat",
+          "quadro": 174,
+          "acao": "rodulf_smoke"
+        },
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 236,
+          "acao": "replacement"
+        },
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 238,
+          "acao": "replacement"
+        },
+        {
+          "arquivo": "chars/shikamaru.dat",
+          "quadro": 238,
+          "acao": "replacement"
+        },
+        {
+          "arquivo": "chars/gaara.dat",
+          "quadro": 238,
+          "acao": "replacement"
+        },
+        {
+          "arquivo": "chars/kankuro.dat",
+          "quadro": 238,
+          "acao": "replacement"
+        },
+        {
+          "arquivo": "chars/jiraiya.dat",
+          "quadro": 308,
+          "acao": "replacement"
+        },
+        {
+          "arquivo": "chars/rock_lee.dat",
+          "quadro": 238,
+          "acao": "replacement"
+        },
+        {
+          "arquivo": "chars/naruto.dat",
+          "quadro": 301,
+          "acao": "rasenganshuriken"
+        }
+      ]
+    },
+    {
+      "key": "repo_impacto",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/014.wav",
+      "file": "ntsd/014.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/014.ogg",
+      "sha256": "f07d10f4a28d16ff38fe8a704d09ea22e2320037e5fa72d7f5ee8959a75a51ea",
+      "sha256Original": "670a61c14ba16c51f057a909ab1393f8917e38e80b7af5a0beadb9c7299d8e96",
+      "bytes": 7670,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/014.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 125,
+          "acao": "catching"
+        },
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 126,
+          "acao": "catching"
+        },
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 290,
+          "acao": "catching2"
+        },
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 292,
+          "acao": "catching2"
+        },
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 294,
+          "acao": "catching2"
+        },
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 295,
+          "acao": "catching2"
+        },
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 296,
+          "acao": "catching2"
+        },
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 298,
+          "acao": "catching2"
+        },
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 300,
+          "acao": "catching2"
+        },
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 304,
+          "acao": "catching2"
+        },
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 306,
+          "acao": "catching2"
+        },
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 307,
+          "acao": "catching2"
+        }
+      ]
+    },
+    {
+      "key": "repo_impacto_forte",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/020.wav",
+      "file": "ntsd/020.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/020.ogg",
+      "sha256": "c783e6415bc7f715b817ced4810c96db7970f1ee803da28e2262ffa43559bb01",
+      "sha256Original": "7fff68e80d827a2237a05b0483b914c757c742e73a1a5c8a012a3b3f58b8db70",
+      "bytes": 9454,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/020.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/jiraiya.dat",
+          "quadro": 22,
+          "acao": "ultimate_rasengan"
+        },
+        {
+          "arquivo": "chars/jiraiya.dat",
+          "quadro": 26,
+          "acao": "ultimate_rasengan"
+        },
+        {
+          "arquivo": "chars/jiraiya.dat",
+          "quadro": 28,
+          "acao": "ultimate_rasengan"
+        },
+        {
+          "arquivo": "chars/jiraiya.dat",
+          "quadro": 32,
+          "acao": "ultimate_rasengan"
+        },
+        {
+          "arquivo": "chars/jiraiya.dat",
+          "quadro": 37,
+          "acao": "ultimate_rasengan"
+        },
+        {
+          "arquivo": "chars/jiraiya.dat",
+          "quadro": 41,
+          "acao": "ultimate_rasengan"
+        },
+        {
+          "arquivo": "chars/jiraiya.dat",
+          "quadro": 44,
+          "acao": "ultimate_rasengan"
+        },
+        {
+          "arquivo": "chars/jiraiya.dat",
+          "quadro": 55,
+          "acao": "ultimate_rasengan"
+        },
+        {
+          "arquivo": "chars/jiraiya.dat",
+          "quadro": 376,
+          "acao": "ultimate_rasengan"
+        },
+        {
+          "arquivo": "chars/jiraiya.dat",
+          "quadro": 379,
+          "acao": "ultimate_rasengan"
+        },
+        {
+          "arquivo": "chars/rock_lee.dat",
+          "quadro": 353,
+          "acao": "gate2"
+        },
+        {
+          "arquivo": "chars/rock_lee.dat",
+          "quadro": 354,
+          "acao": "gate2"
+        }
+      ]
+    },
+    {
+      "key": "repo_insetos",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/insect.wav",
+      "file": "ntsd/insect.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/insect.ogg",
+      "sha256": "f145658b6e2e6360ca4a311e67b1c8cefd9207392383c3fc0b20ffa2083f5a4c",
+      "sha256Original": "e6736c49304833c6714497077d6b2298a5b4a63483d54baf7966bbbd6e73d19b",
+      "bytes": 11641,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/insect.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/shino.dat",
+          "quadro": 50,
+          "acao": "heavy_weapon_thw"
+        },
+        {
+          "arquivo": "chars/shino.dat",
+          "quadro": 243,
+          "acao": "bug_atk1"
+        },
+        {
+          "arquivo": "chars/shino.dat",
+          "quadro": 307,
+          "acao": "bug_crawl"
+        }
+      ]
+    },
+    {
+      "key": "repo_katon",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/067.wav",
+      "file": "ntsd/067.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/067.ogg",
+      "sha256": "560f0a866548777279ae080b874fcfd11939c5424942d622bc5dbb79b69691ed",
+      "sha256Original": "4148d5ce864e1f78cd2f87c85b30f5eb5319a363ea2aad0d361bf2c5f50eb8cd",
+      "bytes": 15287,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/067.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/sasuke.dat",
+          "quadro": 326,
+          "acao": "katon"
+        },
+        {
+          "arquivo": "chars/sasuke.dat",
+          "quadro": 328,
+          "acao": "katon"
+        },
+        {
+          "arquivo": "chars/sasuke.dat",
+          "quadro": 330,
+          "acao": "katon"
+        },
+        {
+          "arquivo": "chars/sasuke.dat",
+          "quadro": 332,
+          "acao": "katon"
+        },
+        {
+          "arquivo": "chars/sasuke.dat",
+          "quadro": 354,
+          "acao": "katon"
+        },
+        {
+          "arquivo": "chars/kakashi.dat",
+          "quadro": 323,
+          "acao": "katon"
+        },
+        {
+          "arquivo": "chars/itachi.dat",
+          "quadro": 122,
+          "acao": "catching"
+        },
+        {
+          "arquivo": "chars/itachi.dat",
+          "quadro": 291,
+          "acao": "katon ball"
+        }
+      ]
+    },
+    {
+      "key": "repo_lamina",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/028.wav",
+      "file": "ntsd/028.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/028.ogg",
+      "sha256": "c37dd707fca5eef0a294ad5e780cea2e38ddb6419764c69d1f3731cd9114ce7e",
+      "sha256Original": "718a04d73637a1d8f94dc00c93594d7c819a5726fcedb64bdd839db0172d35bf",
+      "bytes": 9612,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/028.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/sasuke.dat",
+          "quadro": 64,
+          "acao": "punch"
+        },
+        {
+          "arquivo": "chars/sasuke.dat",
+          "quadro": 81,
+          "acao": "jump_attack"
+        },
+        {
+          "arquivo": "chars/sasuke.dat",
+          "quadro": 91,
+          "acao": "dash_attack"
+        },
+        {
+          "arquivo": "chars/itachi.dat",
+          "quadro": 28,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "repo_mangekyou",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/mangekyou.wav",
+      "file": "ntsd/mangekyou.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/mangekyou.ogg",
+      "sha256": "ffd296c8c76d943b3ceb50d5229fb6d759eea7e164b11e17d06ad42863f03d22",
+      "sha256Original": "64f394f769421d600a94d5f25eae59a92b137b4b1ef3e8ba76a99b3c5ee5dced",
+      "bytes": 15435,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/mangekyou.wav",
+      "usoOriginal": []
+    },
+    {
+      "key": "repo_onda",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/wave.wav",
+      "file": "ntsd/wave.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/wave.ogg",
+      "sha256": "eb06038b5607940374021140e431bc9199ed6bee9791f5b28813571e8670d289",
+      "sha256Original": "cb95654570d0c9c27f75b7adb03df791266c0d68b4bb3890258ce33a91d57396",
+      "bytes": 22600,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/wave.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/water.dat",
+          "quadro": 94,
+          "acao": "water_wave"
+        }
+      ]
+    },
+    {
+      "key": "repo_palma",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/053.wav",
+      "file": "ntsd/053.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/053.ogg",
+      "sha256": "b44c3cc2cd70500736568bde036dee11eac27f717279551058e1856f6fcdb6c4",
+      "sha256Original": "850ec0de7efb86118ac40c933df01ba98556f15065120843f7701bd1f7187735",
+      "bytes": 6295,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/053.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 27,
+          "acao": "b_punch1"
+        },
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 57,
+          "acao": "b_punch1"
+        },
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 383,
+          "acao": "b_punch"
+        },
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 385,
+          "acao": "b_punch1"
+        },
+        {
+          "arquivo": "chars/kakashi.dat",
+          "quadro": 267,
+          "acao": "sharingan"
+        },
+        {
+          "arquivo": "chars/jiraiya.dat",
+          "quadro": 385,
+          "acao": "sage_hair"
+        },
+        {
+          "arquivo": "chars/naruto.dat",
+          "quadro": 242,
+          "acao": "rasengan"
+        },
+        {
+          "arquivo": "chars/naruto.dat",
+          "quadro": 244,
+          "acao": "rasengan"
+        },
+        {
+          "arquivo": "chars/naruto.dat",
+          "quadro": 246,
+          "acao": "rasengan"
+        },
+        {
+          "arquivo": "chars/naruto.dat",
+          "quadro": 247,
+          "acao": "rasengan"
+        },
+        {
+          "arquivo": "chars/naruto.dat",
+          "quadro": 248,
+          "acao": "rasengan"
+        },
+        {
+          "arquivo": "chars/naruto.dat",
+          "quadro": 249,
+          "acao": "rasengan"
+        }
+      ]
+    },
+    {
+      "key": "repo_pesado",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/054.wav",
+      "file": "ntsd/054.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/054.ogg",
+      "sha256": "bc35f9c25c20c1128500d97392d6712930416f42998a00dc9b3769d14ccc4f95",
+      "sha256Original": "657333a0c49b13d2d2cbb975813417bcdea5db9009e1ea29c657ca4a895cada3",
+      "bytes": 10905,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/054.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/sand.dat",
+          "quadro": 50,
+          "acao": "spear"
+        },
+        {
+          "arquivo": "chars/jiroubou.dat",
+          "quadro": 308,
+          "acao": "throw_rock"
+        },
+        {
+          "arquivo": "chars/kisame.dat",
+          "quadro": 72,
+          "acao": "super_punch"
+        },
+        {
+          "arquivo": "chars/kisame.dat",
+          "quadro": 241,
+          "acao": "slash back"
+        },
+        {
+          "arquivo": "chars/rock_lee.dat",
+          "quadro": 243,
+          "acao": "fly_crash"
+        },
+        {
+          "arquivo": "chars/rock_lee.dat",
+          "quadro": 313,
+          "acao": "gate2"
+        }
+      ]
+    },
+    {
+      "key": "repo_punch",
+      "repo": "nirajmchauhan/naruto",
+      "p": "soundtracks/punch.wav",
+      "file": "naruto/punch.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/naruto/punch.ogg",
+      "sha256": "6fe532a1878c54c38a335a96e8df39eb700176325f8687954ad4de68cbdf906b",
+      "sha256Original": "ddf950f0174f8b8956bad87cad2453a8cca79b4abc34524250e4698b34aee934",
+      "bytes": 7958,
+      "commit": "e30346cd8aa344d5bef736f15f61fe487b581de5",
+      "url": "https://github.com/nirajmchauhan/naruto/blob/e30346cd8aa344d5bef736f15f61fe487b581de5/soundtracks/punch.wav"
+    },
+    {
+      "key": "repo_rasengan",
+      "repo": "kumaranpsk/naruto-ultimate",
+      "p": "rasengan.mp3",
+      "file": "naruto_ultimate/rasengan.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/naruto_ultimate/rasengan.ogg",
+      "sha256": "a2e7d19ca716903f2b88e01e3f5b011f1510cbee37947ceda634dbc680324f94",
+      "sha256Original": "9ddf47d900298b6b4cbf506447980ab36a70829342cd1f1b2390afbe6341d3ff",
+      "bytes": 13236,
+      "commit": "fb6e08271e25916d85cf71ca7a2ca088d9a3ab2f",
+      "url": "https://github.com/kumaranpsk/naruto-ultimate/blob/fb6e08271e25916d85cf71ca7a2ca088d9a3ab2f/rasengan.mp3"
+    },
+    {
+      "key": "repo_rasengan_carga",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/078.wav",
+      "file": "ntsd/078.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/078.ogg",
+      "sha256": "3b9418caf52cb1e18b1929e711d713c47cade58cf05ae115d4b5c5a7bfecd7a3",
+      "sha256Original": "662555d6674ae210d23d620d07734373cefec0912b99b557b5aa3bfe27969ba0",
+      "bytes": 21856,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/078.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 365,
+          "acao": "catching_blast"
+        },
+        {
+          "arquivo": "chars/jiraiya.dat",
+          "quadro": 236,
+          "acao": "rasengan"
+        },
+        {
+          "arquivo": "chars/naruto.dat",
+          "quadro": 326,
+          "acao": "Orasengan"
+        }
+      ]
+    },
+    {
+      "key": "repo_rasengan_hit",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/027.wav",
+      "file": "ntsd/027.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/027.ogg",
+      "sha256": "ebbe4b3eaa009efcf2fec0f3a5b76e326d5288e1a257de6d732f83448d5f630e",
+      "sha256Original": "aebc30342a9c08fbba3cc77e941e44d568c392641afa55c08594e09dca780b44",
+      "bytes": 6576,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/027.wav",
+      "usoOriginal": []
+    },
+    {
+      "key": "repo_rasenshuriken",
+      "repo": "nirajmchauhan/naruto",
+      "p": "soundtracks/rasen-shuriken.mp3",
+      "file": "naruto/rasenshuriken.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/naruto/rasenshuriken.ogg",
+      "sha256": "85f9466c1fd9aea79acd6b794016f65e6d714fd4967511611128fdd8df78eecc",
+      "sha256Original": "dbd8a20b243c33c01383f491d4919f06afd00f811f7e12d9ccd9ca00cffe0317",
+      "bytes": 92985,
+      "commit": "e30346cd8aa344d5bef736f15f61fe487b581de5",
+      "url": "https://github.com/nirajmchauhan/naruto/blob/e30346cd8aa344d5bef736f15f61fe487b581de5/soundtracks/rasen-shuriken.mp3"
+    },
+    {
+      "key": "repo_salto",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/017.wav",
+      "file": "ntsd/017.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/017.ogg",
+      "sha256": "a28ead89077fded8e88bb8eb0b997d1ce750b35c38e74ce48c2d637414a99ae8",
+      "sha256Original": "43030d58b00f98999af6635c9966294fb9b5b6889d03fd1dca8f46bfedf3b5a6",
+      "bytes": 8738,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/017.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 100,
+          "acao": "rowing"
+        },
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 102,
+          "acao": "rowing"
+        },
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 108,
+          "acao": "rowing"
+        },
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 211,
+          "acao": "jump"
+        },
+        {
+          "arquivo": "chars/kidomaru.dat",
+          "quadro": 100,
+          "acao": "rowing"
+        },
+        {
+          "arquivo": "chars/kidomaru.dat",
+          "quadro": 102,
+          "acao": "rowing"
+        },
+        {
+          "arquivo": "chars/kidomaru.dat",
+          "quadro": 108,
+          "acao": "rowing"
+        },
+        {
+          "arquivo": "chars/kidomaru.dat",
+          "quadro": 211,
+          "acao": "jump"
+        },
+        {
+          "arquivo": "chars/kidomaru.dat",
+          "quadro": 239,
+          "acao": "throw"
+        },
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 100,
+          "acao": "rowing"
+        },
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 102,
+          "acao": "rowing"
+        },
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 108,
+          "acao": "rowing"
+        }
+      ]
+    },
+    {
+      "key": "repo_sharingan",
+      "repo": "kumaranpsk/naruto-ultimate",
+      "p": "sharingan.mp3",
+      "file": "naruto_ultimate/sharingan.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/naruto_ultimate/sharingan.ogg",
+      "sha256": "d76709389b79c4c0dd517d4de898f4c27a6bfc50d9a62fe94ffae174fe5a382e",
+      "sha256Original": "a0086435d2b66a6cbe4d708ce02aaa7a9825d3b6d3af62da07b556e9bac5e1bb",
+      "bytes": 22919,
+      "commit": "fb6e08271e25916d85cf71ca7a2ca088d9a3ab2f",
+      "url": "https://github.com/kumaranpsk/naruto-ultimate/blob/fb6e08271e25916d85cf71ca7a2ca088d9a3ab2f/sharingan.mp3"
+    },
+    {
+      "key": "repo_sombra",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/075.wav",
+      "file": "ntsd/075.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/075.ogg",
+      "sha256": "ae6c1bb91ae4e7d6615a19c933e399e973577f6a8f050e9a9ad2ae0fff6a2dd3",
+      "sha256Original": "70320b85f3cbad144f73e5a89d905b7917ae3a94d941f78051c98484b1afa009",
+      "bytes": 7738,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/075.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/shikamaru.dat",
+          "quadro": 86,
+          "acao": "run_attack"
+        },
+        {
+          "arquivo": "chars/shikamaru.dat",
+          "quadro": 242,
+          "acao": "shadow controll"
+        },
+        {
+          "arquivo": "chars/shikamaru.dat",
+          "quadro": 264,
+          "acao": "shadow hands2"
+        }
+      ]
+    },
+    {
+      "key": "repo_summon",
+      "repo": "nirajmchauhan/naruto",
+      "p": "soundtracks/summon.wav",
+      "file": "naruto/summon.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/naruto/summon.ogg",
+      "sha256": "0365c27b7b1625ff195fec254a6838f976374af10ca7f3748a5757ebe52e8863",
+      "sha256Original": "974a3a46f940064e18304dbbe1472a51a1c64d9e6db63d672a0cb3f345ce009b",
+      "bytes": 16233,
+      "commit": "e30346cd8aa344d5bef736f15f61fe487b581de5",
+      "url": "https://github.com/nirajmchauhan/naruto/blob/e30346cd8aa344d5bef736f15f61fe487b581de5/soundtracks/summon.wav"
+    },
+    {
+      "key": "repo_swish",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/007.wav",
+      "file": "ntsd/007.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/007.ogg",
+      "sha256": "172f624385dfe50036cab8a7826d0332caa29f09f2ef44ecaf76460a36ae1a27",
+      "sha256Original": "d8e7bbee32a2a582a07d53f43db50c0c6c6e579ed322aa2369be8859b6385002",
+      "bytes": 4540,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/007.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 51,
+          "acao": "heavy_weapon_thw"
+        },
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 61,
+          "acao": "punch"
+        },
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 67,
+          "acao": "punch"
+        },
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 72,
+          "acao": "super_punch"
+        },
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 80,
+          "acao": "jump_attack"
+        },
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 82,
+          "acao": "jump_attack"
+        },
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 86,
+          "acao": "run_attack"
+        },
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 92,
+          "acao": "dash_attack"
+        },
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 233,
+          "acao": "throw_lying_man"
+        },
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 281,
+          "acao": "club"
+        },
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 286,
+          "acao": "club"
+        },
+        {
+          "arquivo": "chars/tayuya.dat",
+          "quadro": 291,
+          "acao": "ground"
+        }
+      ]
+    },
+    {
+      "key": "repo_teia",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/018.wav",
+      "file": "ntsd/018.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/018.ogg",
+      "sha256": "372cb182058289931f1429a9cf422fbb81cb35ac89ccd4448982d84e7802c15f",
+      "sha256Original": "3e25a131f83f2187cac148fd0bc6e57650f49512a7a3ec2411c52953eb46961a",
+      "bytes": 8042,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/018.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/kidomaru.dat",
+          "quadro": 260,
+          "acao": "jump2"
+        },
+        {
+          "arquivo": "chars/kidomaru.dat",
+          "quadro": 273,
+          "acao": "web"
+        },
+        {
+          "arquivo": "chars/orochimaru.dat",
+          "quadro": 248,
+          "acao": "snake"
+        },
+        {
+          "arquivo": "chars/orochimaru.dat",
+          "quadro": 249,
+          "acao": "snake"
+        }
+      ]
+    },
+    {
+      "key": "repo_terra",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/021.wav",
+      "file": "ntsd/021.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/021.ogg",
+      "sha256": "e7712d772497c903a612853697802c11e5f325a54dee264dd1223de6525a5553",
+      "sha256Original": "c5de442a4d4a3d48340529cd1a91b051dac7eccc83c88ab5ae67a8426a63f0a5",
+      "bytes": 11593,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/021.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/itachi.dat",
+          "quadro": 314,
+          "acao": "katon"
+        },
+        {
+          "arquivo": "chars/kiba.dat",
+          "quadro": 299,
+          "acao": "garoga"
+        },
+        {
+          "arquivo": "chars/sakura.dat",
+          "quadro": 257,
+          "acao": "rockthrw"
+        },
+        {
+          "arquivo": "chars/sakura.dat",
+          "quadro": 266,
+          "acao": "down_smash"
+        },
+        {
+          "arquivo": "chars/sakura.dat",
+          "quadro": 309,
+          "acao": "half-hellmove"
+        },
+        {
+          "arquivo": "chars/sakura.dat",
+          "quadro": 315,
+          "acao": "down_smash"
+        }
+      ]
+    },
+    {
+      "key": "repo_vento",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/073.wav",
+      "file": "ntsd/073.ogg",
+      "tipo": "efeito",
+      "local": "assets/audio/repositorios/ntsd/073.ogg",
+      "sha256": "5f2ce3fd916ecdb10354b1a90c27a6f859a98609a820ffd8e2331aa2c100c143",
+      "sha256Original": "959b21a52334f6333e695ca9f44a59372624407b81f153a03eb660fee5230884",
+      "bytes": 21620,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/073.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/wind.dat",
+          "quadro": 193,
+          "acao": "ww"
+        },
+        {
+          "arquivo": "chars/wind.dat",
+          "quadro": 205,
+          "acao": "flying"
+        },
+        {
+          "arquivo": "chars/kakashi.dat",
+          "quadro": 384,
+          "acao": "wind"
+        }
+      ]
+    },
+    {
+      "key": "voz_gaara_0",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0118.wav",
+      "file": "ntsd/s0118.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "gaara",
+      "local": "assets/audio/repositorios/ntsd/s0118.ogg",
+      "sha256": "08edaac1baed1480e6e8c22b0941d9a541515184b918d8997765aaf73ce34df0",
+      "sha256Original": "b0e364a193cfd9fbced338d70cdec8e4a591ff112359d0052d05bff98cfa2cc3",
+      "bytes": 5536,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0118.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/gaara.dat",
+          "quadro": 61,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_gaara_1",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0117.wav",
+      "file": "ntsd/s0117.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "gaara",
+      "local": "assets/audio/repositorios/ntsd/s0117.ogg",
+      "sha256": "751fc3d63d3255822ee6d2493a6619bdaf97ece5d16a9a4dcc4508852081a63b",
+      "sha256Original": "ce1e372aa21caa5ec5b4da3e35a8c5fae795e32aa0352cf25852fb0bfd61b1f6",
+      "bytes": 5320,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0117.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/gaara.dat",
+          "quadro": 66,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_gaara_2",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0112.wav",
+      "file": "ntsd/s0112.ogg",
+      "tipo": "voz_dano",
+      "personagem": "gaara",
+      "local": "assets/audio/repositorios/ntsd/s0112.ogg",
+      "sha256": "37b5904fe998435db21e464c9430e57a7f107b75320ed149eef89af1f534c7df",
+      "sha256Original": "66df73903eb05acfee05b4393ca37a48519eb1d9f747d1988791b8568dafda2e",
+      "bytes": 5393,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0112.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/gaara.dat",
+          "quadro": 221,
+          "acao": "injured"
+        }
+      ]
+    },
+    {
+      "key": "voz_hinata_0",
+      "repo": "5DPLAY-Game-Studio/BleachVsNaruto_TagAssets",
+      "p": "shared/assets/assets/packs/fighters/hinata/hinata.swf",
+      "local": "assets/audio/repositorios/bvn/hinata_174.ogg",
+      "commit": "5db3eed89a5c317b85994fa99cb60c96ffbec04c",
+      "sha256": "b17f750c68c2271e68bc587bc6b70f324ffc81d9ac94d510f7fff383892611fd",
+      "sha256Original": "d152455adb1d484fadfdaa0f7506e9b2c6f64b4f56c82e298a67a325573fe4dc",
+      "extracao": {
+        "defineSound": 174,
+        "symbol": null,
+        "quadros": [
+          {
+            "sound": 174,
+            "sprite": 618,
+            "frame": 371,
+            "label": "砍1"
+          }
+        ]
+      },
+      "tipo": "voz_ataque",
+      "personagem": "hinata",
+      "url": "https://github.com/5DPLAY-Game-Studio/BleachVsNaruto_TagAssets/blob/5db3eed89a5c317b85994fa99cb60c96ffbec04c/shared/assets/assets/packs/fighters/hinata/hinata.swf"
+    },
+    {
+      "key": "voz_hinata_1",
+      "repo": "5DPLAY-Game-Studio/BleachVsNaruto_TagAssets",
+      "p": "shared/assets/assets/packs/fighters/hinata/hinata.swf",
+      "local": "assets/audio/repositorios/bvn/hinata_181.ogg",
+      "commit": "5db3eed89a5c317b85994fa99cb60c96ffbec04c",
+      "sha256": "a3a5ee13c1558960a70ace402d1528cf37cbd11155631a2b9de1f0ad34992a60",
+      "sha256Original": "d152455adb1d484fadfdaa0f7506e9b2c6f64b4f56c82e298a67a325573fe4dc",
+      "extracao": {
+        "defineSound": 181,
+        "symbol": null,
+        "quadros": [
+          {
+            "sound": 181,
+            "sprite": 618,
+            "frame": 394,
+            "label": "砍2"
+          }
+        ]
+      },
+      "tipo": "voz_ataque",
+      "personagem": "hinata",
+      "url": "https://github.com/5DPLAY-Game-Studio/BleachVsNaruto_TagAssets/blob/5db3eed89a5c317b85994fa99cb60c96ffbec04c/shared/assets/assets/packs/fighters/hinata/hinata.swf"
+    },
+    {
+      "key": "voz_hinata_2",
+      "repo": "5DPLAY-Game-Studio/BleachVsNaruto_TagAssets",
+      "p": "shared/assets/assets/packs/fighters/hinata/hinata.swf",
+      "local": "assets/audio/repositorios/bvn/hinata_1.ogg",
+      "commit": "5db3eed89a5c317b85994fa99cb60c96ffbec04c",
+      "sha256": "8616f7a16380ca782eb4f42a67945f7a89b8ee9ed20776e0d5479e233d9cee27",
+      "sha256Original": "d152455adb1d484fadfdaa0f7506e9b2c6f64b4f56c82e298a67a325573fe4dc",
+      "extracao": {
+        "defineSound": 1,
+        "symbol": "snd_hurt1",
+        "quadros": []
+      },
+      "tipo": "voz_dano",
+      "personagem": "hinata",
+      "url": "https://github.com/5DPLAY-Game-Studio/BleachVsNaruto_TagAssets/blob/5db3eed89a5c317b85994fa99cb60c96ffbec04c/shared/assets/assets/packs/fighters/hinata/hinata.swf"
+    },
+    {
+      "key": "voz_itachi_0",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0208.wav",
+      "file": "ntsd/s0208.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "itachi",
+      "local": "assets/audio/repositorios/ntsd/s0208.ogg",
+      "sha256": "93e4121e7c8aefc3e9119609b8e63c6c62590a5bc1fb26d3f903dc4fdd20393d",
+      "sha256Original": "b4d883373c3ba23349788620e1291bc3d28684f7f84cafdc94391dc7e9d2299d",
+      "bytes": 5931,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0208.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/itachi.dat",
+          "quadro": 60,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_itachi_1",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0209.wav",
+      "file": "ntsd/s0209.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "itachi",
+      "local": "assets/audio/repositorios/ntsd/s0209.ogg",
+      "sha256": "a0833834f6675430fe9887aa956ca12a0dae211d31a6b935b4fbbcb6a3bc9c4a",
+      "sha256Original": "6974b9fc30fd91dd76f20fd41fe8fc20521bbf192498a7875e9c6a7751b778c3",
+      "bytes": 5883,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0209.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/itachi.dat",
+          "quadro": 46,
+          "acao": "light_weapon_thw"
+        },
+        {
+          "arquivo": "chars/itachi.dat",
+          "quadro": 65,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_itachi_2",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0214.wav",
+      "file": "ntsd/s0214.ogg",
+      "tipo": "voz_dano",
+      "personagem": "itachi",
+      "local": "assets/audio/repositorios/ntsd/s0214.ogg",
+      "sha256": "0589595d6e64a4b35f5b0ea0dee01572d889b16eb4cb47801258fc9ff37edccd",
+      "sha256Original": "5baad9c7e393b8b77dd47c7148c07d1600e610e4249bcd9263253bd00c0b98ef",
+      "bytes": 6980,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0214.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/itachi.dat",
+          "quadro": 180,
+          "acao": "falling"
+        },
+        {
+          "arquivo": "chars/itachi.dat",
+          "quadro": 186,
+          "acao": "falling"
+        },
+        {
+          "arquivo": "chars/itachi.dat",
+          "quadro": 399,
+          "acao": "dummy"
+        }
+      ]
+    },
+    {
+      "key": "voz_jiraiya_0",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0063.wav",
+      "file": "ntsd/s0063.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "jiraiya",
+      "local": "assets/audio/repositorios/ntsd/s0063.ogg",
+      "sha256": "69df002035d1be9183c1ccf614c76ee55bb5aa109105db8a06862612a654273f",
+      "sha256Original": "fcef9eb576e7d22b2b4476f29617a4b5e627d08c4cbc3940ba03609fa01359f6",
+      "bytes": 6974,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0063.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/jiraiya.dat",
+          "quadro": 60,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_jiraiya_1",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0062.wav",
+      "file": "ntsd/s0062.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "jiraiya",
+      "local": "assets/audio/repositorios/ntsd/s0062.ogg",
+      "sha256": "3a185eb8ad8a047cbd80c9ea6fcba875c0e6098de031174f4b476f5f05b2d1b4",
+      "sha256Original": "e2b958b16e73cb53801aede15fd02b192547899ab70feb6041ade61f3b27db9f",
+      "bytes": 5843,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0062.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/jiraiya.dat",
+          "quadro": 65,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_jiraiya_2",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0069.wav",
+      "file": "ntsd/s0069.ogg",
+      "tipo": "voz_dano",
+      "personagem": "jiraiya",
+      "local": "assets/audio/repositorios/ntsd/s0069.ogg",
+      "sha256": "936bca6f7426e1f4b3e9468fec869b09d3596760b8f6259a7223b3d6b1140096",
+      "sha256Original": "ae1ed3f5ef65ad2565d5dc54b1b19324773d41f482e04a2f0aefc7e41b9ea54e",
+      "bytes": 6629,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0069.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/jiraiya.dat",
+          "quadro": 221,
+          "acao": "injured"
+        }
+      ]
+    },
+    {
+      "key": "voz_kakashi_0",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0196.wav",
+      "file": "ntsd/s0196.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "kakashi",
+      "local": "assets/audio/repositorios/ntsd/s0196.ogg",
+      "sha256": "2996b0cd004fec82ac84e77996f6e948381a553b1522956a9a9ba4082735d163",
+      "sha256Original": "3b83c53e3e8ca37036316ed54ab9c4701f904ba2520cf374cccad5d42c8b7cbf",
+      "bytes": 5128,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0196.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/kakashi.dat",
+          "quadro": 60,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_kakashi_1",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0197.wav",
+      "file": "ntsd/s0197.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "kakashi",
+      "local": "assets/audio/repositorios/ntsd/s0197.ogg",
+      "sha256": "e3fab0b3d711b08fe0ebd188a224c5f07306fef29c2e05984fd3eb16a0255b87",
+      "sha256Original": "31e7c7acd857540a13830fe5c6be4f9311079711de7b51f14b9f09cd955558d0",
+      "bytes": 5476,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0197.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/kakashi.dat",
+          "quadro": 65,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_kakashi_2",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0205.wav",
+      "file": "ntsd/s0205.ogg",
+      "tipo": "voz_dano",
+      "personagem": "kakashi",
+      "local": "assets/audio/repositorios/ntsd/s0205.ogg",
+      "sha256": "13c0aff9651e675e954f7d86101229b866492982f63160fbf64a82f57fd44fe2",
+      "sha256Original": "5ca7287def9e2a2d485f1e97bc4cb567db6166c08131c749125448e9ccb287ff",
+      "bytes": 5521,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0205.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/kakashi.dat",
+          "quadro": 221,
+          "acao": "injured"
+        },
+        {
+          "arquivo": "chars/kakashi.dat",
+          "quadro": 223,
+          "acao": "injured"
+        }
+      ]
+    },
+    {
+      "key": "voz_kankuro_0",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0051.wav",
+      "file": "ntsd/s0051.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "kankuro",
+      "local": "assets/audio/repositorios/ntsd/s0051.ogg",
+      "sha256": "8f16bece37388243e7809dec6566118f05c4c9a991fa1a123ba6be09d6a9f0d9",
+      "sha256Original": "3b8c2f2d1f38915e982d93916aca208609e53815e97bdea60a7a28fb8666681b",
+      "bytes": 5385,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0051.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/kankuro.dat",
+          "quadro": 61,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_kankuro_1",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0052.wav",
+      "file": "ntsd/s0052.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "kankuro",
+      "local": "assets/audio/repositorios/ntsd/s0052.ogg",
+      "sha256": "84ce56b5642a0a83aa3575b87770ebda09c005075e6372088b60c230b3e6473b",
+      "sha256Original": "4ce2c0a181e8b0fc7b1178fcd187453f5b56ed8bf4b3e06db85abe4154f4d151",
+      "bytes": 5661,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0052.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/kankuro.dat",
+          "quadro": 67,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_kankuro_2",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0058.wav",
+      "file": "ntsd/s0058.ogg",
+      "tipo": "voz_dano",
+      "personagem": "kankuro",
+      "local": "assets/audio/repositorios/ntsd/s0058.ogg",
+      "sha256": "d0fad44a073f853c4134f1efb10ccabac34c47497fbe9e62f3be2fe29902767d",
+      "sha256Original": "67fc1afcde07a5bcf287f7fd064e8b5f5e43d6c1f9f2a302336b39e0a21910ce",
+      "bytes": 6961,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0058.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/kankuro.dat",
+          "quadro": 220,
+          "acao": "injured"
+        }
+      ]
+    },
+    {
+      "key": "voz_kiba_0",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0031.wav",
+      "file": "ntsd/s0031.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "kiba",
+      "local": "assets/audio/repositorios/ntsd/s0031.ogg",
+      "sha256": "25f4a9c100eb34d083c257645144916f738de23f9c3afdb18d74fa33f019ef67",
+      "sha256Original": "0c106fa7f30ce82a8b1de2a9368b21cc2835221cd886d84e39a13acab11b7986",
+      "bytes": 5495,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0031.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/kiba.dat",
+          "quadro": 61,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_kiba_1",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0038.wav",
+      "file": "ntsd/s0038.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "kiba",
+      "local": "assets/audio/repositorios/ntsd/s0038.ogg",
+      "sha256": "2ad3574478122448124b9f111bf573f2e1aaab7427792eac6a6576df9f4d63e9",
+      "sha256Original": "43c0885b41c680c667287ff3eb6828ab34a179fed682f0deed2be975a1c760d1",
+      "bytes": 5554,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0038.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/kiba.dat",
+          "quadro": 66,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_kiba_2",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0036.wav",
+      "file": "ntsd/s0036.ogg",
+      "tipo": "voz_dano",
+      "personagem": "kiba",
+      "local": "assets/audio/repositorios/ntsd/s0036.ogg",
+      "sha256": "2a1b0f70238a96a1920cf9b840884409d01d2cc03b7ac4d29b36aa44575dd534",
+      "sha256Original": "76d612c32e9e84e9b0f2794af95b08e6171f30d0635dbc6872a36bbb05344af2",
+      "bytes": 7978,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0036.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/kiba.dat",
+          "quadro": 220,
+          "acao": "injured"
+        }
+      ]
+    },
+    {
+      "key": "voz_kimimaro_0",
+      "repo": "5DPLAY-Game-Studio/BleachVsNaruto_TagAssets",
+      "p": "shared/assets/assets/packs/fighters/kimimaro/kimimaro.swf",
+      "local": "assets/audio/repositorios/bvn/kimimaro_49.ogg",
+      "commit": "5db3eed89a5c317b85994fa99cb60c96ffbec04c",
+      "sha256": "049217ff46b0ddf3b13a44f7b00cb49e699bcd78d07327bb2a1d71c25a44d946",
+      "sha256Original": "2addfef79087ba51aa0d680c121430e0f7a8a80f02fdd9a25f8306424e403ba0",
+      "extracao": {
+        "defineSound": 49,
+        "symbol": null,
+        "quadros": [
+          {
+            "sound": 49,
+            "sprite": 649,
+            "frame": 86,
+            "label": "跳砍"
+          },
+          {
+            "sound": 49,
+            "sprite": 649,
+            "frame": 187,
+            "label": "砍2"
+          }
+        ]
+      },
+      "tipo": "voz_ataque",
+      "personagem": "kimimaro",
+      "url": "https://github.com/5DPLAY-Game-Studio/BleachVsNaruto_TagAssets/blob/5db3eed89a5c317b85994fa99cb60c96ffbec04c/shared/assets/assets/packs/fighters/kimimaro/kimimaro.swf"
+    },
+    {
+      "key": "voz_kimimaro_1",
+      "repo": "5DPLAY-Game-Studio/BleachVsNaruto_TagAssets",
+      "p": "shared/assets/assets/packs/fighters/kimimaro/kimimaro.swf",
+      "local": "assets/audio/repositorios/bvn/kimimaro_99.ogg",
+      "commit": "5db3eed89a5c317b85994fa99cb60c96ffbec04c",
+      "sha256": "14f60471d085326ef961c014584bc7460971a4e880421acbe73c948c4063dad6",
+      "sha256Original": "2addfef79087ba51aa0d680c121430e0f7a8a80f02fdd9a25f8306424e403ba0",
+      "extracao": {
+        "defineSound": 99,
+        "symbol": null,
+        "quadros": [
+          {
+            "sound": 99,
+            "sprite": 649,
+            "frame": 205,
+            "label": "砍3"
+          },
+          {
+            "sound": 99,
+            "sprite": 649,
+            "frame": 431,
+            "label": "招1"
+          }
+        ]
+      },
+      "tipo": "voz_ataque",
+      "personagem": "kimimaro",
+      "url": "https://github.com/5DPLAY-Game-Studio/BleachVsNaruto_TagAssets/blob/5db3eed89a5c317b85994fa99cb60c96ffbec04c/shared/assets/assets/packs/fighters/kimimaro/kimimaro.swf"
+    },
+    {
+      "key": "voz_kimimaro_2",
+      "repo": "5DPLAY-Game-Studio/BleachVsNaruto_TagAssets",
+      "p": "shared/assets/assets/packs/fighters/kimimaro/kimimaro.swf",
+      "local": "assets/audio/repositorios/bvn/kimimaro_1.ogg",
+      "commit": "5db3eed89a5c317b85994fa99cb60c96ffbec04c",
+      "sha256": "6e4f84022f50adb688de8fff23bd5ab495f76b2d5c98c5adc73eb26e383ed6dc",
+      "sha256Original": "2addfef79087ba51aa0d680c121430e0f7a8a80f02fdd9a25f8306424e403ba0",
+      "extracao": {
+        "defineSound": 1,
+        "symbol": "snd_hurt1",
+        "quadros": []
+      },
+      "tipo": "voz_dano",
+      "personagem": "kimimaro",
+      "url": "https://github.com/5DPLAY-Game-Studio/BleachVsNaruto_TagAssets/blob/5db3eed89a5c317b85994fa99cb60c96ffbec04c/shared/assets/assets/packs/fighters/kimimaro/kimimaro.swf"
+    },
+    {
+      "key": "voz_kisame_0",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0219.wav",
+      "file": "ntsd/s0219.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "kisame",
+      "local": "assets/audio/repositorios/ntsd/s0219.ogg",
+      "sha256": "7772489d4b1c45029982c24ccba3f19599953927aade4eabad863a1a3ffe9297",
+      "sha256Original": "fc3f973176d1daf455e45e6ffe06c1d13935e9c3ae1b1e9071d0caa44e1832b5",
+      "bytes": 5922,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0219.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/kisame.dat",
+          "quadro": 60,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_kisame_1",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0220.wav",
+      "file": "ntsd/s0220.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "kisame",
+      "local": "assets/audio/repositorios/ntsd/s0220.ogg",
+      "sha256": "847c31eda3343e834eb7456f268dacb1772e78e8f8166b393cedce471cfc11a5",
+      "sha256Original": "2c38ec1f6374c6f4464fc5fc7ad3f6213726ccbbed9f90e035dd60330acebf68",
+      "bytes": 5992,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0220.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/kisame.dat",
+          "quadro": 65,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_kisame_2",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0230.wav",
+      "file": "ntsd/s0230.ogg",
+      "tipo": "voz_dano",
+      "personagem": "kisame",
+      "local": "assets/audio/repositorios/ntsd/s0230.ogg",
+      "sha256": "36ea5ace136cb6e6a500013721570907696e7007b460458bdf3d88f894e0016f",
+      "sha256Original": "424ceded72b74623dd83a30ed0d96dda29c74ac4aed5c32d124c431879b1e0a7",
+      "bytes": 5167,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0230.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/kisame.dat",
+          "quadro": 221,
+          "acao": "injured"
+        }
+      ]
+    },
+    {
+      "key": "voz_naruto_0",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0071.wav",
+      "file": "ntsd/s0071.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "naruto",
+      "local": "assets/audio/repositorios/ntsd/s0071.ogg",
+      "sha256": "2edb77c91d0b9137a44ccb6072fe0e882cfeec8f1746b2c2a774dd8cc39c6f98",
+      "sha256Original": "e4ff4328cee705740da5f27489582a219dc93d475ef09c05b30f1ed5a408bd27",
+      "bytes": 5874,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0071.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/naruto.dat",
+          "quadro": 90,
+          "acao": "dash_attack"
+        }
+      ]
+    },
+    {
+      "key": "voz_naruto_1",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0072.wav",
+      "file": "ntsd/s0072.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "naruto",
+      "local": "assets/audio/repositorios/ntsd/s0072.ogg",
+      "sha256": "b6b454c1d4b8bc799dbc5cf188f573cad1b05badc3e5c4bb7a8c8729be31184b",
+      "sha256Original": "409270e7afa2aebc641de02446bb44a05faa096d9a71f31852a71a4eafc29344",
+      "bytes": 6513,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0072.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/naruto.dat",
+          "quadro": 280,
+          "acao": "kick"
+        }
+      ]
+    },
+    {
+      "key": "voz_naruto_2",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0076.wav",
+      "file": "ntsd/s0076.ogg",
+      "tipo": "voz_dano",
+      "personagem": "naruto",
+      "local": "assets/audio/repositorios/ntsd/s0076.ogg",
+      "sha256": "6f08416a6538b96fa46d8d9c2f8bc1e8373e9ef71b8304261978a7bafe8a972c",
+      "sha256Original": "594e5af1a17315e471fa1d71af2b8dc2bd590c93d400a4ad4cd86411b0778964",
+      "bytes": 5314,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0076.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/naruto.dat",
+          "quadro": 221,
+          "acao": "injured"
+        }
+      ]
+    },
+    {
+      "key": "voz_neji_0",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0149.wav",
+      "file": "ntsd/s0149.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "neji",
+      "local": "assets/audio/repositorios/ntsd/s0149.ogg",
+      "sha256": "ce85f4cf01fee5b13d1504e1c7484558dbae9bc7f855ed8ed8d7a821434068c5",
+      "sha256Original": "8c48ced3888ef22b99d493a31e01592bc540ff6d460ff3cca2fc2f4a996c5564",
+      "bytes": 5077,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0149.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 60,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_neji_1",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0150.wav",
+      "file": "ntsd/s0150.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "neji",
+      "local": "assets/audio/repositorios/ntsd/s0150.ogg",
+      "sha256": "b6945f8537fff22e5ce04dce53111c88a4a82ab20da5317f0b0900f8a919c138",
+      "sha256Original": "ee71ebc57e4a9c14326cd6ef23fdc44b52226f02e989290b882fc186c71562f3",
+      "bytes": 6109,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0150.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 65,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_neji_2",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0156.wav",
+      "file": "ntsd/s0156.ogg",
+      "tipo": "voz_dano",
+      "personagem": "neji",
+      "local": "assets/audio/repositorios/ntsd/s0156.ogg",
+      "sha256": "b7b0ae74e37ae199cf787186b327e8ff5e77be45b2fd67f68e67fc34ad6dfc8c",
+      "sha256Original": "5c249f59f93552d888ef13c562faf86e6cdb49eab9440962845fc4b1ef04fd1e",
+      "bytes": 5976,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0156.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/neji.dat",
+          "quadro": 221,
+          "acao": "injured"
+        }
+      ]
+    },
+    {
+      "key": "voz_orochimaru_0",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0029.wav",
+      "file": "ntsd/s0029.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "orochimaru",
+      "local": "assets/audio/repositorios/ntsd/s0029.ogg",
+      "sha256": "4039db92ed1125344f6218448cd4cac4bc5c5231d1d008c10e380d510c1fa73e",
+      "sha256Original": "60e3f022411889897b1df9ff242b5afcbac667b4320261f3348bfa650a332cfd",
+      "bytes": 5689,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0029.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/orochimaru.dat",
+          "quadro": 60,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_orochimaru_1",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0028.wav",
+      "file": "ntsd/s0028.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "orochimaru",
+      "local": "assets/audio/repositorios/ntsd/s0028.ogg",
+      "sha256": "73d675172f3a3fde307df4bc473ebbdf24b9090cc851b2abadc30085b3147f26",
+      "sha256Original": "c291e4a02f5ad6a020e386a2eecad093e8f7aa8e668583dcc662867b7de02588",
+      "bytes": 6355,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0028.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/orochimaru.dat",
+          "quadro": 65,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_orochimaru_2",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0025.wav",
+      "file": "ntsd/s0025.ogg",
+      "tipo": "voz_dano",
+      "personagem": "orochimaru",
+      "local": "assets/audio/repositorios/ntsd/s0025.ogg",
+      "sha256": "fb05e19709e9c3a7abbdfad90ab6bd8205eaf5705bce80d9fcf139df5773ce4c",
+      "sha256Original": "46dc9893dd6b77487c8f3e1149e27fc854abd193d6afd6c3bc2bfc742dfc5578",
+      "bytes": 6700,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0025.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/orochimaru.dat",
+          "quadro": 221,
+          "acao": "injured"
+        }
+      ]
+    },
+    {
+      "key": "voz_rock_lee_0",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0170.wav",
+      "file": "ntsd/s0170.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "rock_lee",
+      "local": "assets/audio/repositorios/ntsd/s0170.ogg",
+      "sha256": "883458f10940b3309d32f57ec9bd4f25825c07d13860e2583d81a7e32499fba3",
+      "sha256Original": "9a598fee5127ec0e4fc29cb8eb83f72a42ea9157a12b86f5f564b3825a6250aa",
+      "bytes": 5662,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0170.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/rock_lee.dat",
+          "quadro": 60,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_rock_lee_1",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0173.wav",
+      "file": "ntsd/s0173.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "rock_lee",
+      "local": "assets/audio/repositorios/ntsd/s0173.ogg",
+      "sha256": "941adf3c3b53a7c084fafa715c67b064639457fa6d17349b8498f6fb84a8c5d9",
+      "sha256Original": "f25c247d372f8dca78155bb57dcf2cfd26d87d591833aaef875a2dc01854ae7e",
+      "bytes": 5013,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0173.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/rock_lee.dat",
+          "quadro": 65,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_rock_lee_2",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0184.wav",
+      "file": "ntsd/s0184.ogg",
+      "tipo": "voz_dano",
+      "personagem": "rock_lee",
+      "local": "assets/audio/repositorios/ntsd/s0184.ogg",
+      "sha256": "483a2efcc86d5fbd56741174a753be60af208be4945c0287041d765014708de6",
+      "sha256Original": "ac8d56e81d9f1391fbdb34407d13718d550e9bc76808dc9aa8e388f8e86311f9",
+      "bytes": 5762,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0184.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/rock_lee.dat",
+          "quadro": 221,
+          "acao": "injured"
+        }
+      ]
+    },
+    {
+      "key": "voz_sakura_0",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0102.wav",
+      "file": "ntsd/s0102.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "sakura",
+      "local": "assets/audio/repositorios/ntsd/s0102.ogg",
+      "sha256": "ed44baf5ea8162c3012aefc21a4592c81d21021a3f416ddf3356cb9a820ca089",
+      "sha256Original": "77ff67a91d7ace5e81d0bcd765871d48482ce87de4d7643376ebbfa8f52a7232",
+      "bytes": 5124,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0102.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/sakura.dat",
+          "quadro": 60,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_sakura_1",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0101.wav",
+      "file": "ntsd/s0101.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "sakura",
+      "local": "assets/audio/repositorios/ntsd/s0101.ogg",
+      "sha256": "4d43f0fa078bdd19cd19312ab539ed6f5f93f9eac25deaadce3d9226ebe4b0d8",
+      "sha256Original": "35bfeccc304395fcc0579c199a5387798779ce77611ba4dcfefd2350d946d224",
+      "bytes": 5176,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0101.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/sakura.dat",
+          "quadro": 65,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_sakura_2",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0098.wav",
+      "file": "ntsd/s0098.ogg",
+      "tipo": "voz_dano",
+      "personagem": "sakura",
+      "local": "assets/audio/repositorios/ntsd/s0098.ogg",
+      "sha256": "d770ed5c801ab627fb93d8bf120477bd6df49caacd022dabf598e01933e2e3f5",
+      "sha256Original": "d168bffc852aff77c4d74a09acf836dda8b77814f882753a9d8506ebd6595201",
+      "bytes": 6880,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0098.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/sakura.dat",
+          "quadro": 221,
+          "acao": "injured"
+        }
+      ]
+    },
+    {
+      "key": "voz_sasuke_0",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0004.wav",
+      "file": "ntsd/s0004.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "sasuke",
+      "local": "assets/audio/repositorios/ntsd/s0004.ogg",
+      "sha256": "c6b0dfd2c85b1ea25d616f2965af1b3de62c0af346a4229d1a65372500a8e65e",
+      "sha256Original": "7e91c116d8fd6616b86f2ba2e370b36122d2d296bcde28409146984b66d0d2a1",
+      "bytes": 7005,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0004.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/sasuke.dat",
+          "quadro": 60,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_sasuke_1",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0005.wav",
+      "file": "ntsd/s0005.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "sasuke",
+      "local": "assets/audio/repositorios/ntsd/s0005.ogg",
+      "sha256": "f21d17b233b419b6582660e391b8a9bc545c0f385fb9425e55717e9f0e611378",
+      "sha256Original": "67e0946ddef4d5a6678d0251c942a9dff8342c2045a3f9fcca892f5ef59bb037",
+      "bytes": 6529,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0005.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/sasuke.dat",
+          "quadro": 65,
+          "acao": "punch"
+        },
+        {
+          "arquivo": "chars/sasuke.dat",
+          "quadro": 80,
+          "acao": "jump_attack"
+        },
+        {
+          "arquivo": "chars/sasuke.dat",
+          "quadro": 90,
+          "acao": "dash_attack"
+        }
+      ]
+    },
+    {
+      "key": "voz_sasuke_2",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0008.wav",
+      "file": "ntsd/s0008.ogg",
+      "tipo": "voz_dano",
+      "personagem": "sasuke",
+      "local": "assets/audio/repositorios/ntsd/s0008.ogg",
+      "sha256": "fab79f64328ecc5a9bbb3cd85ad3a9e446dc73184765817356403e38b9976ead",
+      "sha256Original": "81d2849be96cfb67f98c9394a8d0ba7b2fa46adc1fd983d0a8bebb1e1e7f728c",
+      "bytes": 6777,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0008.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/sasuke.dat",
+          "quadro": 186,
+          "acao": "falling"
+        }
+      ]
+    },
+    {
+      "key": "voz_shikamaru_0",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0187.wav",
+      "file": "ntsd/s0187.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "shikamaru",
+      "local": "assets/audio/repositorios/ntsd/s0187.ogg",
+      "sha256": "9cf3d23fe5ab0b61c8ff50cf8269e8503f8357e648b73625a7527be871d4f3f0",
+      "sha256Original": "4777c602c7dfdacabdc830853886ea02ae8f217ebf6ac0058984256c3d5745a2",
+      "bytes": 4986,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0187.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/shikamaru.dat",
+          "quadro": 61,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_shikamaru_1",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0188.wav",
+      "file": "ntsd/s0188.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "shikamaru",
+      "local": "assets/audio/repositorios/ntsd/s0188.ogg",
+      "sha256": "b25812f1e11cbf6684142827fac7d9e155613bef3f3fcf704cdb08b5244ab733",
+      "sha256Original": "fe6dfa5be6888e6fa7b186e4e184f29e79d78e90a632156827a9a4939dfe6f54",
+      "bytes": 4938,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0188.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/shikamaru.dat",
+          "quadro": 66,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_shikamaru_2",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0191.wav",
+      "file": "ntsd/s0191.ogg",
+      "tipo": "voz_dano",
+      "personagem": "shikamaru",
+      "local": "assets/audio/repositorios/ntsd/s0191.ogg",
+      "sha256": "de79588e99f5cf46c59b59015cbfeb000cb1a97c0a4ada0045a08ba57711e3f1",
+      "sha256Original": "12845dfb3108299e0cc81cb215b3cc20a8263e171dc33e5d49cf73a2a73819d3",
+      "bytes": 6098,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0191.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/shikamaru.dat",
+          "quadro": 220,
+          "acao": "injured"
+        },
+        {
+          "arquivo": "chars/shikamaru.dat",
+          "quadro": 222,
+          "acao": "injured"
+        }
+      ]
+    },
+    {
+      "key": "voz_shino_0",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0048.wav",
+      "file": "ntsd/s0048.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "shino",
+      "local": "assets/audio/repositorios/ntsd/s0048.ogg",
+      "sha256": "a62c0d966083dab3389301a40b261f0ff88463f54d73abe270ece0e6cae7b60e",
+      "sha256Original": "0a277904c691d8fbccd7332ae99b16cb78282bc57a52c0d95f69e0cab8e78e4b",
+      "bytes": 4971,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0048.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/shino.dat",
+          "quadro": 61,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_shino_1",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0049.wav",
+      "file": "ntsd/s0049.ogg",
+      "tipo": "voz_ataque",
+      "personagem": "shino",
+      "local": "assets/audio/repositorios/ntsd/s0049.ogg",
+      "sha256": "04b7008b356404db677e715a8300567bc4cba57e90a73cc7e5a3e7aa6e22417f",
+      "sha256Original": "af79135702a5cc1b0915b4bd7a8c16567efe6346f471b177420cd8e5baed5bbf",
+      "bytes": 5328,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0049.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/shino.dat",
+          "quadro": 66,
+          "acao": "punch"
+        }
+      ]
+    },
+    {
+      "key": "voz_shino_2",
+      "repo": "wowlocal/ntsd-2.4",
+      "p": "downloads/NTSD_2.4_2.0a/NTSD 2.4_2.0a/data/s0047.wav",
+      "file": "ntsd/s0047.ogg",
+      "tipo": "voz_dano",
+      "personagem": "shino",
+      "local": "assets/audio/repositorios/ntsd/s0047.ogg",
+      "sha256": "51913102f68800fb23c135e25a7c4c3f612af8570d1ccc079256c5cee69e7a3d",
+      "sha256Original": "b72656fddad6d26c6a09be5c4db6378504538426810249bb733c40da104e7920",
+      "bytes": 5327,
+      "commit": "d7330e96add8b12b99495c993486580758546ae0",
+      "url": "https://github.com/wowlocal/ntsd-2.4/blob/d7330e96add8b12b99495c993486580758546ae0/downloads/NTSD_2.4_2.0a/NTSD%202.4_2.0a/data/s0047.wav",
+      "usoOriginal": [
+        {
+          "arquivo": "chars/shino.dat",
+          "quadro": 220,
+          "acao": "injured"
+        }
+      ]
+    }
+  ],
+  "musicas": [
+    {
+      "local": "assets/audio/musica/fases/agua_ponte.mp3",
+      "path": "shared/assets/assets/bgm/water.mp3",
+      "bytes": 139945,
+      "sha256": "7ce278763dea97326a9303103edf9a33660fcf8d0e37e222296e366a32726d1c",
+      "repo": "5DPLAY-Game-Studio/BleachVsNaruto_TagAssets",
+      "commit": "5db3eed89a5c317b85994fa99cb60c96ffbec04c"
+    },
+    {
+      "local": "assets/audio/musica/fases/cachoeira.mp3",
+      "path": "shared/assets/assets/bgm/pubu.mp3",
+      "bytes": 128407,
+      "sha256": "88705f462aed5bfc8545096c08e924d9ac129a17cc729aea85564a506e3cca9f",
+      "repo": "5DPLAY-Game-Studio/BleachVsNaruto_TagAssets",
+      "commit": "5db3eed89a5c317b85994fa99cb60c96ffbec04c"
+    },
+    {
+      "local": "assets/audio/musica/fases/chefe_generico.mp3",
+      "path": "shared/assets/assets/bgm/bleachboss.mp3",
+      "bytes": 229783,
+      "sha256": "1d0b4685eb500ad67bc6e20ff4c158577342ad78f03516ad15e7fa5984e26cec",
+      "repo": "5DPLAY-Game-Studio/BleachVsNaruto_TagAssets",
+      "commit": "5db3eed89a5c317b85994fa99cb60c96ffbec04c"
+    },
+    {
+      "local": "assets/audio/musica/fases/chefe_naruto.mp3",
+      "path": "shared/assets/assets/bgm/narutoboss.mp3",
+      "bytes": 306828,
+      "sha256": "4b23ac284bb7c6987156c5ba5f56a2472baf1e35cfde567291af206a277717bc",
+      "repo": "5DPLAY-Game-Studio/BleachVsNaruto_TagAssets",
+      "commit": "5db3eed89a5c317b85994fa99cb60c96ffbec04c"
+    },
+    {
+      "local": "assets/audio/musica/fases/cidade.mp3",
+      "path": "shared/assets/assets/bgm/city.mp3",
+      "bytes": 126247,
+      "sha256": "18c8cfa46e6fc4501e3121beadeb0304989ce84e43572723fa086c02b31566f4",
+      "repo": "5DPLAY-Game-Studio/BleachVsNaruto_TagAssets",
+      "commit": "5db3eed89a5c317b85994fa99cb60c96ffbec04c"
+    },
+    {
+      "local": "assets/audio/musica/fases/floresta_morte.mp3",
+      "path": "shared/assets/assets/bgm/minren.mp3",
+      "bytes": 196985,
+      "sha256": "e6a96cf53c1a936f7697ef9f2a27581ac5e072f80d65df2590a02e5b7fcdfb34",
+      "repo": "5DPLAY-Game-Studio/BleachVsNaruto_TagAssets",
+      "commit": "5db3eed89a5c317b85994fa99cb60c96ffbec04c"
+    },
+    {
+      "local": "assets/audio/musica/fases/montanha.mp3",
+      "path": "shared/assets/assets/bgm/shandong.mp3",
+      "bytes": 100846,
+      "sha256": "2046c2de52b094a25e8847856a31c5efc0ccbb2ccf300458a319d4b10493ef33",
+      "repo": "5DPLAY-Game-Studio/BleachVsNaruto_TagAssets",
+      "commit": "5db3eed89a5c317b85994fa99cb60c96ffbec04c"
+    },
+    {
+      "local": "assets/audio/musica/fases/vento_deserto.mp3",
+      "path": "shared/assets/assets/bgm/wind.mp3",
+      "bytes": 124234,
+      "sha256": "608b165a453d429d3a9542411ad81e5954032cc1b0137eb537e5d7af7e31866c",
+      "repo": "5DPLAY-Game-Studio/BleachVsNaruto_TagAssets",
+      "commit": "5db3eed89a5c317b85994fa99cb60c96ffbec04c"
+    },
+    {
+      "local": "assets/audio/musica/fases/vila_konoha.mp3",
+      "path": "shared/assets/assets/bgm/village.mp3",
+      "bytes": 155535,
+      "sha256": "83fc6196a56a64a1e142eeb58dcae78c019e6dba4053ba4e3e14944de81b47ad",
+      "repo": "5DPLAY-Game-Studio/BleachVsNaruto_TagAssets",
+      "commit": "5db3eed89a5c317b85994fa99cb60c96ffbec04c"
+    }
+  ]
+}

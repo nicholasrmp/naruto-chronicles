@@ -1,0 +1,327 @@
+{
+  "id": "oboro",
+  "herda": "inimigo_comum",
+  "nome": "Oboro (trio da Chuva)",
+  "nomeCurto": "Oboro",
+  "cor": "#4a4a5a",
+  "descricao": "Líder do trio da Chuva. Capuz escuro, briga de perto e aguenta pancada.",
+  "_nota": "Minichefe do trio da Chuva (Frente 2, 2026-12-05, decisão do usuário): usa a arte de chuva_combatente (referência do usuário); habilidades próprias em desenvolvimento. Os comuns da Chuva ficam sem esse sprite nas ondas.",
+  "atributos": {
+    "vida": 400
+  },
+  "golpes": {
+    "ataque1": {
+      "nome": "Estocada de kunai",
+      "caixa": {
+        "x": 8,
+        "largura": 50,
+        "alturaMax": 60
+      }
+    },
+    "ataque2": {
+      "nome": "Chute frontal",
+      "caixa": {
+        "x": 6,
+        "largura": 40,
+        "alturaMax": 60
+      }
+    },
+    "jutsu": {
+      "nome": "Arremesso de kunai",
+      "anim": "jutsu",
+      "inicio": 10,
+      "ativo": 4,
+      "recuperacao": 18,
+      "dano": 20,
+      "empurrao": 6,
+      "custoChakra": 20,
+      "projetil": {
+        "forma": "kunai",
+        "velocidade": 440,
+        "alcance": 300,
+        "quantidade": 1,
+        "altura": 50,
+        "profundidade": 12,
+        "alturaMax": 50,
+        "saidaX": 30
+      }
+    }
+  },
+  "ia": {
+    "chanceJutsu": 0.12
+  },
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/oboro/parado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "andar": {
+      "imagem": "assets/characters/oboro/andar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque1": {
+      "imagem": "assets/characters/oboro/ataque1.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "ataque2": {
+      "imagem": "assets/characters/oboro/ataque2.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "jutsu": {
+      "imagem": "assets/characters/oboro/jutsu.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "defesa": {
+      "imagem": "assets/characters/oboro/defesa.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "dano": {
+      "imagem": "assets/characters/oboro/dano.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "caido": {
+      "imagem": "assets/characters/oboro/caido.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "levantando": {
+      "imagem": "assets/characters/oboro/levantando.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pulo": {
+      "imagem": "assets/characters/oboro/pulo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pouso": {
+      "imagem": "assets/characters/oboro/pouso.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ko": {
+      "imagem": "assets/characters/oboro/ko.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "rajada_kunai": {
+      "imagem": "assets/characters/oboro/rajada_kunai.png",
+      "larguraQuadro": 384,
+      "alturaQuadro": 160
+    },
+    "investida_kunai": {
+      "imagem": "assets/characters/oboro/investida_kunai.png",
+      "larguraQuadro": 352,
+      "alturaQuadro": 160
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": true
+    },
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "0": 33,
+        "1": 33,
+        "2": 67,
+        "3": 17,
+        "4": 33
+      }
+    },
+    "ataque2": {
+      "folha": "ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "0": 33,
+        "1": 33,
+        "2": 50,
+        "3": 33,
+        "4": 17,
+        "5": 33,
+        "6": 50
+      }
+    },
+    "jutsu": {
+      "folha": "jutsu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "0": 33,
+        "1": 33,
+        "2": 33,
+        "3": 67,
+        "4": 50
+      }
+    },
+    "defesa": {
+      "folha": "defesa",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "caido": {
+      "folha": "caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "levantando": {
+      "folha": "levantando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "pulo": {
+      "folha": "pulo",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 8,
+      "repetir": false,
+      "segurar": {
+        "0": 63
+      }
+    },
+    "pouso": {
+      "folha": "pouso",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "ko": {
+      "folha": "ko",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "rajada_kunai": {
+      "folha": "rajada_kunai",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "investida_kunai": {
+      "folha": "investida_kunai",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false
+    }
+  },
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.5,
+    "origemY": 0.96875,
+    "olhaEsquerda": false
+  }
+}

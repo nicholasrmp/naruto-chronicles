@@ -1,0 +1,52 @@
+# Naruto Chronicles — o que NÃO vai para o GitHub.
+# O repositório guarda o jogo que roda (index.html, src/, data/, assets/, vendor/),
+# o servidor de salas, os documentos e as ferramentas próprias.
+# Material de trabalho e repositórios de terceiros ficam só no disco.
+
+# --- Material de trabalho (folhas brutas do ChatGPT, esboços, capturas): ~3,3 GB
+/efeitos personagens/
+/efeitos cenarios/
+/vfx sprite sheets/
+
+# --- Versões antigas guardadas (regra do projeto: nunca apagar do disco): ~250 MB
+_antigo/
+_antigo_*
+
+# --- Gravações das páginas de revisão: ~4 GB. Só os registros em texto entram.
+/docs/revisao_jutsus/**
+!/docs/revisao_jutsus/**/
+!/docs/revisao_jutsus/**/*.md
+
+# --- Repositórios de terceiros clonados em tools/ (cada um tem o próprio git)
+/tools/_repos_sons/
+/tools/_ntsd_sons_extraidos/
+/tools/gizpix/
+/tools/gizvfx/
+/tools/phaserjs-oakwoods/
+/tools/pixel-cutscene/
+/tools/pixelfx/
+/tools/pixellab-pip/
+/tools/spritecast/
+/tools/skills_externas/
+
+# --- Rascunhos pesados das ferramentas próprias
+/tools/personagens/skins/trabalho/
+/tools/personagens/propostas/
+
+# --- Segredos e configuração local (nunca versionar)
+.env
+.env.*
+.dev.vars
+*.pem
+*.key
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+.wrangler/
+
+# --- Lixo de sistema e de linguagem
+__pycache__/
+*.pyc
+node_modules/
+Thumbs.db
+desktop.ini
+.DS_Store

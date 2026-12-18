@@ -1,0 +1,15 @@
+{
+ "parado": "postura de prontidão: espada gigante apoiada no ombro direito, mão esquerda em selo de dois dedos, respirando (laço)",
+ "andar": "anda para a direita mantendo a guarda (laço)",
+ "defesa": "crava a espada na frente do corpo como escudo",
+ "dano": "leva um golpe: recua, cambaleia e começa a se recompor",
+ "caido": "é derrubado: voa para trás e cai de costas, cabeça à esquerda (a altura do voo vem do jogo; cada quadro fica apoiado na base)",
+ "ko": "nocauteado: deitado de costas, parado",
+ "levantando": "levanta do chão e volta à guarda",
+ "pulo": "no ar: sobe esticado, encolhe os joelhos no alto e estica as pernas para pousar (a altura vem do jogo)",
+ "pouso": "toca o chão com os joelhos dobrados (1 quadro, a guarda agachada) antes de voltar à guarda",
+ "ataque1": "corte horizontal com a espada gigante: arma atrás, varre à frente na altura da cintura até a lâmina apontar para a frente, segura, volta ao ombro",
+ "ataque2": "corte ascendente: espada baixa atrás, sobe em diagonal até acima da cabeça, segura, volta",
+ "ataque3": "golpe do carrasco: ergue a espada acima da cabeça e desce à frente até o chão, segura, volta (derruba)",
+ "jutsu": "jutsu de água: selos com a mão esquerda e palma estendida à frente (o efeito é do jogo)"
+}

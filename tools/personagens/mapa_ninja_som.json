@@ -1,0 +1,416 @@
+{
+ "_sobre": "ninja_som (2026-12-14, Frente 1): guarda do ChatGPT (efeitos personagens/422_guarda_ninja_som_gpt.png, reduzida a 92 px agachado) + PixMiniMax a partir dela. Quadros em assets/characters/ninja_som/_referencia/quadros (<anim>_0 = guarda de entrada). Montar: python tools/personagens/montar_soltos.py ninja_som --json | grito: gritoM_3..7 com a máscara pintada sobre a boca (pedido do usuário 2026-12-14: ele usa máscara).",
+ "_quadro": {
+  "largura": 160,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 80,
+  "peBruto": 124,
+  "semCor": [
+   [
+    188,
+    188,
+    188,
+    255,
+    255,
+    255
+   ]
+  ]
+ },
+ "parado": {
+  "quadros": [
+   [
+    "guarda",
+    0
+   ],
+   [
+    "guarda",
+    1
+   ],
+   [
+    "guarda",
+    2
+   ],
+   [
+    "guarda",
+    3
+   ]
+  ],
+  "fps": 5,
+  "repetir": true
+ },
+ "andar": {
+  "quadros": [
+   [
+    "andar",
+    1
+   ],
+   [
+    "andar",
+    2
+   ],
+   [
+    "andar",
+    3
+   ],
+   [
+    "andar",
+    4
+   ],
+   [
+    "andar",
+    5
+   ],
+   [
+    "andar",
+    6
+   ],
+   [
+    "andar",
+    7
+   ],
+   [
+    "andar",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": true
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "ataque1L",
+    1
+   ],
+   [
+    "ataque1L",
+    2
+   ],
+   [
+    "ataque1L",
+    4
+   ],
+   [
+    "ataque1L",
+    5
+   ],
+   [
+    "ataque1L",
+    6
+   ],
+   [
+    "ataque1L",
+    7
+   ],
+   [
+    "ataque1L",
+    8
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "segurar": {
+   "2": 60
+  }
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "ataque2L",
+    1
+   ],
+   [
+    "ataque2L",
+    2
+   ],
+   [
+    "ataque2L",
+    3
+   ],
+   [
+    "ataque2L",
+    4
+   ],
+   [
+    "ataque2L",
+    5
+   ],
+   [
+    "ataque2L",
+    6
+   ],
+   [
+    "ataque2L",
+    7
+   ],
+   [
+    "ataque2L",
+    8
+   ]
+  ],
+  "fps": 16,
+  "repetir": false
+ },
+ "jutsu": {
+  "quadros": [
+   [
+    "gritoM",
+    1
+   ],
+   [
+    "gritoM",
+    2
+   ],
+   [
+    "gritoM",
+    3
+   ],
+   [
+    "gritoM",
+    4
+   ],
+   [
+    "gritoM",
+    5
+   ],
+   [
+    "gritoM",
+    6
+   ],
+   [
+    "gritoM",
+    7
+   ],
+   [
+    "gritoM",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false
+ },
+ "grito_sonoro": {
+  "quadros": [
+   [
+    "gritoM",
+    1
+   ],
+   [
+    "gritoM",
+    2
+   ],
+   [
+    "gritoM",
+    3
+   ],
+   [
+    "gritoM",
+    4
+   ],
+   [
+    "gritoM",
+    5
+   ],
+   [
+    "gritoM",
+    6
+   ],
+   [
+    "gritoM",
+    7
+   ],
+   [
+    "gritoM",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false
+ },
+ "kunai_zigue": {
+  "quadros": [
+   [
+    "zigueL",
+    1
+   ],
+   [
+    "zigueL",
+    3
+   ],
+   [
+    "zigueL",
+    4
+   ],
+   [
+    "zigueL",
+    5
+   ],
+   [
+    "zigueL",
+    7
+   ],
+   [
+    "zigueL",
+    8
+   ],
+   [
+    "zigueL",
+    9
+   ],
+   [
+    "zigueL",
+    10
+   ],
+   [
+    "zigueL",
+    11
+   ],
+   [
+    "zigueL",
+    12
+   ]
+  ],
+  "fps": 16,
+  "repetir": false
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "defesa",
+    3
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "dano": {
+  "quadros": [
+   [
+    "dano",
+    2
+   ],
+   [
+    "dano",
+    3
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "caido": {
+  "quadros": [
+   [
+    "caido",
+    2
+   ],
+   [
+    "caido",
+    3
+   ],
+   [
+    "caido",
+    4
+   ],
+   [
+    "caido",
+    5
+   ],
+   [
+    "caido",
+    6
+   ],
+   [
+    "caido",
+    7
+   ],
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "levantando",
+    1
+   ],
+   [
+    "levantando",
+    2
+   ],
+   [
+    "levantando",
+    3
+   ],
+   [
+    "levantando",
+    4
+   ],
+   [
+    "levantando",
+    5
+   ],
+   [
+    "levantando",
+    6
+   ],
+   [
+    "levantando",
+    7
+   ],
+   [
+    "levantando",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "pulo",
+    2
+   ],
+   [
+    "pulo",
+    3
+   ],
+   [
+    "pulo",
+    4
+   ],
+   [
+    "pulo",
+    5
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "pouso": {
+  "quadros": [
+   [
+    "pulo",
+    7
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "ko": {
+  "quadros": [
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ }
+}

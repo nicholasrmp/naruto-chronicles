@@ -1,0 +1,1022 @@
+{
+  "_quadro": {
+    "largura": 160,
+    "altura": 128,
+    "chao": 124,
+    "centroBruto": 80,
+    "peBruto": 124,
+    "semCor": [
+      [
+        246,
+        246,
+        246,
+        255,
+        255,
+        255
+      ]
+    ]
+  },
+  "parado": {
+    "quadros": [
+      [
+        "guarda",
+        0
+      ],
+      [
+        "guarda",
+        1
+      ],
+      [
+        "guarda",
+        2
+      ],
+      [
+        "guarda",
+        3
+      ]
+    ],
+    "fps": 5,
+    "repetir": true
+  },
+  "andar": {
+    "quadros": [
+      [
+        "andar",
+        1
+      ],
+      [
+        "andar",
+        2
+      ],
+      [
+        "andar",
+        3
+      ],
+      [
+        "andar",
+        4
+      ],
+      [
+        "andar",
+        5
+      ],
+      [
+        "andar",
+        6
+      ],
+      [
+        "andar",
+        7
+      ],
+      [
+        "andar",
+        8
+      ]
+    ],
+    "fps": 10,
+    "repetir": true
+  },
+  "correr": {
+    "quadros": [
+      [
+        "correr",
+        2
+      ],
+      [
+        "correr",
+        3
+      ],
+      [
+        "correr",
+        4
+      ],
+      [
+        "correr",
+        5
+      ],
+      [
+        "correr",
+        6
+      ],
+      [
+        "correr",
+        7
+      ],
+      [
+        "correr",
+        8
+      ]
+    ],
+    "fps": 14,
+    "repetir": true
+  },
+  "pulo": {
+    "quadros": [
+      [
+        "pulo",
+        3
+      ],
+      [
+        "pulo",
+        4
+      ],
+      [
+        "pulo",
+        5
+      ],
+      [
+        "pulo",
+        6
+      ],
+      [
+        "pulo",
+        7
+      ]
+    ],
+    "fps": 12,
+    "repetir": false,
+    "chao": "por_quadro"
+  },
+  "pouso": {
+    "quadros": [
+      [
+        "pulo",
+        2
+      ]
+    ],
+    "fps": 10,
+    "repetir": false
+  },
+  "aereo": {
+    "quadros": [
+      [
+        "aereoB",
+        4
+      ],
+      [
+        "aereoB",
+        5
+      ],
+      [
+        "aereoB",
+        6
+      ],
+      [
+        "aereoB",
+        7
+      ],
+      [
+        "aereoB",
+        8
+      ]
+    ],
+    "fps": 14,
+    "repetir": false,
+    "chao": "por_quadro",
+    "segurar": {
+      "2": 60
+    }
+  },
+  "ataque1": {
+    "quadros": [
+      [
+        "ataque1",
+        2
+      ],
+      [
+        "ataque1",
+        3
+      ],
+      [
+        "ataque1",
+        4
+      ],
+      [
+        "ataque1",
+        5
+      ],
+      [
+        "ataque1",
+        7
+      ],
+      [
+        "ataque1",
+        8
+      ]
+    ],
+    "fps": 20,
+    "repetir": false,
+    "segurar": {
+      "3": 50
+    }
+  },
+  "ataque2": {
+    "quadros": [
+      [
+        "ataque2",
+        2
+      ],
+      [
+        "ataque2",
+        3
+      ],
+      [
+        "ataque2",
+        4
+      ],
+      [
+        "ataque2",
+        6
+      ],
+      [
+        "ataque2",
+        7
+      ],
+      [
+        "ataque2",
+        8
+      ]
+    ],
+    "fps": 20,
+    "repetir": false,
+    "segurar": {
+      "2": 50
+    }
+  },
+  "ataque3": {
+    "quadros": [
+      [
+        "ataque3B",
+        1
+      ],
+      [
+        "ataque3B",
+        2
+      ],
+      [
+        "ataque3B",
+        3
+      ],
+      [
+        "ataque3B",
+        4
+      ],
+      [
+        "ataque3B",
+        5
+      ],
+      [
+        "ataque3B",
+        6
+      ],
+      [
+        "ataque3B",
+        7
+      ]
+    ],
+    "fps": 17,
+    "repetir": false,
+    "segurar": {
+      "3": 90
+    }
+  },
+  "corrida_ataque": {
+    "quadros": [
+      [
+        "corrida_ataqueB",
+        1
+      ],
+      [
+        "corrida_ataqueB",
+        2
+      ],
+      [
+        "corrida_ataqueB",
+        3
+      ],
+      [
+        "corrida_ataqueB",
+        4
+      ],
+      [
+        "corrida_ataqueB",
+        5
+      ],
+      [
+        "corrida_ataqueB",
+        6
+      ],
+      [
+        "corrida_ataqueB",
+        7
+      ]
+    ],
+    "fps": 17,
+    "repetir": false,
+    "segurar": {
+      "3": 80
+    }
+  },
+  "jutsu": {
+    "quadros": [
+      [
+        "jutsu",
+        1
+      ],
+      [
+        "jutsu",
+        2
+      ],
+      [
+        "jutsu",
+        3
+      ],
+      [
+        "jutsu",
+        4
+      ],
+      [
+        "jutsu",
+        5
+      ],
+      [
+        "jutsu",
+        6
+      ],
+      [
+        "jutsu",
+        7
+      ],
+      [
+        "jutsu",
+        8
+      ]
+    ],
+    "fps": 13,
+    "repetir": false,
+    "segurar": {
+      "7": 150
+    }
+  },
+  "defesa": {
+    "quadros": [
+      [
+        "defesa",
+        4
+      ]
+    ],
+    "fps": 10,
+    "repetir": false
+  },
+  "dano": {
+    "quadros": [
+      [
+        "dano",
+        2
+      ]
+    ],
+    "fps": 10,
+    "repetir": false
+  },
+  "caido": {
+    "quadros": [
+      [
+        "caido",
+        2
+      ],
+      [
+        "caido",
+        3
+      ],
+      [
+        "caido",
+        4
+      ],
+      [
+        "caido",
+        5
+      ],
+      [
+        "caido",
+        6
+      ],
+      [
+        "caido",
+        7
+      ],
+      [
+        "caido",
+        8
+      ]
+    ],
+    "fps": 12,
+    "repetir": false,
+    "chao": "por_quadro"
+  },
+  "levantando": {
+    "quadros": [
+      [
+        "levantando",
+        1
+      ],
+      [
+        "levantando",
+        2
+      ],
+      [
+        "levantando",
+        3
+      ],
+      [
+        "levantando",
+        4
+      ],
+      [
+        "levantando",
+        5
+      ],
+      [
+        "levantando",
+        6
+      ],
+      [
+        "levantando",
+        7
+      ],
+      [
+        "levantando",
+        8
+      ]
+    ],
+    "fps": 13,
+    "repetir": false,
+    "chao": "por_quadro"
+  },
+  "ko": {
+    "quadros": [
+      [
+        "ko",
+        8
+      ]
+    ],
+    "fps": 1,
+    "repetir": false,
+    "chao": "por_quadro"
+  },
+  "carregar": {
+    "quadros": [
+      [
+        "carregar",
+        1
+      ],
+      [
+        "carregar",
+        2
+      ],
+      [
+        "carregar",
+        3
+      ],
+      [
+        "carregar",
+        4
+      ],
+      [
+        "carregar",
+        3
+      ],
+      [
+        "carregar",
+        2
+      ]
+    ],
+    "fps": 8,
+    "repetir": true
+  },
+  "vitoria": {
+    "quadros": [
+      [
+        "vitoria",
+        2
+      ],
+      [
+        "vitoria",
+        3
+      ],
+      [
+        "vitoria",
+        4
+      ],
+      [
+        "vitoria",
+        5
+      ],
+      [
+        "vitoria",
+        6
+      ],
+      [
+        "vitoria",
+        7
+      ],
+      [
+        "vitoria",
+        8
+      ]
+    ],
+    "fps": 8,
+    "repetir": false,
+    "segurar": {
+      "6": 300
+    }
+  },
+  "cortes_bisturi": {
+    "quadros": [
+      [
+        "cortes_bisturiC",
+        1
+      ],
+      [
+        "cortes_bisturiC",
+        2
+      ],
+      [
+        "cortes_bisturiC",
+        3
+      ],
+      [
+        "cortes_bisturiC",
+        2
+      ],
+      [
+        "cortes_bisturiC",
+        7
+      ],
+      [
+        "cortes_bisturiC",
+        8
+      ]
+    ],
+    "fps": 18,
+    "repetir": false,
+    "segurar": {
+      "1": 60,
+      "4": 80
+    }
+  },
+  "corte_cirurgico": {
+    "quadros": [
+      [
+        "corte_cirurgicoC",
+        1
+      ],
+      [
+        "corte_cirurgicoC",
+        2
+      ],
+      [
+        "corte_cirurgicoD",
+        2
+      ],
+      [
+        "corte_cirurgicoD",
+        3
+      ],
+      [
+        "corte_cirurgicoD",
+        5
+      ],
+      [
+        "corte_cirurgicoD",
+        6
+      ],
+      [
+        "corte_cirurgicoD",
+        7
+      ],
+      [
+        "corte_cirurgicoD",
+        8
+      ],
+      [
+        "corte_cirurgicoC",
+        10
+      ],
+      [
+        "corte_cirurgicoC",
+        11
+      ]
+    ],
+    "fps": 16,
+    "repetir": false,
+    "segurar": {
+      "4": 90,
+      "7": 140
+    }
+  },
+  "combo_cirurgico": {
+    "quadros": [
+      [
+        "combo_cirurgicoC",
+        1
+      ],
+      [
+        "combo_cirurgicoC",
+        2
+      ],
+      [
+        "combo_cirurgicoC",
+        4
+      ],
+      [
+        "combo_cirurgicoC",
+        6
+      ],
+      [
+        "combo_cirurgicoC",
+        7
+      ],
+      [
+        "combo_cirurgicoD",
+        1
+      ],
+      [
+        "combo_cirurgicoD",
+        3
+      ],
+      [
+        "combo_cirurgicoD",
+        4
+      ],
+      [
+        "combo_cirurgicoC",
+        12
+      ],
+      [
+        "combo_cirurgicoC",
+        13
+      ],
+      [
+        "combo_cirurgicoC",
+        14
+      ],
+      [
+        "combo_cirurgicoC",
+        15
+      ],
+      [
+        "combo_cirurgicoC",
+        16
+      ]
+    ],
+    "fps": 18,
+    "repetir": false,
+    "segurar": {
+      "2": 50,
+      "4": 50,
+      "6": 50,
+      "10": 130
+    }
+  },
+  "corte_ascendente": {
+    "quadros": [
+      [
+        "corte_ascendenteC",
+        1
+      ],
+      [
+        "corte_ascendenteC",
+        3
+      ],
+      [
+        "corte_ascendenteD",
+        0
+      ],
+      [
+        "corte_ascendenteD",
+        1
+      ],
+      [
+        "corte_ascendenteD",
+        2
+      ],
+      [
+        "corte_ascendenteD",
+        3
+      ],
+      [
+        "corte_ascendenteD",
+        4
+      ],
+      [
+        "corte_ascendenteD",
+        5
+      ],
+      [
+        "corte_ascendenteD",
+        6
+      ],
+      [
+        "corte_ascendenteD",
+        7
+      ],
+      [
+        "corte_ascendenteD",
+        8
+      ]
+    ],
+    "fps": 15,
+    "repetir": false,
+    "chao": "por_quadro",
+    "segurar": {
+      "2": 80,
+      "5": 110
+    }
+  },
+  "ruptura_muscular": {
+    "quadros": [
+      [
+        "ruptura_muscularE",
+        0
+      ],
+      [
+        "ruptura_muscularE",
+        1
+      ],
+      [
+        "ruptura_muscularE",
+        2
+      ],
+      [
+        "ruptura_muscularE",
+        3
+      ],
+      [
+        "ruptura_muscularE",
+        4
+      ],
+      [
+        "ruptura_muscularE",
+        5
+      ],
+      [
+        "ruptura_muscularE",
+        6
+      ],
+      [
+        "ruptura_muscularE",
+        7
+      ],
+      [
+        "ruptura_muscularE",
+        8
+      ]
+    ],
+    "fps": 14,
+    "repetir": false,
+    "largura": 224,
+    "ajusteX": 30,
+    "segurar": {
+      "2": 80,
+      "3": 160
+    },
+    "deslocar": {
+      "1": [
+        -30,
+        0
+      ],
+      "2": [
+        -30,
+        0
+      ],
+      "3": [
+        -30,
+        0
+      ],
+      "4": [
+        -30,
+        0
+      ],
+      "5": [
+        -30,
+        0
+      ],
+      "6": [
+        -30,
+        0
+      ]
+    }
+  },
+  "deslocamento": {
+    "quadros": [
+      [
+        "deslocamento",
+        1
+      ],
+      [
+        "deslocamento",
+        2
+      ],
+      [
+        "deslocamento",
+        3
+      ],
+      [
+        "deslocamento",
+        4
+      ],
+      [
+        "deslocamento",
+        5
+      ],
+      [
+        "deslocamento",
+        6
+      ],
+      [
+        "deslocamento",
+        7
+      ],
+      [
+        "deslocamento",
+        8
+      ]
+    ],
+    "fps": 16,
+    "repetir": false,
+    "centro": "corpo"
+  },
+  "shosen": {
+    "quadros": [
+      [
+        "shosen",
+        1
+      ],
+      [
+        "shosen",
+        2
+      ],
+      [
+        "shosen",
+        3
+      ],
+      [
+        "shosen",
+        4
+      ],
+      [
+        "shosen",
+        5
+      ],
+      [
+        "shosen",
+        6
+      ],
+      [
+        "shosen",
+        7
+      ],
+      [
+        "shosen",
+        8
+      ]
+    ],
+    "fps": 8,
+    "repetir": false,
+    "segurar": {
+      "5": 400
+    }
+  },
+  "nehan_shoja": {
+    "quadros": [
+      [
+        "nehan_shoja",
+        1
+      ],
+      [
+        "nehan_shoja",
+        2
+      ],
+      [
+        "nehan_shoja",
+        3
+      ],
+      [
+        "nehan_shoja",
+        4
+      ],
+      [
+        "nehan_shoja",
+        5
+      ],
+      [
+        "nehan_shoja",
+        6
+      ],
+      [
+        "nehan_shoja",
+        7
+      ],
+      [
+        "nehan_shoja",
+        8
+      ]
+    ],
+    "fps": 8,
+    "repetir": false,
+    "segurar": {
+      "4": 400
+    }
+  },
+  "ranshinsho": {
+    "quadros": [
+      [
+        "ranshinsho",
+        1
+      ],
+      [
+        "ranshinsho",
+        2
+      ],
+      [
+        "ranshinsho",
+        3
+      ],
+      [
+        "ranshinsho",
+        4
+      ],
+      [
+        "ranshinsho",
+        5
+      ],
+      [
+        "ranshinsho",
+        7
+      ],
+      [
+        "ranshinsho",
+        8
+      ],
+      [
+        "ranshinsho",
+        9
+      ],
+      [
+        "ranshinsho",
+        10
+      ],
+      [
+        "ranshinsho",
+        11
+      ],
+      [
+        "ranshinsho",
+        12
+      ],
+      [
+        "ranshinsho",
+        10
+      ],
+      [
+        "ranshinsho",
+        11
+      ],
+      [
+        "ranshinsho",
+        12
+      ],
+      [
+        "ranshinsho",
+        10
+      ],
+      [
+        "ranshinsho",
+        11
+      ],
+      [
+        "ranshinsho",
+        14
+      ],
+      [
+        "ranshinsho",
+        15
+      ],
+      [
+        "ranshinsho",
+        16
+      ]
+    ],
+    "fps": 14,
+    "repetir": false,
+    "segurar": {
+      "3": 200,
+      "4": 500,
+      "10": 60,
+      "13": 60,
+      "16": 450,
+      "17": 350,
+      "18": 300
+    }
+  }
+}

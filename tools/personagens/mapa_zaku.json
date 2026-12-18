@@ -1,0 +1,1032 @@
+{
+ "parado": {
+  "quadros": [
+   [
+    "parado",
+    1
+   ],
+   [
+    "parado",
+    2
+   ],
+   [
+    "parado",
+    3
+   ],
+   [
+    "parado",
+    4
+   ],
+   [
+    "parado",
+    5
+   ],
+   [
+    "parado",
+    6
+   ],
+   [
+    "parado",
+    7
+   ],
+   [
+    "parado",
+    8
+   ]
+  ],
+  "fps": 8,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "andar": {
+  "quadros": [
+   [
+    "andar",
+    1
+   ],
+   [
+    "andar",
+    2
+   ],
+   [
+    "andar",
+    3
+   ],
+   [
+    "andar",
+    4
+   ],
+   [
+    "andar",
+    5
+   ],
+   [
+    "andar",
+    6
+   ],
+   [
+    "andar",
+    7
+   ],
+   [
+    "andar",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "correr": {
+  "quadros": [
+   [
+    "correr",
+    1
+   ],
+   [
+    "correr",
+    2
+   ],
+   [
+    "correr",
+    3
+   ],
+   [
+    "correr",
+    4
+   ],
+   [
+    "correr",
+    5
+   ],
+   [
+    "correr",
+    6
+   ],
+   [
+    "correr",
+    7
+   ],
+   [
+    "correr",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "palma_subida_gpt",
+    1
+   ],
+   [
+    "palma_subida_gpt",
+    2
+   ],
+   [
+    "palma_subida_gpt",
+    3
+   ],
+   [
+    "palma_subida_gpt",
+    4
+   ]
+  ],
+  "fps": 15,
+  "repetir": false,
+  "chao": "fixo",
+  "segurar": {
+   "2": 67
+  },
+  "_nota": "2026-12-07 combo próprio (ChatGPT folha_281_zaku_palma_subida_gpt.png); importado com centroBruto 82 e montado com 88",
+  "ajusteX": 10
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "ataque12_gpt",
+    4
+   ],
+   [
+    "ataque12_gpt",
+    5
+   ],
+   [
+    "ataque12_gpt",
+    6
+   ],
+   [
+    "ataque12_gpt",
+    7
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "fixo",
+  "segurar": {
+   "2": 67
+  },
+  "_nota": "2026-12-07 combo próprio (ChatGPT folha_272_zaku_ataque12_gpt.png); importado com centroBruto 82 e montado com 88",
+  "ajusteX": 10
+ },
+ "ataque3": {
+  "quadros": [
+   [
+    "ataque3_tapa_gpt",
+    1
+   ],
+   [
+    "ataque3_tapa_gpt",
+    2
+   ],
+   [
+    "ataque3_tapa_gpt",
+    3
+   ],
+   [
+    "ataque3_tapa_gpt",
+    4
+   ],
+   [
+    "ataque3_tapa_gpt",
+    5
+   ]
+  ],
+  "fps": 15,
+  "repetir": false,
+  "chao": "fixo",
+  "segurar": {
+   "2": 33
+  },
+  "_nota": "2026-12-07 combo próprio (ChatGPT folha_289_zaku_tapa_chao_gpt.png); importado com centroBruto 82 e montado com 88",
+  "ajusteX": 10
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "defesa",
+    1
+   ],
+   [
+    "defesa",
+    3
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "dano": {
+  "quadros": [
+   [
+    "dano",
+    1
+   ],
+   [
+    "dano",
+    2
+   ],
+   [
+    "dano",
+    3
+   ],
+   [
+    "dano",
+    4
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro",
+  "semVermelho": true
+ },
+ "caido": {
+  "quadros": [
+   [
+    "caido",
+    1
+   ],
+   [
+    "caido",
+    2
+   ],
+   [
+    "caido",
+    3
+   ],
+   [
+    "caido",
+    4
+   ],
+   [
+    "caido",
+    5
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "levantando",
+    1
+   ],
+   [
+    "levantando",
+    2
+   ],
+   [
+    "levantando",
+    3
+   ],
+   [
+    "levantando",
+    4
+   ],
+   [
+    "levantando",
+    5
+   ],
+   [
+    "levantando",
+    6
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "pulo",
+    2
+   ],
+   [
+    "pulo",
+    4
+   ],
+   [
+    "pulo",
+    6
+   ]
+  ],
+  "fps": 8,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "0": 63
+  }
+ },
+ "pouso": {
+  "quadros": [
+   [
+    "pouso",
+    2
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "explosao_pressao": {
+  "quadros": [
+   [
+    "explosao_pressao",
+    1
+   ],
+   [
+    "explosao_pressao",
+    2
+   ],
+   [
+    "explosao_pressao",
+    3
+   ],
+   [
+    "explosao_pressao",
+    4
+   ],
+   [
+    "explosao_pressao",
+    5
+   ],
+   [
+    "explosao_pressao",
+    6
+   ],
+   [
+    "explosao_pressao",
+    7
+   ],
+   [
+    "explosao_pressao",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 384,
+  "altura": 160,
+  "manterSoltos": true
+ },
+ "zankuha": {
+  "quadros": [
+   [
+    "zankuha",
+    1
+   ],
+   [
+    "zankuha",
+    2
+   ],
+   [
+    "zankuha",
+    3
+   ],
+   [
+    "zankuha",
+    4
+   ],
+   [
+    "zankuha",
+    5
+   ],
+   [
+    "zankuha",
+    6
+   ],
+   [
+    "zankuha",
+    7
+   ],
+   [
+    "zankuha",
+    8
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 384,
+  "altura": 160,
+  "manterSoltos": true
+ },
+ "combo_pressao": {
+  "quadros": [
+   [
+    "combo_pressao",
+    1
+   ],
+   [
+    "combo_pressao",
+    2
+   ],
+   [
+    "combo_pressao",
+    3
+   ],
+   [
+    "combo_pressao",
+    4
+   ],
+   [
+    "combo_pressao",
+    5
+   ],
+   [
+    "combo_pressao",
+    6
+   ],
+   [
+    "combo_pressao",
+    7
+   ],
+   [
+    "combo_pressao",
+    8
+   ],
+   [
+    "combo_pressao",
+    9
+   ],
+   [
+    "combo_pressao",
+    10
+   ],
+   [
+    "combo_pressao",
+    11
+   ],
+   [
+    "combo_pressao",
+    12
+   ],
+   [
+    "combo_pressao",
+    13
+   ],
+   [
+    "combo_pressao",
+    14
+   ],
+   [
+    "combo_pressao",
+    15
+   ],
+   [
+    "combo_pressao",
+    16
+   ]
+  ],
+  "fps": 18,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 256,
+  "altura": 160,
+  "manterSoltos": true
+ },
+ "propulsao_ascendente": {
+  "quadros": [
+   [
+    "propulsao_ascendente",
+    1
+   ],
+   [
+    "propulsao_ascendente",
+    2
+   ],
+   [
+    "propulsao_ascendente",
+    3
+   ],
+   [
+    "propulsao_ascendente",
+    4
+   ],
+   [
+    "propulsao_ascendente",
+    5
+   ],
+   [
+    "propulsao_ascendente",
+    6
+   ],
+   [
+    "propulsao_ascendente",
+    7
+   ],
+   [
+    "propulsao_ascendente",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 224,
+  "altura": 160,
+  "manterSoltos": true
+ },
+ "rajada_rasteira": {
+  "quadros": [
+   [
+    "rajada_rasteira",
+    1
+   ],
+   [
+    "rajada_rasteira",
+    2
+   ],
+   [
+    "rajada_rasteira",
+    3
+   ],
+   [
+    "rajada_rasteira",
+    4
+   ],
+   [
+    "rajada_rasteira",
+    5
+   ],
+   [
+    "rajada_rasteira",
+    6
+   ],
+   [
+    "rajada_rasteira",
+    7
+   ],
+   [
+    "rajada_rasteira",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 384,
+  "altura": 160,
+  "manterSoltos": true
+ },
+ "impulso_ar": {
+  "quadros": [
+   [
+    "impulso",
+    6
+   ],
+   [
+    "impulso",
+    7
+   ],
+   [
+    "impulso",
+    8
+   ],
+   [
+    "impulso",
+    9
+   ],
+   [
+    "impulso",
+    10
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 384,
+  "altura": 160,
+  "manterSoltos": true
+ },
+ "impulso_rajada": {
+  "quadros": [
+   [
+    "impulso",
+    11
+   ],
+   [
+    "impulso",
+    12
+   ],
+   [
+    "impulso",
+    3
+   ],
+   [
+    "impulso",
+    4
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 384,
+  "altura": 160,
+  "manterSoltos": true
+ },
+ "bombardeio_aereo": {
+  "quadros": [
+   [
+    "bombardeio_aereo",
+    1
+   ],
+   [
+    "bombardeio_aereo",
+    2
+   ],
+   [
+    "bombardeio_aereo",
+    3
+   ],
+   [
+    "bombardeio_aereo",
+    4
+   ],
+   [
+    "bombardeio_aereo",
+    5
+   ],
+   [
+    "bombardeio_aereo",
+    6
+   ],
+   [
+    "bombardeio_aereo",
+    7
+   ],
+   [
+    "bombardeio_aereo",
+    8
+   ],
+   [
+    "bombardeio_aereo",
+    9
+   ],
+   [
+    "bombardeio_aereo",
+    10
+   ],
+   [
+    "bombardeio_aereo",
+    11
+   ],
+   [
+    "bombardeio_aereo",
+    12
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 384,
+  "altura": 160,
+  "manterSoltos": true
+ },
+ "zankukyokuha": {
+  "quadros": [
+   [
+    "zankukyokuha",
+    1
+   ],
+   [
+    "zankukyokuha",
+    2
+   ],
+   [
+    "zankukyokuha",
+    3
+   ],
+   [
+    "zankukyokuha",
+    4
+   ],
+   [
+    "zankukyokuha",
+    5
+   ],
+   [
+    "zankukyokuha",
+    6
+   ],
+   [
+    "zankukyokuha",
+    7
+   ],
+   [
+    "zankukyokuha",
+    8
+   ],
+   [
+    "zankukyokuha",
+    9
+   ],
+   [
+    "zankukyokuha",
+    10
+   ],
+   [
+    "zankukyokuha",
+    11
+   ],
+   [
+    "zankukyokuha",
+    12
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 384,
+  "altura": 160,
+  "manterSoltos": true
+ },
+ "_antigo_ataque3_rajada_socos": {
+  "quadros": [
+   [
+    "ataque3",
+    1
+   ],
+   [
+    "ataque3",
+    2
+   ],
+   [
+    "ataque3",
+    3
+   ],
+   [
+    "ataque3",
+    4
+   ],
+   [
+    "ataque3",
+    5
+   ],
+   [
+    "ataque3",
+    6
+   ],
+   [
+    "ataque3",
+    7
+   ],
+   [
+    "ataque3",
+    8
+   ]
+  ],
+  "fps": 18,
+  "repetir": false,
+  "chao": "por_quadro",
+  "_correcao_manual": "2026-12-07: na tira montada, os quadros 3-5 olhavam para a esquerda (socavam para trás). Foram espelhados e alinhados pela cabeça com o quadro 2 (dx +27/+24/+32 depois do espelho). Rodar montar_soltos de novo desfaz isso: reaplicar. Tira antiga em assets/characters/zaku/_antigo/ataque3_antes_espelhar_q3-5_2026-12-07.png"
+ },
+ "corrida_ataque": {
+  "chao": "fixo",
+  "repetir": false,
+  "quadros": [
+   [
+    "corrida_ataque_gpt",
+    1
+   ],
+   [
+    "corrida_ataque_gpt",
+    2
+   ],
+   [
+    "corrida_ataque_gpt",
+    3
+   ],
+   [
+    "corrida_ataque_gpt",
+    4
+   ],
+   [
+    "corrida_ataque_gpt",
+    5
+   ]
+  ],
+  "fps": 16,
+  "segurar": {
+   "3": 100
+  },
+  "largura": 192,
+  "_nota": "2026-12-11 refeito (revisão Zaku/Dosu): animação própria do ChatGPT; antes caía em outra animação"
+ },
+ "aereo": {
+  "chao": "por_quadro",
+  "repetir": false,
+  "quadros": [
+   [
+    "aereo_gpt",
+    1
+   ],
+   [
+    "aereo_gpt",
+    2
+   ],
+   [
+    "aereo_gpt",
+    3
+   ],
+   [
+    "aereo_gpt",
+    4
+   ]
+  ],
+  "fps": 14,
+  "segurar": {
+   "2": 100
+  },
+  "largura": 192,
+  "_nota": "2026-12-11 refeito (revisão Zaku/Dosu): animação própria do ChatGPT; antes caía em outra animação"
+ },
+ "bote": {
+  "chao": "fixo",
+  "repetir": false,
+  "quadros": [
+   [
+    "bote_gpt",
+    0
+   ],
+   [
+    "bote_gpt",
+    1
+   ],
+   [
+    "bote_gpt",
+    2
+   ],
+   [
+    "bote_gpt",
+    3
+   ],
+   [
+    "bote_gpt",
+    4
+   ],
+   [
+    "bote_gpt",
+    5
+   ]
+  ],
+  "fps": 16,
+  "segurar": {
+   "4": 100
+  },
+  "largura": 192,
+  "_nota": "2026-12-11 refeito (revisão Zaku/Dosu): animação própria do ChatGPT; antes caía em outra animação"
+ },
+ "giro_baixo": {
+  "chao": "fixo",
+  "repetir": false,
+  "quadros": [
+   [
+    "giro_baixo_gpt",
+    0
+   ],
+   [
+    "giro_baixo_gpt",
+    1
+   ],
+   [
+    "giro_baixo_gpt",
+    2
+   ],
+   [
+    "giro_baixo_gpt",
+    3
+   ],
+   [
+    "giro_baixo_gpt",
+    4
+   ],
+   [
+    "giro_baixo_gpt",
+    5
+   ]
+  ],
+  "fps": 15,
+  "segurar": {
+   "3": 100
+  },
+  "largura": 192,
+  "_nota": "2026-12-11 refeito (revisão Zaku/Dosu): animação própria do ChatGPT; antes caía em outra animação"
+ },
+ "chute_forte": {
+  "chao": "fixo",
+  "repetir": false,
+  "quadros": [
+   [
+    "chute_forte_gpt",
+    0
+   ],
+   [
+    "chute_forte_gpt",
+    1
+   ],
+   [
+    "chute_forte_gpt",
+    2
+   ],
+   [
+    "chute_forte_gpt",
+    3
+   ],
+   [
+    "chute_forte_gpt",
+    4
+   ],
+   [
+    "chute_forte_gpt",
+    5
+   ]
+  ],
+  "fps": 14,
+  "segurar": {
+   "3": 80
+  },
+  "largura": 192,
+  "_nota": "2026-12-11 refeito (revisão Zaku/Dosu): animação própria do ChatGPT; antes caía em outra animação"
+ },
+ "carregar": {
+  "chao": "fixo",
+  "repetir": false,
+  "quadros": [
+   [
+    "carregar_gpt",
+    0
+   ],
+   [
+    "carregar_gpt",
+    1
+   ],
+   [
+    "carregar_gpt",
+    2
+   ]
+  ],
+  "fps": 12,
+  "largura": 192,
+  "_nota": "2026-12-11 refeito (revisão Zaku/Dosu): animação própria do ChatGPT; antes caía em outra animação"
+ },
+ "carregar_laco": {
+  "chao": "fixo",
+  "repetir": true,
+  "quadros": [
+   [
+    "carregar_gpt",
+    2
+   ],
+   [
+    "carregar_gpt",
+    3
+   ]
+  ],
+  "fps": 6,
+  "largura": 192,
+  "_nota": "2026-12-11 refeito (revisão Zaku/Dosu): animação própria do ChatGPT; antes caía em outra animação"
+ },
+ "vitoria": {
+  "chao": "fixo",
+  "repetir": false,
+  "quadros": [
+   [
+    "vitoria_gpt",
+    0
+   ],
+   [
+    "vitoria_gpt",
+    1
+   ],
+   [
+    "vitoria_gpt",
+    2
+   ],
+   [
+    "vitoria_gpt",
+    3
+   ],
+   [
+    "vitoria_gpt",
+    4
+   ],
+   [
+    "vitoria_gpt",
+    5
+   ]
+  ],
+  "fps": 8,
+  "segurar": {
+   "5": 400
+  },
+  "_nota": "2026-12-11 refeito (revisão Zaku/Dosu): animação própria do ChatGPT; antes caía em outra animação"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "parado": "guarda de luta respirando (laço); nas costas a shuriken Fūma gigante de 4 pontas em X (só duas lâminas aparecem atrás do ombro)",
+ "andar": "anda para a direita mantendo a guarda (laço)",
+ "defesa": "bloqueio (pose segurada enquanto defende)",
+ "dano": "leva um golpe: recua, cambaleia e começa a se recompor",
+ "caido": "é derrubado: voa para trás e cai de costas, cabeça à esquerda (a altura do voo vem do jogo; cada quadro fica apoiado na base)",
+ "ko": "nocauteado: deitado de costas, parado",
+ "levantando": "levanta do chão e volta à guarda",
+ "pulo": "no ar: sobe esticado, encolhe os joelhos no alto e estica as pernas para pousar (a altura vem do jogo)",
+ "pouso": "toca o chão agachado (1 quadro) antes de voltar à guarda",
+ "ataque1": "soco direto: recolhe o punho, estende o braço à frente na altura do peito, segura, volta",
+ "ataque2": "chute frontal: joelho sobe, perna estica à frente na altura da barriga, segura, recolhe (derruba)",
+ "jutsu": "tira a shuriken Fūma de 4 pontas das costas, arma o braço para trás segurando a estrela e lança à frente (a shuriken que voa é um projétil do jogo e sai no tique 18, junto com o quadro da mão vazia); termina com a mão aberta à frente, baixando. Sem a estrela nas costas depois do lançamento"
+}

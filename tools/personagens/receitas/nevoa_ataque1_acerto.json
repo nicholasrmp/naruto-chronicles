@@ -1,0 +1,56 @@
+{
+ "base": "assets/characters/ninja_nevoa/_referencia/base_guarda_176.png",
+ "saida": "assets/characters/ninja_nevoa/_referencia/quadros/acerto1_0.png",
+ "apagar": [
+  [
+   98,
+   66,
+   116,
+   95
+  ],
+  [
+   96,
+   69,
+   98,
+   79
+  ]
+ ],
+ "colar": [
+  {
+   "de": "assets/characters/ninja_nevoa/_referencia/quadros/ataque1b_4.png",
+   "ret": [
+    100,
+    75,
+    112,
+    89
+   ],
+   "dx": -2,
+   "dy": 3
+  },
+  {
+   "de": "assets/characters/ninja_nevoa/_referencia/quadros/ataque1b_4.png",
+   "ret": [
+    112,
+    70,
+    160,
+    89
+   ],
+   "dx": -2,
+   "dy": 3
+  }
+ ],
+ "bordear": [
+  [
+   97,
+   85,
+   100,
+   100
+  ],
+  [
+   96,
+   74,
+   114,
+   79
+  ]
+ ]
+}

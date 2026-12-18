@@ -1,0 +1,443 @@
+{
+ "_quadro": {
+  "largura": 160,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 96,
+  "peBruto": 152,
+  "semAmarelo": false,
+  "semVermelho": false
+ },
+ "sharingan_c1": {
+  "quadros": [
+   [
+    "cfsh1",
+    1
+   ],
+   [
+    "cfsh1",
+    2
+   ],
+   [
+    "cfsh1",
+    3
+   ],
+   [
+    "cfsh1",
+    4
+   ],
+   [
+    "cfsh1",
+    5
+   ],
+   [
+    "cfsh1",
+    6
+   ],
+   [
+    "cfsh1",
+    7
+   ]
+  ],
+  "fps": 18,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "5": 60
+  }
+ },
+ "sharingan_c2": {
+  "quadros": [
+   [
+    "cfsh2",
+    1
+   ],
+   [
+    "cfsh2",
+    2
+   ],
+   [
+    "cfsh2L",
+    3
+   ],
+   [
+    "cfsh2",
+    4
+   ],
+   [
+    "cfsh2",
+    6
+   ],
+   [
+    "cfsh2",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "3": 80
+  }
+ },
+ "sharingan_c3": {
+  "quadros": [
+   [
+    "cfsh3",
+    1
+   ],
+   [
+    "cfsh3",
+    2
+   ],
+   [
+    "cfsh3",
+    3
+   ],
+   [
+    "cfsh3",
+    4
+   ],
+   [
+    "cfsh3",
+    5
+   ],
+   [
+    "cfsh3",
+    6
+   ],
+   [
+    "cfsh3",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "3": 70
+  }
+ },
+ "sharingan_c4": {
+  "quadros": [
+   [
+    "cfsh4",
+    1
+   ],
+   [
+    "cfsh4",
+    2
+   ],
+   [
+    "cfsh4",
+    4
+   ],
+   [
+    "cfsh4L",
+    6
+   ],
+   [
+    "cfsh4",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "3": 80
+  }
+ },
+ "sharingan_c5": {
+  "quadros": [
+   [
+    "cfsh5",
+    1
+   ],
+   [
+    "cfsh5",
+    2
+   ],
+   [
+    "cfsh5",
+    3
+   ],
+   [
+    "cfsh5",
+    4
+   ],
+   [
+    "cfsh5L",
+    5
+   ],
+   [
+    "cfsh5L",
+    6
+   ],
+   [
+    "cfsh5",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "4": 60
+  },
+  "altura": 160
+ },
+ "selo1_c1": {
+  "quadros": [
+   [
+    "cfs11",
+    1
+   ],
+   [
+    "cfs11",
+    2
+   ],
+   [
+    "cfs11",
+    3
+   ],
+   [
+    "cfs11",
+    4
+   ],
+   [
+    "cfs11",
+    5
+   ],
+   [
+    "cfs11",
+    6
+   ],
+   [
+    "cfs11",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "4": 70
+  }
+ },
+ "selo1_c2": {
+  "quadros": [
+   [
+    "cfs12",
+    1
+   ],
+   [
+    "cfs12",
+    2
+   ],
+   [
+    "cfs12",
+    3
+   ],
+   [
+    "cfs12",
+    4
+   ],
+   [
+    "cfs12",
+    5
+   ],
+   [
+    "cfs12",
+    6
+   ],
+   [
+    "cfs12",
+    7
+   ]
+  ],
+  "fps": 18,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "5": 60
+  }
+ },
+ "selo1_c3": {
+  "quadros": [
+   [
+    "cfs13",
+    1
+   ],
+   [
+    "cfs13",
+    2
+   ],
+   [
+    "cfs13",
+    3
+   ],
+   [
+    "cfs13",
+    4
+   ],
+   [
+    "cfs13",
+    5
+   ],
+   [
+    "cfs13",
+    6
+   ],
+   [
+    "cfs13",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "3": 70
+  }
+ },
+ "selo1_c4": {
+  "quadros": [
+   [
+    "cfs14",
+    1
+   ],
+   [
+    "cfs14",
+    2
+   ],
+   [
+    "cfs14",
+    3
+   ],
+   [
+    "cfs14",
+    4
+   ],
+   [
+    "cfs14",
+    5
+   ],
+   [
+    "cfs14",
+    6
+   ],
+   [
+    "cfs14",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "3": 70
+  }
+ },
+ "selo1_c5": {
+  "quadros": [
+   [
+    "cfs15",
+    1
+   ],
+   [
+    "cfs15L",
+    4
+   ],
+   [
+    "cfs15",
+    5
+   ],
+   [
+    "cfs15",
+    6
+   ],
+   [
+    "cfs15",
+    7
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "0": 120,
+   "1": 120
+  }
+ },
+ "selo1_c6": {
+  "quadros": [
+   [
+    "cfs16",
+    2
+   ],
+   [
+    "cfs16",
+    3
+   ],
+   [
+    "cfs16",
+    4
+   ],
+   [
+    "cfs16",
+    5
+   ],
+   [
+    "cfs16",
+    6
+   ],
+   [
+    "cfs16",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "1": 80
+  }
+ },
+ "selo1_c7": {
+  "quadros": [
+   [
+    "cfs17",
+    1
+   ],
+   [
+    "cfs17",
+    2
+   ],
+   [
+    "cfs17",
+    3
+   ],
+   [
+    "cfs17",
+    5
+   ],
+   [
+    "cfs17",
+    6
+   ],
+   [
+    "cfs17",
+    7
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "2": 120,
+   "3": 220
+  },
+  "altura": 160
+ }
+}

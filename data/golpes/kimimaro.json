@@ -1,0 +1,1025 @@
+{
+ "id": "kimimaro",
+ "escalaFx": 1,
+ "_nota": "Frente 4, 2026-12-15 (docs/quarteto_som_kimimaro_golpes.md §5). U Tsubaki no Mai (3 cortes), L Teshi Sendan (2 balas de osso), FJ Yanagi no Mai, CJ Karamatsu no Mai (contra-ataque), BJ Lâminas do chão, FK Investida da espada; secreto Sawarabi no Mai. Selo 2: J×7, U2 Tessenka no Mai: Tsuru (chicote de vértebras), secreto 2 Tessenka no Mai: Hana (broca que atravessa a tela). Ossos provisórios em código (TecnicasKimimaro.js).",
+ "atributos": {
+  "vida": 1100,
+  "ataque": 125,
+  "defesa": 26,
+  "velocidade": 112,
+  "chakra": 150,
+  "regenChakra": 6
+ },
+ "golpes": {
+  "ataque1": {
+   "nome": "Palma",
+   "anim": "ataque1",
+   "inicio": 7,
+   "ativo": 7,
+   "recuperacao": 12,
+   "dano": 24,
+   "empurrao": 5,
+   "caixa": {
+    "x": 10,
+    "largura": 48,
+    "profundidade": 22
+   },
+   "proximo": "ataque2",
+   "derruba": false,
+   "rastro": "soco"
+  },
+  "ataque2": {
+   "nome": "Cotovelada de osso",
+   "anim": "ataque2",
+   "inicio": 15,
+   "ativo": 7,
+   "recuperacao": 12,
+   "dano": 28,
+   "empurrao": 6,
+   "caixa": {
+    "x": 8,
+    "largura": 58,
+    "profundidade": 22
+   },
+   "proximo": "ataque3",
+   "derruba": false
+  },
+  "ataque3": {
+   "nome": "Joelhada de osso",
+   "anim": "ataque3",
+   "inicio": 13,
+   "ativo": 7,
+   "recuperacao": 8,
+   "dano": 28,
+   "empurrao": 6,
+   "atordoamento": 24,
+   "caixa": {
+    "x": 8,
+    "largura": 50,
+    "profundidade": 22,
+    "alturaMax": 90
+   },
+   "proximo": "ataque4",
+   "derruba": false,
+   "pausa": 5
+  },
+  "ataque4": {
+   "nome": "Giro dos ombros",
+   "anim": "ataque4",
+   "inicio": 9,
+   "ativo": 12,
+   "recuperacao": 9,
+   "dano": 30,
+   "acertos": 2,
+   "intervaloAcerto": 6,
+   "empurrao": 6,
+   "atordoamento": 26,
+   "caixa": {
+    "x": -34,
+    "largura": 96,
+    "profundidade": 24,
+    "alturaMax": 100
+   },
+   "proximo": "ataque5",
+   "derruba": false,
+   "pausa": 5
+  },
+  "ataque5": {
+   "nome": "Palma dupla",
+   "anim": "ataque5",
+   "inicio": 12,
+   "ativo": 10,
+   "recuperacao": 11,
+   "dano": 44,
+   "derruba": true,
+   "empurrao": 50,
+   "lanca": 200,
+   "caixa": {
+    "x": 8,
+    "largura": 58,
+    "profundidade": 22,
+    "alturaMax": 100
+   },
+   "pausa": 9,
+   "tremor": 0.01,
+   "fxAcerto": "impacto"
+  },
+  "corrida": {
+   "nome": "Estocada de osso",
+   "anim": "corrida_ataque",
+   "inicio": 13,
+   "ativo": 27,
+   "recuperacao": 17,
+   "dano": 40,
+   "derruba": true,
+   "empurrao": 40,
+   "avanco": 24,
+   "caixa": {
+    "x": 10,
+    "largura": 120,
+    "profundidade": 22
+   },
+   "pausa": 7
+  },
+  "especial": {
+   "nome": "Tsubaki no Mai",
+   "anim": "tsubaki",
+   "inicio": 34,
+   "ativo": 30,
+   "recuperacao": 8,
+   "dano": 50,
+   "custoChakra": 20,
+   "cooldown": 5,
+   "acertos": 3,
+   "intervaloAcerto": 12,
+   "parcial": {
+    "dano": 26,
+    "atordoamento": 30
+   },
+   "derruba": true,
+   "empurrao": 40,
+   "lanca": 200,
+   "caixa": {
+    "x": 8,
+    "largura": 80,
+    "profundidade": 24,
+    "alturaMax": 110
+   },
+   "pausa": 7,
+   "tremor": 0.01,
+   "ganhoChakra": 0,
+   "quebraDefesa": false,
+   "superarmadura": true,
+   "fxGolpe": [
+    {
+     "chave": "fx:kimi_corte",
+     "quadro": 34,
+     "x": 40,
+     "y": 52,
+     "escala": 1
+    },
+    {
+     "chave": "fx:kimi_corte",
+     "quadro": 46,
+     "x": 42,
+     "y": 60,
+     "escala": 1
+    },
+    {
+     "chave": "fx:kimi_corte",
+     "quadro": 58,
+     "x": 44,
+     "y": 48,
+     "escala": 1.15
+    }
+   ]
+  },
+  "jutsu": {
+   "nome": "Teshi Sendan",
+   "anim": "jutsu",
+   "inicio": 15,
+   "ativo": 3,
+   "recuperacao": 27,
+   "dano": 22,
+   "tipoDano": "fisico",
+   "custoChakra": 10,
+   "cooldown": 2.5,
+   "empurrao": 8,
+   "pausa": 4,
+   "ganhoChakra": 0,
+   "caixa": null,
+   "derruba": false,
+   "quebraDefesa": false,
+   "projetil": {
+    "forma": "senbon",
+    "cor": "#f1ead6",
+    "raio": 5,
+    "quantidade": 2,
+    "espalhamento": 6,
+    "velocidade": 520,
+    "alcance": 320,
+    "altura": 58,
+    "saidaX": 40,
+    "profundidade": 14,
+    "alturaMax": 60,
+    "rajada": {
+     "quantidade": 2,
+     "intervalo": 15
+    },
+    "sprite": "fx:kimi_bala",
+    "_nota": "2026-12-16: fx:kimi_bala virou bola de osso redonda (Frente 1); a forma senbon com sprite já usa a folha."
+   }
+  },
+  "sequencia": {
+   "nome": "Yanagi no Mai",
+   "anim": "yanagi",
+   "inicio": 17,
+   "ativo": 30,
+   "recuperacao": 28,
+   "dano": 40,
+   "custoChakra": 12,
+   "cooldown": 3.5,
+   "acertos": 2,
+   "intervaloAcerto": 27,
+   "parcial": {
+    "dano": 14,
+    "atordoamento": 26
+   },
+   "derruba": true,
+   "empurrao": 40,
+   "lanca": 180,
+   "caixa": {
+    "x": -56,
+    "largura": 112,
+    "profundidade": 26,
+    "alturaMax": 110
+   },
+   "pausa": 6,
+   "ganhoChakra": 0,
+   "quebraDefesa": false,
+   "superarmadura": true,
+   "_fxGolpe_antigo": [
+    {
+     "chave": "fx:kimi_yanagi",
+     "quadro": 28,
+     "x": 0,
+     "y": 48,
+     "segue": true,
+     "segura": [
+      0,
+      5
+     ],
+     "fecha": false
+    },
+    {
+     "chave": "fx:kimi_espinhos",
+     "quadro": 30,
+     "x": 0,
+     "y": 58,
+     "atras": true,
+     "segue": true,
+     "segura": [
+      1,
+      2
+     ],
+     "soltaEm": 50,
+     "escala": 0.9
+    }
+   ],
+   "_nota_fx": "2026-12-15: a tira yanagi já desenha as lâminas; fx kimi_yanagi/kimi_espinhos tirados (cópia em _fxGolpe_antigo)"
+  },
+  "sequencia_cima": {
+   "nome": "Karamatsu no Mai",
+   "anim": "karamatsu",
+   "inicio": 25,
+   "ativo": 42,
+   "recuperacao": 14,
+   "dano": 36,
+   "custoChakra": 10,
+   "cooldown": 3,
+   "acertos": 3,
+   "intervaloAcerto": 14,
+   "parcial": {
+    "dano": 14,
+    "atordoamento": 26
+   },
+   "derruba": true,
+   "empurrao": 20,
+   "lanca": 280,
+   "caixa": {
+    "x": -60,
+    "largura": 124,
+    "profundidade": 24,
+    "alturaMax": 150
+   },
+   "pausa": 6,
+   "ganhoChakra": 0,
+   "quebraDefesa": false,
+   "superarmadura": true,
+   "_fxGolpe_antigo": [
+    {
+     "chave": "fx:kimi_espinhos",
+     "quadro": 25,
+     "x": 0,
+     "y": 58,
+     "atras": true,
+     "segue": true,
+     "segura": [
+      1,
+      2
+     ],
+     "soltaEm": 50,
+     "escala": 0.9
+    },
+    {
+     "chave": "fx:kimi_espinhos",
+     "quadro": 25,
+     "x": 4,
+     "y": 58,
+     "segue": true,
+     "segura": [
+      1,
+      2
+     ],
+     "soltaEm": 50,
+     "escala": 0.75,
+     "alpha": 0.85
+    }
+   ]
+  },
+  "sequencia_baixo": {
+   "nome": "Lâminas do chão",
+   "anim": "secreto",
+   "inicio": 36,
+   "ativo": 3,
+   "recuperacao": 14,
+   "dano": 0,
+   "tipoDano": "fisico",
+   "custoChakra": 12,
+   "cooldown": 3.5,
+   "ganhoChakra": 0,
+   "caixa": null,
+   "derruba": false,
+   "quebraDefesa": false,
+   "ossosChao": {}
+  },
+  "sequencia_pulo": {
+   "nome": "Investida de osso",
+   "anim": "investida",
+   "inicio": 9,
+   "ativo": 22,
+   "recuperacao": 30,
+   "dano": 42,
+   "custoChakra": 10,
+   "cooldown": 3,
+   "derruba": true,
+   "empurrao": 40,
+   "lanca": 180,
+   "deslizeInicial": {
+    "ate": 9,
+    "distancia": 110,
+    "parar": 18
+   },
+   "caixa": {
+    "x": 10,
+    "largura": 74,
+    "profundidade": 22
+   },
+   "pausa": 7,
+   "paraNoAcerto": true,
+   "ganhoChakra": 0,
+   "acertos": 2,
+   "intervaloAcerto": 18,
+   "parcial": {
+    "dano": 16,
+    "atordoamento": 24
+   }
+  }
+ },
+ "transformacoes": {
+  "selo1": {
+   "nome": "Selo Amaldiçoado nível 1",
+   "passos": [
+    "baixo"
+   ],
+   "comando": "{defesa}+{chakra}, {baixo}",
+   "vidaMaxima": 0.6,
+   "custoChakra": 20,
+   "duracao": 45,
+   "cooldown": 45,
+   "buffs": {
+    "danoFisico": 1.12,
+    "danoJutsu": 1.15,
+    "resistencia": 1.08,
+    "movimento": 1.05,
+    "velAtaque": 1.08
+   },
+   "prefixo": "selo1_",
+   "animEntrada": "selo1_transformar",
+   "quadrosEntrada": 48,
+   "invencivelEntrada": 48,
+   "animSaida": "selo1_fim",
+   "quadrosSaida": 69,
+   "cor": "#6a3fa0",
+   "fx": null,
+   "chakraCheio": false,
+   "dicaFim": "As marcas do selo recuaram",
+   "golpes": {
+    "ataque1": {
+     "base": "ataque1",
+     "nome": "Soco dos nós de osso",
+     "anim": "selo1_c1",
+     "dano": 28,
+     "proximo": "ataque2",
+     "derruba": false,
+     "lanca": null,
+     "inicio": 15,
+     "ativo": 8,
+     "recuperacao": 26,
+     "caixa": {
+      "x": 10,
+      "largura": 66,
+      "profundidade": 22
+     }
+    },
+    "ataque2": {
+     "base": "ataque2",
+     "nome": "Lâmina do antebraço",
+     "anim": "selo1_c2",
+     "dano": 32,
+     "proximo": "ataque3",
+     "derruba": false,
+     "lanca": null,
+     "inicio": 7,
+     "ativo": 8,
+     "recuperacao": 27
+    },
+    "ataque3": {
+     "base": "ataque3",
+     "nome": "Joelhada de osso",
+     "anim": "selo1_c3",
+     "dano": 32,
+     "proximo": "ataque4",
+     "derruba": false,
+     "lanca": null,
+     "inicio": 15,
+     "ativo": 8,
+     "recuperacao": 26
+    },
+    "ataque4": {
+     "base": "ataque4",
+     "nome": "Cotovelada do chifre de osso",
+     "anim": "selo1_c4",
+     "dano": 34,
+     "proximo": "ataque5",
+     "derruba": false,
+     "lanca": null,
+     "inicio": 8,
+     "ativo": 11,
+     "recuperacao": 15
+    },
+    "ataque5": {
+     "base": "ataque2",
+     "nome": "Espinhos do cotovelo",
+     "anim": "selo1_c5",
+     "dano": 32,
+     "proximo": "ataque6",
+     "derruba": false,
+     "lanca": null,
+     "inicio": 7,
+     "ativo": 8,
+     "recuperacao": 23
+    },
+    "ataque6": {
+     "base": "ataque5",
+     "nome": "Explosão de ossos",
+     "anim": "selo1_c6",
+     "dano": 51,
+     "proximo": null,
+     "derruba": true,
+     "lanca": 200,
+     "empurrao": 50,
+     "pausa": 9,
+     "tremor": 0.01,
+     "inicio": 17,
+     "ativo": 30,
+     "recuperacao": 13,
+     "caixa": {
+      "x": -85,
+      "largura": 170,
+      "profundidade": 30,
+      "alturaMax": 120
+     }
+    }
+   },
+   "_nota": "Rodada 2 (2026-12-15, pedido do usuário): forma entre o normal e o Selo 2: as marcas do selo se espalham pela pele, corpo igual. Ativa com Defesa+Chakra, ↓ (o Selo 2 é ↓↓ e pode ser ligado direto do Selo 1). Tiras esperadas: selo1_transformar (48 q), selo1_fim (30 q), selo1_c1..c6 e, se quiser, selo1_parado/andar/correr/... com as marcas; sem elas valem as normais (FALLBACK_ANIM em Lutador.js).",
+   "aura": false,
+   "semDesgaste": true
+  },
+  "selo2": {
+   "nome": "Selo Amaldiçoado 2",
+   "passos": [
+    "baixo",
+    "baixo"
+   ],
+   "comando": "{defesa}+{chakra}, {baixo}, {baixo}",
+   "vidaMaxima": 0.3,
+   "custoChakra": 40,
+   "duracao": 60,
+   "buffs": {
+    "danoFisico": 1.3,
+    "danoJutsu": 1.2,
+    "resistencia": 1.25,
+    "movimento": 1.1,
+    "velAtaque": 1.12
+   },
+   "prefixo": "selo2_",
+   "animEntrada": "transformar",
+   "quadrosEntrada": 72,
+   "invencivelEntrada": 72,
+   "cor": "#9a8f86",
+   "fx": null,
+   "chakraCheio": false,
+   "dicaFim": "O selo se acalmou",
+   "golpes": {
+    "ataque1": {
+     "nome": "Palmas",
+     "anim": "selo2_c1",
+     "inicio": 8,
+     "ativo": 12,
+     "recuperacao": 25,
+     "dano": 30,
+     "acertos": 2,
+     "intervaloAcerto": 7,
+     "empurrao": 5,
+     "caixa": {
+      "x": 10,
+      "largura": 52,
+      "profundidade": 22
+     },
+     "proximo": "ataque2",
+     "derruba": false
+    },
+    "ataque2": {
+     "nome": "Giro da cauda",
+     "anim": "selo2_c2",
+     "inicio": 16,
+     "ativo": 11,
+     "recuperacao": 17,
+     "dano": 32,
+     "empurrao": 6,
+     "atordoamento": 24,
+     "caixa": {
+      "x": -40,
+      "largura": 110,
+      "profundidade": 24,
+      "alturaMax": 80
+     },
+     "proximo": "ataque3",
+     "derruba": false
+    },
+    "ataque3": {
+     "nome": "Encontrão dos espinhos",
+     "anim": "selo2_c3",
+     "inicio": 11,
+     "ativo": 14,
+     "recuperacao": 20,
+     "dano": 36,
+     "empurrao": 8,
+     "atordoamento": 26,
+     "caixa": {
+      "x": -20,
+      "largura": 80,
+      "profundidade": 24,
+      "alturaMax": 110
+     },
+     "proximo": "ataque4",
+     "derruba": false,
+     "pausa": 6
+    },
+    "ataque4": {
+     "nome": "Espada de osso",
+     "anim": "selo2_c4",
+     "inicio": 16,
+     "ativo": 14,
+     "recuperacao": 15,
+     "dano": 34,
+     "acertos": 2,
+     "intervaloAcerto": 8,
+     "empurrao": 6,
+     "atordoamento": 26,
+     "caixa": {
+      "x": 8,
+      "largura": 78,
+      "profundidade": 24,
+      "alturaMax": 110
+     },
+     "proximo": "ataque5",
+     "derruba": false,
+     "fxGolpe": [
+      {
+       "chave": "fx:kimi_corte",
+       "quadro": 16,
+       "x": 44,
+       "y": 56,
+       "escala": 1
+      }
+     ]
+    },
+    "ataque5": {
+     "nome": "Chute giratório",
+     "anim": "selo2_c5",
+     "inicio": 3,
+     "ativo": 20,
+     "recuperacao": 21,
+     "dano": 36,
+     "empurrao": 8,
+     "atordoamento": 28,
+     "caixa": {
+      "x": 4,
+      "largura": 64,
+      "profundidade": 22,
+      "alturaMax": 100
+     },
+     "proximo": "ataque6",
+     "derruba": false,
+     "pausa": 6,
+     "acertos": 2,
+     "intervaloAcerto": 14
+    },
+    "ataque6": {
+     "nome": "Joelhada e cotovelada de osso",
+     "anim": "selo2_c6",
+     "inicio": 11,
+     "ativo": 20,
+     "recuperacao": 22,
+     "dano": 40,
+     "empurrao": 10,
+     "atordoamento": 30,
+     "caixa": {
+      "x": 10,
+      "largura": 86,
+      "profundidade": 22,
+      "alturaMax": 100
+     },
+     "proximo": "ataque7",
+     "derruba": false,
+     "pausa": 7,
+     "acertos": 2,
+     "intervaloAcerto": 16,
+     "parcial": {
+      "dano": 16,
+      "atordoamento": 24
+     }
+    },
+    "ataque7": {
+     "nome": "Golpe de cima",
+     "anim": "selo2_c7",
+     "inicio": 19,
+     "ativo": 7,
+     "recuperacao": 17,
+     "dano": 58,
+     "derruba": true,
+     "empurrao": 40,
+     "lanca": 160,
+     "caixa": {
+      "x": 4,
+      "largura": 74,
+      "profundidade": 28,
+      "alturaMax": 120
+     },
+     "pausa": 10,
+     "tremor": 0.016,
+     "deslizeInicial": {
+      "ate": 18,
+      "distancia": 28
+     },
+     "fxGolpe": [
+      {
+       "chave": "fx:rachadura",
+       "quadro": 21,
+       "x": 34,
+       "y": 0,
+       "escala": 0.9,
+       "ancora": "base"
+      }
+     ]
+    },
+    "corrida": {
+     "nome": "Corte do Selo",
+     "anim": "selo2_corrida_ataque",
+     "inicio": 18,
+     "ativo": 8,
+     "recuperacao": 8,
+     "dano": 46,
+     "derruba": true,
+     "empurrao": 44,
+     "avanco": 30,
+     "caixa": {
+      "x": 10,
+      "largura": 80,
+      "profundidade": 22
+     },
+     "pausa": 8
+    },
+    "especial": {
+     "nome": "Tessenka no Mai: Tsuru",
+     "anim": "selo2_tsuru",
+     "inicio": 81,
+     "ativo": 28,
+     "recuperacao": 13,
+     "dano": 58,
+     "custoChakra": 30,
+     "cooldown": 10,
+     "acertos": 2,
+     "intervaloAcerto": 19,
+     "parcial": {
+      "dano": 24,
+      "atordoamento": 30
+     },
+     "derruba": true,
+     "empurrao": 50,
+     "lanca": 220,
+     "caixa": {
+      "x": 0,
+      "largura": 100,
+      "profundidade": 28,
+      "alturaMax": 110
+     },
+     "pausa": 8,
+     "tremor": 0.012,
+     "ganhoChakra": 0,
+     "quebraDefesa": true,
+     "superarmadura": true
+    },
+    "jutsu": {
+     "base": "jutsu",
+     "anim": "selo2_c6",
+     "inicio": 27,
+     "recuperacao": 26,
+     "dano": 28
+    },
+    "sequencia": {
+     "base": "sequencia",
+     "anim": "selo2_c2",
+     "inicio": 16,
+     "ativo": 12,
+     "recuperacao": 16,
+     "acertos": 3,
+     "fxGolpe": [
+      {
+       "chave": "fx:kimi_yanagi",
+       "quadro": 16,
+       "x": 0,
+       "y": 48,
+       "segue": true,
+       "segura": [
+        0,
+        5
+       ],
+       "fecha": false
+      }
+     ],
+     "intervaloAcerto": 5
+    },
+    "sequencia_cima": {
+     "base": "sequencia_cima",
+     "anim": "selo2_c3",
+     "inicio": 11,
+     "ativo": 14,
+     "recuperacao": 20,
+     "acertos": 2,
+     "intervaloAcerto": 7
+    },
+    "sequencia_baixo": {
+     "base": "sequencia_baixo",
+     "anim": "selo2_c7",
+     "inicio": 19,
+     "recuperacao": 21,
+     "ossosChao": {
+      "quantidade": 7,
+      "dano": 40,
+      "altura": 60
+     }
+    },
+    "sequencia_pulo": {
+     "base": "sequencia_pulo",
+     "anim": "selo2_corrida_ataque",
+     "inicio": 18,
+     "ativo": 10,
+     "recuperacao": 8,
+     "deslizeInicial": {
+      "ate": 10,
+      "distancia": 110,
+      "parar": 14
+     }
+    }
+   },
+   "animSaida": "selo2_fim",
+   "quadrosSaida": 42,
+   "aura": false,
+   "semDesgaste": true,
+   "_nota_limpo": "2026-12-16: aura false (sem brilho cinza nem labaredas) e semDesgaste (as tiras selo2_* não ganham a sujeira/sangue de vida baixa, que sempre aparecia porque o Selo 2 só liga com 30% de vida). Selo 1 igual."
+  }
+ },
+ "secretos": {
+  "sawarabi": {
+   "nome": "Sawarabi no Mai",
+   "passos": [
+    "cima",
+    "baixo",
+    "jutsu"
+   ],
+   "comando": "{defesa}+{chakra}, {cima}, {baixo}, {jutsu}",
+   "secreto": true,
+   "tipo": "golpe",
+   "proibe": [
+    "selo2"
+   ],
+   "custoChakra": 60,
+   "cooldown": 90,
+   "golpe": "sawarabi",
+   "golpes": {
+    "sawarabi": {
+     "nome": "Sawarabi no Mai",
+     "anim": "secreto",
+     "inicio": 36,
+     "ativo": 4,
+     "recuperacao": 56,
+     "dano": 0,
+     "tipoDano": "fisico",
+     "ganhoChakra": 0,
+     "naoCopiavel": true,
+     "superarmadura": true,
+     "caixa": null,
+     "sawarabi": {
+      "dano": 120,
+      "lanca": 330,
+      "sobAlvos": true,
+      "atrasoMax": 36
+     }
+    }
+   }
+  },
+  "hana": {
+   "nome": "Tessenka no Mai: Hana",
+   "passos": [
+    "cima",
+    "cima",
+    "jutsu"
+   ],
+   "comando": "{defesa}+{chakra}, {cima}, {cima}, {jutsu} (no Selo 2)",
+   "secreto": true,
+   "tipo": "golpe",
+   "requer": [
+    "selo2"
+   ],
+   "custoChakra": 60,
+   "cooldown": 90,
+   "golpe": "hana",
+   "golpes": {
+    "hana": {
+     "nome": "Tessenka no Mai: Hana",
+     "anim": "selo2_secreto",
+     "inicio": 60,
+     "ativo": 400,
+     "recuperacao": 18,
+     "dano": 0,
+     "tipoDano": "fisico",
+     "ganhoChakra": 0,
+     "naoCopiavel": true,
+     "superarmadura": true,
+     "avanco": 0,
+     "caixa": null,
+     "tremor": 0.02,
+     "hanaInvestida": {
+      "idas": 3,
+      "velocidade": 11,
+      "rx": 40,
+      "dano": 70,
+      "danoFinal": 120,
+      "lanca": 320,
+      "lacoQuadros": [
+       14,
+       19
+      ]
+     },
+     "_nota": "Rodada 3 (2026-12-16): a broca cresce no próprio sprite (q 0-13 da selo2_secreto); do tique 60 a investida corre o mapa 3 vezes repetindo os quadros 14-19 (lacoQuadros) e virando a cada ida.",
+     "_fxGolpe_antigo": [
+      {
+       "chave": "fx:kimi_broca",
+       "quadro": 12,
+       "x": 48,
+       "y": 52,
+       "escala": 0.9,
+       "segue": true,
+       "segura": [
+        0,
+        3
+       ],
+       "soltaEm": 440,
+       "fecha": false
+      }
+     ]
+    }
+   }
+  }
+ },
+ "ia": {
+  "_nota": "Corpo a corpo de longo alcance: Tsubaki, Yanagi quando cercado, Karamatsu contra quem pula, Teshi Sendan de longe.",
+  "tipo": "agressivo",
+  "reacao": 380,
+  "distancia": 50,
+  "chanceJutsu": 0.2,
+  "chanceDefesa": 0.3,
+  "comboMax": 5,
+  "custoChakra": 0.5,
+  "repertorio": [
+   {
+    "golpe": "especial",
+    "dist": [
+     0,
+     80
+    ],
+    "alinhado": 16,
+    "chance": 0.35,
+    "recarga": 5
+   },
+   {
+    "golpe": "sequencia",
+    "dist": [
+     0,
+     60
+    ],
+    "chance": 0.3,
+    "recarga": 4
+   },
+   {
+    "golpe": "jutsu",
+    "dist": [
+     120,
+     320
+    ],
+    "alinhado": 16,
+    "chance": 0.35,
+    "recarga": 3
+   },
+   {
+    "golpe": "sequencia_pulo",
+    "dist": [
+     60,
+     160
+    ],
+    "alinhado": 14,
+    "chance": 0.3,
+    "recarga": 4
+   },
+   {
+    "golpe": "sequencia_baixo",
+    "dist": [
+     40,
+     180
+    ],
+    "alinhado": 18,
+    "chance": 0.25,
+    "recarga": 4
+   },
+   {
+    "golpe": "sequencia_cima",
+    "dist": [
+     0,
+     60
+    ],
+    "chance": 0.45,
+    "recarga": 3,
+    "condicao": "alvoNoAr"
+   }
+  ]
+ },
+ "comoChefe": {
+  "_nota": "Chefe da fase 17 (campo_ossos). Aos 30% vira o Selo 2 e volta com a vida cheia (`ia.segundaForma`, IAInimigo.js).",
+  "atributos": {
+   "vida": 1500,
+   "chakra": 180,
+   "regenChakra": 10
+  },
+  "ia": {
+   "segundaForma": {
+    "vida": 0.3,
+    "forma": "selo2",
+    "curaTotal": true
+   },
+   "reacao": 360
+  },
+  "golpes": {
+   "especial": {
+    "aviso": {
+     "quadros": 14,
+     "pisca": true
+    }
+   }
+  }
+ },
+ "rastros": {
+  "soco": {
+   "chave": "fx:rastro_soco",
+   "cor": "#f1ead6"
+  },
+  "chute": {
+   "chave": "fx:rastro_chute",
+   "cor": "#f1ead6"
+  },
+  "subida": {
+   "chave": "fx:rastro_subida",
+   "cor": "#f1ead6"
+  },
+  "giro": {
+   "chave": "fx:rastro_giro",
+   "cor": "#f1ead6"
+  }
+ },
+ "_nota_rastros": "2026-12-15 (pedido do usuário via Frente 1: \"VFX único, não azul\"): rastros padrão sem azul, pintados de branco-osso.",
+ "_nota_rodada4": "Frente 4, 2026-12-16: tempos das 7 tiras da rodada 4 (estocada 10q, investida de cotovelo 12q, yanagi 11q, selo1_c4 8q, selo2_c6 12q com 2 acertos, Tsuru 27q com 2 acertos e alcance 100 px; Hana sem mudança).",
+ "_nota_rodada5": "Frente 4, 2026-12-16: tempos da rodada 5 (estocada 12q, yanagi 15q, investida 11q com joelho+soco, combo do Selo 2 com tiras de 14-15q a 22 fps, ~0,7 s por golpe).",
+ "_nota_rodada6": "Frente 4, 2026-12-16: estocada com osso longo (caixa até 130 px), Selo 1 c1 soco com ossos nos nós (15/8/26) e c6 explosão de ossos em volta (17/30/13, caixa dos dois lados)."
+}

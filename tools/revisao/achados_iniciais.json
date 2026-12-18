@@ -1,0 +1,474 @@
+{
+ "_topo": {
+  "naruto": "Cada vídeo é o golpe de verdade dentro do jogo, com os efeitos, contra bonecos de treino (30 quadros por segundo; para 0,7 s no fim antes de recomeçar). <b>15/12/2026:</b> o Naruto foi refeito no estilo novo e os 28 golpes da forma normal foram gravados de novo, sem marcação. Os 10 do Manto da Raposa (k1) ainda mostram a arte antiga e continuam com a sua marcação. <b>15/12/2026, rodada 2:</b> os 17 cards marcados Ajustar foram refeitos e gravados de novo (em verde embaixo de cada um, o que mudou). Marque Bom ou Ajustar e escreva o que quer mudar. Clique no vídeo para ampliar.",
+  "sasuke": "Segunda rodada: todos os vídeos foram regravados. O boneco agora tem o mesmo tamanho em todos os quadros, o fogo sai da boca, os fios, a shuriken e o Chidori saem da mão, e o Shishi Rendan é o golpe completo do exame chūnin. O que mudou aparece em verde embaixo de cada vídeo. Ainda faltam duas folhas novas (olhos da Predição e jorro do Ryūka), que dependem do Chrome. Marque Bom ou Ajustar.",
+  "sakura": "Segunda rodada: o Chute Ascendente virou Kawarimi pelas costas, o Kai virou Chuva de Kunais Explosivas, a Ilusão ficou mais lenta e as manchas da amplificação eram do meu roteiro de gravação (vida baixa), já corrigido. O que mudou aparece em verde embaixo de cada vídeo. Marque Bom ou Ajustar.",
+  "iruka": "Segunda rodada: a Determinação do Professor virou Fūma Shuriken dupla e as kunais da sequência saem da mão. O que mudou aparece em verde embaixo de cada vídeo. Marque Bom ou Ajustar."
+ },
+ "naruto": {
+  "ataque2": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 2
+  },
+  "corrida": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 3,
+   "r": "Corrida nova: braços para trás e tronco inclinado, sem os braços abertos. A cabeça tem o mesmo tamanho da guarda; o que parecia maior era a largura dos braços abertos (93 px, agora 64–78)."
+  },
+  "aereo": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 2
+  },
+  "giro_ar": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 3,
+   "r": "Mortal completo com 12 quadros (antes 3); o golpe dura uma volta inteira."
+  },
+  "aereo_longo": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 3,
+   "r": "Começa da corrida nova (braços para trás, mesmo tamanho da guarda)."
+  },
+  "bote": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 3,
+   "r": "Refeito com 13 quadros: agacha, salta e dá o gancho subindo, depois pousa."
+  },
+  "giro_baixo": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 3,
+   "r": "Rasteira com 12 quadros e efeito novo: um anel de poeira rente ao chão no lugar do rastro azul."
+  },
+  "jutsu": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 3,
+   "r": "Os clones usam a corrida nova (braços para trás)."
+  },
+  "especial": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 4,
+   "r": "Mais lento e com mais quadros: salto de 8 quadros, chute para cima e calcanhar de 11 quadros; o golpe dura 1,6 s (antes 0,85 s). Os clones dão um chute vertical novo que lança o alvo."
+  },
+  "sequencia_baixo": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 3,
+   "r": "Naruko nova no estilo atual, de roupa: pisca e manda beijo (12 quadros), com fumaça na troca e na volta."
+  },
+  "sequencia_pulo": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 3,
+   "r": "Arremesso refeito com 14 quadros: prepara o giro e lança o clone."
+  },
+  "sequencia_cima_pulo": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 3,
+   "r": "Invocação com 14 quadros: selos, morde o polegar e bate a palma no chão."
+  },
+  "sequencia_baixo_pulo": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 3,
+   "r": "Corrida com o Rasengan refeita (8 quadros, palma à frente, outro braço para trás)."
+  },
+  "amp_kyubi": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 5,
+   "r": "Com o Chakra da Kyūbi o combo é J J J J J (soco, soco, chute alto, chute giratório e o Uppercut da Kyūbi, que lança). Agora todos os efeitos dos golpes saem vermelho-laranja enquanto o chakra dura: rastro dos socos e chutes, faíscas, fumaça e poeira."
+  },
+  "k1_transformar": {
+   "ok": "A transformação nasce, chega ao pico e some na ordem certa. Sem problema visto.",
+   "r": "Começo da transformação com o Naruto novo (selo, grito, corpo avermelhando); os quadros do Manto seguem os antigos.",
+   "p": [],
+   "v": 2
+  },
+  "k1_combo": {
+   "p": [],
+   "r": "Combo de 7 golpes (J J J J J J J) com os golpes 4 a 7 NOVOS, feitos a partir da guarda do Manto: garra ascendente, varredura com a cauda girando, empurrão da raposa com as duas garras e o esmagamento no chão, que lança o alvo.",
+   "v": 3
+  },
+  "k1_jutsu": {
+   "p": [
+    "O punho vermelho gigante nasce do meio do tronco, não do braço."
+   ]
+  },
+  "k1_sequencia_baixo": {
+   "p": [
+    "Na varredura de cauda o corpo fica deitado de bruços no chão.",
+    "Na primeira gravação o golpe passava sem acertar: o alcance é bem curto. Regravei com o boneco colado."
+   ]
+  },
+  "k1_sequencia_pulo": {
+   "p": [
+    "Avança voando com o corpo todo na horizontal, o que é proibido."
+   ]
+  },
+  "k1_sequencia_cima_pulo": {
+   "p": [
+    "O tronco fica quase deitado no começo do pulo."
+   ]
+  },
+  "k1_sequencia_baixo_pulo": {
+   "p": [
+    "A espiral dupla do Rasengan fica gigante (mais de 150 px) e esconde o Naruto."
+   ]
+  },
+  "secreto_gamabunta": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 6,
+   "r": "O Naruto faz os selos, morde o polegar e bate a palma no chão (16 quadros); o Gamabunta sai da fumaça logo depois."
+  },
+  "secreto_furia_kyubi": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 4
+  },
+  "ko": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 2
+  },
+  "combo": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 2
+  },
+  "ataque1": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 2
+  },
+  "ataque3": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 2
+  },
+  "sequencia": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 2
+  },
+  "sequencia_cima": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 3,
+   "r": "O clone sai do chão com um uppercut novo de 12 quadros."
+  },
+  "movimento": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 3,
+   "r": "Corrida nova com 12 quadros, braços para trás e do tamanho do personagem parado."
+  },
+  "aereo_soco": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 2
+  },
+  "agarrar_golpe": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 3,
+   "r": "Joelhada refeita com 7 quadros, puxando o alvo."
+  },
+  "carregar_defesa": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 2
+  },
+  "dano_caido": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 2
+  },
+  "vitoria": {
+   "p": [],
+   "ok": "Gravado de novo com o Naruto refeito no estilo novo (15/12/2026): corpo, golpes e quedas com a arte nova. O tempo dos golpes não mudou.",
+   "v": 2
+  }
+ },
+ "sasuke": {
+  "ataque2": {
+   "p": [
+    "No avanço do giro baixo o corpo fica bem inclinado, apoiado na mão. É rasteira, não mergulho, mas fica no limite."
+   ],
+   "r": "Saiu o quadro em que ele ficava deitado sobre a mão: a rasteira agora é feita agachado, em pé. A guarda estava 25% maior que as outras animações; agora o boneco tem o mesmo tamanho em todos os quadros.",
+   "v": 3
+  },
+  "especial": {
+   "p": [
+    "No chute voador do Shishi Rendan o corpo fica bem inclinado, uns 35°, quase deitado."
+   ],
+   "r": "Golpe completo do exame chūnin: chute que lança o inimigo, ele aparece às costas no ar (Kage Buyō), soco, chute alto, soco na barriga e o calcanhar que crava o inimigo no chão. São 5 acertos e o inimigo fica preso no ar o tempo todo. A guarda estava 25% maior que as outras animações; agora o boneco tem o mesmo tamanho em todos os quadros.",
+   "v": 3
+  },
+  "jutsu": {
+   "ok": "A bola de fogo sai da frente do rosto, grande e legível. Sem problema visto.",
+   "r": "Corrigido: o sopro de fogo sai da boca e a bola nasce pequena ali, crescendo só à frente do Sasuke. Não sobra fogo atrás da cabeça nem por cima do corpo.",
+   "v": 6
+  },
+  "sequencia_cima": {
+   "p": [
+    "A shuriken aparece longe da mão.",
+    "Ele volta de cabeça para o alvo, inclinado uns 45°."
+   ],
+   "r": "A shuriken sai da mão, no quadro do arremesso, e cai no mesmo ponto do chão. A guarda estava 25% maior que as outras animações; agora o boneco tem o mesmo tamanho em todos os quadros.",
+   "v": 3
+  },
+  "sequencia_baixo": {
+   "p": [
+    "O fio continua uma linha branca reta de 1 px, sem brilho."
+   ],
+   "r": "Fios de aço redesenhados: dois fios finos com brilho e uma kunai na ponta. Saem da mão e acompanham a mão. A guarda estava 25% maior que as outras animações; agora o boneco tem o mesmo tamanho em todos os quadros.",
+   "v": 3
+  },
+  "amp_sharingan": {
+   "p": [
+    "Nada no boneco mostra que o Sharingan está ligado: só o letreiro no alto da tela."
+   ],
+   "r": "A guarda estava 25% maior que as outras animações; agora o boneco tem o mesmo tamanho em todos os quadros.",
+   "v": 3
+  },
+  "amp_selo1": {
+   "r": "Novo (pedido seu): marcas pretas de chama do anime no rosto, nas mãos e nas pernas, só na pele (nunca na roupa). A entrada mostra as marcas nascendo do pescoço durante o selo de mão. Também na roupa preta. O punho gigante do 1º golpe foi reduzido ao tamanho normal.",
+   "v": 5
+  },
+  "selo2_transformar": {
+   "ok": "Aura roxa, pele cinza e asas aparecem em ordem; as asas são mãos com garras. Sem problema visto.",
+   "r": "A gravação antiga pulava a entrada (era o modo de teste do meu roteiro). Regravei: a marca roxa se espalha e as asas crescem como antes.",
+   "v": 4
+  },
+  "selo2_combo": {
+   "p": [
+    "As asas somem durante o chute e voltam depois: parece que piscam."
+   ],
+   "r": "As asas ficam o combo todo (não piscam mais) e o 4º golpe ganhou animação própria do Selo 2: ele não volta a ser o Sasuke normal no meio.",
+   "v": 3
+  },
+  "selo2_especial": {
+   "p": [
+    "As asas ficam grandes demais no golpe; a mão chega à borda do quadro."
+   ],
+   "v": 3
+  },
+  "selo2_jutsu": {
+   "p": [
+    "A bola roxa sai da frente do peito, não da mão nem da boca."
+   ],
+   "r": "A bola roxa nasce na boca.",
+   "v": 3
+  },
+  "selo2_sequencia_cima": {
+   "p": [
+    "A chuva de fogo é uma faixa de bolas de fogo empilhadas, com borda reta.",
+    "O fogo nasce no chão, na frente dos bonecos, e não das kunais que ele joga."
+   ],
+   "r": "O salto para trás agora para na borda da câmera.",
+   "v": 3
+  },
+  "selo2_sequencia_baixo": {
+   "p": [
+    "A mão gigante fecha, mas não aparece o alvo preso nem um aperto: só o golpe."
+   ],
+   "r": "O acerto passou de 45 para 85 px, igual ao desenho da mão: o boneco a 64 px leva os 3 golpes.",
+   "v": 3
+  },
+  "selo2_sequencia_pulo": {
+   "p": [
+    "É um mergulho com o corpo todo na horizontal, voando de cara para a frente, o que é proibido.",
+    "As asas saem por cima da tela."
+   ],
+   "v": 3
+  },
+  "secreto_predicao": {
+   "p": [
+    "Efeito supremo: a bola de fogo continua igual à do jutsu comum e a aura vermelha atrás dele é discreta."
+   ],
+   "r": "Agora é o Katon: Gōkakyū Supremo. Abre com os olhos do Sharingan e a tela vermelha; o Sasuke inspira, sopra, e uma bola de fogo gigante (~260 px) atravessa a tela acertando todos e queimando. No fim vem uma explosão colossal que derruba, com clarão e tremor. O modo Sharingan de 10 s saiu. Todos os cartões foram regravados com a guarda nova, ereta.",
+   "v": 6
+  },
+  "secreto_eclipse": {
+   "p": [
+    "Efeito supremo: o raio do Chidori Eclipse é uma linha fina, as lâminas de vento nascem no chão e a bola de fogo é pequena."
+   ],
+   "r": "A bola negra nasce na boca.",
+   "v": 3
+  },
+  "combo": {
+   "r": "A guarda estava 25% maior que as outras animações; agora o boneco tem o mesmo tamanho em todos os quadros.",
+   "v": 3
+  },
+  "ataque1": {
+   "r": "A guarda estava 25% maior que as outras animações; agora o boneco tem o mesmo tamanho em todos os quadros.",
+   "v": 3
+  },
+  "ataque4": {
+   "r": "A guarda estava 25% maior que as outras animações; agora o boneco tem o mesmo tamanho em todos os quadros.",
+   "v": 3
+  },
+  "corrida": {
+   "r": "Refeito: o ataque agora sai da própria corrida inclinada e vira um bote de soco reto, baixo e de pé, sem o Sasuke \"crescer\" no meio. Também troquei a guarda (parado): era agachada (62–67 px) e agora é ereta, com 82–85 px, a altura do Naruto e da Sakura. Era ela que fazia o Sasuke parecer menor e mudar de tamanho ao parar.",
+   "v": 5
+  },
+  "aereo": {
+   "r": "A guarda estava 25% maior que as outras animações; agora o boneco tem o mesmo tamanho em todos os quadros.",
+   "v": 3
+  },
+  "contraSharingan": {
+   "r": "A guarda estava 25% maior que as outras animações; agora o boneco tem o mesmo tamanho em todos os quadros.",
+   "v": 3
+  },
+  "movimento": {
+   "r": "A guarda estava 25% maior que as outras animações; agora o boneco tem o mesmo tamanho em todos os quadros.",
+   "v": 3
+  },
+  "carregar_defesa": {
+   "r": "A guarda estava 25% maior que as outras animações; agora o boneco tem o mesmo tamanho em todos os quadros.",
+   "v": 3
+  },
+  "dano_caido": {
+   "r": "A guarda estava 25% maior que as outras animações; agora o boneco tem o mesmo tamanho em todos os quadros.",
+   "v": 3
+  },
+  "vitoria": {
+   "r": "A guarda estava 25% maior que as outras animações; agora o boneco tem o mesmo tamanho em todos os quadros.",
+   "v": 3
+  },
+  "ko": {
+   "r": "A guarda estava 25% maior que as outras animações; agora o boneco tem o mesmo tamanho em todos os quadros.",
+   "v": 3
+  },
+  "ataque3": {
+   "r": "A guarda estava 25% maior que as outras animações; agora o boneco tem o mesmo tamanho em todos os quadros.",
+   "v": 3
+  },
+  "sequencia": {
+   "r": "As bolas de fogo do Hōsenka saem da boca. A guarda estava 25% maior que as outras animações; agora o boneco tem o mesmo tamanho em todos os quadros.",
+   "v": 3
+  },
+  "sequencia_pulo": {
+   "r": "Os quadros do avanço estavam 8% maiores que o primeiro; igualei o tamanho.",
+   "v": 4
+  },
+  "sequencia_cima_pulo": {
+   "r": "Ligado: o jorro de fogo sai da boca e desce até o chão, onde vira a linha de fogo.",
+   "v": 4
+  },
+  "sequencia_baixo_pulo": {
+   "r": "Carga, corrida e estocada do Chidori estavam de 6 a 12% maiores em alguns quadros. Agora o boneco tem o mesmo tamanho do começo ao fim.",
+   "v": 4
+  },
+  "selo2_sequencia_baixo_pulo": {
+   "r": "Mais lento: carga de ~0,7 s, corrida a meia velocidade e estocada de ~0,25 s. O Chidori Negro acompanha a mão.",
+   "v": 3
+  },
+  "selo2_sequencia": {
+   "v": 3
+  },
+  "selo2_sequencia_cima_pulo": {
+   "v": 3
+  },
+  "amp_selo1_fim": {
+   "r": "Novo: quando o Selo 1 acaba, as marcas recolhem para o pescoço.",
+   "v": 5
+  }
+ },
+ "sakura": {
+  "especial": {
+   "ok": "O soco gigante aparece como uma silhueta branca grossa, mas lê bem como golpe especial. Sem problema visto."
+  },
+  "jutsu": {
+   "ok": "O papel-bomba sai da mão e a explosão nasce na frente do punho. Sem problema visto.",
+   "r": "Ligado: as kunais saem da mão estendida, não mais da cintura.",
+   "v": 2
+  },
+  "amp_controle": {
+   "p": [
+    "O boneco fica manchado de cinza e vermelho-escuro: parece machucada ou doente, não chakra controlado."
+   ],
+   "r": "Mais forte: um pilar de chakra verde com pétalas cobre a Sakura na ativação, com tom rosa na tela e os inimigos em câmera lenta por 0,6 s. Depois fica um halo rosa e um anel no chão, e cada soco ou chute racha o chão (rachadura maior e tremor).",
+   "v": 5
+  },
+  "sequencia_cima": {
+   "p": [
+    "Nada sai do pé: o chute não tem rastro nem efeito.",
+    "Na primeira gravação o chute subia no vazio: o alcance é bem curto. Regravei com o boneco colado."
+   ],
+   "r": "Trocado por Kawarimi pelas costas: ela faz o selo, some deixando um tronco e reaparece atrás do inimigo com fumaça, estocando com a kunai.",
+   "v": 3
+  },
+  "sequencia_baixo": {
+   "p": [
+    "A armadilha fica minúscula no chão (uns 6 px) e quase invisível. Nada mostra que está armada.",
+    "O dano zero é de propósito: ela explode só quando alguém pisa."
+   ]
+  },
+  "sequencia_cima_pulo": {
+   "ok": "Sem problema visto.",
+   "r": "Ligado e mais demorado: animação de 2,25 s, alvo desorientado 6 s e preso 5 s, com as pétalas girando por 6 s.",
+   "v": 4
+  },
+  "sequencia_baixo_pulo": {
+   "p": [
+    "O anel azul do Kai fica largo demais (uns 280 px) e sai cortado reto na esquerda."
+   ],
+   "r": "Trocado por Chuva de Kunais Explosivas: ela pula e faz dois arremessos de kunais com selo explosivo, que explodem no chão à frente.",
+   "v": 3
+  }
+ },
+ "iruka": {
+  "aereo": {
+   "p": [
+    "A voadora sai com o corpo quase deitado."
+   ]
+  },
+  "corrida": {
+   "p": [
+    "O tronco fica bem inclinado na corrida, perto do limite."
+   ]
+  },
+  "jutsu": {
+   "ok": "Regravado: a troca só acontece se ele levar um golpe durante os selos. Agora a gravação mostra a troca pela tora. Sem problema visto."
+  },
+  "sequencia": {
+   "p": [
+    "O impacto aparece entre os dois bonecos, não na mão ou no pé dele."
+   ]
+  },
+  "sequencia_baixo_pulo": {
+   "p": [
+    "A barreira é um bloco azul retangular, com bordas retas.",
+    "O dano zero é de propósito: é proteção."
+   ]
+  },
+  "sequencia_cima_pulo": {
+   "ok": "Selos que prendem o boneco (fica cinza). O dano zero é de propósito. Sem problema visto."
+  },
+  "movimento": {
+   "p": [
+    "Dúvida: a cicatriz no nariz quase não aparece de perfil, nem com zoom."
+   ]
+  },
+  "especial": {
+   "r": "Trocado por Fūma Shuriken dupla: ele lança duas shuriken gigantes, uma depois da outra, que atravessam; a segunda derruba.",
+   "v": 3
+  },
+  "sequencia_baixo": {
+   "r": "As kunais saem do braço esticado, nos quadros do arremesso, e não mais da cintura.",
+   "v": 3
+  }
+ }
+}

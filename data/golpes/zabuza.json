@@ -1,0 +1,689 @@
+{
+  "id": "zabuza",
+  "golpes": {
+    "ataque1": {
+      "nome": "Espada Decapitadora",
+      "anim": "ataque1",
+      "inicio": 14,
+      "ativo": 5,
+      "recuperacao": 15,
+      "dano": 30,
+      "empurrao": 14,
+      "pausa": 6,
+      "tremor": 0.006,
+      "caixa": {
+        "x": 10,
+        "largura": 96,
+        "alturaMax": 60
+      },
+      "proximo": "ataque2",
+      "fxGolpe": [
+        {
+          "chave": "fx:corte_espada_grande",
+          "x": 40,
+          "y": 36,
+          "escala": 0.75
+        }
+      ]
+    },
+    "ataque2": {
+      "nome": "Corte ascendente",
+      "anim": "ataque2",
+      "inicio": 12,
+      "ativo": 5,
+      "recuperacao": 15,
+      "dano": 34,
+      "empurrao": 16,
+      "pausa": 6,
+      "tremor": 0.006,
+      "caixa": {
+        "x": 0,
+        "largura": 62,
+        "alturaMax": 130
+      },
+      "proximo": "ataque3"
+    },
+    "ataque3": {
+      "nome": "Golpe do carrasco",
+      "anim": "ataque3",
+      "inicio": 18,
+      "ativo": 6,
+      "recuperacao": 22,
+      "dano": 55,
+      "derruba": true,
+      "empurrao": 40,
+      "pausa": 8,
+      "tremor": 0.012,
+      "caixa": {
+        "x": 6,
+        "largura": 86,
+        "alturaMax": 70
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:corte_espada_grande",
+          "x": 40,
+          "y": 36,
+          "escala": 0.75
+        },
+        {
+          "chave": "fx:cratera",
+          "x": 52,
+          "y": 0,
+          "chao": true,
+          "escala": 0.7
+        }
+      ]
+    },
+    "especial": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "cooldown": 6,
+      "nome": "Guilhotina Demoníaca",
+      "anim": "guilhotina",
+      "inicio": 33,
+      "ativo": 9,
+      "recuperacao": 27,
+      "dano": 70,
+      "custoChakra": 40,
+      "acertos": 2,
+      "intervaloAcerto": 8,
+      "derruba": true,
+      "superarmadura": true,
+      "empurrao": 40,
+      "empurraoParcial": 2,
+      "empurraRadial": true,
+      "pausa": 7,
+      "tremor": 0.014,
+      "parcial": [
+        {
+          "dano": 30
+        }
+      ],
+      "caixa": {
+        "x": -70,
+        "largura": 160,
+        "profundidade": 28,
+        "alturaMax": 90
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:corte_espada_grande",
+          "quadro": 33,
+          "x": 30,
+          "y": 48
+        },
+        {
+          "chave": "fx:cratera",
+          "quadro": 33,
+          "x": 40,
+          "y": 0,
+          "chao": true
+        }
+      ]
+    },
+    "jutsu": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "cooldown": 5,
+      "nome": "Mizu Bunshin",
+      "anim": "mizubunshin",
+      "inicio": 18,
+      "ativo": 4,
+      "recuperacao": 20,
+      "dano": 50,
+      "custoChakra": 30,
+      "derruba": true,
+      "empurrao": 20,
+      "pausa": 5,
+      "tremor": 0.01,
+      "caixa": null,
+      "cloneAgua": {
+        "noAlvo": true,
+        "alcanceBusca": 300,
+        "distancia": 34,
+        "anim": "ataque3",
+        "tinta": 7321855,
+        "alpha": 0.85,
+        "golpe": {
+          "inicio": 18,
+          "ativo": 6,
+          "recuperacao": 20,
+          "dano": 50,
+          "acertos": 1,
+          "derruba": true,
+          "empurrao": 34,
+          "pausa": 7,
+          "tremor": 0.012,
+          "caixa": {
+            "x": 6,
+            "largura": 86,
+            "profundidade": 20,
+            "alturaMax": 80
+          }
+        }
+      }
+    },
+    "sequencia": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "cooldown": 4,
+      "nome": "Combo do Espadachim",
+      "anim": "combo_espadachim",
+      "inicio": 8,
+      "ativo": 54,
+      "recuperacao": 18,
+      "dano": 40,
+      "custoChakra": 15,
+      "acertos": 5,
+      "intervaloAcerto": 12,
+      "derruba": true,
+      "empurrao": 30,
+      "empurraoParcial": 2,
+      "avanco": 40,
+      "pausa": 5,
+      "tremor": 0.01,
+      "parcial": [
+        {
+          "dano": 18
+        },
+        {
+          "dano": 18
+        },
+        {
+          "dano": 18
+        },
+        {
+          "dano": 18
+        }
+      ],
+      "caixa": {
+        "x": 8,
+        "largura": 80,
+        "profundidade": 22,
+        "alturaMax": 90
+      },
+      "temposAcerto": [
+        8,
+        15,
+        30,
+        45,
+        60
+      ],
+      "fxGolpe": [
+        {
+          "chave": "fx:corte_espada_grande",
+          "quadro": 8,
+          "x": 44,
+          "y": 41,
+          "escala": 0.85
+        },
+        {
+          "chave": "fx:corte_espada_grande",
+          "quadro": 15,
+          "x": 44,
+          "y": 41,
+          "escala": 0.85
+        },
+        {
+          "chave": "fx:corte_espada_grande",
+          "quadro": 30,
+          "x": 44,
+          "y": 41,
+          "escala": 0.85
+        },
+        {
+          "chave": "fx:corte_espada_grande",
+          "quadro": 45,
+          "x": 44,
+          "y": 41,
+          "escala": 0.85
+        },
+        {
+          "chave": "fx:corte_espada_grande",
+          "quadro": 60,
+          "x": 44,
+          "y": 41,
+          "escala": 0.85
+        }
+      ]
+    },
+    "sequencia_cima": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "cooldown": 5,
+      "nome": "Corte Ascendente e Queda",
+      "anim": "corte_queda",
+      "inicio": 18,
+      "ativo": 33,
+      "recuperacao": 24,
+      "dano": 55,
+      "custoChakra": 20,
+      "acertos": 2,
+      "intervaloAcerto": 27,
+      "derruba": true,
+      "empurrao": 12,
+      "empurraoParcial": 0,
+      "pausa": 7,
+      "tremor": 0.014,
+      "parcial": [
+        {
+          "dano": 30,
+          "lanca": 380,
+          "derruba": true
+        }
+      ],
+      "caixa": {
+        "x": 0,
+        "largura": 70,
+        "profundidade": 22,
+        "alturaMax": 170
+      },
+      "esmaga": 480,
+      "sobe": 420,
+      "gravidade": 2200,
+      "avanco": 30,
+      "fxGolpe": [
+        {
+          "chave": "fx:cratera",
+          "quando": "pouso",
+          "x": 30,
+          "y": 0,
+          "chao": true
+        }
+      ]
+    },
+    "sequencia_baixo": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "cooldown": 8,
+      "nome": "Suirō no Jutsu",
+      "anim": "suiro",
+      "inicio": 14,
+      "ativo": 6,
+      "recuperacao": 30,
+      "dano": 10,
+      "custoChakra": 30,
+      "empurrao": 0,
+      "pausa": 4,
+      "tremor": 0.006,
+      "status": [
+        {
+          "tipo": "amarrado",
+          "duracao": 5
+        }
+      ],
+      "caixa": null,
+      "prisao": {
+        "alcance": 80,
+        "max": 1
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:prisao_agua",
+          "quadro": 15,
+          "nosPresos": true,
+          "chao": true,
+          "segura": [
+            3,
+            4
+          ],
+          "enquantoStatus": "amarrado"
+        }
+      ]
+    },
+    "sequencia_pulo": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "cooldown": 4,
+      "nome": "Investida do Demônio",
+      "anim": "investida_demonio",
+      "inicio": 12,
+      "ativo": 20,
+      "recuperacao": 14,
+      "dano": 60,
+      "custoChakra": 15,
+      "derruba": true,
+      "empurrao": 34,
+      "avanco": 170,
+      "avancoExato": true,
+      "investida": {
+        "recuperacaoErro": 16,
+        "desliza": 0
+      },
+      "pausa": 8,
+      "tremor": 0.012,
+      "caixa": {
+        "x": 6,
+        "largura": 70,
+        "profundidade": 20,
+        "alturaMax": 80
+      }
+    },
+    "sequencia_cima_pulo": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "cooldown": 6,
+      "nome": "Arremesso da Kubikiribōchō",
+      "anim": "arremesso_espada",
+      "inicio": 14,
+      "ativo": 4,
+      "recuperacao": 24,
+      "dano": 45,
+      "custoChakra": 25,
+      "empurrao": 6,
+      "pausa": 6,
+      "tremor": 0.01,
+      "projetil": {
+        "forma": "bola",
+        "sprite": "fx:espada_girando",
+        "cor": "#9aa8b4",
+        "velocidade": 520,
+        "alcance": 140,
+        "raio": 18,
+        "altura": 40,
+        "profundidade": 18,
+        "alturaMax": 60,
+        "saidaX": 30,
+        "atravessa": true,
+        "volta": {
+          "derruba": true,
+          "empurrao": 26
+        }
+      }
+    },
+    "sequencia_baixo_pulo": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "cooldown": 8,
+      "nome": "Suiton: Daibakufu",
+      "anim": "daibakufu",
+      "inicio": 30,
+      "ativo": 6,
+      "recuperacao": 26,
+      "dano": 65,
+      "custoChakra": 45,
+      "derruba": true,
+      "empurrao": 40,
+      "pausa": 7,
+      "tremor": 0.016,
+      "status": [
+        {
+          "tipo": "molhado",
+          "duracao": 5
+        }
+      ],
+      "projetil": {
+        "forma": "bola",
+        "sprite": "fx:daibakufu",
+        "cor": "#3d7fd0",
+        "velocidade": 260,
+        "alcance": 240,
+        "raio": 52,
+        "altura": 20,
+        "profundidade": 40,
+        "alturaMax": 90,
+        "saidaX": 64,
+        "atravessa": true,
+        "ancora": "base"
+      }
+    }
+  },
+  "amplificacoes": {
+    "kirigakure": {
+      "nome": "Kirigakure no Jutsu",
+      "passos": [],
+      "comando": "{defesa}+{chakra}",
+      "custoChakra": 20,
+      "drenoChakra": 0,
+      "duracao": 30,
+      "cooldown": 40,
+      "marcas": [],
+      "fx": null,
+      "labaredas": false,
+      "buffs": {
+        "danoFisico": 1.2,
+        "movimento": 1.15
+      },
+      "nevoa": {
+        "chave": "fx:nevoa_densa",
+        "alpha": 0.55,
+        "velocidade": 10
+      },
+      "golpes": {
+        "ataque1": {
+          "nome": "Névoa: espada horizontal",
+          "anim": "kirigakure_c1",
+          "inicio": 13,
+          "ativo": 8,
+          "recuperacao": 9,
+          "dano": 28,
+          "empurrao": 5,
+          "caixa": {
+            "x": 10,
+            "largura": 120,
+            "profundidade": 20,
+            "alturaMax": 100
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:corte_espada_grande",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 56,
+              "escala": 0.7
+            }
+          ],
+          "proximo": "ataque2"
+        },
+        "ataque2": {
+          "nome": "Névoa: espada subindo",
+          "anim": "kirigakure_c2",
+          "inicio": 13,
+          "ativo": 8,
+          "recuperacao": 9,
+          "dano": 30,
+          "empurrao": 3,
+          "atordoamento": 34,
+          "caixa": {
+            "x": 10,
+            "largura": 110,
+            "profundidade": 20,
+            "alturaMax": 130
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:corte_espada_grande",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 56,
+              "escala": 0.7
+            }
+          ],
+          "proximo": "ataque3"
+        },
+        "ataque3": {
+          "nome": "Névoa: estocada",
+          "anim": "kirigakure_c3",
+          "inicio": 13,
+          "ativo": 8,
+          "recuperacao": 13,
+          "dano": 30,
+          "empurrao": 6,
+          "caixa": {
+            "x": 10,
+            "largura": 140,
+            "profundidade": 18,
+            "alturaMax": 90
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:corte_espada_grande",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 56,
+              "escala": 0.6
+            }
+          ],
+          "proximo": "ataque4"
+        },
+        "ataque4": {
+          "nome": "Névoa: golpe de cima",
+          "anim": "kirigakure_c4",
+          "inicio": 10,
+          "ativo": 12,
+          "recuperacao": 10,
+          "dano": 34,
+          "empurrao": 5,
+          "pausa": 6,
+          "tremor": 0.01,
+          "caixa": {
+            "x": 10,
+            "largura": 110,
+            "profundidade": 20,
+            "alturaMax": 130
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:corte_espada_grande",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 56,
+              "escala": 0.8
+            }
+          ],
+          "proximo": "ataque5"
+        },
+        "ataque5": {
+          "nome": "Névoa: golpe de cima pesado",
+          "anim": "kirigakure_c5",
+          "inicio": 12,
+          "ativo": 14,
+          "recuperacao": 6,
+          "dano": 62,
+          "derruba": true,
+          "empurrao": 40,
+          "pausa": 12,
+          "tremor": 0.024,
+          "caixa": {
+            "x": 10,
+            "largura": 120,
+            "profundidade": 22,
+            "alturaMax": 140
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:corte_espada_grande",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 56,
+              "escala": 1.0
+            },
+            {
+              "chave": "fx:rachadura",
+              "quando": "acerto",
+              "x": 70,
+              "chao": true,
+              "escala": 0.9
+            }
+          ]
+        }
+      }
+    }
+  },
+  "secretos": {
+    "assassinato_silencioso": {
+      "nome": "Assassinato Silencioso",
+      "passos": [
+        "baixo",
+        "cima",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {baixo}, {cima}, {jutsu}",
+      "secreto": true,
+      "tipo": "golpe",
+      "requer": [
+        "kirigakure"
+      ],
+      "custoChakra": 40,
+      "cooldown": 60,
+      "golpe": "assassinato_silencioso",
+      "golpes": {
+        "assassinato_silencioso": {
+          "provisorio": true,
+          "naoCopiavel": true,
+          "ganhoChakra": 0,
+          "nome": "Assassinato Silencioso",
+          "anim": "ataque1",
+          "animAtraso": 30,
+          "inicio": 44,
+          "ativo": 8,
+          "recuperacao": 22,
+          "dano": 220,
+          "derruba": true,
+          "empurrao": 50,
+          "superarmadura": true,
+          "pausa": 14,
+          "tremor": 0.03,
+          "invencivelAte": 48,
+          "ocultoEntre": [
+            5,
+            44
+          ],
+          "nevoaTela": {
+            "chave": "fx:nevoa_densa",
+            "alpha": 0.85,
+            "velocidade": 16
+          },
+          "escurece": {
+            "alpha": 0.5
+          },
+          "silhuetas": {
+            "quadros": [
+              8,
+              20,
+              32
+            ],
+            "dura": 9,
+            "raio": 58,
+            "alcance": 320
+          },
+          "teleporte": {
+            "alcance": 320,
+            "distancia": 30,
+            "fx": "fx:nevoa"
+          },
+          "caixa": {
+            "x": -40,
+            "largura": 150,
+            "profundidade": 34,
+            "alturaMax": 100
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:corte_assassino",
+              "quadro": 45,
+              "x": 15,
+              "y": 50
+            }
+          ],
+          "corteTela": {
+            "quadro": 45,
+            "cor": 16777215,
+            "alpha": 0.7,
+            "duracao": 70,
+            "fade": 220
+          }
+        }
+      }
+    }
+  }
+}

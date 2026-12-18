@@ -1,0 +1,11 @@
+{
+ "personagem": "1a15cc6f-383e-4205-bdf0-33523b182b59",
+ "nome": "Jiraiya clássico",
+ "origem": "efeitos personagens/56. ref_jiraiya.png -> image_to_pixelart (job 3e9fb063-c6d2-479d-ae7c-5e723103bbdc) -> 4 vistas importadas",
+ "animacoes": {
+  "parado": {
+   "grupo": "6f5bf0b1-2f0f-4909-98a2-cc008cdf1b59",
+   "modo": "skeleton-v3 move guard (east), energy 1.0"
+  }
+ }
+}

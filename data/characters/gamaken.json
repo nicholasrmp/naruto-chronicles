@@ -1,0 +1,123 @@
+{
+  "id": "gamaken",
+  "nome": "Gamaken",
+  "nomeCurto": "Gamaken",
+  "herda": "inimigo_comum",
+  "cor": "#6a4a6e",
+  "descricao": "Sapo espadachim invocado pelo Jiraiya (fica ~10 s no campo e luta). Quadro 236x176; pés em y=172, corpo centrado em x≈95. Entrada e saída: fumaça (fx:jiraiya_gamaken_sapo q0-1 e q6-7, ou a fumaça padrão). Ataque: golpe desce no q2 (ponta do jitte em [119,54], segura até q7) e estocada no q8-9 (ponta em [141,74]). Defesa: escudo erguido q2-5 (segurar q3).",
+  "invocacao": true,
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.4,
+    "origemY": 0.977,
+    "olhaEsquerda": false
+  },
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/gamaken/parado.png",
+      "larguraQuadro": 236,
+      "alturaQuadro": 176
+    },
+    "andar": {
+      "imagem": "assets/characters/gamaken/andar.png",
+      "larguraQuadro": 236,
+      "alturaQuadro": 176
+    },
+    "defesa": {
+      "imagem": "assets/characters/gamaken/defesa.png",
+      "larguraQuadro": 236,
+      "alturaQuadro": 176
+    },
+    "ataque1": {
+      "imagem": "assets/characters/gamaken/ataque1.png",
+      "larguraQuadro": 236,
+      "alturaQuadro": 176
+    },
+    "dano": {
+      "imagem": "assets/characters/gamaken/dano.png",
+      "larguraQuadro": 236,
+      "alturaQuadro": 176
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": true
+    },
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "defesa": {
+      "folha": "defesa",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "3": 250
+      }
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "2": 60
+      }
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 10,
+      "repetir": false
+    }
+  }
+}

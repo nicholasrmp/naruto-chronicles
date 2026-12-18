@@ -1,0 +1,644 @@
+{
+ "personagem": "1cff2e10-f7a3-4bf3-9467-016844d1ae99",
+ "nome": "Naruto classico (Gemini)",
+ "origem": "assets/characters/naruto/_referencia/gemini_4direcoes.webp -> image_to_pixelart (job 0e63f6de-ad8e-4a48-ad0a-754a10127c3d)",
+ "animacoes": {
+  "parado": {
+   "grupo": "a3ed2ffc-663a-4410-ad49-a7f3e2b43639",
+   "pixellab": "parado_guard_forte",
+   "modo": "skeleton-v3 poses (base larga estilo NTSD), escolhida pelo usuário",
+   "quadros": "\"todos\""
+  },
+  "parado_ferido": {
+   "pixellab": "parado_ntsd",
+   "quadros": "\"todos\"",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "andar": {
+   "grupo": "f8c44144-75c3-41e5-bc8a-d69bb7c395c4",
+   "pixellab": "andar_skel",
+   "modo": "pixminimax template_action walking",
+   "quadros": "\"todos\""
+  },
+  "correr": {
+   "grupo": "525c6c8a-ec3a-46b2-b7fb-8a9699191f14",
+   "pixellab": "correr_ninja",
+   "quadros": "[1, 2, 3, 4, 5, 6, 7, 8]",
+   "modo": "pixminimax texto (corrida ninja, braços para trás)"
+  },
+  "pulo": {
+   "grupo": "3605e934-9952-4653-8bf3-b6a0ab85349b",
+   "pixellab": "pulo_pmm",
+   "quadros": "[2, 3, 4, 5, 7]",
+   "modo": "pixminimax texto (pulo no ar com encolhida)"
+  },
+  "ataque1": {
+   "grupo": "1a3c8959-d82d-4322-9456-37cf371b2543",
+   "pixellab": "ataque1_pmm",
+   "quadros": "[[\"p_ataque1_entra\", 1], [\"p_ataque1_entra\", 2], 4, 5, 6, [\"p_ataque1_sai\", 1], [\"p_ataque1_sai\", 2]]",
+   "modo": "pixminimax template_action punch"
+  },
+  "ataque2": {
+   "grupo": "8e70f92f-e32c-4125-bb37-a6b7918123a3",
+   "pixellab": "ataque2_pmm",
+   "quadros": "[1, [\"p_ataque2_golpe\", 3], 4, [\"p_ataque2_4_7\", 1], [\"p_ataque2_4_7\", 2], 7]",
+   "modo": "pixminimax template_action left punch"
+  },
+  "ataque3": {
+   "grupo": "42deae0a-4237-4e47-9097-e1f2a3e22f8b",
+   "pixellab": "ataque3_pmm",
+   "quadros": "[1, 2, 3, 6, 7]",
+   "modo": "pixminimax template_action high kick"
+  },
+  "corrida_ataque": {
+   "grupo": "1313921a-167b-4f6f-a9b2-745cfa6371f7",
+   "pixellab": "corrida_ataque_ombro",
+   "quadros": "[1, 2, 7, 8]",
+   "modo": "pixminimax texto (investida de ombro em voadora)"
+  },
+  "aereo": {
+   "grupo": "4eb23dfc-d17e-49c1-a835-67b4a8749978",
+   "pixellab": "aereo_voadora",
+   "quadros": "[1, [\"p_aereo_estica\", 2], [\"p_aereo_estica\", 3], [\"p_aereo_chute\", 3]]",
+   "modo": "pixminimax texto (voadora diagonal)"
+  },
+  "defesa": {
+   "grupo": "9a0160d4-1c9f-452b-914c-fee951c9658b",
+   "pixellab": "defesa_pmm",
+   "quadros": "[[\"p_defesa_entra\", 1], 1]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "dano": {
+   "grupo": "9e6d8f7c-d554-4dd5-89af-009fdcd8e626",
+   "pixellab": "dano_pmm",
+   "quadros": "[2, 3, 4, 5, 6, 7, 8]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "caido": {
+   "grupo": "e818e84a-2633-4666-b86b-c8ac96b87d0e",
+   "pixellab": "caido_pmm",
+   "quadros": "[2, [\"p_caido_2_3\", 2], 3, 4, 5, 6, 7, 8]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "levantando": {
+   "grupo": "55c6d7c4-44bf-4cc6-913e-9c30da292bfe",
+   "pixellab": "levantando_ponte",
+   "quadros": "[1, 2, 3, 4, 5, 6, 7, 8]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "ko": {
+   "pixellab": "caido_pmm",
+   "quadros": "[8]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "jutsu": {
+   "grupo": "3a8ecf79-9d73-4896-9a25-ab81cf9371d5",
+   "pixellab": "jutsu_selo_c",
+   "quadros": "[[\"p_jutsu_entra\", 1], [\"p_jutsu_entra\", 2], 3, [\"p_jutsu_vivo\", 1], [\"p_jutsu_vivo\", 2], [\"p_jutsu_vivo\", 3], 5]",
+   "modo": "pixminimax texto (selo do Clone das Sombras)"
+  },
+  "especial": {
+   "grupo": "d59bfb19-4eea-4282-b537-09471534f2ba",
+   "pixellab": "especial_calcanhar_a",
+   "quadros": "[1, 2, [\"p_especial_2_3\", 1], [\"p_especial_2_3\", 3], 3, 5, 6, [\"p_especial_6_7\", 2], [\"p_especial_6_7\", 3], 7, 8]",
+   "modo": "pixminimax texto (salto + calcanhar)"
+  },
+  "rasengan": {
+   "grupo": "23c79cf2-5bca-4df6-bdb4-7a256c47c536",
+   "pixellab": "rasengan_c",
+   "quadros": "[[\"rasengan_a\", 2], [\"rasengan_a\", 3], [\"rasengan_c\", 1], [\"rasengan_c\", 2], [\"p_rasengan_c1_c3\", 3], [\"rasengan_c\", 3], [\"rasengan_c\", 5]]",
+   "largura": 192,
+   "modo": "pixminimax texto (agacha + palma); esfera em código"
+  },
+  "carregar": {
+   "grupo": "264d7953-c6cb-4be7-b3dc-a9468a2ffbed",
+   "pixellab": "carregar_selo_b",
+   "quadros": "[[\"rasengan_c\", 1], 1]",
+   "modo": "pixminimax texto (selo de mão, perfil); anel em código"
+  },
+  "recuperar": {
+   "grupo": "2d3632ad-ddea-43e4-bbc2-785ed0012c1f",
+   "pixellab": "recuperar_ponte",
+   "quadros": "[1, 2, [\"p_recuperar_2_3\", 1], 3]",
+   "modo": "pixminimax com quadro inicial (queda no ar) e final (guarda)"
+  },
+  "pouso": {
+   "pixellab": "recuperar_ponte",
+   "quadros": "[6, 7, 8]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "defesa_quebrada": {
+   "pixellab": "defesa_quebrada_a",
+   "quadros": "[1, 2, 3, 4, 5, 6, [\"p_quebrada_6_8\", 2], 8]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "pulo_longo": {
+   "pixellab": "pulo_longo_a",
+   "quadros": "[1, 2, 3, 4, 3, 2]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "frear": {
+   "pixellab": "frear_a",
+   "quadros": "[1, 3, 4]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "dano_costas": {
+   "pixellab": "dano_costas_a",
+   "quadros": "[2, 3, 4, 5, 6, 7]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "caido_frente": {
+   "pixellab": "caido_frente_a",
+   "quadros": "[1, [\"p_caido_frente_1_2\", 1], [\"p_caido_frente_1_2\", 2], 2, 3, 4, 5]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "ko_frente": {
+   "pixellab": "caido_frente_a",
+   "quadros": "[8]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "agarrar": {
+   "grupo": "0d9fd66f-2ffa-476a-918c-4fcfcddb158c",
+   "pixellab": "agarrar_b",
+   "quadros": "[[\"p_agarrar_entra\", 2], [\"p_agarrar_entra\", 3], 1, 2, 3]",
+   "modo": "pixminimax por texto (2026-12-03, rodada final NTSD / correção dos revisores)"
+  },
+  "agarrar_golpe": {
+   "pixellab": "agarrar_golpe_a",
+   "quadros": "[[\"p_agarrar_b3_golpe2\", 1], [\"p_agarrar_b3_golpe2\", 2], 2, 3, 4, 5, 6, 7, 8, [\"p_agarrar_b3_golpe2\", 2], [\"p_agarrar_b3_golpe2\", 1]]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "arremessar": {
+   "pixellab": "arremessar_a",
+   "quadros": "[1, [\"p_arremessar_1_3\", 2], [\"p_arremessar_1_3\", 3], 3, 5, 8]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "agarrado": {
+   "pixellab": "agarrado_a",
+   "quadros": "[1, 2, 3, 4, 3, 2]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "pegar": {
+   "pixellab": "pegar_a",
+   "quadros": "[1, 2, 3, 4]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "carregar_item": {
+   "pixellab": "carregar_item_b",
+   "quadros": "[1, 2, 3, 4, 5, 6, 7, 8]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "arremessar_item": {
+   "pixellab": "arremessar_item_c",
+   "quadros": "[1, 2, 3, 5, 6, 7]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "ataque_arma": {
+   "pixellab": "ataque_arma_c",
+   "quadros": "[[\"p_arma_golpe\", 1], [\"p_arma_golpe\", 2], [\"p_arma_golpe\", 3], 5, 6, 7]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "gancho": {
+   "grupo": "82085598-36a5-4319-bcda-e6ed6f618f94",
+   "pixellab": "gancho_b",
+   "quadros": "[1, 1, 1, 3, [\"p_gancho_cai\", 1], [\"p_gancho_cai\", 2], [\"p_gancho_cai\", 3]]",
+   "modo": "pixminimax por texto (2026-12-03, rodada final NTSD / correção dos revisores)"
+  },
+  "cansado": {
+   "pixellab": "cansado_a",
+   "quadros": "[[\"p_cansado_entra\", 2], [\"p_cansado_entra\", 3], 1, 2, 3, 4]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "vitoria": {
+   "pixellab": "vitoria_a",
+   "quadros": "[1, 2, 4]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "invocar": {
+   "pixellab": "invocar_a",
+   "quadros": "[1, 2, 4, 5, [\"p_invocar_5_6\", 2], [\"p_invocar_5_6\", 3], 6, 8]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "tonto": {
+   "grupo": "99121b9e-4e4a-4874-bed8-2079c4873cb6",
+   "pixellab": "tonto_b",
+   "quadros": "[7, 4, 5, 6, 5, 4]",
+   "modo": "pixminimax por texto (2026-12-03, rodada final NTSD / correção dos revisores)"
+  },
+  "levantando_frente": {
+   "pixellab": "levantando_frente_a",
+   "quadros": "[1, 2, 3, 4, 5, 6, 7, 8]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "arremessar_pesado": {
+   "pixellab": "arremessar_pesado_b",
+   "quadros": "[[\"carregar_item_b\", 8], [\"p_pesado_arco\", 1], [\"p_pesado_arco\", 2], [\"p_pesado_arco\", 4], 6, 7]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "ataque_arma_ar": {
+   "pixellab": "ataque_arma_ar_a",
+   "quadros": "[1, 2, 4]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "arremessar_ar": {
+   "pixellab": "arremessar_ar_a",
+   "quadros": "[2, 4]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "ataque_arma_corrida": {
+   "grupo": "8cddc18c-f1a3-4f24-a607-426f3e90b3cf",
+   "pixellab": "ataque_arma_corrida_a",
+   "quadros": "[3, 4, 5, 7, 8]",
+   "modo": "pixminimax por texto (2026-12-03, rodada final NTSD / correção dos revisores)"
+  },
+  "pulo_parede": {
+   "grupo": "b4419f7e-351f-4801-a011-49f6214a06fe",
+   "pixellab": "pulo_parede_a",
+   "quadros": "[5, 7, 8]",
+   "modo": "pixminimax por texto (2026-12-03, rodada final NTSD / correção dos revisores)"
+  },
+  "montado": {
+   "grupo": "ac7f2ca4-38ff-48d9-b6ed-2382375b891e",
+   "pixellab": "montado_a",
+   "quadros": "[1, 2, 3, 4, 5, 6, 7, 8]",
+   "modo": "pixminimax por texto (2026-12-03, rodada final NTSD / correção dos revisores)"
+  },
+  "rasengan_ajuda": {
+   "grupo": "ca6408a8-2784-472c-b210-58888084b956",
+   "pixellab": "rasengan_ajuda_b",
+   "quadros": "[1, 2, 3, 2]",
+   "modo": "pixminimax por texto (clone que ajuda a formar o Rasengan); a versão rasengan_ajuda_a (grupo e819de9b-f2a5-4fed-bdad-049cda07d359) foi descartada por trazer riscos de movimento nas mãos"
+  },
+  "rasengan_correr": {
+   "pixellab": "rasengan_correr_a",
+   "quadros": "[1, 2, 3, 4, 5, 6, 7, 8]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "ferido_entra": {
+   "pixellab": "p_ferido_entra",
+   "quadros": "[1, 2, 3]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "pulo_longo_ataque": {
+   "pixellab": "pulo_longo_ataque_a",
+   "quadros": "[1, 2, 4, 5, 7, 8]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "arremessar_sai": {
+   "pixellab": "p_arremessar_sai",
+   "quadros": "[1, 2, 3, 4]",
+   "modo": "saída de 'arremessar' até a guarda (ponte pixminimax com quadro inicial e final)"
+  },
+  "arremessar_pesado_sai": {
+   "pixellab": "p_pesado_sai2",
+   "quadros": "[1, 2, 3, 4]",
+   "modo": "saída de 'arremessar_pesado' até a guarda (ponte pixminimax com quadro inicial e final)"
+  },
+  "frear_sai": {
+   "pixellab": "p_frear_sai2",
+   "quadros": "[1, 2, 3, 4]",
+   "modo": "saída de 'frear' até a guarda (ponte pixminimax com quadro inicial e final)"
+  },
+  "pegar_sai": {
+   "pixellab": "p_pegar_sai",
+   "quadros": "[1, 2, 3, 4]",
+   "modo": "saída de 'pegar' até a guarda (ponte pixminimax com quadro inicial e final)"
+  },
+  "carregar_sai": {
+   "pixellab": "p_carregar_sai",
+   "quadros": "[1, 2, 3]",
+   "modo": "saída de 'carregar' até a guarda (ponte pixminimax com quadro inicial e final)"
+  },
+  "cansado_sai": {
+   "pixellab": "p_cansado_sai",
+   "quadros": "[1, 2, 3, 4]",
+   "modo": "saída de 'cansado' até a guarda (ponte pixminimax com quadro inicial e final)"
+  },
+  "jutsu_sai": {
+   "pixellab": "p_jutsu_c5_sai",
+   "quadros": "[2, 3, 4]",
+   "modo": "saída de 'jutsu' até a guarda (ponte pixminimax com quadro inicial e final)"
+  },
+  "rasengan_sai": {
+   "pixellab": "p_rasengan_sai",
+   "quadros": "[1, 2, 3, 4]",
+   "modo": "saída de 'rasengan' até a guarda (ponte pixminimax com quadro inicial e final)"
+  },
+  "especial_sai": {
+   "pixellab": "p_especial_sai",
+   "quadros": "[1, 2, 3, 4]",
+   "modo": "saída de 'especial' até a guarda (ponte pixminimax com quadro inicial e final)"
+  },
+  "corrida_ataque_sai": {
+   "pixellab": "p_corrida_ataque_sai",
+   "quadros": "[1, 2, 3]",
+   "modo": "saída de 'corrida_ataque' até a guarda (ponte pixminimax com quadro inicial e final)"
+  },
+  "ataque_arma_corrida_sai": {
+   "pixellab": "p_arma_corrida_sai",
+   "quadros": "[1, 2, 3, 4]",
+   "modo": "saída de 'ataque_arma_corrida' até a guarda (ponte pixminimax com quadro inicial e final)"
+  },
+  "ataque3_sai": {
+   "pixellab": "p_ataque3_sai",
+   "quadros": "[1, 2, 3, 4]",
+   "modo": "saída de 'ataque3' até a guarda (ponte pixminimax com quadro inicial e final)"
+  },
+  "carregar_item_parado": {
+   "pixellab": "carregar_item_b",
+   "quadros": "[6]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "tonto_sai": {
+   "pixellab": "p_tonto_sai",
+   "quadros": "[2, 3, 4]",
+   "modo": "saída de 'tonto' até a guarda (ponte pixminimax com quadro inicial e final)"
+  },
+  "defesa_quebrada_sai": {
+   "pixellab": "p_quebrada_sai",
+   "quadros": "[1, 2, 3, 4]",
+   "modo": "saída de 'defesa_quebrada' até a guarda (ponte pixminimax com quadro inicial e final)"
+  },
+  "jutsu_curto": {
+   "pixellab": "jutsu_selo_c",
+   "quadros": "[[\"p_jutsu_entra\", 2], 3, [\"p_jutsu_vivo\", 2], 5]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "jutsu_curto_sai": {
+   "pixellab": "p_jutsu_c5_sai",
+   "quadros": "[2, 3, 4]",
+   "modo": "saída de 'jutsu_curto' até a guarda (ponte pixminimax com quadro inicial e final)"
+  },
+  "ataque1_sai": {
+   "pixellab": "p_ataque1_sai",
+   "quadros": "[3, 4]",
+   "modo": "saída de 'ataque1' até a guarda (ponte pixminimax com quadro inicial e final)"
+  },
+  "ataque2_sai": {
+   "pixellab": "p_ataque2_sai",
+   "quadros": "[2, 3, 4]",
+   "modo": "saída de 'ataque2' até a guarda (ponte pixminimax com quadro inicial e final)"
+  },
+  "aereo_soco": {
+   "pixellab": "aereo_soco_a",
+   "quadros": "[1, 2, 3]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "giro_ar": {
+   "pixellab": "giro_ar_a",
+   "quadros": "[1, 1, 1, 1]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "bote": {
+   "pixellab": "bote_a",
+   "quadros": "[1, 2, 3, 4]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "giro_baixo": {
+   "pixellab": "giro_baixo_a",
+   "quadros": "[2, 3, 4, 8]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "fuuma": {
+   "pixellab": "arremessar_item_c",
+   "quadros": "[[\"fuuma_saca_b\", 1], [\"fuuma_saca_b\", 2], [\"fuuma_saca_b\", 3], 3, 5, 6, 7]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "montado_salto": {
+   "pixellab": "montado_salto_a",
+   "quadros": "[1, 2, 3, 4]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "defesa_ar": {
+   "pixellab": "defesa_ar_a",
+   "quadros": "[2, 3]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "arremessado": {
+   "pixellab": "caido_pmm",
+   "quadros": "[2, 2, 2, 2]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "arremessar_giro": {
+   "pixellab": "arremessar_giro_a",
+   "quadros": "[1, 2, 3, 4]",
+   "modo": "pixminimax por texto (animate_character); montagem em tools/personagens/mapa_naruto.json"
+  },
+  "arremessar_giro_sai": {
+   "pixellab": "p_arremessar_sai",
+   "quadros": "[1, 2, 3, 4]",
+   "modo": "saída de 'arremessar_giro' até a guarda (ponte pixminimax com quadro inicial e final)"
+  }
+ },
+ "descartadas": [
+  "parado_template",
+  "parado_guard",
+  "parado_guard_forte (em _antigo/)",
+  "parado_ntsd_b",
+  "parado_ntsd_c (em _antigo/)",
+  "andar_skel",
+  "correr_pmm",
+  "pulo_skel",
+  "ataque3_giro (perna ia para trás)",
+  "corrida_ataque_soco",
+  "aereo_pe",
+  "queda_levanta_skel",
+  "rasengan_a (efeito amarelo embutido)",
+  "carregar_b (parado)",
+  "carregar_a (punhos no quadril; em _antigo/)",
+  "carregar_selo_a (corpo de frente)",
+  "p_ataque2_perfil (veio de frente e com rastro)",
+  "p_fuuma_saca (bastão desenhado na mão, corpo de costas)",
+  "ataque_arma_corrida_c (rastro preto e arco roxo)"
+ ],
+ "reserva": {
+  "jutsu_selo_b": "755034e2-ca12-4deb-8ea7-c955460dabca (mãos juntas + explosão de chakra azul: candidato ao Rasengan/sequencia)",
+  "especial_calcanhar_b": "fe552867-fb1d-4b3f-bc08-a470b877a7c8 (mortal no ar + calcanhar)",
+  "recuperar_mortal": "95a82a4c-d530-43fc-abca-3b18cbb019c5 (mortal para trás a partir de pé)"
+ },
+ "observacao": "As 80 tiras do jogo saem das animações do personagem no PixelLab com o nome do campo \"pixellab\" (quadros emprestados de outra animação aparecem como [\"animação\", índice]). \"pontes\" = animações geradas a partir de um quadro de outra (custom_start_frame/end_frame) e a animação:quadro em que são registradas. Quadros escolhidos e ajustes de montagem: tools/personagens/mapa_naruto.json (este arquivo é regravado a partir dele).",
+ "pontes": {
+  "carregar_item_b": "parado_guard_forte:0",
+  "arremessar_pesado_b": "parado_guard_forte:0",
+  "arremessar_item_c": "parado_guard_forte:0",
+  "ataque_arma_c": "parado_guard_forte:0",
+  "p_pesado_arco": "carregar_item_b:8",
+  "p_pesado_sai2": "arremessar_pesado_b:7",
+  "p_ferido_entra": "parado_guard_forte:0",
+  "p_defesa_entra": "parado_guard_forte:0",
+  "p_agarrar_entra": "parado_guard_forte:0",
+  "p_cansado_entra": "parado_guard_forte:0",
+  "p_arremessar_sai": "arremessar_a:8",
+  "p_pegar_sai": "pegar_a:4",
+  "p_carregar_sai": "carregar_selo_b:1",
+  "p_cansado_sai": "cansado_a:4",
+  "p_especial_sai": "especial_calcanhar_a:8",
+  "p_corrida_ataque_sai": "corrida_ataque_ombro:8",
+  "p_arma_corrida_sai": "ataque_arma_corrida_a:8",
+  "p_ataque3_sai": "ataque3_pmm:7",
+  "p_quebrada_6_8": "defesa_quebrada_a:6",
+  "p_caido_2_3": "caido_pmm:2",
+  "p_caido_frente_1_2": "caido_frente_a:1",
+  "p_especial_2_3": "especial_calcanhar_a:2",
+  "p_especial_6_7": "especial_calcanhar_a:6",
+  "p_invocar_5_6": "invocar_a:5",
+  "p_ataque2_4_7": "ataque2_pmm:4",
+  "p_agarrar_b3_golpe2": "agarrar_b:3",
+  "p_arremessar_1_3": "arremessar_a:1",
+  "p_recuperar_2_3": "recuperar_ponte:2",
+  "p_rasengan_c1_c3": "rasengan_c:1",
+  "p_rasengan_sai": "rasengan_c:5",
+  "p_frear_sai2": "frear_a:4",
+  "p_tonto_sai": "tonto_b:4",
+  "p_quebrada_sai": "defesa_quebrada_a:8",
+  "p_ataque1_entra": "ataque1_pmm:4:4",
+  "p_ataque1_sai": "ataque1_pmm:6",
+  "p_ataque2_golpe": "ataque2_pmm:1",
+  "p_jutsu_entra": "jutsu_selo_c:3:4",
+  "p_jutsu_c5_sai": "jutsu_selo_c:5",
+  "p_gancho_cai": "gancho_b:3",
+  "p_aereo_estica": "aereo_voadora:1",
+  "p_ataque2_sai": "ataque2_pmm:7",
+  "p_arma_golpe": "ataque_arma_c:7",
+  "p_aereo_chute": "p_aereo_estica:3",
+  "p_jutsu_vivo": "jutsu_selo_c:5",
+  "aereo_soco_a": "aereo_voadora:1",
+  "giro_ar_a": "aereo_voadora:1",
+  "defesa_ar_a": "aereo_voadora:1",
+  "bote_a": "parado_guard_forte:0",
+  "giro_baixo_a": "parado_guard_forte:0",
+  "fuuma_saca_b": "parado_guard_forte:0",
+  "montado_salto_a": "montado_a:1",
+  "arremessar_giro_a": "agarrar_b:3"
+ },
+ "rodada_nota9_2026-12-03": {
+  "resumo": "Rodada para a meta \"nota 9 em tudo\": animações geradas por agentes de arte com prefixos n9a_ a n9i_ (animate_character pixminimax, sempre a partir de quadro inicial existente). A fonte da verdade continua sendo tools/personagens/mapa_naruto.json (entrada de cada tira e _pontes).",
+  "geracoes": {
+   "n9a (movimento)": 9,
+   "n9b (golpes)": 10,
+   "n9c (jutsus)": 8,
+   "n9d (kunai e itens)": 10,
+   "n9e (defesa e estados)": 5,
+   "n9f (golpes 2)": 4,
+   "n9g (jutsus 2)": 4,
+   "n9h (dano e itens 2)": 1,
+   "n9i (perfil)": 5,
+   "sapo (ergue, voo)": 2,
+   "henge (image_to_pixelart + pixminimax)": 2,
+   "total": 60
+  },
+  "brutas_usadas_nas_pontes": [
+   "n9a_andar",
+   "n9a_frear",
+   "n9a_pouso",
+   "n9a_pulo",
+   "n9a_pulo_longo",
+   "n9a_pulo_parede2",
+   "n9a_vitoria",
+   "n9a_vitoria2",
+   "n9b_aereo_soco",
+   "n9b_agarrar",
+   "n9b_ataque1",
+   "n9b_ataque2-f98d208c",
+   "n9b_ataque3",
+   "n9b_corrida_ataque-4991bbcb",
+   "n9b_corrida_ataque_sai",
+   "n9c_carregar",
+   "n9c_jutsu_curto",
+   "n9c_rasengan",
+   "n9c_rasengan_ajuda",
+   "n9d_agarrado_c",
+   "n9d_arma_b",
+   "n9d_arma_corrida",
+   "n9d_arma_corrida_sai",
+   "n9d_arremessar_ar_b",
+   "n9d_pesado_impulso",
+   "n9e_cansado",
+   "n9e_defesa",
+   "n9e_defesa_ar",
+   "n9e_defesa_quebrada",
+   "n9e_tonto",
+   "n9f_arremessar_giro",
+   "n9f_arremessar_giro_b",
+   "n9f_bote",
+   "n9f_giro_baixo",
+   "n9g_especial_meio",
+   "n9g_jutsu_curto_sai",
+   "n9g_salto_prep",
+   "n9g_salto_voo",
+   "n9h_levantando_sentar",
+   "n9i_arremessar_ar"
+  ],
+  "retoques_a_mao": "tools/personagens/retoques/naruto/: ataque_arma.png (kunai cinza pintada sobre o jab), ataque_arma_ar.png (lâmina recolorida), arremessar_ar.png (braço estendido pintado), henge.png (tira pronta, montar_henge.py)",
+  "henge": "assets/characters/naruto/_referencia/henge/: chatgpt_vestida.png (ChatGPT, \"efeitos personagens/37. henge_vestida.png\") -> px_64x96.png (image_to_pixelart, job 70de9753-acbd-41c2-938c-8fb17a8fe247) -> anim_0..4.png (animate_image_pixminimax 4 quadros, job 43c1b5d9-3056-4efe-b528-47bb7977e5ab)",
+  "nao_resolvidas": [
+   "ataque_arma_corrida (estocada com o tronco de costas)",
+   "ataque2 (parecido com o ataque1)",
+   "rasengan_correr (poses repetidas)"
+  ]
+ },
+ "rodada_10_retoque_2026-12-03": {
+  "geracoes": {
+   "r10a": 2,
+   "r10b": 2,
+   "r10c": 0,
+   "r10d": 2,
+   "r10e": 1,
+   "r10f": 0,
+   "r10g": 1,
+   "r10h": 2,
+   "total": 10
+  },
+  "usadas": [
+   "r10d_arremessar",
+   "r10d_agarrar_golpe",
+   "r10e_fuuma_volta",
+   "r10g_levantando_meio",
+   "r10h_pesado_ponte2"
+  ],
+  "descartadas": [
+   "r10a_correr",
+   "r10a_ferido",
+   "r10b_quebrada_passo",
+   "r10b_quebrada_passo2",
+   "r10h_pesado_ponte"
+  ],
+  "retoques": "tiras retocadas à mão em tools/personagens/retoques/naruto/ (opção \"retoque\" do mapa; a tira \"henge\" é \"pronta\" e foi limpa no próprio arquivo: não rodar montar_henge.py de novo sem repetir a limpeza)"
+ },
+ "rodada_11_retoque_2026-12-03": {
+  "geracoes": {
+   "r11a": 3,
+   "r11b": 4,
+   "r11c": 0,
+   "r11d": 3,
+   "r11e": 0,
+   "r11f": 4,
+   "r11g": 3,
+   "r11h": 0,
+   "total": 17
+  },
+  "usadas": [
+   "r11a_vitoria_ponte",
+   "r11a_vitoria_ponte2",
+   "r11b_quebrada_passo2",
+   "r11d_arremessar",
+   "r11d_arremessar_giro",
+   "r11d_aereo_soco_volta",
+   "r11f_jutsu",
+   "r11f_invocar",
+   "r11f_salto2"
+  ]
+ },
+ "rodada_12_retoque_2026-12-03": {
+  "geracoes": {
+   "r12b": 1,
+   "r12e": 3,
+   "total": 4
+  },
+  "usadas": [
+   "r12b_vitoria_ponte",
+   "r12e_fuuma_volta",
+   "r12e_montado_salto"
+  ]
+ }
+}

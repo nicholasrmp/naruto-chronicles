@@ -1,0 +1,1354 @@
+{
+  "id": "jiraiya",
+  "herda": "genin",
+  "nome": "Jiraiya",
+  "nomeCurto": "Jiraiya",
+  "cor": "#9e2b2b",
+  "descricao": "Um dos Três Sannin Lendários, o Sapo-Eremita. Luta com o cabelo (Agulhas e Juba que Agarra), cospe fogo e óleo, invoca sapos e usa o Rasengan com uma mão. No Modo Sábio, Fukasaku e Shima sentam nos ombros dele.",
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.5,
+    "origemY": 0.96875,
+    "olhaEsquerda": false
+  },
+  "retrato": "assets/characters/jiraiya/retrato.png",
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/jiraiya/parado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "andar": {
+      "imagem": "assets/characters/jiraiya/andar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "correr": {
+      "imagem": "assets/characters/jiraiya/correr.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pulo": {
+      "imagem": "assets/characters/jiraiya/pulo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pouso": {
+      "imagem": "assets/characters/jiraiya/pouso.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "aereo": {
+      "imagem": "assets/characters/jiraiya/aereo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque1": {
+      "imagem": "assets/characters/jiraiya/ataque1.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque2": {
+      "imagem": "assets/characters/jiraiya/ataque2.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque3": {
+      "imagem": "assets/characters/jiraiya/ataque3.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "corrida_ataque": {
+      "imagem": "assets/characters/jiraiya/corrida_ataque.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "jutsu": {
+      "imagem": "assets/characters/jiraiya/jutsu.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "defesa": {
+      "imagem": "assets/characters/jiraiya/defesa.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "dano": {
+      "imagem": "assets/characters/jiraiya/dano.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "caido": {
+      "imagem": "assets/characters/jiraiya/caido.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "levantando": {
+      "imagem": "assets/characters/jiraiya/levantando.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "ko": {
+      "imagem": "assets/characters/jiraiya/ko.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "carregar": {
+      "imagem": "assets/characters/jiraiya/carregar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "vitoria": {
+      "imagem": "assets/characters/jiraiya/vitoria.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "hari_jizo": {
+      "imagem": "assets/characters/jiraiya/hari_jizo.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "katon": {
+      "imagem": "assets/characters/jiraiya/katon.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ranjishigami": {
+      "imagem": "assets/characters/jiraiya/ranjishigami.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "kuchiyose": {
+      "imagem": "assets/characters/jiraiya/kuchiyose.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "rasengan": {
+      "imagem": "assets/characters/jiraiya/rasengan.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "sabio_transformar": {
+      "imagem": "assets/characters/jiraiya/sabio_transformar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "sabio_parado": {
+      "imagem": "assets/characters/jiraiya/sabio_parado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "sabio_andar": {
+      "imagem": "assets/characters/jiraiya/sabio_andar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "sabio_correr": {
+      "imagem": "assets/characters/jiraiya/sabio_correr.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "sabio_pulo": {
+      "imagem": "assets/characters/jiraiya/sabio_pulo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "sabio_pouso": {
+      "imagem": "assets/characters/jiraiya/sabio_pouso.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "sabio_aereo": {
+      "imagem": "assets/characters/jiraiya/sabio_aereo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "sabio_ataque1": {
+      "imagem": "assets/characters/jiraiya/sabio_ataque1.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "sabio_ataque2": {
+      "imagem": "assets/characters/jiraiya/sabio_ataque2.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "sabio_ataque3": {
+      "imagem": "assets/characters/jiraiya/sabio_ataque3.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "sabio_corrida_ataque": {
+      "imagem": "assets/characters/jiraiya/sabio_corrida_ataque.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "sabio_jutsu": {
+      "imagem": "assets/characters/jiraiya/sabio_jutsu.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "sabio_defesa": {
+      "imagem": "assets/characters/jiraiya/sabio_defesa.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "sabio_dano": {
+      "imagem": "assets/characters/jiraiya/sabio_dano.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "sabio_caido": {
+      "imagem": "assets/characters/jiraiya/sabio_caido.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "sabio_levantando": {
+      "imagem": "assets/characters/jiraiya/sabio_levantando.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "sabio_ko": {
+      "imagem": "assets/characters/jiraiya/sabio_ko.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "sabio_katon": {
+      "imagem": "assets/characters/jiraiya/sabio_katon.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "sabio_odama": {
+      "imagem": "assets/characters/jiraiya/sabio_odama.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "oleo": {
+      "imagem": "assets/characters/jiraiya/oleo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "combo_sannin": {
+      "imagem": "assets/characters/jiraiya/combo_sannin.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "invocar": {
+      "imagem": "assets/characters/jiraiya/invocar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "sabio_kawazu": {
+      "imagem": "assets/characters/jiraiya/sabio_kawazu.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "sabio_combo": {
+      "imagem": "assets/characters/jiraiya/sabio_combo.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "sabio_kebari": {
+      "imagem": "assets/characters/jiraiya/sabio_kebari.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "sabio_gamakumite": {
+      "imagem": "assets/characters/jiraiya/sabio_gamakumite.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "sabio_investida": {
+      "imagem": "assets/characters/jiraiya/sabio_investida.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "sabio_goemon": {
+      "imagem": "assets/characters/jiraiya/sabio_goemon.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "sabio_gamarinsho": {
+      "imagem": "assets/characters/jiraiya/sabio_gamarinsho.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "sabio_odama_gigante": {
+      "imagem": "assets/characters/jiraiya/sabio_odama_gigante.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "sabio_c4": {
+      "imagem": "assets/characters/jiraiya/sabio_c4.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "sabio_c6": {
+      "imagem": "assets/characters/jiraiya/sabio_c6.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "sabio_c7": {
+      "imagem": "assets/characters/jiraiya/sabio_c7.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "sabio_c5": {
+      "imagem": "assets/characters/jiraiya/sabio_c5.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": true
+    },
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "correr": {
+      "folha": "correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": true
+    },
+    "pulo": {
+      "folha": "pulo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "pouso": {
+      "folha": "pouso",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "aereo": {
+      "folha": "aereo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "2": 60
+      }
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "1": 60
+      }
+    },
+    "ataque2": {
+      "folha": "ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "3": 50
+      }
+    },
+    "ataque3": {
+      "folha": "ataque3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "2": 60
+      }
+    },
+    "corrida_ataque": {
+      "folha": "corrida_ataque",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "2": 80
+      }
+    },
+    "jutsu": {
+      "folha": "jutsu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 13,
+      "repetir": false,
+      "segurar": {
+        "7": 150
+      }
+    },
+    "defesa": {
+      "folha": "defesa",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "caido": {
+      "folha": "caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "levantando": {
+      "folha": "levantando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "ko": {
+      "folha": "ko",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "carregar": {
+      "folha": "carregar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 8,
+      "repetir": true
+    },
+    "vitoria": {
+      "folha": "vitoria",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 8,
+      "repetir": false,
+      "segurar": {
+        "6": 300
+      }
+    },
+    "hari_jizo": {
+      "folha": "hari_jizo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "5": 300
+      }
+    },
+    "katon": {
+      "folha": "katon",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "9": 300
+      }
+    },
+    "ranjishigami": {
+      "folha": "ranjishigami",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "kuchiyose": {
+      "folha": "kuchiyose",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "5": 300
+      }
+    },
+    "rasengan": {
+      "folha": "rasengan",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "15": 200
+      }
+    },
+    "sabio_transformar": {
+      "folha": "sabio_transformar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "sabio_parado": {
+      "folha": "sabio_parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": true
+    },
+    "sabio_andar": {
+      "folha": "sabio_andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "sabio_correr": {
+      "folha": "sabio_correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": true
+    },
+    "sabio_pulo": {
+      "folha": "sabio_pulo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "sabio_pouso": {
+      "folha": "sabio_pouso",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "sabio_aereo": {
+      "folha": "sabio_aereo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 20,
+      "repetir": false
+    },
+    "sabio_ataque1": {
+      "folha": "sabio_ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 24,
+      "repetir": false
+    },
+    "sabio_ataque2": {
+      "folha": "sabio_ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 24,
+      "repetir": false
+    },
+    "sabio_ataque3": {
+      "folha": "sabio_ataque3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 22,
+      "repetir": false
+    },
+    "sabio_corrida_ataque": {
+      "folha": "sabio_corrida_ataque",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "fps": 20,
+      "repetir": false
+    },
+    "sabio_jutsu": {
+      "folha": "sabio_jutsu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 13,
+      "repetir": false,
+      "segurar": {
+        "7": 150
+      }
+    },
+    "sabio_defesa": {
+      "folha": "sabio_defesa",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "sabio_dano": {
+      "folha": "sabio_dano",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "sabio_caido": {
+      "folha": "sabio_caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "sabio_levantando": {
+      "folha": "sabio_levantando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "sabio_ko": {
+      "folha": "sabio_ko",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "sabio_katon": {
+      "folha": "sabio_katon",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "4": 250
+      }
+    },
+    "sabio_odama": {
+      "folha": "sabio_odama",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "17": 200
+      }
+    },
+    "oleo": {
+      "folha": "oleo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "9": 300
+      }
+    },
+    "combo_sannin": {
+      "folha": "combo_sannin",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "invocar": {
+      "folha": "invocar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "11": 250
+      }
+    },
+    "sabio_kawazu": {
+      "folha": "sabio_kawazu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "fps": 20,
+      "repetir": false
+    },
+    "sabio_combo": {
+      "folha": "sabio_combo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "fps": 20,
+      "repetir": false
+    },
+    "sabio_kebari": {
+      "folha": "sabio_kebari",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "5": 250
+      }
+    },
+    "sabio_gamakumite": {
+      "folha": "sabio_gamakumite",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "fps": 18,
+      "repetir": false
+    },
+    "sabio_investida": {
+      "folha": "sabio_investida",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "fps": 18,
+      "repetir": false
+    },
+    "sabio_goemon": {
+      "folha": "sabio_goemon",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "9": 300
+      }
+    },
+    "sabio_gamarinsho": {
+      "folha": "sabio_gamarinsho",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "sabio_odama_gigante": {
+      "folha": "sabio_odama_gigante",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "13": 400
+      }
+    },
+    "sabio_c4": {
+      "folha": "sabio_c4",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "3": 70
+      }
+    },
+    "sabio_c6": {
+      "folha": "sabio_c6",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "4": 70
+      }
+    },
+    "sabio_c7": {
+      "folha": "sabio_c7",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "4": 130
+      }
+    },
+    "sabio_c5": {
+      "folha": "sabio_c5",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "2": 90
+      }
+    }
+  },
+  "desgaste": {
+    "niveis": [
+      0.6,
+      0.3
+    ],
+    "ferido": 0.3,
+    "ativo": true
+  }
+}

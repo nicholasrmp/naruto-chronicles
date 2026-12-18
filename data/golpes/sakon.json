@@ -1,0 +1,939 @@
+{
+ "id": "sakon",
+ "escalaFx": 1,
+ "rastros": {
+  "soco": "fx:sakon_rastro",
+  "chute": "fx:sakon_rastro",
+  "subida": "fx:sakon_rastro",
+  "giro": "fx:sakon_rastro",
+  "_nota": "Rodada 7: rastro carmesim/preto (folha do ChatGPT)."
+ },
+ "_nota": "Frente 4, 2026-12-15 (docs/quarteto_som_kimimaro_golpes.md §3). U especial Tarenken, L jutsu Kunai invocados, FJ sequencia Chute duplo, CJ sequencia_cima Cabeçada do Ukon, BJ sequencia_baixo Rasteira, FK sequencia_pulo Investida dupla. Selo 2: J×6, U Separação (Ukon lutando 8 s, Clones.js modo lutar com as tiras selo2_*). Portão Rashōmon e fusão do Parasita provisórios em código (TecnicasSakon.js).",
+ "atributos": {
+  "vida": 1050,
+  "ataque": 115,
+  "defesa": 22,
+  "velocidade": 112,
+  "chakra": 140,
+  "regenChakra": 5
+ },
+ "golpes": {
+  "ataque1": {
+   "nome": "Soco do Sakon",
+   "anim": "ataque1",
+   "inicio": 10,
+   "ativo": 7,
+   "recuperacao": 13,
+   "dano": 24,
+   "empurrao": 5,
+   "caixa": {
+    "x": 10,
+    "largura": 46,
+    "profundidade": 22
+   },
+   "proximo": "ataque2",
+   "rastro": "soco",
+   "derruba": false,
+   "fxAcerto": "sakon_acerto2"
+  },
+  "ataque2": {
+   "nome": "Soco do Ukon",
+   "anim": "ataque2",
+   "inicio": 4,
+   "ativo": 8,
+   "recuperacao": 14,
+   "dano": 26,
+   "empurrao": 5,
+   "caixa": {
+    "x": 10,
+    "largura": 52,
+    "profundidade": 22
+   },
+   "proximo": "ataque3",
+   "rastro": "soco",
+   "fxGolpe": [
+    {
+     "chave": "fx:impacto",
+     "quando": "acerto",
+     "escala": 0.5
+    }
+   ],
+   "derruba": false,
+   "fxAcerto": "sakon_acerto2"
+  },
+  "ataque3": {
+   "nome": "Chute do Sakon",
+   "anim": "ataque3",
+   "inicio": 9,
+   "ativo": 8,
+   "recuperacao": 13,
+   "dano": 28,
+   "empurrao": 7,
+   "atordoamento": 24,
+   "caixa": {
+    "x": 8,
+    "largura": 54,
+    "profundidade": 22,
+    "alturaMax": 80
+   },
+   "proximo": "ataque4",
+   "pausa": 5,
+   "derruba": false,
+   "fxAcerto": "sakon_acerto2"
+  },
+  "ataque4": {
+   "nome": "Chute do Ukon",
+   "anim": "ataque4",
+   "inicio": 4,
+   "ativo": 10,
+   "recuperacao": 17,
+   "dano": 38,
+   "derruba": true,
+   "empurrao": 30,
+   "lanca": 170,
+   "caixa": {
+    "x": 8,
+    "largura": 60,
+    "profundidade": 22,
+    "alturaMax": 90
+   },
+   "pausa": 7,
+   "tremor": 0.008,
+   "fxAcerto": "sakon_acerto2"
+  },
+  "corrida": {
+   "nome": "Investida dos irmãos",
+   "anim": "corrida_ataque",
+   "inicio": 9,
+   "ativo": 12,
+   "recuperacao": 19,
+   "dano": 34,
+   "derruba": true,
+   "empurrao": 38,
+   "avanco": 22,
+   "caixa": {
+    "x": 8,
+    "largura": 54,
+    "profundidade": 22
+   },
+   "pausa": 6,
+   "fxAcerto": "sakon_acerto2"
+  },
+  "especial": {
+   "nome": "Tarenken",
+   "anim": "tarenken",
+   "inicio": 4,
+   "ativo": 28,
+   "recuperacao": 6,
+   "dano": 34,
+   "custoChakra": 18,
+   "cooldown": 5,
+   "acertos": 6,
+   "intervaloAcerto": 5,
+   "parcial": {
+    "dano": 11,
+    "atordoamento": 20
+   },
+   "derruba": true,
+   "empurrao": 34,
+   "lanca": 160,
+   "avanco": 10,
+   "caixa": {
+    "x": 6,
+    "largura": 56,
+    "profundidade": 22
+   },
+   "pausa": 4,
+   "ganhoChakra": 0,
+   "quebraDefesa": false,
+   "fxGolpe": [
+    {
+     "chave": "fx:sakon_tarenken",
+     "quadro": 5,
+     "x": 46,
+     "y": 54,
+     "segue": true,
+     "fps": 18
+    },
+    {
+     "chave": "fx:sakon_tarenken",
+     "quadro": 20,
+     "x": 50,
+     "y": 50,
+     "segue": true,
+     "fps": 18
+    }
+   ]
+  },
+  "jutsu": {
+   "nome": "Leque de kunais",
+   "anim": "kunai_leque",
+   "inicio": 17,
+   "ativo": 3,
+   "recuperacao": 49,
+   "dano": 16,
+   "tipoDano": "jutsu",
+   "custoChakra": 10,
+   "cooldown": 2.5,
+   "empurrao": 8,
+   "pausa": 3,
+   "ganhoChakra": 0,
+   "derruba": false,
+   "quebraDefesa": false,
+   "projetil": {
+    "forma": "kunai",
+    "sprite": "fx:kunai",
+    "quantidade": 3,
+    "espalhamento": 14,
+    "velocidade": 520,
+    "alcance": 340,
+    "altura": 60,
+    "saidaX": 45,
+    "rajada": {
+     "quantidade": 2,
+     "intervalo": 34
+    }
+   },
+   "_nota": "Rodada 6 (2026-12-16, tiras novas da Frente 1). 3 kunais do Sakon no t17 (mão, 45 à frente, 60 acima) e o braço do Ukon sai das costas e lança mais 3 no t51 (rajada)."
+  },
+  "sequencia": {
+   "nome": "Chute duplo",
+   "anim": "giro_quatro",
+   "inicio": 13,
+   "ativo": 38,
+   "recuperacao": 18,
+   "dano": 36,
+   "custoChakra": 10,
+   "cooldown": 3,
+   "acertos": 5,
+   "intervaloAcerto": 9,
+   "parcial": {
+    "dano": 7,
+    "atordoamento": 20
+   },
+   "derruba": true,
+   "empurrao": 30,
+   "lanca": 150,
+   "pausa": 4,
+   "ganhoChakra": 0,
+   "quebraDefesa": false,
+   "caixa": {
+    "x": -24,
+    "largura": 92,
+    "profundidade": 26,
+    "alturaMax": 100
+   },
+   "_nota": "Rodada 6 (2026-12-16, tiras novas da Frente 1). Os 4 braços giram (t13–t51, 5 acertos); o Ukon agarra saiu.",
+   "_nota7": "Rodada 7: tira refeita = chute duplo (Sakon e Ukon); contato q3-5 (t13-26) e q7-11 (t30-51) a 14 fps: acertos em 13, 22, 31, 40, 49."
+  },
+  "sequencia_cima": {
+   "nome": "Gancho e cabeçada do Ukon",
+   "anim": "gancho_duplo",
+   "inicio": 17,
+   "ativo": 21,
+   "recuperacao": 31,
+   "dano": 38,
+   "custoChakra": 10,
+   "cooldown": 3,
+   "acertos": 2,
+   "intervaloAcerto": 12,
+   "parcial": {
+    "dano": 12,
+    "atordoamento": 24
+   },
+   "derruba": true,
+   "empurrao": 14,
+   "lanca": 300,
+   "pausa": 6,
+   "ganhoChakra": 0,
+   "quebraDefesa": false,
+   "caixa": {
+    "x": 4,
+    "largura": 56,
+    "profundidade": 22,
+    "alturaMax": 150
+   },
+   "_nota": "Rodada 6 (2026-12-16, tiras novas da Frente 1). Sobe no t21 e lança para cima (t21–t47); o Ukon funde saiu.",
+   "_nota7": "Rodada 7: gancho + cabeçada do Ukon, contato q4-8 (t17-38)."
+  },
+  "sequencia_baixo": {
+   "nome": "Rasteira",
+   "anim": "rasteira",
+   "inicio": 19,
+   "ativo": 30,
+   "recuperacao": 11,
+   "dano": 30,
+   "custoChakra": 8,
+   "cooldown": 2.5,
+   "derruba": true,
+   "empurrao": 18,
+   "lanca": 90,
+   "avanco": 14,
+   "caixa": {
+    "x": 6,
+    "largura": 62,
+    "profundidade": 22,
+    "alturaMax": 34
+   },
+   "pausa": 5,
+   "ganhoChakra": 0,
+   "quebraDefesa": false,
+   "_nota": "Rodada 6 (2026-12-16, tiras novas da Frente 1). Rasteira refeita (16 quadros): varre t19–t49."
+  },
+  "sequencia_pulo": {
+   "nome": "Chute saltado",
+   "anim": "chute_pulo",
+   "inicio": 21,
+   "ativo": 26,
+   "recuperacao": 22,
+   "dano": 40,
+   "custoChakra": 12,
+   "cooldown": 3,
+   "acertos": 2,
+   "intervaloAcerto": 7,
+   "parcial": {
+    "dano": 18,
+    "atordoamento": 26
+   },
+   "derruba": true,
+   "empurrao": 40,
+   "lanca": 190,
+   "deslizeInicial": {
+    "ate": 21,
+    "distancia": 50
+   },
+   "caixa": {
+    "x": 6,
+    "largura": 58,
+    "profundidade": 22,
+    "alturaMax": 130
+   },
+   "pausa": 6,
+   "paraNoAcerto": true,
+   "ganhoChakra": 0,
+   "_nota": "Rodada 6 (2026-12-16, tiras novas da Frente 1). Chute em pé no ar t21–t47; o salto está desenhado na tira (sem `salto`)."
+  }
+ },
+ "transformacoes": {
+  "selo1": {
+   "nome": "Selo Amaldiçoado nível 1",
+   "passos": [
+    "baixo"
+   ],
+   "comando": "{defesa}+{chakra}, {baixo}",
+   "vidaMaxima": 0.6,
+   "custoChakra": 20,
+   "duracao": 45,
+   "cooldown": 45,
+   "buffs": {
+    "danoFisico": 1.12,
+    "danoJutsu": 1.15,
+    "resistencia": 1.08,
+    "movimento": 1.05,
+    "velAtaque": 1.08
+   },
+   "prefixo": "selo1_",
+   "animEntrada": "selo1_transformar",
+   "quadrosEntrada": 48,
+   "invencivelEntrada": 48,
+   "animSaida": "selo1_fim",
+   "quadrosSaida": 30,
+   "cor": "#7a3090",
+   "fx": null,
+   "chakraCheio": false,
+   "dicaFim": "As marcas do selo recuaram",
+   "golpes": {
+    "ataque1": {
+     "base": "ataque1",
+     "nome": "Soco do Sakon",
+     "anim": "selo1_c1",
+     "dano": 28,
+     "proximo": "ataque2",
+     "derruba": false,
+     "lanca": null,
+     "fxAcerto": "sakon_acerto2"
+    },
+    "ataque2": {
+     "base": "ataque2",
+     "nome": "Soco do Ukon",
+     "anim": "selo1_c2",
+     "dano": 30,
+     "proximo": "ataque3",
+     "derruba": false,
+     "lanca": null,
+     "fxAcerto": "sakon_acerto2"
+    },
+    "ataque3": {
+     "base": "ataque3",
+     "nome": "Chute duplo",
+     "anim": "selo1_c3",
+     "dano": 32,
+     "proximo": "ataque4",
+     "derruba": false,
+     "lanca": null,
+     "fxAcerto": "sakon_acerto2"
+    },
+    "ataque4": {
+     "base": "ataque2",
+     "nome": "Cabeçada do Ukon",
+     "anim": "selo1_c4",
+     "dano": 30,
+     "proximo": "ataque5",
+     "derruba": false,
+     "lanca": null,
+     "fxAcerto": "sakon_acerto2"
+    },
+    "ataque5": {
+     "base": "ataque4",
+     "nome": "Chute do Ukon",
+     "anim": "selo1_c5",
+     "dano": 44,
+     "proximo": null,
+     "derruba": true,
+     "lanca": 200,
+     "empurrao": 40,
+     "pausa": 9,
+     "tremor": 0.01,
+     "fxAcerto": "sakon_acerto2"
+    }
+   },
+   "_nota": "Rodada 2 (2026-12-15, pedido do usuário): forma entre o normal e o Selo 2: as marcas do selo se espalham pela pele, corpo igual. Ativa com Defesa+Chakra, ↓ (o Selo 2 é ↓↓ e pode ser ligado direto do Selo 1). Tiras esperadas: selo1_transformar (48 q), selo1_fim (30 q), selo1_c1..c5 e, se quiser, selo1_parado/andar/correr/... com as marcas; sem elas valem as normais (FALLBACK_ANIM em Lutador.js).",
+   "semDesgaste": true
+  },
+  "selo2": {
+   "nome": "Selo Amaldiçoado 2",
+   "passos": [
+    "baixo",
+    "baixo"
+   ],
+   "comando": "{defesa}+{chakra}, {baixo}, {baixo}",
+   "vidaMaxima": 0.3,
+   "custoChakra": 40,
+   "duracao": 60,
+   "buffs": {
+    "danoFisico": 1.3,
+    "danoJutsu": 1.2,
+    "resistencia": 1.2,
+    "movimento": 1.12,
+    "velAtaque": 1.12
+   },
+   "prefixo": "selo2_",
+   "animEntrada": "transformar",
+   "quadrosEntrada": 72,
+   "invencivelEntrada": 150,
+   "cor": "#c23a3a",
+   "fx": null,
+   "chakraCheio": false,
+   "dicaFim": "O selo se acalmou",
+   "golpes": {
+    "ataque1": {
+     "nome": "Direto",
+     "anim": "selo2_c1",
+     "inicio": 8,
+     "ativo": 4,
+     "recuperacao": 14,
+     "dano": 28,
+     "empurrao": 5,
+     "caixa": {
+      "x": 10,
+      "largura": 50,
+      "profundidade": 22
+     },
+     "proximo": "ataque2",
+     "rastro": "soco",
+     "fxAcerto": "sakon_acerto2"
+    },
+    "ataque2": {
+     "nome": "Direto",
+     "anim": "selo2_c2",
+     "inicio": 11,
+     "ativo": 4,
+     "recuperacao": 15,
+     "dano": 30,
+     "empurrao": 5,
+     "caixa": {
+      "x": 10,
+      "largura": 64,
+      "profundidade": 22
+     },
+     "proximo": "ataque3",
+     "fxAcerto": "sakon_acerto2"
+    },
+    "ataque3": {
+     "nome": "Joelhada",
+     "anim": "selo2_c3",
+     "inicio": 11,
+     "ativo": 5,
+     "recuperacao": 18,
+     "dano": 34,
+     "empurrao": 8,
+     "atordoamento": 26,
+     "caixa": {
+      "x": 8,
+      "largura": 58,
+      "profundidade": 22,
+      "alturaMax": 90
+     },
+     "proximo": "ataque4",
+     "pausa": 6,
+     "fxAcerto": "sakon_acerto2"
+    },
+    "ataque4": {
+     "nome": "Backfist girando",
+     "anim": "selo2_c4",
+     "inicio": 19,
+     "ativo": 5,
+     "recuperacao": 14,
+     "dano": 32,
+     "empurrao": 6,
+     "atordoamento": 26,
+     "caixa": {
+      "x": -10,
+      "largura": 72,
+      "profundidade": 24,
+      "alturaMax": 100
+     },
+     "proximo": "ataque5",
+     "pausa": 6,
+     "fxAcerto": "sakon_acerto2",
+     "rastro": "giro"
+    },
+    "ataque5": {
+     "nome": "Gancho",
+     "anim": "selo2_c5",
+     "inicio": 11,
+     "ativo": 5,
+     "recuperacao": 25,
+     "dano": 34,
+     "empurrao": 8,
+     "atordoamento": 28,
+     "caixa": {
+      "x": 8,
+      "largura": 56,
+      "profundidade": 22,
+      "alturaMax": 130
+     },
+     "proximo": "ataque6",
+     "pausa": 6,
+     "lanca": 170,
+     "fxAcerto": "sakon_acerto2"
+    },
+    "ataque6": {
+     "nome": "Martelo no chão",
+     "anim": "selo2_c6",
+     "inicio": 26,
+     "ativo": 7,
+     "recuperacao": 21,
+     "dano": 54,
+     "derruba": true,
+     "empurrao": 50,
+     "lanca": 240,
+     "caixa": {
+      "x": 6,
+      "largura": 62,
+      "profundidade": 24,
+      "alturaMax": 100
+     },
+     "pausa": 10,
+     "tremor": 0.014,
+     "deslizeInicial": {
+      "ate": 20,
+      "distancia": 20
+     },
+     "fxGolpe": [
+      {
+       "chave": "fx:onda_choque",
+       "quadro": 26,
+       "x": 40,
+       "y": 0,
+       "chao": true,
+       "escala": 0.7
+      }
+     ],
+     "fxAcerto": "sakon_acerto2"
+    },
+    "corrida": {
+     "nome": "Ombrada",
+     "anim": "selo2_corrida_ataque",
+     "inicio": 9,
+     "ativo": 8,
+     "recuperacao": 22,
+     "dano": 42,
+     "derruba": true,
+     "empurrao": 44,
+     "avanco": 26,
+     "caixa": {
+      "x": 8,
+      "largura": 58,
+      "profundidade": 22
+     },
+     "pausa": 7,
+     "fxAcerto": "sakon_acerto2"
+    },
+    "especial": {
+     "base": "especial",
+     "nome": "Tarenken em Dupla",
+     "anim": "selo2_tarenken",
+     "acertos": 8,
+     "intervaloAcerto": 5,
+     "ativo": 39,
+     "dano": 48,
+     "parcial": {
+      "dano": 11,
+      "atordoamento": 20
+     },
+     "custoChakra": 20,
+     "caixa": {
+      "x": 6,
+      "largura": 70,
+      "profundidade": 24
+     },
+     "inicio": 4,
+     "recuperacao": 4,
+     "fxGolpe": [
+      {
+       "chave": "fx:sakon_tarenken",
+       "quadro": 5,
+       "x": 50,
+       "y": 54,
+       "segue": true,
+       "fps": 18
+      },
+      {
+       "chave": "fx:sakon_tarenken",
+       "quadro": 18,
+       "x": 54,
+       "y": 50,
+       "segue": true,
+       "fps": 18
+      },
+      {
+       "chave": "fx:sakon_tarenken",
+       "quadro": 31,
+       "x": 50,
+       "y": 56,
+       "segue": true,
+       "fps": 18
+      }
+     ]
+    },
+    "jutsu": {
+     "base": "jutsu",
+     "anim": "selo2_c2",
+     "inicio": 11,
+     "ativo": 3,
+     "recuperacao": 16,
+     "projetil": {
+      "forma": "kunai",
+      "sprite": "fx:kunai",
+      "quantidade": 3,
+      "espalhamento": 14,
+      "velocidade": 520,
+      "alcance": 340,
+      "altura": 60,
+      "saidaX": 45,
+      "rajada": null
+     }
+    },
+    "sequencia": {
+     "base": "sequencia",
+     "anim": "selo2_c4",
+     "inicio": 12,
+     "ativo": 20,
+     "recuperacao": 6,
+     "acertos": 3,
+     "intervaloAcerto": 7,
+     "caixa": {
+      "x": -24,
+      "largura": 92,
+      "profundidade": 26,
+      "alturaMax": 100
+     }
+    },
+    "sequencia_cima": {
+     "base": "sequencia_cima",
+     "anim": "selo2_c5",
+     "inicio": 11,
+     "ativo": 10,
+     "recuperacao": 20,
+     "acertos": 1
+    },
+    "sequencia_baixo": {
+     "base": "sequencia_baixo",
+     "anim": "selo2_c6",
+     "inicio": 26,
+     "ativo": 7,
+     "recuperacao": 21,
+     "caixa": {
+      "x": 6,
+      "largura": 76,
+      "profundidade": 24,
+      "alturaMax": 40
+     },
+     "fxGolpe": [
+      {
+       "chave": "fx:onda_choque",
+       "quadro": 26,
+       "x": 40,
+       "y": 0,
+       "chao": true,
+       "escala": 0.6
+      }
+     ]
+    },
+    "sequencia_pulo": {
+     "base": "sequencia_pulo",
+     "anim": "selo2_corrida_ataque",
+     "inicio": 9,
+     "ativo": 10,
+     "recuperacao": 20,
+     "deslizeInicial": {
+      "ate": 9,
+      "distancia": 70
+     }
+    },
+    "aereo": {
+     "nome": "Martelo duplo",
+     "anim": "selo2_aereo",
+     "inicio": 17,
+     "ativo": 6,
+     "recuperacao": 16,
+     "dano": 36,
+     "derruba": true,
+     "empurrao": 24,
+     "lanca": 120,
+     "pausa": 6,
+     "caixa": {
+      "x": 4,
+      "largura": 56,
+      "profundidade": 22,
+      "alturaMax": 120
+     },
+     "fxAcerto": "sakon_acerto2"
+    }
+   },
+   "dupla": {
+    "dx": -56,
+    "dy": 2,
+    "dyGolpe": 12,
+    "passo": -22,
+    "dano": 0.6,
+    "atraso": 7,
+    "surge": 54
+   },
+   "_nota_dupla": "Rodada 6 (2026-12-16, tiras novas da Frente 1). Entrada: transformar (72) + selo2_separacao (78); o Ukon surge no t54 da separação a 56 px atrás e repete cada golpe do Selo 2 com a MESMA tira, 7 tiques depois, com o mesmo alcance (a caixa conta da posição do Sakon). Anda/corre/pula junto. Na saída (selo2_fim) volta andando e some em 20 tiques.",
+   "animEntrada2": "selo2_separacao",
+   "quadrosEntrada2": 78,
+   "animSaida": "selo2_fim",
+   "quadrosSaida": 80,
+   "semDesgaste": true
+  }
+ },
+ "secretos": {
+  "rashomon": {
+   "nome": "Kuchiyose: Rashōmon",
+   "passos": [
+    "cima",
+    "baixo",
+    "jutsu"
+   ],
+   "comando": "{defesa}+{chakra}, {cima}, {baixo}, {jutsu}",
+   "secreto": true,
+   "tipo": "golpe",
+   "proibe": [
+    "selo2"
+   ],
+   "custoChakra": 60,
+   "cooldown": 90,
+   "golpe": "rashomon",
+   "golpes": {
+    "rashomon": {
+     "nome": "Kuchiyose: Rashōmon",
+     "anim": "secreto",
+     "inicio": 36,
+     "ativo": 4,
+     "recuperacao": 56,
+     "dano": 0,
+     "tipoDano": "jutsu",
+     "ganhoChakra": 0,
+     "naoCopiavel": true,
+     "superarmadura": true,
+     "caixa": null,
+     "rashomon": {
+      "distancia": 74,
+      "largura": 80,
+      "altura": 170,
+      "dano": 90,
+      "lanca": 260,
+      "duracao": 240,
+      "alturaFolha": 170
+     }
+    }
+   },
+   "escurece": {
+    "alpha": 0.6
+   }
+  },
+  "parasita": {
+   "nome": "Kuchiyose: Rashōmon Triplo",
+   "passos": [
+    "cima",
+    "cima",
+    "jutsu"
+   ],
+   "comando": "{defesa}+{chakra}, {cima}, {cima}, {jutsu} (no Selo 2)",
+   "secreto": true,
+   "tipo": "golpe",
+   "requer": [
+    "selo2"
+   ],
+   "custoChakra": 60,
+   "cooldown": 90,
+   "golpe": "parasita",
+   "golpes": {
+    "parasita": {
+     "nome": "Kuchiyose: Rashōmon Triplo",
+     "anim": "selo2_secreto",
+     "inicio": 30,
+     "ativo": 2,
+     "recuperacao": 100,
+     "dano": 0,
+     "tipoDano": "jutsu",
+     "ganhoChakra": 0,
+     "naoCopiavel": true,
+     "superarmadura": true,
+     "caixa": null,
+     "ukonAtraso": 0,
+     "rashomon": {
+      "duplo": true,
+      "distancia": 78,
+      "largura": 96,
+      "altura": 250,
+      "alturaFolha": 250,
+      "espera": 18,
+      "sobe": 36,
+      "duracao": 24,
+      "queda": 24,
+      "deitado": 40,
+      "dano": 160,
+      "faixa": 44,
+      "lanca": 300,
+      "raioQueda": 270,
+      "_nota7": "Rodada 7: tomba com a folha fx:sakon_portao_cai (8 quadros 280x280, 12 fps, sem rotação por código); o esmagamento cai no q4.",
+      "portoes": 3,
+      "escalona": 6,
+      "dxPortoes": [
+       -44,
+       0,
+       44
+      ],
+      "_nota8": "2026-12-16: 3 portões (y−faixa, y, y+faixa), sobem e caem em cascata a cada 6 tiques, somem juntos; cada alvo leva o esmagamento uma vez.",
+      "semQueda": true,
+      "desce": 22,
+      "_nota9": "2026-12-16: \"não quero que os portões caiam\": esmagam na subida, ficam de barreira e afundam juntos (desce 22)."
+     },
+     "_nota": "Rodada 6 (2026-12-16, tiras novas da Frente 1). Sakon e Ukon batem as palmas no chão (t30) e seguram (t48–t84) enquanto o portão gigante sobe entre o par e o inimigo; no t108 os dois apontam e o portão tomba para a frente e esmaga tudo na faixa que ele cobre (~270 px)."
+    }
+   },
+   "escurece": {
+    "alpha": 0.72
+   }
+  }
+ },
+ "ia": {
+  "_nota": "Corpo a corpo rápido: cola, combo, Tarenken e investidas.",
+  "tipo": "agressivo",
+  "reacao": 420,
+  "distancia": 40,
+  "chanceJutsu": 0.15,
+  "chanceDefesa": 0.25,
+  "comboMax": 4,
+  "custoChakra": 0.5,
+  "repertorio": [
+   {
+    "golpe": "especial",
+    "dist": [
+     0,
+     70
+    ],
+    "alinhado": 14,
+    "chance": 0.35,
+    "recarga": 5
+   },
+   {
+    "golpe": "sequencia_pulo",
+    "dist": [
+     60,
+     150
+    ],
+    "alinhado": 14,
+    "chance": 0.35,
+    "recarga": 4
+   },
+   {
+    "golpe": "jutsu",
+    "dist": [
+     40,
+     150
+    ],
+    "alinhado": 18,
+    "chance": 0.3,
+    "recarga": 3
+   },
+   {
+    "golpe": "sequencia",
+    "dist": [
+     20,
+     70
+    ],
+    "alinhado": 14,
+    "chance": 0.25,
+    "recarga": 3
+   },
+   {
+    "golpe": "sequencia_cima",
+    "dist": [
+     40,
+     170
+    ],
+    "chance": 0.3,
+    "recarga": 3,
+    "alinhado": 20
+   },
+   {
+    "golpe": "sequencia_baixo",
+    "dist": [
+     20,
+     70
+    ],
+    "alinhado": 14,
+    "chance": 0.2,
+    "recarga": 3
+   }
+  ]
+ },
+ "comoChefe": {
+  "_nota": "Chefe (Quarteto do Som, fase 16). Aos 30% vira o Selo 2 e volta com a vida cheia (`ia.segundaForma`, IAInimigo.js).",
+  "atributos": {
+   "vida": 1300,
+   "chakra": 160,
+   "regenChakra": 10
+  },
+  "ia": {
+   "segundaForma": {
+    "vida": 0.3,
+    "forma": "selo2",
+    "curaTotal": true
+   },
+   "reacao": 400
+  },
+  "golpes": {
+   "especial": {
+    "aviso": {
+     "quadros": 14,
+     "pisca": true
+    }
+   }
+  }
+ }
+}

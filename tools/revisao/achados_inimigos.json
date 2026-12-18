@@ -1,0 +1,698 @@
+{
+  "_titulo": {
+    "inimigos_fases1": "Inimigos comuns e Mizuki",
+    "chefes_ondas": "Zabuza e Haku (chefes)",
+    "gozu_meizu": "Gōzu e Meizu (Irmãos Demônio)",
+    "inimigos_floresta": "Inimigos da Floresta da Morte (comuns e animais)",
+    "inimigos_nevoa": "Inimigo da Névoa (Lago da Névoa)",
+    "inimigos_chuva": "Trio da Chuva (Oboro, Kagari e Mubi)",
+    "inimigos_invasao": "Inimigos da invasão (Ninja do Som e Ninja da Areia)"
+  },
+  "_topo": {
+    "inimigos_fases1": "Os inimigos das duas primeiras fases e da estrada para as Ondas: Ninja Renegado, Ninja da Névoa, os Irmãos Demônio (Gōzu e Meizu) e o Mizuki, chefe da Floresta de Konoha. Cada golpe foi gravado no jogo, controlado como lutador, contra os bonecos de treino. Marque Bom ou Ajustar e escreva o que mudar; depois use Exportar.",
+    "chefes_ondas": "Os chefes do arco das Ondas: Zabuza (Lago da Névoa) e Haku (A Grande Ponte). Cada golpe foi gravado no jogo, controlado como lutador, contra os bonecos de treino. Os dois vão virar jogáveis depois; aqui vale olhar como estão hoje. Marque Bom ou Ajustar e escreva o que mudar; depois use Exportar.",
+    "gozu_meizu": "Os Irmãos Demônio da estrada para as Ondas, com o sprite novo: Gōzu (azul, cabelo escuro, um chifre) e Meizu (vinho, cabelo palha, dois chifres), ligados pela corrente com lâminas. Cada golpe foi gravado no jogo com os dois juntos em cena, para a corrente aparecer ligada; no fim há duas cenas da dupla e os jutsus novos (sozinhos e em dupla), gravados com o Naruto de alvo. Marque Bom ou Ajustar e escreva o que mudar; depois use Exportar. Agora também como personagem jogável: na seleção aparece \"Gozu e Meizu\"; você controla o Gōzu e o Meizu corre junto, preso pela corrente.",
+    "inimigos_floresta": "Os 11 inimigos novos da Floresta da Morte, gravados no jogo com o próprio inimigo jogando contra bonecos. Os 5 ninjas usam o mesmo combo de 2 golpes (soco e chute); cada um tem agora um jutsu de verdade (Bala d'água, Lanças de terra, Lâmina de vento, Flores de fogo e Shuriken das Sombras), marcado como NOVO. Os animais têm a mordida (ataque1), uma mordida forte que derruba (usa a mesma animação) e uma técnica. O tom vermelho no corpo e a mancha no chão antes da técnica são o aviso para o jogador desviar. Números de dano muito altos (1021, 2030) são o veneno: ele tira uma parte da vida, e o boneco tem 99999. Kin, trio da Chuva e Orochimaru ficam para o próximo artefato.",
+    "inimigos_nevoa": "O Ninja da Névoa, inimigo comum do Lago da Névoa, gravado no jogo jogando contra bonecos. Ele ganhou um jutsu de água (Onda d'água) e um especial (Sumir na névoa); os golpes antigos dele continuam abaixo. Os efeitos de água foram feitos para ele e não reaproveitam os do Zabuza nem os do Haku.",
+    "inimigos_chuva": "Os três genin da Chuva do Exame Chūnin, gravados dentro do jogo jogando com cada um contra bonecos de treino, com os efeitos (30 quadros por segundo): movimento, combo, os 2 golpes, os 2 jutsus, dano e nocaute. Marque Bom ou Ajustar e escreva o que quer mudar. Clique no vídeo para ampliar.",
+    "inimigos_invasao": "Os dois comuns novos da invasão de Konoha, feitos pela guarda do ChatGPT no estilo do jogo e animados no PixelLab. O Ninja do Som luta colado e em grupo: corte baixo, corte subindo, Grito sonoro (onda curta que sai da boca e atordoa) e Kunai em zigue-zague. O Ninja da Areia fica a meia distância: estocada, palma, Rajada de vento (sai da palma e empurra) e Areia nos olhos (deixa o alvo lento). Gravados no jogo, controlados como lutador, contra os bonecos de treino. Os tempos, a IA, o desvio de projéteis da rajada e o avanço do zigue-zague ainda vão ser ajustados pela Frente 4. Marque Bom ou Ajustar e escreva o que mudar; depois use Exportar."
+  },
+  "ninja_renegado": {
+    "ataque1": {
+      "ok": "Estocada de kunai clara, acerta o boneco."
+    },
+    "ataque2": {
+      "ok": "Chute lateral derruba; leitura boa."
+    },
+    "jutsu": {
+      "p": [
+        "Com o alvo colado ele recua antes de lançar, mas isso é coisa da IA e não aparece aqui, onde o golpe é comandado."
+      ],
+      "r": "A kunai agora aparece voando (efeito próprio).",
+      "v": 2
+    },
+    "movimento": {
+      "p": [
+        "Não tem corrida própria: correndo ele usa a passada do andar mais rápida (é assim em todos os comuns)."
+      ]
+    }
+  },
+  "ninja_nevoa": {
+    "ataque1": {
+      "ok": "Corte de kunai legível."
+    },
+    "ataque2": {
+      "ok": "Chute alto com bom impacto."
+    },
+    "jutsu": {
+      "ok": "NOVO: Onda d'água. Jato de água em cone que sai da boca e acerta os dois bonecos (16 cada), deixando-os molhados.",
+      "p": [
+        "A pose ainda é a do corte de espada curta (tira sopro_agua não existe): no começo a água parece sair da ponta da espada."
+      ],
+      "v": 2
+    },
+    "movimento": {
+      "p": [
+        "Sem corrida própria: usa a passada do andar mais rápida."
+      ]
+    },
+    "especial": {
+      "ok": "NOVO: Sumir na névoa. Some numa nuvem de névoa, reaparece às costas do boneco e corta com a espada curta (24).",
+      "p": [],
+      "v": 1
+    }
+  },
+  "irmao_demonio": {
+    "ataque1": {
+      "r": "Regravado com o sprite novo.",
+      "v": 2,
+      "p": []
+    },
+    "ataque2": {
+      "r": "Regravado com o sprite novo.",
+      "v": 2,
+      "p": []
+    },
+    "combo": {
+      "p": [],
+      "r": "Sprites novos: Gōzu de azul e cabelo escuro, Meizu de vinho e cabelo palha. A corrente com lâminas liga as manoplas quando os dois estão perto (gravado com os dois juntos).",
+      "v": 2
+    },
+    "movimento": {
+      "r": "Regravado com o sprite novo.",
+      "v": 2,
+      "p": []
+    },
+    "dano_caido": {
+      "r": "Regravado com o sprite novo.",
+      "v": 2,
+      "p": []
+    },
+    "ko": {
+      "r": "Regravado com o sprite novo.",
+      "v": 2,
+      "p": []
+    },
+    "dupla_ataque": {
+      "p": [],
+      "ok": "Os dois atacam juntos, um em cada boneco, e a corrente acompanha as manoplas o tempo todo."
+    },
+    "dupla_corrente_solta": {
+      "p": [],
+      "ok": "Com o Meizu nocauteado, a corrente fica pendurada na manopla do Gōzu, que segue andando."
+    },
+    "jutsu_emboscada_poca": {
+      "p": [],
+      "ok": "Ele afunda na água, a poça escura desliza até os pés do Naruto e ele salta dela com as garras (derruba)."
+    },
+    "jutsu_garras_envenenadas": {
+      "p": [],
+      "ok": "Garra verde no acerto; o Naruto fica esverdeado com o veneno."
+    },
+    "dupla_corrente_retalhadora": {
+      "p": [],
+      "ok": "Os dois passam um de cada lado, a corrente prende o Naruto pela cintura e os puxões soltam lascas de metal; o último derruba."
+    },
+    "dupla_varredura": {
+      "p": [
+        "Os dois se abrem só ~66 px em profundidade (a corrente some se abrirem mais), então a varredura não cobre a faixa inteira do chão."
+      ],
+      "ok": ""
+    },
+    "dupla_danca": {
+      "p": [
+        "O X de garras sai no lugar onde o Naruto estava, mas ele já foi arremessado para a direita no mesmo instante; o X cobre mais os irmãos que ele."
+      ],
+      "ok": ""
+    },
+    "correr_dupla": {
+      "p": [],
+      "r": "Agora o Meizu corre junto desde o primeiro passo, a uns 50 px do Gōzu, e freia junto quando ele para (Frente 4). Gravado com o jogo rodando sozinho, sem mexer no Meizu à mão.",
+      "ok": "Os dois correm juntos; a corrente sai da manopla em todos os quadros.",
+      "v": 3
+    },
+    "combo_jogador": {
+      "p": [],
+      "ok": "Estocada só do Gōzu, depois o Meizu passa à frente e acerta junto, e Garras Gêmeas derruba."
+    },
+    "especial_jogador": {
+      "p": [],
+      "ok": "Os dois avançam juntos; cortes verdes e o alvo sai envenenado."
+    },
+    "secreto_retalhamento": {
+      "p": [],
+      "ok": "Afundam na névoa, saem das poças, cruzam 3 vezes puxando todo mundo, giram o anel de lâminas e fecham com a explosão. Os 3 bonecos caíram envenenados (~175 de dano cada).",
+      "v": 2,
+      "r": "Travessias: os irmãos agora correm afastados 44 px na horizontal e a corrente fica na diagonal (Frente 4). A faixa vermelha mostra o nome inteiro (Frente 3)."
+    },
+    "jutsu_jogador": {
+      "p": [],
+      "v": 1,
+      "ok": "O Gōzu afunda, a poça desliza até o alvo e ele sai derrubando (57 de dano). O Meizu segura a corrente solta; ela não vai mais até a poça (Frente 2)."
+    }
+  },
+  "irmao_demonio_meizu": {
+    "ataque1": {
+      "r": "Regravado com o sprite novo.",
+      "v": 2,
+      "p": []
+    },
+    "ataque2": {
+      "p": [],
+      "r": "O golpe 2 agora é um salto com pancada de cima, diferente do Gōzu.",
+      "v": 2
+    },
+    "combo": {
+      "r": "Sprite novo (vinho, cabelo palha) e corrente ligando ao Gōzu.",
+      "v": 2,
+      "p": []
+    },
+    "movimento": {
+      "r": "Regravado com o sprite novo.",
+      "v": 2,
+      "p": []
+    },
+    "dano_caido": {
+      "r": "Regravado com o sprite novo.",
+      "v": 2,
+      "p": []
+    },
+    "ko": {
+      "r": "Regravado com o sprite novo.",
+      "v": 2,
+      "p": []
+    }
+  },
+  "mizuki": {
+    "ataque3": {
+      "ok": "Pancada de Fūma derruba com força."
+    },
+    "jutsu": {
+      "r": "Corrigido o bumerangue: a Fūma volta até a mão antes de sumir.",
+      "v": 2,
+      "p": []
+    },
+    "especial": {
+      "ok": "Corte Brutal acerta dos dois lados."
+    },
+    "sequencia": {
+      "ok": "Combo Impiedoso com vários acertos seguidos."
+    },
+    "sequencia_cima": {
+      "p": [],
+      "r": "A Fūma em Arco cai no alvo mais perto (até 280 px).",
+      "v": 2
+    },
+    "sequencia_baixo": {
+      "p": [],
+      "r": "3 estrepes maiores e mais claros, espalhados no chão.",
+      "v": 2
+    },
+    "sequencia_pulo": {
+      "ok": "Investida Selvagem avança e acerta."
+    },
+    "sequencia_cima_pulo": {
+      "ok": "Fūma Dupla acerta os dois bonecos."
+    },
+    "sequencia_baixo_pulo": {
+      "p": [],
+      "r": "Sai da fumaça, avança e crava a faca com dano dobrado.",
+      "v": 2
+    },
+    "corrida": {
+      "p": [
+        "Ataque correndo usa o soco parado (ataque1), sem pose própria."
+      ]
+    },
+    "aereo": {
+      "p": [],
+      "r": "Ataque aéreo novo (chute voador).",
+      "v": 2
+    },
+    "secreto_fuuma_gigante": {
+      "r": "Secreto novo: ele abre a Fūma gigante, lança atravessando a tela com rastro de vento, ela volta como bumerangue e acerta de novo, e ele a pega e fecha com um corte em X com clarão sobre o alvo à frente.",
+      "v": 3,
+      "p": []
+    }
+  },
+  "zabuza": {
+    "combo": {
+      "ok": "Combo da espada pesado e com bom alcance."
+    },
+    "jutsu": {
+      "p": [],
+      "r": "O clone de água agora aparece: nasce do outro lado do alvo, corta com a espada e se desfaz em água.",
+      "v": 2
+    },
+    "especial": {
+      "ok": "Guilhotina pega dos dois lados."
+    },
+    "sequencia": {
+      "ok": "Combo do espadachim, 8 acertos com a espada inteira à vista."
+    },
+    "sequencia_baixo": {
+      "p": [],
+      "r": "Bolha maior e oca, envolvendo o boneco inteiro.",
+      "v": 2
+    },
+    "sequencia_baixo_pulo": {
+      "r": "A onda sai à frente dele, com a base na linha dos pés.",
+      "v": 2,
+      "p": []
+    },
+    "amp_kirigakure": {
+      "p": [],
+      "r": "A névoa aparece: quatro faixas empilhadas que deslizam em velocidades diferentes, sobre um véu claro.",
+      "v": 3
+    },
+    "secreto_assassinato_silencioso": {
+      "p": [],
+      "r": "Névoa densa cobrindo a tela e tela escurecida; 3 silhuetas em volta do alvo, ele some, reaparece atrás e fecha com um corte em meia-lua, clarão branco e tremor (220 de dano).",
+      "v": 3
+    }
+  },
+  "haku": {
+    "combo": {
+      "r": "O gelo do Giro na Neve agora sai à frente dela.",
+      "v": 2,
+      "p": []
+    },
+    "jutsu": {
+      "ok": "Agulhas acertam os dois bonecos."
+    },
+    "sequencia_cima": {
+      "p": [],
+      "r": "Voo baixo, na altura do peito, e as andorinhas atravessam: acertam os dois bonecos (88 e 44).",
+      "v": 3
+    },
+    "sequencia_baixo": {
+      "r": "Sem colunas emoldurando os bonecos: o chão congela numa faixa de ~335 px que nasce nos pés dela.",
+      "v": 3,
+      "p": []
+    },
+    "sequencia_pulo": {
+      "ok": "Salto do Espelho: os espelhos aparecem e ele atravessa."
+    },
+    "sequencia_baixo_pulo": {
+      "ok": "Lanças de gelo acertam os dois."
+    },
+    "secreto_makyo": {
+      "p": [],
+      "r": "Cúpula de espelhos de gelo sobe em volta do alvo; cópias da Haku surgem nos espelhos e golpeiam uma a uma; no fim a cúpula racha e explode com clarão e tremor.",
+      "v": 3
+    },
+    "ataque4": {
+      "r": "O gelo do Giro na Neve agora sai à frente dela.",
+      "v": 2,
+      "p": []
+    },
+    "especial": {
+      "r": "Agulhas cravando no alvo a cada acerto (efeito próprio dos Pontos Vitais).",
+      "v": 2,
+      "p": []
+    },
+    "sequencia": {
+      "r": "Explosão de cristais de gelo em cada acerto.",
+      "v": 2,
+      "p": []
+    },
+    "sequencia_cima_pulo": {
+      "r": "Sensatsu novo: as gotas viram um domo de agulhas que se fecha no alvo.",
+      "v": 2,
+      "p": []
+    }
+  },
+  "chuva_artilheiro": {
+    "especial": {
+      "ok": "NOVO: Chuva de senbon como a do Shigure: puxa o guarda-chuva das costas e joga para o alto; ele abre e fica girando em cima do alvo enquanto as agulhas caem numa área grande. Os dois bonecos dentro do círculo levaram os 3 acertos (18 cada).",
+      "p": [],
+      "v": 6
+    },
+    "jutsu": {
+      "ok": "NOVO: Guarda-chuva giratório (no lugar da Bala d'água), inspirado no Shigure, ninja da Chuva do anime: joga o guarda-chuva aberto girando, que atravessa os dois bonecos, vai longe e volta para a mão; 2 acertos na ida e 2 na volta (24 em cada).",
+      "p": [],
+      "v": 6
+    }
+  },
+  "grama_armadilheiro": {
+    "especial": {
+      "ok": "NOVO: etiqueta explosiva nova, maior (papel com o selo 爆, brilhando e soltando faíscas no chão); o boneco pisa nela e ela explode (18).",
+      "p": [],
+      "v": 5
+    },
+    "jutsu": {
+      "ok": "NOVO: agacha com a mão no chão e fica assim durante todo o aviso; só levanta depois que as 3 lanças de pedra sobem e derrubam (18).",
+      "p": [],
+      "v": 6
+    }
+  },
+  "grama_elite": {
+    "dano_caido": {
+      "ok": "O 1º golpe não faz ele recuar (tem armadura); o 2º derruba."
+    },
+    "jutsu": {
+      "ok": "NOVO: Rodopio do guarda-chuva (no lugar da Lâmina de vento): segura o guarda-chuva aberto girando à frente e o giro solta a lâmina de vento, que atravessa os dois bonecos (17 cada).",
+      "p": [],
+      "v": 6
+    },
+    "especial": {
+      "ok": "NOVO: Investida do guarda-chuva (no lugar da investida de kunai): avança com o guarda-chuva aberto à frente, servindo de escudo contra projéteis de frente, e acerta 2 vezes (22).",
+      "p": [],
+      "v": 6
+    }
+  },
+  "atirador_shuriken": {
+    "jutsu": {
+      "ok": "NOVO: leque bem aberto (18° entre as shurikens): cada uma vai para um lado e pega um boneco diferente (6 cada); continuam atravessando.",
+      "p": [],
+      "v": 5
+    },
+    "especial": {
+      "ok": "NOVO: mesma folha nova do arremesso; a shuriken estoura em fumaça no meio do caminho e vira 5 em leque (12 em cada boneco).",
+      "p": [],
+      "v": 3
+    },
+    "movimento": {
+      "ok": "NOVO: andar refeito pela Frente 2 (6 quadros), passo reto e guarda alta.",
+      "p": [],
+      "v": 3
+    }
+  },
+  "sanguessuga": {
+    "movimento": {
+      "ok": "NOVO: sanguessuga refeita (corpo de anéis, gordo, sem forma de cobra); anda esticando e encolhendo o corpo.",
+      "p": [],
+      "v": 3
+    },
+    "ataque2": {
+      "ok": "NOVO: mordida forte com animação própria: encolhe e dá o bote de boca aberta, derruba (8). Alcance curto: tem que estar colada.",
+      "p": [],
+      "v": 4
+    },
+    "combo": {
+      "ok": "NOVO: o combo agora sai sugada → mordida forte (15).",
+      "p": [],
+      "v": 4
+    },
+    "ataque1": {
+      "ok": "NOVO: arte nova; levanta a cabeça, abre a boca de dentes e suga (7).",
+      "p": [],
+      "v": 3
+    },
+    "dano_caido": {
+      "ok": "NOVO: arte nova no dano e na queda.",
+      "p": [],
+      "v": 3
+    },
+    "ko": {
+      "ok": "NOVO: arte nova no nocaute.",
+      "p": [],
+      "v": 3
+    }
+  },
+  "aranha_gigante": {
+    "jutsu": {
+      "p": [
+        "A teia é lenta e pequena; o boneco só fica acinzentado (preso) e leva 4 de dano."
+      ]
+    },
+    "ataque2": {
+      "ok": "NOVO: mordida forte com animação própria: ergue as patas da frente e crava as presas (20).",
+      "p": [],
+      "v": 4
+    },
+    "combo": {
+      "ok": "NOVO: o combo agora sai mordida → mordida forte (35).",
+      "p": [],
+      "v": 4
+    }
+  },
+  "tigre_selvagem": {
+    "especial": {
+      "ok": "Aviso vermelho, depois o bote acerta e derruba (24). NOVO: a batida agora cai junto com o acerto.",
+      "p": [],
+      "v": 4
+    },
+    "ataque2": {
+      "ok": "NOVO: garrada forte com animação própria: empina nas patas de trás e desce as garras (27).",
+      "p": [],
+      "v": 4
+    },
+    "combo": {
+      "ok": "NOVO: o combo agora sai garrada → garrada forte (48).",
+      "p": [],
+      "v": 4
+    }
+  },
+  "serpente_gigante": {
+    "especial": {
+      "ok": "Bote com veneno: os dois bonecos ficam envenenados (o 1021 é por causa da vida de 99999 do boneco). NOVO: o bote agora estica o corpo no chão no instante do acerto.",
+      "p": [],
+      "v": 4
+    },
+    "jutsu": {
+      "ok": "Constrição: se enrola no boneco colado (18)."
+    },
+    "ataque2": {
+      "ok": "NOVO: mordida forte com animação própria: recua o pescoço e dá o bote para a frente (22).",
+      "p": [],
+      "v": 4
+    },
+    "movimento": {
+      "ok": "NOVO: pose parada nova, baixa como o andar: ao parar e voltar a andar ela não muda mais de tamanho nem pula de pose.",
+      "p": [],
+      "v": 5
+    },
+    "combo": {
+      "ok": "NOVO: o combo agora sai mordida → mordida forte (40).",
+      "p": [],
+      "v": 4
+    }
+  },
+  "centopeia_gigante": {
+    "combo": {
+      "ok": "A mordida envenena (o 2030 é o veneno no boneco de 99999 de vida)."
+    },
+    "ataque2": {
+      "ok": "Enrolar: vira uma roda e rola até o alvo, derruba."
+    },
+    "movimento": {
+      "ok": "NOVO: pose parada nova, baixa e estendida como o andar: a passagem de andando para parada ficou contínua.",
+      "p": [],
+      "v": 5
+    }
+  },
+  "serpente_colossal": {
+    "especial": {
+      "ok": "NOVO: corpo inteiro visível (a parte de baixo não é mais cortada). Varredura: gira o corpo e varre com a cauda dos dois lados (28 em cada).",
+      "p": [],
+      "v": 5
+    },
+    "jutsu": {
+      "ok": "NOVO: corpo inteiro visível (a parte de baixo não é mais cortada). Pancada: ergue a cabeça, carrega em vermelho e bate a cabeça no chão; pega os dois (39).",
+      "p": [],
+      "v": 5
+    },
+    "ataque2": {
+      "ok": "NOVO: corpo inteiro visível (a parte de baixo não é mais cortada). Mordida forte: ergue a cabeça e desce mordendo; pega os dois (35).",
+      "p": [],
+      "v": 5
+    },
+    "dano_caido": {
+      "ok": "NOVO: corpo inteiro visível (a parte de baixo não é mais cortada). Não recua com golpe fraco (tem armadura); cai com golpe que derruba e levanta.",
+      "p": [],
+      "v": 5
+    },
+    "movimento": {
+      "ok": "NOVO: corpo inteiro visível (a parte de baixo não é mais cortada). Andar: corpo enrolado que se arrasta, cabeça erguida.",
+      "p": [],
+      "v": 5
+    },
+    "combo": {
+      "ok": "NOVO: corpo inteiro visível (a parte de baixo não é mais cortada). Combo mordida → mordida forte (63).",
+      "p": [],
+      "v": 5
+    },
+    "ataque1": {
+      "ok": "NOVO: corpo inteiro visível (a parte de baixo não é mais cortada). Mordida: pega os dois bonecos (28).",
+      "p": [],
+      "v": 5
+    },
+    "ko": {
+      "ok": "NOVO: corpo inteiro visível (a parte de baixo não é mais cortada). Cai e fica estendida no chão.",
+      "p": [],
+      "v": 5
+    }
+  },
+  "kunoichi_renegada": {
+    "jutsu": {
+      "ok": "NOVO: as 3 bolas saem uma de cada vez (a cada 7 quadros), para o meio, para cima e para baixo; cada uma pegou um boneco (15, 12, 12) e queima.",
+      "p": [],
+      "v": 5
+    }
+  },
+  "cacador_nevoa": {
+    "jutsu": {
+      "ok": "Chicote d'água saindo da mão, alcance ~130 px; o 2º acerto, no estalo, puxa o boneco para perto (22).",
+      "p": [
+        "Corpo provisório: usa as tiras do Ninja da Névoa até a arte própria ficar pronta; julgue o golpe e o efeito."
+      ]
+    },
+    "especial": {
+      "ok": "Leque de senbon: salta para trás e lança 5 senbon que atordoam (6 cada; as estrelinhas são o atordoamento).",
+      "p": [
+        "Corpo provisório: usa as tiras do Ninja da Névoa até a arte própria ficar pronta; julgue o golpe e o efeito."
+      ]
+    }
+  },
+  "kunoichi_nevoa": {
+    "jutsu": {
+      "ok": "Bolha d'água em arco que estoura no chão em área e derruba os dois bonecos (26 e 15).",
+      "p": [
+        "Corpo provisório: usa as tiras do Ninja da Névoa até a arte própria ficar pronta; julgue o golpe e o efeito.",
+        "A bolha sai da altura da espada, não da boca, por causa da pose provisória."
+      ]
+    },
+    "especial": {
+      "ok": "Parede d'água giratória: apaga projéteis dos dois lados e dá 3 acertos leves em quem está colado (18).",
+      "p": [
+        "Corpo provisório: usa as tiras do Ninja da Névoa até a arte própria ficar pronta; julgue o golpe e o efeito.",
+        "A parede nasce em cima dela e cobre o corpo quase todo; dá para pôr um pouco à frente se preferir."
+      ]
+    }
+  },
+  "arpoador_nevoa": {
+    "jutsu": {
+      "ok": "Arpão com corrente: fisga o boneco a ~190 px e puxa até a frente dele (14), deixando atordoado.",
+      "p": [
+        "Corpo provisório: usa as tiras do Ninja da Névoa até a arte própria ficar pronta; julgue o golpe e o efeito."
+      ]
+    },
+    "especial": {
+      "ok": "Gêiser: mão no chão, aviso de poça e 3 colunas de água em linha, uma após a outra, que lançam os bonecos para o alto (25 cada).",
+      "p": [
+        "Corpo provisório: usa as tiras do Ninja da Névoa até a arte própria ficar pronta; julgue o golpe e o efeito."
+      ]
+    }
+  },
+  "oboro": {
+    "movimento": {
+      "ok": "Anda e pula."
+    },
+    "combo": {
+      "ok": "Estocada de kunai e chute frontal; acertou (40)."
+    },
+    "ataque1": {
+      "ok": "Estocada de kunai; acertou (18)."
+    },
+    "ataque2": {
+      "ok": "Chute frontal; acertou (22)."
+    },
+    "jutsu": {
+      "ok": "Rajada de kunai: puxa os kunai e lança um leque deles à frente; acertou (56)."
+    },
+    "especial": {
+      "ok": "Investida de kunai: avança com dois cortes e derruba; acertou (44)."
+    },
+    "dano_caido": {
+      "ok": "Leva um golpe, depois cai e se levanta."
+    },
+    "ko": {
+      "ok": "Cai e fica no chão."
+    }
+  },
+  "kagari": {
+    "movimento": {
+      "ok": "Anda e pula."
+    },
+    "combo": {
+      "ok": "Estocada de kunai e chute frontal; acertou (40)."
+    },
+    "ataque1": {
+      "ok": "Estocada de kunai; acertou (18)."
+    },
+    "ataque2": {
+      "ok": "Chute frontal; acertou (22)."
+    },
+    "jutsu": {
+      "ok": "Onda de ilusão: lança da mão uma espiral roxa que cresce à frente e desorienta; acertou os dois bonecos (11 cada)."
+    },
+    "especial": {
+      "ok": "Clones de ilusão: duas cópias roxas aparecem, viram clones de verdade com fumaça e lutam junto (não dão dano sozinhos na gravação)."
+    },
+    "dano_caido": {
+      "ok": "Leva um golpe, depois cai e se levanta."
+    },
+    "ko": {
+      "ok": "Cai e fica no chão."
+    }
+  },
+  "mubi": {
+    "movimento": {
+      "ok": "Anda e pula."
+    },
+    "combo": {
+      "ok": "Estocada de kunai e chute frontal; acertou (40)."
+    },
+    "ataque1": {
+      "ok": "Estocada de kunai; acertou (18)."
+    },
+    "ataque2": {
+      "ok": "Chute frontal; acertou (22)."
+    },
+    "jutsu": {
+      "ok": "Senbons rápidos: atira três agulhas finas à frente; acertou (30)."
+    },
+    "especial": {
+      "ok": "Chuva de agulhas: marca um círculo no chão debaixo do alvo, salta e joga uma chuva de agulhas que acerta três vezes e derruba; acertou (21)."
+    },
+    "dano_caido": {
+      "ok": "Leva um golpe, depois cai e se levanta."
+    },
+    "ko": {
+      "ok": "Cai e fica no chão."
+    }
+  },
+  "ninja_som": {
+    "ataque1": {
+      "ok": "Corte baixo de kunai com avanço."
+    },
+    "ataque2": {
+      "ok": "Corte subindo, kunai acima da cabeça."
+    },
+    "jutsu": {
+      "ok": "Golpes ligados pela Frente 4: a onda sai da boca coberta pela máscara e atordoa por 40 quadros (as estrelas sobre a cabeça). Recarga de 7 s; sem a faísca grande que tampava as ondas.",
+      "p": [],
+      "v": 3
+    },
+    "especial": {
+      "ok": "Agora avança 80 px trocando de profundidade e corta duas vezes (quadros 4 e 15). Na IA, ele cerca pelos lados e usa isto para entrar colado.",
+      "p": [],
+      "v": 2
+    },
+    "dano_caido": {
+      "ok": "Dano, queda de costas e levantada própria."
+    }
+  },
+  "ninja_areia": {
+    "ataque1": {
+      "ok": "Estocada de kunai (o tronco gira e mostra as costas no golpe)."
+    },
+    "ataque2": {
+      "ok": "Golpe de palma aberta."
+    },
+    "jutsu": {
+      "ok": "O vento sai da palma, empurra 75 px sem derrubar e acertou os dois alvos. Também devolve kunais comuns ao atirador (a shuriken que atravessa não volta). Recarga de 6 s.",
+      "p": [],
+      "v": 2
+    },
+    "especial": {
+      "ok": "Areia jogada por baixo: o alvo fica lento por 3 s (velocidade pela metade) e o anel de grãos fica na cabeça só enquanto a lentidão durar. No boneco de treino o anel fica acima da cabeça porque ele é baixo; num ninja cai certo.",
+      "p": [],
+      "v": 2
+    },
+    "dano_caido": {
+      "ok": "Dano, queda e levantada própria."
+    }
+  }
+}

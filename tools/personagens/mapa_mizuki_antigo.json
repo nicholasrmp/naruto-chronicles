@@ -1,0 +1,298 @@
+{
+ "_sobre": "Mizuki (chefe da Floresta de Konoha). Quadros soltos em assets/characters/mizuki/_referencia/quadros/. Montar: python tools/personagens/montar_soltos.py mizuki --json",
+ "_quadro": {
+  "largura": 160,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 88,
+  "peBruto": 150
+ },
+ "parado": {
+  "quadros": [
+   [
+    "parado3",
+    0
+   ],
+   [
+    "parado3",
+    1
+   ],
+   [
+    "parado3",
+    2
+   ],
+   [
+    "parado3",
+    3
+   ]
+  ],
+  "fps": 6,
+  "repetir": true
+ },
+ "andar": {
+  "quadros": [
+   [
+    "andar3",
+    1
+   ],
+   [
+    "andar3",
+    2
+   ],
+   [
+    "andar3",
+    3
+   ],
+   [
+    "andar3",
+    4
+   ],
+   [
+    "andar3",
+    5
+   ],
+   [
+    "andar3",
+    6
+   ],
+   [
+    "andar3",
+    7
+   ],
+   [
+    "andar3",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "ponte1",
+    0
+   ],
+   [
+    "acerto1",
+    1
+   ],
+   [
+    "acerto1",
+    0
+   ],
+   [
+    "acerto1",
+    1
+   ],
+   [
+    "ponte1",
+    0
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 67,
+   "2": 83,
+   "4": 33
+  }
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "ataque2c",
+    1
+   ],
+   [
+    "ataque2c",
+    2
+   ],
+   [
+    "ataque2c",
+    4
+   ],
+   [
+    "ataque2c",
+    7
+   ],
+   [
+    "ataque2c",
+    8
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 33,
+   "1": 17,
+   "2": 200,
+   "3": 50,
+   "4": 50
+  }
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "defesa3",
+    4
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "dano": {
+  "quadros": [
+   [
+    "dano3",
+    4
+   ],
+   [
+    "dano3",
+    5
+   ],
+   [
+    "dano3",
+    7
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "caido": {
+  "quadros": [
+   [
+    "caido3",
+    1
+   ],
+   [
+    "caido3",
+    2
+   ],
+   [
+    "caido3",
+    4
+   ],
+   [
+    "caido3",
+    8
+   ]
+  ],
+  "fps": 9,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "ko": {
+  "quadros": [
+   [
+    "caido3",
+    8
+   ]
+  ],
+  "fps": 1,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "levantando3",
+    1
+   ],
+   [
+    "levantando3",
+    2
+   ],
+   [
+    "levantando3",
+    3
+   ],
+   [
+    "levantando3",
+    5
+   ],
+   [
+    "levantando3",
+    6
+   ],
+   [
+    "levantando3",
+    7
+   ],
+   [
+    "levantando3",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "pulo3",
+    2
+   ],
+   [
+    "pulo3",
+    3
+   ],
+   [
+    "pulo3",
+    5
+   ],
+   [
+    "pulo3",
+    6
+   ]
+  ],
+  "fps": 8,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "pouso": {
+  "quadros": [
+   [
+    "pulo3",
+    7
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "jutsu": {
+  "quadros": [
+   [
+    "jutsu3",
+    1
+   ],
+   [
+    "jutsu3",
+    2
+   ],
+   [
+    "jutsu3",
+    3
+   ],
+   [
+    "lanca",
+    0
+   ],
+   [
+    "lanca",
+    1
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 50,
+   "1": 50,
+   "2": 50,
+   "3": 183,
+   "4": 283
+  }
+ }
+}

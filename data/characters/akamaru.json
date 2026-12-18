@@ -1,0 +1,211 @@
+{
+  "id": "akamaru",
+  "nome": "Akamaru",
+  "nomeCurto": "Akamaru",
+  "herda": "inimigo_comum",
+  "cor": "#e8e0d0",
+  "descricao": "Cão ninja do Kiba (companheiro automático, vida dividida com o dono; não aparece sozinho). Quadro 96x64; âncora nas patas (x=48, y=60).",
+  "invocacao": true,
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.5,
+    "origemY": 0.9375,
+    "olhaEsquerda": false
+  },
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/akamaru/parado.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 64
+    },
+    "andar": {
+      "imagem": "assets/characters/akamaru/andar.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 64
+    },
+    "correr": {
+      "imagem": "assets/characters/akamaru/correr.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 64
+    },
+    "pulo": {
+      "imagem": "assets/characters/akamaru/pulo.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 64
+    },
+    "morder": {
+      "imagem": "assets/characters/akamaru/morder.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 64
+    },
+    "garra": {
+      "imagem": "assets/characters/akamaru/garra.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 64
+    },
+    "marcar": {
+      "imagem": "assets/characters/akamaru/marcar.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 64
+    },
+    "latir": {
+      "imagem": "assets/characters/akamaru/latir.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 64
+    },
+    "dano": {
+      "imagem": "assets/characters/akamaru/dano.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 64
+    },
+    "caido": {
+      "imagem": "assets/characters/akamaru/caido.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 64
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 5,
+      "repetir": true
+    },
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "correr": {
+      "folha": "correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": true
+    },
+    "pulo": {
+      "folha": "pulo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "morder": {
+      "folha": "morder",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "garra": {
+      "folha": "garra",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "marcar": {
+      "folha": "marcar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "latir": {
+      "folha": "latir",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "caido": {
+      "folha": "caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    }
+  },
+  "retrato": "assets/characters/akamaru/retrato.png"
+}

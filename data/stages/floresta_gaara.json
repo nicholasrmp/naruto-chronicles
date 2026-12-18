@@ -1,0 +1,213 @@
+{
+  "id": "floresta_gaara",
+  "nome": "Floresta da Perseguição",
+  "subtitulo": "Pela floresta gigante, por dentro da árvore caída, até a clareira tomada pela areia.",
+  "largura": 2400,
+  "chao": {
+    "yMin": 232,
+    "yMax": 347
+  },
+  "ceu": [
+    "#8fc2a0",
+    "#e6efc8"
+  ],
+  "camadas": [
+    {
+      "imagem": "assets/stages/floresta_gaara/longe.png",
+      "rolagem": 0.3523,
+      "x": 0,
+      "y": 0,
+      "repetir": false,
+      "fixo": true,
+      "semSombra": true,
+      "balanco": 0,
+      "longe": true
+    },
+    {
+      "imagem": "assets/stages/floresta_gaara/perto.png",
+      "rolagem": 1,
+      "x": 0,
+      "y": 0,
+      "repetir": false,
+      "fixo": true,
+      "semSombra": true,
+      "balanco": 0
+    },
+    {
+      "imagem": "assets/stages/floresta_gaara/chao.png",
+      "rolagem": 1,
+      "x": 0,
+      "y": 176,
+      "repetir": false,
+      "fixo": true,
+      "semSombra": true,
+      "balanco": 0
+    }
+  ],
+  "corLonge": "#6f8a62",
+  "corPerto": "#4a3624",
+  "corChao": "#7a6a48",
+  "musica": "assets/audio/musica/fases/vento_deserto.mp3",
+  "miniatura": null,
+  "tempoPar": 300,
+  "recompensa": {
+    "ryo": 650,
+    "bonusPrimeiraVez": 750
+  },
+  "requisito": {
+    "fase": "telhados_konoha"
+  },
+  "ondas": [
+    {
+      "gatilhoX": 320,
+      "inimigos": [
+        {
+          "id": "ninja_areia",
+          "qtd": 3,
+          "lado": "ambos"
+        }
+      ]
+    },
+    {
+      "gatilhoX": 820,
+      "inimigos": [
+        {
+          "id": "ninja_som",
+          "qtd": 2,
+          "lado": "ambos"
+        },
+        {
+          "id": "ninja_areia",
+          "qtd": 1,
+          "lado": "direita"
+        }
+      ],
+      "fala": {
+        "quem": "Ninja do Som",
+        "texto": "Ninguém chega perto do Gaara. Volte para a vila, moleque!"
+      }
+    },
+    {
+      "gatilhoX": 1180,
+      "inimigos": [
+        {
+          "id": "kankuro",
+          "qtd": 1,
+          "multVida": 0.7
+        },
+        {
+          "id": "ninja_areia",
+          "qtd": 1,
+          "lado": "esquerda"
+        }
+      ],
+      "fala": {
+        "quem": "Kankurō",
+        "texto": "O Gaara não está em condições de lutar... então você vai se ver com a Karasu."
+      }
+    },
+    {
+      "gatilhoX": 1720,
+      "inimigos": [
+        {
+          "id": "ninja_areia",
+          "qtd": 2,
+          "lado": "ambos"
+        },
+        {
+          "id": "ninja_som",
+          "qtd": 2,
+          "lado": "ambos"
+        }
+      ]
+    },
+    {
+      "gatilhoX": 2080,
+      "inimigos": [
+        {
+          "id": "gaara",
+          "qtd": 1
+        }
+      ],
+      "chefe": true,
+      "fala": {
+        "quem": "Gaara",
+        "texto": "Você... me faz sentir que existo."
+      }
+    }
+  ],
+  "clima": {
+    "folhas": {
+      "qtd": 5,
+      "cores": [
+        "#7bbf3a",
+        "#a8d84a"
+      ]
+    },
+    "tom": {
+      "cor": "#fff2b0",
+      "alfa": 0.05
+    }
+  },
+  "objetos": [
+    {
+      "tipo": "caixote",
+      "x": 470,
+      "y": 300,
+      "conteudo": "ryo"
+    },
+    {
+      "tipo": "barril",
+      "x": 1040,
+      "y": 268,
+      "conteudo": "aleatorio"
+    },
+    {
+      "tipo": "caixote",
+      "x": 1320,
+      "y": 326,
+      "conteudo": "pilula"
+    },
+    {
+      "tipo": "barril",
+      "x": 1720,
+      "y": 300,
+      "conteudo": "ryo"
+    },
+    {
+      "tipo": "caixote",
+      "x": 1960,
+      "y": 318,
+      "conteudo": "ramen"
+    }
+  ],
+  "eventos": [
+    {
+      "tipo": "fala",
+      "x": 170,
+      "texto": "O Gaara fugiu pela floresta... não posso deixar ele escapar!",
+      "segundos": 3.2
+    },
+    {
+      "tipo": "colosso",
+      "x": 1880,
+      "imagem": "assets/stages/_comum/shukaku_fundo.png",
+      "telaX": 946,
+      "y": 254,
+      "escala": 0.9,
+      "rolagem": 0.35,
+      "alfa": 0.85,
+      "fala": "Esse chakra... a areia está tomando a forma de um monstro!"
+    }
+  ],
+  "_arte": "Frente 5, 17/12/2026: tools/cenarios/montar_floresta_gaara.py (peças do ChatGPT em efeitos cenarios/floresta_gaara_*.png); esboço em efeitos cenarios/floresta_gaara/.",
+  "arenaBorda": {
+    "cores": [
+      "#5a4026",
+      "#8a6638",
+      "#b48c56",
+      "#d6b378"
+    ],
+    "raizes": false
+  }
+}

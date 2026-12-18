@@ -1,0 +1,134 @@
+{
+  "_leia": "Lote 23 (docs/SPEC_equipe_som.md §5): dados de combate do trio da Chuva (Oboro, líder), mesclados por cima de data/characters/oboro.json. Valores provisórios.",
+  "id": "oboro",
+  "atributos": {
+    "chakra": 100,
+    "regenChakra": 3
+  },
+  "golpes": {
+    "jutsu": {
+      "nome": "Rajada de kunai",
+      "anim": "rajada_kunai",
+      "provisorio": true,
+      "cooldown": 4,
+      "inicio": 15,
+      "ativo": 4,
+      "recuperacao": 11,
+      "dano": 20,
+      "custoChakra": 20,
+      "ganhoChakra": 0,
+      "empurrao": 6,
+      "pausa": 3,
+      "tremor": 0.002,
+      "projetil": {
+        "forma": "kunai",
+        "velocidade": 560,
+        "alcance": 140,
+        "quantidade": 5,
+        "espalhamento": 24,
+        "altura": 50,
+        "profundidade": 14,
+        "alturaMax": 50,
+        "saidaX": 30,
+        "eventoProprio": true,
+        "invisivel": true
+      }
+    },
+    "especial": {
+      "nome": "Investida de kunai",
+      "anim": "investida_kunai",
+      "provisorio": true,
+      "cooldown": 5,
+      "inicio": 7,
+      "ativo": 10,
+      "recuperacao": 6,
+      "dano": 32,
+      "custoChakra": 25,
+      "ganhoChakra": 1,
+      "acertos": 2,
+      "temposAcerto": [
+        7,
+        15
+      ],
+      "derruba": true,
+      "empurrao": 16,
+      "empurraoParcial": 0,
+      "avanco": 110,
+      "investida": {
+        "recuperacaoErro": 14,
+        "desliza": 0
+      },
+      "pausa": 4,
+      "tremor": 0.006,
+      "caixa": {
+        "x": 6,
+        "largura": 56,
+        "profundidade": 20,
+        "alturaMax": 70
+      }
+    }
+  },
+  "ia": {
+    "_nota": "repertório como inimigo comum e como chefe (o coletivo é do cerebro equipe)",
+    "reacao": 400,
+    "distancia": 38,
+    "chanceDefesa": 0.12,
+    "chanceKawarimi": 0.2,
+    "chanceJutsu": 0,
+    "comboMax": 3,
+    "custoChakra": 0.5,
+    "repertorio": [
+      {
+        "golpe": "especial",
+        "dist": [
+          20,
+          170
+        ],
+        "alinhado": 12,
+        "chance": 0.8,
+        "recarga": 3,
+        "reposiciona": 0
+      },
+      {
+        "golpe": "jutsu",
+        "dist": [
+          30,
+          170
+        ],
+        "alinhado": 12,
+        "chance": 0.8,
+        "recarga": 3
+      }
+    ]
+  },
+  "comoChefe": {
+    "_nota": "Lote 23: mesclado por cima só quando opts.chefe (trio da Chuva, P6). Vida 400 (ficha); a Investida ganha aviso no chão.",
+    "atributos": {
+      "chakra": 150,
+      "regenChakra": 10
+    },
+    "ia": {
+      "cerebro": "equipe",
+      "equipe": "chuva"
+    },
+    "golpes": {
+      "especial": {
+        "inicio": 20,
+        "aviso": {
+          "quadros": 18,
+          "caixa": {
+            "x": 0,
+            "largura": 170,
+            "profundidade": 20
+          }
+        },
+        "animAtraso": 13,
+        "temposAcerto": [
+          20,
+          28
+        ],
+        "ativo": 10
+      }
+    }
+  }
+}

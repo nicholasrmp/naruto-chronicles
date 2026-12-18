@@ -1,0 +1,771 @@
+{
+ "id": "tayuya",
+ "escalaFx": 1,
+ "_nota": "Frente 4, 2026-12-15 (docs/quarteto_som_kimimaro_golpes.md §4). U Invocação dos 3 Doki, L Melodia Demoníaca (onda que deixa tonto), FJ Correntes de Som (prende), CJ Flautada aérea, BJ Doki pisão, FK Deslize com chute; secreto Vermes Espirituais. Selo 2: J×5, U2 Ilusão Harmônica, secreto 2 Dança dos Doki. Doki, correntes, vermes e notas provisórios em código (TecnicasTayuya.js).",
+ "atributos": {
+  "vida": 980,
+  "ataque": 105,
+  "defesa": 18,
+  "velocidade": 110,
+  "chakra": 170,
+  "regenChakra": 7
+ },
+ "golpes": {
+  "ataque1": {
+   "nome": "Golpe de flauta",
+   "anim": "ataque1",
+   "inicio": 8,
+   "ativo": 7,
+   "recuperacao": 11,
+   "dano": 24,
+   "empurrao": 5,
+   "caixa": {
+    "x": 10,
+    "largura": 50,
+    "profundidade": 22
+   },
+   "proximo": "ataque2",
+   "derruba": false,
+   "rastro": "soco"
+  },
+  "ataque2": {
+   "nome": "Chute alto",
+   "anim": "ataque2",
+   "inicio": 8,
+   "ativo": 7,
+   "recuperacao": 11,
+   "dano": 26,
+   "empurrao": 6,
+   "atordoamento": 24,
+   "caixa": {
+    "x": 8,
+    "largura": 54,
+    "profundidade": 22,
+    "alturaMax": 90
+   },
+   "proximo": "ataque3",
+   "derruba": false
+  },
+  "ataque3": {
+   "nome": "Flautada de choque",
+   "anim": "ataque3",
+   "inicio": 17,
+   "ativo": 10,
+   "recuperacao": 15,
+   "dano": 34,
+   "tipoDano": "jutsu",
+   "derruba": true,
+   "empurrao": 60,
+   "lanca": 120,
+   "caixa": {
+    "x": 4,
+    "largura": 84,
+    "profundidade": 26,
+    "alturaMax": 90
+   },
+   "pausa": 7,
+   "fxGolpe": [
+    {
+     "chave": "fx:onda_choque",
+     "quadro": 17,
+     "x": 46,
+     "y": -52,
+     "escala": 0.55
+    }
+   ]
+  },
+  "corrida": {
+   "nome": "Chute deslizante",
+   "anim": "corrida_ataque",
+   "inicio": 13,
+   "ativo": 10,
+   "recuperacao": 13,
+   "dano": 32,
+   "derruba": true,
+   "empurrao": 36,
+   "avanco": 30,
+   "caixa": {
+    "x": 8,
+    "largura": 56,
+    "profundidade": 22,
+    "alturaMax": 60
+   },
+   "pausa": 6
+  },
+  "aereo": {
+   "nome": "Chute aéreo",
+   "anim": "aereo",
+   "inicio": 9,
+   "ativo": 10,
+   "recuperacao": 8,
+   "dano": 32,
+   "derruba": true,
+   "caixa": {
+    "x": 0,
+    "largura": 40,
+    "profundidade": 22,
+    "alturaMax": 90
+   }
+  },
+  "especial": {
+   "nome": "Invocação: Doki",
+   "anim": "invocar",
+   "inicio": 22,
+   "ativo": 3,
+   "recuperacao": 30,
+   "dano": 0,
+   "tipoDano": "jutsu",
+   "custoChakra": 32,
+   "cooldown": 12,
+   "ganhoChakra": 0,
+   "caixa": null,
+   "derruba": false,
+   "quebraDefesa": false,
+   "doki": {
+    "quantidade": 3,
+    "duracao": 300
+   }
+  },
+  "jutsu": {
+   "nome": "Melodia Demoníaca",
+   "anim": "melodia",
+   "inicio": 18,
+   "ativo": 3,
+   "recuperacao": 18,
+   "dano": 20,
+   "tipoDano": "jutsu",
+   "custoChakra": 12,
+   "cooldown": 3,
+   "empurrao": 4,
+   "pausa": 3,
+   "ganhoChakra": 0,
+   "caixa": null,
+   "derruba": false,
+   "quebraDefesa": false,
+   "status": {
+    "tipo": "distracao",
+    "duracao": 1.6
+   },
+   "projetil": {
+    "forma": "onda",
+    "cor": "#ff8fc8",
+    "raio": 12,
+    "velocidade": 300,
+    "alcance": 300,
+    "altura": 50,
+    "saidaX": 34,
+    "profundidade": 20,
+    "alturaMax": 80,
+    "sprite": "fx:tayu_notas",
+    "escala": 1.1
+   }
+  },
+  "sequencia": {
+   "nome": "Correntes de Som",
+   "anim": "jutsu",
+   "inicio": 20,
+   "ativo": 3,
+   "recuperacao": 25,
+   "dano": 0,
+   "tipoDano": "jutsu",
+   "custoChakra": 14,
+   "cooldown": 5,
+   "ganhoChakra": 0,
+   "caixa": null,
+   "derruba": false,
+   "quebraDefesa": false,
+   "correntes": {
+    "alcance": 260,
+    "prende": 150,
+    "dano": 20
+   }
+  },
+  "sequencia_cima": {
+   "nome": "Flautada aérea",
+   "anim": "flautada_aerea",
+   "inicio": 13,
+   "ativo": 17,
+   "recuperacao": 21,
+   "dano": 34,
+   "custoChakra": 8,
+   "cooldown": 2.5,
+   "derruba": true,
+   "empurrao": 14,
+   "lanca": 240,
+   "caixa": {
+    "x": -6,
+    "largura": 62,
+    "profundidade": 24,
+    "alturaMax": 200
+   },
+   "pausa": 6,
+   "ganhoChakra": 0,
+   "quebraDefesa": false,
+   "_nota": "Rodada 6 (2026-12-16): tira flautada_aerea (mortal para trás com chute para cima, o salto já está desenhado: sem salto no golpe); chute t13-30, caixa alta, lança."
+  },
+  "sequencia_baixo": {
+   "nome": "Doki pisão",
+   "anim": "invocar",
+   "inicio": 22,
+   "ativo": 3,
+   "recuperacao": 28,
+   "dano": 0,
+   "tipoDano": "jutsu",
+   "custoChakra": 14,
+   "cooldown": 5,
+   "ganhoChakra": 0,
+   "caixa": null,
+   "derruba": false,
+   "quebraDefesa": false,
+   "doki": {
+    "quantidade": 1,
+    "golpes": 1,
+    "distancia": 58,
+    "dano": 44,
+    "danoUltimo": 44,
+    "alcance": 90,
+    "faixa": 28,
+    "prepara": 8,
+    "lanca": 200,
+    "escala": 1.1
+   }
+  },
+  "sequencia_pulo": {
+   "nome": "Deslize com chute",
+   "anim": "corrida_ataque",
+   "inicio": 13,
+   "ativo": 12,
+   "recuperacao": 13,
+   "dano": 38,
+   "custoChakra": 10,
+   "cooldown": 3,
+   "derruba": true,
+   "empurrao": 40,
+   "lanca": 160,
+   "deslizeInicial": {
+    "ate": 10,
+    "distancia": 100,
+    "parar": 14
+   },
+   "caixa": {
+    "x": 6,
+    "largura": 56,
+    "profundidade": 22,
+    "alturaMax": 60
+   },
+   "pausa": 6,
+   "paraNoAcerto": true,
+   "ganhoChakra": 0
+  }
+ },
+ "transformacoes": {
+  "selo1": {
+   "nome": "Selo Amaldiçoado nível 1",
+   "passos": [
+    "baixo"
+   ],
+   "comando": "{defesa}+{chakra}, {baixo}",
+   "vidaMaxima": 0.6,
+   "custoChakra": 20,
+   "duracao": 45,
+   "cooldown": 45,
+   "buffs": {
+    "danoFisico": 1.12,
+    "danoJutsu": 1.15,
+    "resistencia": 1.08,
+    "movimento": 1.05,
+    "velAtaque": 1.08
+   },
+   "prefixo": "selo1_",
+   "animEntrada": "selo1_transformar",
+   "quadrosEntrada": 48,
+   "invencivelEntrada": 48,
+   "animSaida": "selo1_fim",
+   "quadrosSaida": 30,
+   "cor": "#8a3a9a",
+   "fx": null,
+   "chakraCheio": false,
+   "dicaFim": "As marcas do selo recuaram",
+   "golpes": {
+    "ataque1": {
+     "base": "ataque1",
+     "nome": "Golpe de flauta",
+     "anim": "selo1_c1",
+     "dano": 28,
+     "proximo": "ataque2",
+     "derruba": false,
+     "lanca": null
+    },
+    "ataque2": {
+     "base": "ataque2",
+     "nome": "Chute alto",
+     "anim": "selo1_c2",
+     "dano": 30,
+     "proximo": "ataque3",
+     "derruba": false,
+     "lanca": null
+    },
+    "ataque3": {
+     "base": "ataque1",
+     "nome": "Rasteira",
+     "anim": "selo1_c3",
+     "dano": 28,
+     "proximo": "ataque4",
+     "derruba": false,
+     "lanca": null
+    },
+    "ataque4": {
+     "base": "ataque3",
+     "nome": "Flautada de choque",
+     "anim": "selo1_c4",
+     "dano": 39,
+     "proximo": null,
+     "derruba": true,
+     "lanca": 200,
+     "empurrao": 60,
+     "pausa": 9,
+     "tremor": 0.01
+    }
+   },
+   "_nota": "Rodada 2 (2026-12-15, pedido do usuário): forma entre o normal e o Selo 2: as marcas do selo se espalham pela pele, corpo igual. Ativa com Defesa+Chakra, ↓ (o Selo 2 é ↓↓ e pode ser ligado direto do Selo 1). Tiras esperadas: selo1_transformar (48 q), selo1_fim (30 q), selo1_c1..c4 e, se quiser, selo1_parado/andar/correr/... com as marcas; sem elas valem as normais (FALLBACK_ANIM em Lutador.js).",
+   "semDesgaste": true
+  },
+  "selo2": {
+   "nome": "Selo Amaldiçoado 2",
+   "passos": [
+    "baixo",
+    "baixo"
+   ],
+   "comando": "{defesa}+{chakra}, {baixo}, {baixo}",
+   "vidaMaxima": 0.3,
+   "custoChakra": 40,
+   "duracao": 60,
+   "buffs": {
+    "danoFisico": 1.2,
+    "danoJutsu": 1.3,
+    "resistencia": 1.15,
+    "movimento": 1.1,
+    "velAtaque": 1.12
+   },
+   "prefixo": "selo2_",
+   "animEntrada": "transformar",
+   "quadrosEntrada": 72,
+   "invencivelEntrada": 72,
+   "cor": "#d0507a",
+   "fx": null,
+   "chakraCheio": false,
+   "dicaFim": "O selo se acalmou",
+   "golpes": {
+    "ataque1": {
+     "nome": "Flauta dupla",
+     "anim": "selo2_c1",
+     "inicio": 4,
+     "ativo": 14,
+     "recuperacao": 9,
+     "dano": 30,
+     "acertos": 2,
+     "intervaloAcerto": 7,
+     "empurrao": 5,
+     "caixa": {
+      "x": 10,
+      "largura": 56,
+      "profundidade": 22
+     },
+     "proximo": "ataque2",
+     "derruba": false,
+     "fxAcerto": "tayu_impacto"
+    },
+    "ataque2": {
+     "nome": "Chute alto",
+     "anim": "selo2_c2",
+     "inicio": 8,
+     "ativo": 7,
+     "recuperacao": 10,
+     "dano": 30,
+     "empurrao": 6,
+     "atordoamento": 24,
+     "caixa": {
+      "x": 8,
+      "largura": 56,
+      "profundidade": 22,
+      "alturaMax": 90
+     },
+     "proximo": "ataque3",
+     "derruba": false,
+     "fxAcerto": "tayu_impacto"
+    },
+    "ataque3": {
+     "nome": "Cabeçada dos chifres",
+     "anim": "selo2_c3",
+     "inicio": 17,
+     "ativo": 8,
+     "recuperacao": 11,
+     "dano": 34,
+     "empurrao": 8,
+     "atordoamento": 28,
+     "caixa": {
+      "x": 8,
+      "largura": 50,
+      "profundidade": 22,
+      "alturaMax": 100
+     },
+     "proximo": "ataque4",
+     "pausa": 6,
+     "derruba": false,
+     "fxAcerto": "tayu_impacto"
+    },
+    "ataque4": {
+     "nome": "Chute giratório",
+     "anim": "selo2_c4",
+     "inicio": 12,
+     "ativo": 9,
+     "recuperacao": 10,
+     "dano": 34,
+     "empurrao": 8,
+     "atordoamento": 28,
+     "caixa": {
+      "x": 4,
+      "largura": 62,
+      "profundidade": 22,
+      "alturaMax": 90
+     },
+     "proximo": "ataque5",
+     "pausa": 6,
+     "derruba": false,
+     "fxAcerto": "tayu_impacto"
+    },
+    "ataque5": {
+     "nome": "Sopro amaldiçoado",
+     "anim": "selo2_c5",
+     "inicio": 17,
+     "ativo": 10,
+     "recuperacao": 15,
+     "dano": 52,
+     "tipoDano": "jutsu",
+     "derruba": true,
+     "empurrao": 70,
+     "lanca": 220,
+     "caixa": {
+      "x": 4,
+      "largura": 96,
+      "profundidade": 28,
+      "alturaMax": 100
+     },
+     "pausa": 10,
+     "tremor": 0.012,
+     "fxGolpe": [
+      {
+       "chave": "fx:onda_choque",
+       "quadro": 17,
+       "x": 50,
+       "y": -54,
+       "escala": 0.75
+      }
+     ],
+     "fxAcerto": "tayu_impacto"
+    },
+    "corrida": {
+     "nome": "Deslize do Selo",
+     "anim": "selo2_corrida_ataque",
+     "inicio": 13,
+     "ativo": 10,
+     "recuperacao": 13,
+     "dano": 40,
+     "derruba": true,
+     "empurrao": 40,
+     "avanco": 32,
+     "caixa": {
+      "x": 8,
+      "largura": 58,
+      "profundidade": 22,
+      "alturaMax": 60
+     },
+     "pausa": 7,
+     "fxAcerto": "tayu_impacto"
+    },
+    "especial": {
+     "nome": "Ilusão Harmônica",
+     "anim": "selo2_ilusao",
+     "inicio": 24,
+     "ativo": 3,
+     "recuperacao": 45,
+     "dano": 0,
+     "tipoDano": "jutsu",
+     "custoChakra": 35,
+     "cooldown": 14,
+     "ganhoChakra": 0,
+     "caixa": null,
+     "derruba": false,
+     "quebraDefesa": false,
+     "superarmadura": true,
+     "escurece": {
+      "alpha": 0.5,
+      "cor": "#1a0614"
+     },
+     "ilusao": {
+      "alcance": 240,
+      "duracao": 150,
+      "danoFinal": 60
+     }
+    },
+    "jutsu": {
+     "base": "jutsu",
+     "anim": "selo2_melodia",
+     "dano": 26,
+     "projetil": {
+      "forma": "onda",
+      "cor": "#ff5aa8",
+      "raio": 14,
+      "velocidade": 330,
+      "alcance": 320,
+      "altura": 50,
+      "saidaX": 34,
+      "profundidade": 24,
+      "alturaMax": 80
+     }
+    },
+    "sequencia": {
+     "base": "sequencia",
+     "anim": "selo2_melodia",
+     "correntes": {
+      "alcance": 280,
+      "prende": 170,
+      "dano": 28
+     }
+    },
+    "sequencia_cima": {
+     "base": "sequencia_cima",
+     "anim": "selo2_aereo",
+     "dano": 40,
+     "inicio": 12,
+     "ativo": 9,
+     "recuperacao": 12,
+     "caixa": {
+      "x": 4,
+      "largura": 50,
+      "profundidade": 22,
+      "alturaMax": 150
+     },
+     "salto": {
+      "vz": 340,
+      "vxFrente": 60
+     }
+    },
+    "sequencia_baixo": {
+     "base": "sequencia_baixo",
+     "anim": "selo2_c5",
+     "inicio": 17,
+     "recuperacao": 24,
+     "doki": {
+      "quantidade": 1,
+      "golpes": 1,
+      "distancia": 58,
+      "dano": 54,
+      "danoUltimo": 54,
+      "alcance": 90,
+      "faixa": 28,
+      "prepara": 8,
+      "lanca": 220,
+      "escala": 1.15
+     }
+    },
+    "sequencia_pulo": {
+     "base": "sequencia_pulo",
+     "anim": "selo2_corrida_ataque",
+     "dano": 44
+    }
+   },
+   "animSaida": "selo2_fim",
+   "quadrosSaida": 80,
+   "semDesgaste": true
+  }
+ },
+ "secretos": {
+  "vermes": {
+   "nome": "Vermes Espirituais",
+   "passos": [
+    "cima",
+    "baixo",
+    "jutsu"
+   ],
+   "comando": "{defesa}+{chakra}, {cima}, {baixo}, {jutsu}",
+   "secreto": true,
+   "tipo": "golpe",
+   "proibe": [
+    "selo2"
+   ],
+   "custoChakra": 60,
+   "cooldown": 90,
+   "golpe": "vermes",
+   "golpes": {
+    "vermes": {
+     "nome": "Vermes Espirituais",
+     "anim": "secreto",
+     "inicio": 20,
+     "ativo": 4,
+     "recuperacao": 66,
+     "dano": 0,
+     "tipoDano": "jutsu",
+     "ganhoChakra": 0,
+     "naoCopiavel": true,
+     "superarmadura": true,
+     "caixa": null,
+     "vermes": {
+      "quantidade": 3,
+      "abre": 30,
+      "alcance": 300,
+      "prende": 110,
+      "danoTick": 6,
+      "chakraTick": 4,
+      "danoFinal": 80
+     }
+    }
+   }
+  },
+  "danca": {
+   "nome": "Dança dos Doki",
+   "passos": [
+    "cima",
+    "cima",
+    "jutsu"
+   ],
+   "comando": "{defesa}+{chakra}, {cima}, {cima}, {jutsu} (no Selo 2)",
+   "secreto": true,
+   "tipo": "golpe",
+   "requer": [
+    "selo2"
+   ],
+   "custoChakra": 60,
+   "cooldown": 90,
+   "golpe": "danca",
+   "golpes": {
+    "danca": {
+     "nome": "Dança dos Doki",
+     "anim": "selo2_secreto",
+     "inicio": 30,
+     "ativo": 4,
+     "recuperacao": 80,
+     "dano": 0,
+     "tipoDano": "jutsu",
+     "ganhoChakra": 0,
+     "naoCopiavel": true,
+     "superarmadura": true,
+     "caixa": null,
+     "vermes": {
+      "quantidade": 3,
+      "danca": true,
+      "golpesDanca": 3,
+      "intervaloDanca": 7,
+      "danoDanca": 32,
+      "alcance": 320,
+      "prende": 100,
+      "danoTick": 7,
+      "chakraTick": 5,
+      "danoFinal": 110,
+      "lancaFinal": 260,
+      "esperaDanca": 21
+     },
+     "_nota": "Rodada 6: tira de 114 tiques (dança q0-12, flauta erguida t78-96 = comando). Os Doki surgem no t30 e as 3 pancadas caem em ~t80/88/96 do golpe (já com o velAtaque 1.12 do Selo 2); tela 65% escura."
+    }
+   },
+   "escurece": {
+    "alpha": 0.65
+   }
+  }
+ },
+ "ia": {
+  "_nota": "Distância: invoca os Doki, prende com as correntes e toca a melodia; foge do corpo a corpo.",
+  "tipo": "distancia",
+  "reacao": 440,
+  "distancia": 130,
+  "chanceJutsu": 0.35,
+  "chanceDefesa": 0.3,
+  "comboMax": 3,
+  "custoChakra": 0.5,
+  "repertorio": [
+   {
+    "golpe": "especial",
+    "dist": [
+     60,
+     260
+    ],
+    "chance": 0.35,
+    "recarga": 6
+   },
+   {
+    "golpe": "sequencia",
+    "dist": [
+     90,
+     260
+    ],
+    "alinhado": 24,
+    "chance": 0.3,
+    "recarga": 5
+   },
+   {
+    "golpe": "jutsu",
+    "dist": [
+     100,
+     300
+    ],
+    "alinhado": 18,
+    "chance": 0.4,
+    "recarga": 3
+   },
+   {
+    "golpe": "sequencia_baixo",
+    "dist": [
+     30,
+     110
+    ],
+    "alinhado": 20,
+    "chance": 0.3,
+    "recarga": 4
+   },
+   {
+    "golpe": "sequencia_pulo",
+    "dist": [
+     60,
+     150
+    ],
+    "alinhado": 14,
+    "chance": 0.2,
+    "recarga": 4
+   },
+   {
+    "golpe": "sequencia_cima",
+    "dist": [
+     0,
+     60
+    ],
+    "chance": 0.4,
+    "recarga": 3,
+    "condicao": "alvoNoAr"
+   }
+  ]
+ },
+ "comoChefe": {
+  "_nota": "Chefe (Quarteto do Som, fase 16, com o Sakon). Aos 30% vira o Selo 2 e volta com a vida cheia (`ia.segundaForma`, IAInimigo.js).",
+  "atributos": {
+   "vida": 1200,
+   "chakra": 190,
+   "regenChakra": 12
+  },
+  "ia": {
+   "segundaForma": {
+    "vida": 0.3,
+    "forma": "selo2",
+    "curaTotal": true
+   },
+   "reacao": 420
+  },
+  "golpes": {
+   "especial": {
+    "aviso": {
+     "quadros": 14,
+     "pisca": true
+    }
+   }
+  }
+ }
+}

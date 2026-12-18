@@ -1,0 +1,14 @@
+{
+ "parado": "guarda baixa e ágil em 3/4, uma kunai em cada mão em pegada invertida (laço de respiração)",
+ "andar": "anda para a direita agachada, kunai prontas (laço)",
+ "ataque1": "corte duplo: avança e corta à frente com uma kunai e depois com a outra, volta à guarda",
+ "ataque2": "chute alto: ergue a perna da frente até a altura da cabeça, recolhe e volta à guarda (derruba)",
+ "defesa": "cruza as kunai/antebraços à frente do rosto para bloquear (pose segurada)",
+ "dano": "leva um golpe: cabeça e tronco vão para trás, cambaleia e se recompõe",
+ "caido": "é derrubada: voa para trás e cai de costas no chão",
+ "ko": "deitada de costas no chão, desacordada",
+ "levantando": "senta, salta para um joelho com as kunai prontas, ergue-se e volta à guarda",
+ "pulo": "no ar: sobe encolhendo os joelhos e estica as pernas para pousar (a altura vem do jogo)",
+ "pouso": "toca o chão (1 quadro) antes de voltar à guarda",
+ "jutsu": "corte em disparada: agacha baixo, avança num afundo longo e abre as kunai em X à frente (o deslocamento vem do jogo), volta à guarda (derruba)"
+}

@@ -1,0 +1,83 @@
+{
+ "fluxo": "folha de 4 vistas (ChatGPT) → image_to_pixelart da folha inteira (contorno escuro, como o Naruto) → perfil direito recortado em quadro 176 → animate_image_pixminimax (1 geração por animação; quadro inicial = guarda, final = guarda quando fecha) → tools/personagens/montar_soltos.py com tools/personagens/mapa_irmao_demonio.json",
+ "ref": "efeitos personagens/ref_inimigo_irmao_demonio_gozu.png (v1; a v2 inverteu os perfis)",
+ "folha_px": "16f8bf79-bc63-4d86-b778-795efa77bd02",
+ "guarda": "614e3133-49de-4ac4-8a92-9a64eff13c47",
+ "anims": {
+  "parado": "22518e19-2535-4e86-8710-57702ee7d21b",
+  "andar": "91a22522-c872-4bbb-9f32-8a725359644c",
+  "ataque1": "8a5942fe-c154-41ca-aa67-f1e4b9bbe2e6",
+  "ataque2": "46237607-f4e9-44f2-b2ce-b091d7123862",
+  "defesa": "527cb44c-1621-4fd5-b28f-55ce33628343",
+  "dano": "62afdcc7-15eb-486b-9cd6-0769ee42a660",
+  "caido": "c364ffd3-aa91-436c-9a89-cca2874246ef",
+  "pulo": "4ed07001-0244-4908-a3e0-6fac8f9a9174",
+  "levantando": "7112a7a7-92b0-4e1c-9e66-749b6bfc44be"
+ },
+ "retoque_base": "capa azul → cinza-carvão e franja roxa tirada à mão (base_perfil_176_bruto.png = antes)",
+ "descartado": "perfil isolado 2c480353… (pior)",
+ "quadros_brutos": "_referencia/quadros/<animacao>_<i>.png (índice 0 = quadro inicial enviado)",
+ "antigo_estilo": {
+  "fluxo": "folha de 4 vistas (ChatGPT) → image_to_pixelart da folha inteira (contorno escuro, como o Naruto) → perfil direito recortado em quadro 176 → animate_image_pixminimax (1 geração por animação; quadro inicial = guarda, final = guarda quando fecha) → tools/personagens/montar_soltos.py com tools/personagens/mapa_irmao_demonio.json",
+  "ref": "efeitos personagens/ref_inimigo_irmao_demonio_gozu.png (v1; a v2 inverteu os perfis)",
+  "folha_px": "16f8bf79-bc63-4d86-b778-795efa77bd02",
+  "guarda": "614e3133-49de-4ac4-8a92-9a64eff13c47",
+  "anims": {
+   "parado": "22518e19-2535-4e86-8710-57702ee7d21b",
+   "andar": "91a22522-c872-4bbb-9f32-8a725359644c",
+   "ataque1": "8a5942fe-c154-41ca-aa67-f1e4b9bbe2e6",
+   "ataque2": "46237607-f4e9-44f2-b2ce-b091d7123862",
+   "defesa": "527cb44c-1621-4fd5-b28f-55ce33628343",
+   "dano": "62afdcc7-15eb-486b-9cd6-0769ee42a660",
+   "caido": "c364ffd3-aa91-436c-9a89-cca2874246ef",
+   "pulo": "4ed07001-0244-4908-a3e0-6fac8f9a9174",
+   "levantando": "7112a7a7-92b0-4e1c-9e66-749b6bfc44be"
+  },
+  "retoque_base": "capa azul → cinza-carvão e franja roxa tirada à mão (base_perfil_176_bruto.png = antes)",
+  "descartado": "perfil isolado 2c480353… (pior)",
+  "quadros_brutos": "_referencia/quadros/<animacao>_<i>.png (índice 0 = quadro inicial enviado)"
+ },
+ "estilo_naruto_2026-12-04": {
+  "fluxo": "RECEITA_moveset_estilo_naruto: edit_image(adulto_q0 em tela 160x144, pad 16,16, ref perfil v1) -> base -> estimate_skeleton dos quadros antigos -> retargetar -> animate_with_skeleton_v3 (tela 192x192, pe 182, esqueleto adulto) -> polir_estilo -> montar_soltos",
+  "ref": "efeitos personagens/ref_inimigo_irmao_demonio_gozu.png (v1)",
+  "edit_image_jobs": {
+   "escolhido_seed11": "848d3488-0726-48c7-8077-17c287e75d39",
+   "alternativa_seed222": "7b9aaffc-0f13-4166-90e2-9a2642b816ea"
+  },
+  "anims": {
+   "parado": "fa10a251-38b8-44db-b471-d5e96daca460",
+   "defesa": "937116d0-3119-4350-a7dd-c912a5168924",
+   "pouso": "499b04e6-95da-41ec-98be-901d8e72ab42",
+   "dano": "f4f36dd3-653f-4602-bdf2-67773ef60630",
+   "andar": "9afeb70a-fe5e-4106-9dd0-717df696fe0a",
+   "ataque1": "18c9409c-80b2-433d-b4cf-a1c3aa9e5091",
+   "ataque2": "a95d1fb9-98eb-4b48-aea4-4abb16030ca7",
+   "caido": "7201b728-a992-47a0-862c-e2a5c5690ef3",
+   "levantando": "7fd09bdd-8aa8-4219-9c28-81f16a714374",
+   "pulo": "e48cfa64-ab00-434a-aba7-afe836141ba9"
+  },
+  "ataque2_descartados": [
+   "f9b8bebb-5784-4e94-8629-a464b356f3c1 (espada curva)",
+   "5d9019e7-ae0b-4868-a41e-1c387ae80a0a (nao avaliado, cache de polir)"
+  ]
+ },
+ "estilo_naruto_r18": {
+  "base_edit_job": "b972f367-c856-4fb4-ac74-d77d8babaf9d (seed 1801, escolhida; alternativa 14fe99a1-3449-4b2d-b80b-ce01472d1c18)",
+  "animacoes": {
+   "parado": "bec29c9d-085a-4f70-8101-fa432c8ad544",
+   "andar": "74d38807-7338-4f5a-91b6-ea09a43748d5",
+   "ataque1": "db6c3e4c-02c9-4b0d-9dd6-3e0ab8d012da",
+   "ataque2": "618f0524-62a5-4231-ba10-24a2dbcfd409 (seed 22; seed 21: dc0b702e-7cb9-41cf-ab0b-9f2ca3022eb4)",
+   "defesa": "81eb0588-2e2a-4bef-bce0-d2cd00d0da1b",
+   "dano": "a429e1c2-5115-4366-b953-2b67cfbc91e9",
+   "caido": "1e5f74e6-8fed-4a5f-a415-4eb88135de49",
+   "levantando": "f6f972af-7fc1-4205-ab0e-b110a691c965",
+   "pulo": "67bff64b-9891-40c0-ba3e-3a2dc55e2e5e",
+   "pouso": "312f0a22-2779-4dfc-a50b-e9e3f8186b46"
+  }
+ },
+ "correr_2026-12-12": {
+  "fluxo": "parado q0 em tela 192x160 (pé 150) -> estimate_skeleton -> animate_with_skeleton_v3 write_motion_frames=6 (seed 31) -> polir() com a paleta do parado -> tira 160x128",
+  "job": "ebdaa82b-87a6-4235-b840-b796ac2f23e3"
+ }
+}

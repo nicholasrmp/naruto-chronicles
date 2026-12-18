@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elenco: validar referências</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: mesa de direção de arte, prática e direta; o usuário decide rápido.
+   IDEA: fichas de ninja do "livro bingo" de Konoha, uma por personagem, carimbadas.
+   PICTURE: a própria referência de cada ficha, grande, é o desenho da página.
+   COLOUR and TYPE: laranja Konoha dominante, azul-marinho de apoio, carimbo verde/vermelho; Zen Kaku Gothic New.
+   LAYOUT: faixa de resumo fixa no alto, três grupos (iniciais, loja, secretos), fichas em grade que vira coluna no celular. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f1ea,#141414);--ink:light-dark(#1c1a18,#f2ede6);--muted:light-dark(#5c5650,#b7afa5);
+--card:light-dark(#ffffff,#1f1d1b);--line:light-dark(#e2d8cc,#34302c);
+--laranja:#f07a1a;--azul:light-dark(#1f3b73,#7ea2e6);--bom:#2f8f4e;--ruim:#c2362b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
+header{background:#1c1a18;color:#f6f1ea;padding:clamp(22px,4vw,44px) max(5vw,16px) 18px;position:relative;overflow:hidden}
+header::after{content:"";position:absolute;right:-60px;top:-40px;width:340px;height:340px;border-radius:50%;border:38px solid var(--laranja);opacity:.9}
+header h1{font-size:clamp(30px,5vw,48px);line-height:1.05;margin:0 0 8px;font-weight:900;max-width:16ch;position:relative;z-index:1;text-wrap:balance}
+header p{margin:0;max-width:62ch;color:#d8cfc3;position:relative;z-index:1}
+.barra{position:sticky;top:0;z-index:5;background:var(--laranja);color:#1c1a18;padding:10px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font-weight:700}
+.barra .cont{display:flex;gap:14px;flex-wrap:wrap}
+.barra .cont b{font-size:20px}
+.filtros{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+.filtros button{min-height:40px;padding:0 14px;border-radius:999px;border:2px solid #1c1a18;background:transparent;font:inherit;font-weight:700;cursor:pointer;color:#1c1a18}
+.filtros button[aria-pressed=true]{background:#1c1a18;color:var(--laranja)}
+.aviso{font-size:14px;font-weight:500;width:100%}
+main{padding:8px max(5vw,16px) 60px;max-width:1500px;margin:0 auto}
+h2{font-size:28px;margin:34px 0 4px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+h2 small{font-size:15px;color:var(--muted);font-weight:500}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:18px;margin-top:14px}
+.ficha{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;position:relative}
+.ficha[data-status=bom]{box-shadow:0 0 0 3px var(--bom)}
+.ficha[data-status=ruim]{box-shadow:0 0 0 3px var(--ruim)}
+.ficha .img{background:#ff00ff;aspect-ratio:3/2;display:block;width:100%;border:0;padding:0;cursor:zoom-in}
+.ficha .img img{width:100%;height:100%;object-fit:contain;display:block}
+.carimbo{position:absolute;top:12px;right:12px;transform:rotate(-8deg);border:3px solid currentColor;border-radius:6px;padding:2px 10px;font-weight:900;font-size:15px;background:color-mix(in srgb,var(--card) 85%,transparent)}
+.ficha[data-status=bom] .carimbo{color:var(--bom)}.ficha[data-status=ruim] .carimbo{color:var(--ruim)}
+.ficha:not([data-status=bom]):not([data-status=ruim]) .carimbo{display:none}
+.corpo{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.nome{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.nome h3{margin:0;font-size:21px}
+.nome span{font-size:13px;color:var(--azul);font-weight:700}
+.obs{font-size:14px;color:var(--muted);margin:0}
+.botoes{display:flex;gap:8px}
+.botoes button{flex:1;min-height:44px;border-radius:10px;border:2px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+.botoes button.bom[aria-pressed=true]{background:var(--bom);border-color:var(--bom);color:#fff}
+.botoes button.ruim[aria-pressed=true]{background:var(--ruim);border-color:var(--ruim);color:#fff}
+textarea{width:100%;min-height:74px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-size:16px;padding:8px 10px;resize:vertical}
+.estado{font-size:13px;color:var(--muted);min-height:18px}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--azul);outline-offset:2px}
+.zoom{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:20;padding:16px;cursor:zoom-out}
+.zoom.on{display:flex}.zoom img{max-width:100%;max-height:100%;image-rendering:auto}
+footer{padding:20px max(5vw,16px) 40px;color:var(--muted);font-size:14px}
+@media(max-width:600px){.filtros{margin-left:0}header::after{width:200px;height:200px;border-width:24px;right:-70px}}
+@media(prefers-reduced-motion:no-preference){.ficha{transition:box-shadow .2s}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Validar as referências do elenco</h1>
+  <p>Uma ficha por personagem, do jeito que vai virar pixel art. Marque <b>bom</b> ou <b>ruim</b> e escreva o que mudar. O que estiver bom vai para o PixelLab (pose de combate parada); o que estiver ruim eu refaço no ChatGPT com as suas notas.</p>
+</header>
+<div class="barra" role="region" aria-label="Resumo">
+  <div class="cont"><span><b id="nBom">0</b> bons</span><span><b id="nRuim">0</b> ruins</span><span><b id="nFalta">0</b> faltam</span></div>
+  <div class="filtros" role="group" aria-label="Filtro">
+    <button data-f="todos" aria-pressed="true">Todos</button>
+    <button data-f="falta" aria-pressed="false">Faltam</button>
+    <button data-f="bom" aria-pressed="false">Bons</button>
+    <button data-f="ruim" aria-pressed="false">Ruins</button>
+  </div>
+  <div class="aviso" id="aviso">Carregando o que já foi marcado…</div>
+</div>
+<main id="principal"></main>
+<div class="zoom" id="zoom" role="dialog" aria-label="Referência ampliada"><img alt=""></div>
+<footer>Fangame gratuito e sem fins lucrativos. Naruto © Masashi Kishimoto / Shueisha / Pierrot. Referências geradas no ChatGPT a partir das descrições do anime clássico (Parte 1); Zabuza, Haku, Mizuki e os Irmãos da Névoa são as referências já usadas nos inimigos.</footer>
+<script>
+{
+const GRUPOS = [
+  ['Iniciais', 'jogáveis desde o começo', [
+    ['naruto', 'Naruto', 'Referência já aprovada (base de todas as tiras).'],
+    ['sasuke', 'Sasuke', ''], ['sakura', 'Sakura', ''], ['iruka', 'Iruka', 'Cicatriz no nariz bem discreta.']]],
+  ['Loja', 'comprados com Ryō', [
+    ['kakashi', 'Kakashi', ''], ['rock_lee', 'Rock Lee', ''], ['neji', 'Neji', ''], ['shino', 'Shino', ''],
+    ['kiba', 'Kiba e Akamaru', ''], ['hinata', 'Hinata', ''], ['shikamaru', 'Shikamaru', 'Mãos no bolso na referência (pose preguiçosa).'],
+    ['choji', 'Chōji', ''], ['kankuro', 'Kankurō', ''], ['gaara', 'Gaara', 'A cabaça veio com um desenho tipo "MU" que não existe no anime.']]],
+  ['Secretos', 'liberados por desafio', [
+    ['zabuza', 'Zabuza', 'Referência dos inimigos.'], ['haku', 'Haku', 'Referência dos inimigos (versão 2).'], ['mizuki', 'Mizuki', 'Referência dos inimigos.'],
+    ['gozu', 'Irmãos da Névoa: Gōzu', 'Os dois viram um personagem só.'], ['meizu', 'Irmãos da Névoa: Meizu', ''],
+    ['orochimaru', 'Orochimaru', ''], ['itachi', 'Itachi', ''], ['jiraiya', 'Jiraiya', '']]]
+];
+const estado = {}; let filtro = 'todos', db = null, podeGravar = true;
+const $ = (s, r = document) => r.querySelector(s);
+const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+$('#principal').innerHTML = GRUPOS.map(([titulo, sub, lista]) => `
+  <section><h2>${esc(titulo)} <small>${esc(sub)} · ${lista.length}</small></h2>
+  <div class="grade">${lista.map(([id, nome, obs]) => `
+    <article class="ficha" id="f-${id}" data-id="${id}" data-status="">
+      <button class="img" aria-label="Ampliar ${esc(nome)}"><img src="img/${id}.jpg" alt="Referência de ${esc(nome)}: quatro vistas" loading="lazy" width="1100" height="733"></button>
+      <span class="carimbo"></span>
+      <div class="corpo">
+        <div class="nome"><h3>${esc(nome)}</h3><span>${esc(titulo)}</span></div>
+        ${obs ? `<p class="obs">${esc(obs)}</p>` : ''}
+        <div class="botoes"><button class="bom" aria-pressed="false">Bom</button><button class="ruim" aria-pressed="false">Ruim</button></div>
+        <textarea id="t-${id}" placeholder="O que mudar (roupa, cor, cabelo, proporção, pose…)" aria-label="Notas sobre ${esc(nome)}"></textarea>
+        <div class="estado" aria-live="polite"></div>
+      </div>
+    </article>`).join('')}</div></section>`).join('');
+
+const ids = GRUPOS.flatMap((g) => g[2].map((p) => p[0]));
+function pintar(id) {
+  const f = $('#f-' + id), e = estado[id] || {};
+  f.dataset.status = e.status || '';
+  $('.carimbo', f).textContent = e.status === 'bom' ? 'BOM' : e.status === 'ruim' ? 'RUIM' : '';
+  $('.bom', f).setAttribute('aria-pressed', e.status === 'bom');
+  $('.ruim', f).setAttribute('aria-pressed', e.status === 'ruim');
+  const t = $('textarea', f); if (document.activeElement !== t) t.value = e.nota || '';
+}
+function resumo() {
+  let b = 0, r = 0; ids.forEach((id) => { const s = estado[id]?.status; if (s === 'bom') b++; else if (s === 'ruim') r++; });
+  $('#nBom').textContent = b; $('#nRuim').textContent = r; $('#nFalta').textContent = ids.length - b - r;
+  ids.forEach((id) => { const s = estado[id]?.status || 'falta'; $('#f-' + id).hidden = !(filtro === 'todos' || filtro === s); });
+}
+function local(salvar) {
+  try { if (salvar) localStorage.setItem('elenco-ref', JSON.stringify(estado)); else Object.assign(estado, JSON.parse(localStorage.getItem('elenco-ref') || '{}')); } catch (e) {}
+}
+const fila = {};
+async function gravar(id) {
+  const f = $('#f-' + id), st = $('.estado', f);
+  if (!db || !podeGravar) { local(true); st.textContent = 'Salvo só neste navegador.'; return; }
+  if (fila[id]) { fila[id] = 2; return; } fila[id] = 1; st.textContent = 'Salvando…';
+  try {
+    while (fila[id]) { fila[id] = 1; await db.doc('avaliacoes/' + id).set({ status: estado[id].status || '', nota: estado[id].nota || '', em: new Date().toLocaleString('pt-BR') }); if (fila[id] === 1) fila[id] = 0; }
+    st.textContent = 'Salvo.';
+  } catch (e) { fila[id] = 0; if (e?.code === 'invalid_argument') podeGravar = false; local(true); st.textContent = 'Não consegui salvar no servidor; ficou neste navegador.'; }
+}
+const tempo = {};
+document.addEventListener('click', (ev) => {
+  const b = ev.target.closest('button'); if (!b) return;
+  if (b.dataset.f) { filtro = b.dataset.f; document.querySelectorAll('.filtros button').forEach((x) => x.setAttribute('aria-pressed', x === b)); resumo(); return; }
+  const f = b.closest('.ficha'); if (!f) return; const id = f.dataset.id;
+  if (b.classList.contains('img')) { const z = $('#zoom'); $('img', z).src = 'img/' + id + '.jpg'; $('img', z).alt = $('img', b).alt; z.classList.add('on'); return; }
+  const novo = b.classList.contains('bom') ? 'bom' : 'ruim';
+  estado[id] = { ...(estado[id] || {}), status: estado[id]?.status === novo ? '' : novo };
+  pintar(id); resumo(); gravar(id);
+});
+$('#zoom').addEventListener('click', () => $('#zoom').classList.remove('on'));
+document.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') $('#zoom').classList.remove('on'); });
+document.addEventListener('input', (ev) => {
+  const t = ev.target; if (t.tagName !== 'TEXTAREA') return; const id = t.closest('.ficha').dataset.id;
+  estado[id] = { ...(estado[id] || {}), nota: t.value }; clearTimeout(tempo[id]); tempo[id] = setTimeout(() => gravar(id), 900);
+});
+local(false); ids.forEach(pintar); resumo();
+(async () => {
+  const aviso = $('#aviso');
+  const timer = setTimeout(() => { aviso.textContent = 'O servidor ainda não respondeu: o que você marcar fica guardado neste navegador por enquanto.'; }, 10000);
+  try { db = await window.claude?.use?.('db'); } catch (e) { db = null; }
+  if (!db) { clearTimeout(timer); aviso.textContent = 'Sem conexão com o banco: as marcações ficam só neste navegador.'; return; }
+  db.collection('avaliacoes').onSnapshot((snap) => {
+    if (!snap.metadata.fromCache) { clearTimeout(timer); aviso.textContent = 'As marcações são salvas na hora; o Claude lê daqui.'; }
+    snap.docs.forEach((d) => { if (!d.exists || !ids.includes(d.id)) return; const x = d.data() || {};
+      if (!fila[d.id]) { estado[d.id] = { status: x.status === 'bom' || x.status === 'ruim' ? x.status : '', nota: typeof x.nota === 'string' ? x.nota : '' }; pintar(d.id); } });
+    resumo();
+  }, () => { clearTimeout(timer); aviso.textContent = 'Não consegui ler o banco: as marcações ficam neste navegador.'; });
+})();
+}
+</script>
+</body>
+</html>

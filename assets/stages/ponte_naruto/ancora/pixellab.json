@@ -1,0 +1,12 @@
+{
+  "etapa": "âncora de estilo da Ponte, 2ª rodada (corrigida pelo anime): cena 384x216 com tabuleiro claro, mureta baixa lisa, mar e névoa, pilha de madeira. create_image_pixen, view side, opaca",
+  "variantes": {
+    "mureta_1.png": {"job": "fbbdb8a4-8502-45fe-9ed2-0477bfa97a6e", "asset": "eeded2b0-8edd-5209-af67-486fe3d39caf", "seed": 301, "outline": "lineless", "detail": "medium detail", "obs": "veio com logo/HUD falso e chão em perspectiva"},
+    "mureta_2.png": {"job": "63a47fd6-0195-42cb-93de-970dd2bd64a9", "asset": "7475ecc3-ef33-5654-be23-213809c35c6a", "seed": 302, "outline": "selective outline", "detail": "medium detail"},
+    "mureta_3.png": {"job": "3fb56335-6d57-4ec1-8a2b-3df464fee012", "asset": "cd0d9d13-8015-598b-9408-3cb23df4aabf", "seed": 303, "outline": "lineless", "detail": "highly detailed"},
+    "mureta_4.png": {"job": "be46cdbb-4055-442d-8ba6-53a301fd435b", "asset": "1a302094-8a74-5ea5-912b-fdec2c259764", "seed": 304, "outline": "single color outline", "detail": "low detail", "obs": "molduras estranhas nas laterais"}
+  },
+  "geracoes": 4,
+  "escala": "mureta com ~30-36 px de altura a 1:1 = entre o joelho e a coxa do Naruto (92 px): bate com o anime",
+  "1a_rodada": "_antigo_pedra/ (parapeito de pedra com balaústres, descartado: não parece a ponte)"
+}

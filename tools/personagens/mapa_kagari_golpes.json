@@ -1,0 +1,111 @@
+{
+ "_quadro": {
+  "largura": 352,
+  "altura": 160,
+  "chao": 155,
+  "peBruto": 150,
+  "centroBruto": 60,
+  "semVermelho": false,
+  "semAmarelo": false
+ },
+ "clones_ilusao": {
+  "quadros": [
+   [
+    "clones_ilusao",
+    1
+   ],
+   [
+    "clones_ilusao",
+    2
+   ],
+   [
+    "clones_ilusao",
+    3
+   ],
+   [
+    "clones_ilusao",
+    4
+   ],
+   [
+    "clones_ilusao",
+    5
+   ],
+   [
+    "clones_ilusao",
+    6
+   ],
+   [
+    "clones_ilusao",
+    7
+   ],
+   [
+    "clones_ilusao",
+    8
+   ],
+   [
+    "clones_ilusao",
+    9
+   ],
+   [
+    "clones_ilusao",
+    10
+   ],
+   [
+    "clones_ilusao",
+    11
+   ],
+   [
+    "clones_ilusao",
+    12
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 352,
+  "altura": 160,
+  "semLimpeza": true
+ },
+ "onda_ilusao": {
+  "quadros": [
+   [
+    "onda_ilusao",
+    1
+   ],
+   [
+    "onda_ilusao",
+    2
+   ],
+   [
+    "onda_ilusao",
+    3
+   ],
+   [
+    "onda_ilusao",
+    4
+   ],
+   [
+    "onda_ilusao",
+    5
+   ],
+   [
+    "onda_ilusao",
+    6
+   ],
+   [
+    "onda_ilusao",
+    7
+   ],
+   [
+    "onda_ilusao",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 352,
+  "altura": 160,
+  "semLimpeza": true
+ }
+}

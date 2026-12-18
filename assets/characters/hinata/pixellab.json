@@ -1,0 +1,11 @@
+{
+ "personagem": "d1783c60-fbde-44bd-9bf4-06bc88169b5d",
+ "nome": "Hinata clássico",
+ "origem": "efeitos personagens/49b. ref_hinata_v2.png -> image_to_pixelart (job f6962899-f4c4-4660-93ae-ec1f3f344e25) -> 4 vistas importadas",
+ "animacoes": {
+  "parado": {
+   "grupo": "a8414d6a-c5c0-4480-a869-d8887d5d03d3",
+   "modo": "skeleton-v3 move guard (east), energy 1.0"
+  }
+ }
+}

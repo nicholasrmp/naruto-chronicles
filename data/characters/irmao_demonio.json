@@ -1,0 +1,509 @@
+{
+  "id": "irmao_demonio",
+  "herda": "inimigo_comum",
+  "nome": "Gozu, Irmão Demônio",
+  "nomeCurto": "Gozu",
+  "cor": "#38627a",
+  "atributos": {
+    "vida": 700,
+    "ataque": 85,
+    "velocidade": 85
+  },
+  "ia": {
+    "reacao": 500,
+    "chanceDefesa": 0.12
+  },
+  "descricao": "Chūnin renegado da Névoa: garras de ferro envenenadas.",
+  "golpes": {
+    "ataque1": {
+      "nome": "Estocada de garras",
+      "caixa": {
+        "x": 8,
+        "largura": 58,
+        "alturaMax": 60
+      }
+    },
+    "ataque2": {
+      "nome": "Garras descendentes",
+      "caixa": {
+        "x": 0,
+        "largura": 42,
+        "alturaMax": 110
+      }
+    }
+  },
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/irmao_demonio/parado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "andar": {
+      "imagem": "assets/characters/irmao_demonio/andar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque1": {
+      "imagem": "assets/characters/irmao_demonio/ataque1.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque2": {
+      "imagem": "assets/characters/irmao_demonio/ataque2.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 160
+    },
+    "defesa": {
+      "imagem": "assets/characters/irmao_demonio/defesa.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "dano": {
+      "imagem": "assets/characters/irmao_demonio/dano.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "caido": {
+      "imagem": "assets/characters/irmao_demonio/caido.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "levantando": {
+      "imagem": "assets/characters/irmao_demonio/levantando.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pulo": {
+      "imagem": "assets/characters/irmao_demonio/pulo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pouso": {
+      "imagem": "assets/characters/irmao_demonio/pouso.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ko": {
+      "imagem": "assets/characters/irmao_demonio/ko.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "correr": {
+      "imagem": "assets/characters/irmao_demonio/correr.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": true
+    },
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "0": 33,
+        "1": 17,
+        "2": 50,
+        "3": 17,
+        "4": 33,
+        "5": 50
+      }
+    },
+    "ataque2": {
+      "folha": "ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "0": 33,
+        "1": 17,
+        "2": 100,
+        "3": 50,
+        "4": 50,
+        "5": 50
+      }
+    },
+    "defesa": {
+      "folha": "defesa",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "caido": {
+      "folha": "caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 9,
+      "repetir": false
+    },
+    "levantando": {
+      "folha": "levantando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "pulo": {
+      "folha": "pulo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 8,
+      "repetir": false
+    },
+    "pouso": {
+      "folha": "pouso",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "ko": {
+      "folha": "ko",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "correr": {
+      "folha": "correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": true
+    }
+  },
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.5,
+    "origemY": 0.96875,
+    "olhaEsquerda": false
+  },
+  "corrente": {
+    "par": "irmao_demonio_meizu",
+    "ancoras": {
+      "parado": [
+        [
+          89,
+          55
+        ],
+        [
+          89,
+          55
+        ],
+        [
+          89,
+          55
+        ],
+        [
+          89,
+          55
+        ],
+        [
+          89,
+          55
+        ],
+        [
+          89,
+          55
+        ],
+        [
+          89,
+          55
+        ],
+        [
+          89,
+          55
+        ]
+      ],
+      "andar": [
+        [
+          87,
+          60
+        ],
+        [
+          88,
+          58
+        ],
+        [
+          87,
+          59
+        ],
+        [
+          87,
+          56
+        ],
+        [
+          87,
+          54
+        ],
+        [
+          87,
+          53
+        ],
+        [
+          87,
+          53
+        ],
+        [
+          87,
+          55
+        ]
+      ],
+      "ataque1": [
+        [
+          43,
+          64
+        ],
+        [
+          39,
+          63
+        ],
+        [
+          117,
+          52
+        ],
+        [
+          119,
+          51
+        ],
+        [
+          115,
+          51
+        ],
+        [
+          85,
+          50
+        ]
+      ],
+      "ataque2": [
+        [
+          63,
+          49
+        ],
+        [
+          53,
+          53
+        ],
+        [
+          112,
+          115
+        ],
+        [
+          112,
+          115
+        ],
+        [
+          107,
+          103
+        ],
+        [
+          85,
+          86
+        ]
+      ],
+      "defesa": [
+        [
+          77,
+          48
+        ]
+      ],
+      "dano": [
+        [
+          31,
+          77
+        ],
+        [
+          46,
+          76
+        ],
+        [
+          60,
+          59
+        ]
+      ],
+      "caido": [
+        [
+          57,
+          87
+        ],
+        [
+          62,
+          85
+        ],
+        [
+          70,
+          87
+        ],
+        [
+          88,
+          118
+        ]
+      ],
+      "levantando": [
+        [
+          72,
+          118
+        ],
+        [
+          65,
+          118
+        ],
+        [
+          66,
+          113
+        ],
+        [
+          72,
+          107
+        ],
+        [
+          101,
+          72
+        ],
+        [
+          85,
+          55
+        ],
+        [
+          85,
+          53
+        ]
+      ],
+      "pulo": [
+        [
+          65,
+          70
+        ],
+        [
+          87,
+          50
+        ],
+        [
+          93,
+          65
+        ],
+        [
+          95,
+          58
+        ]
+      ],
+      "pouso": [
+        [
+          80,
+          67
+        ]
+      ],
+      "ko": [
+        [
+          83,
+          117
+        ]
+      ],
+      "correr": [
+        [
+          66,
+          74
+        ],
+        [
+          82,
+          67
+        ],
+        [
+          84,
+          66
+        ],
+        [
+          110,
+          61
+        ],
+        [
+          115,
+          62
+        ],
+        [
+          102,
+          56
+        ]
+      ]
+    }
+  }
+}

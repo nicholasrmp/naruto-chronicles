@@ -1,0 +1,647 @@
+{
+  "id": "neji",
+  "_nota": "Frente 4 (2026-12-13): Neji completo. inicio = início do quadro de contato da tira (nota neji_golpes_unicos_para_frente4.md); inicio+ativo+recuperacao = duração da tira (segurar incluído). Sequências de palmas: um acerto por palma da tira (temposAcerto / intervaloAcerto).",
+  "atributos": {
+    "vida": 1000,
+    "ataque": 112,
+    "defesa": 24,
+    "velocidade": 110,
+    "chakra": 110,
+    "regenChakra": 4
+  },
+  "golpes": {
+    "ataque1": {
+      "nome": "Palma do Jūken",
+      "anim": "ataque1",
+      "inicio": 9,
+      "ativo": 5,
+      "recuperacao": 11,
+      "dano": 22,
+      "empurrao": 3,
+      "caixa": {
+        "x": 8,
+        "largura": 38
+      },
+      "proximo": "ataque2"
+    },
+    "ataque2": {
+      "nome": "Palma baixa",
+      "anim": "ataque2",
+      "inicio": 8,
+      "ativo": 5,
+      "recuperacao": 11,
+      "dano": 24,
+      "empurrao": 3,
+      "caixa": {
+        "x": 8,
+        "largura": 42,
+        "alturaMax": 60
+      },
+      "proximo": "ataque3"
+    },
+    "ataque3": {
+      "nome": "Palmas gêmeas",
+      "anim": "ataque3",
+      "inicio": 10,
+      "ativo": 5,
+      "recuperacao": 12,
+      "dano": 28,
+      "empurrao": 5,
+      "caixa": {
+        "x": 6,
+        "largura": 36
+      },
+      "proximo": "ataque4"
+    },
+    "ataque4": {
+      "nome": "Empurrão do Punho Gentil",
+      "anim": "ataque4",
+      "inicio": 12,
+      "ativo": 5,
+      "recuperacao": 15,
+      "dano": 44,
+      "empurrao": 34,
+      "derruba": true,
+      "tremor": 0.007,
+      "pausa": 5,
+      "caixa": {
+        "x": 6,
+        "largura": 50
+      }
+    },
+    "corrida": {
+      "nome": "Palma em investida",
+      "anim": "corrida_ataque",
+      "inicio": 15,
+      "ativo": 5,
+      "recuperacao": 7,
+      "dano": 46,
+      "avanco": 30,
+      "derruba": true,
+      "caixa": {
+        "x": 6,
+        "largura": 42
+      }
+    },
+    "aereo": {
+      "nome": "Palma aérea",
+      "anim": "aereo",
+      "inicio": 9,
+      "ativo": 8,
+      "recuperacao": 4,
+      "dano": 38,
+      "derruba": true,
+      "caixa": {
+        "x": 0,
+        "largura": 50,
+        "alturaMax": 80
+      }
+    },
+    "jutsu": {
+      "nome": "Palmas em Sequência",
+      "anim": "palmas4",
+      "inicio": 4,
+      "ativo": 21,
+      "recuperacao": 5,
+      "dano": 20,
+      "custoChakra": 10,
+      "cooldown": 3,
+      "acertos": 4,
+      "temposAcerto": [
+        4,
+        10,
+        17,
+        24
+      ],
+      "empurrao": 14,
+      "empurraoParcial": 2,
+      "pausa": 3,
+      "ganhoChakra": 0,
+      "caixa": {
+        "x": 6,
+        "largura": 38,
+        "profundidade": 20
+      }
+    },
+    "especial": {
+      "nome": "Hakkeshō Kaiten",
+      "anim": "kaiten",
+      "inicio": 4,
+      "ativo": 22,
+      "recuperacao": 4,
+      "dano": 40,
+      "custoChakra": 30,
+      "cooldown": 5,
+      "derruba": true,
+      "empurrao": 56,
+      "pausa": 5,
+      "tremor": 0.008,
+      "ganhoChakra": 0,
+      "invencivelAte": 26,
+      "kaiten": {
+        "raio": 94,
+        "velocidade": 1.15
+      },
+      "caixa": {
+        "x": -92,
+        "largura": 184,
+        "profundidade": 32,
+        "alturaMax": 130
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:kaiten",
+          "quadro": 0,
+          "x": 0,
+          "y": 0,
+          "chao": true,
+          "segura": [
+            3,
+            5
+          ]
+        }
+      ],
+      "manter": {
+        "botao": "especial",
+        "de": 4,
+        "ate": 26,
+        "custoSeg": 20,
+        "quadroTira": 1
+      }
+    },
+    "sequencia": {
+      "nome": "Hakke: 16 Palmas",
+      "anim": "palmas16",
+      "inicio": 3,
+      "ativo": 31,
+      "recuperacao": 5,
+      "dano": 30,
+      "custoChakra": 20,
+      "cooldown": 3,
+      "acertos": 6,
+      "intervaloAcerto": 6,
+      "parcial": {
+        "dano": 11
+      },
+      "derruba": true,
+      "empurrao": 30,
+      "empurraoParcial": 4,
+      "avanco": 40,
+      "pausa": 4,
+      "ganhoChakra": 0,
+      "caixa": {
+        "x": 6,
+        "largura": 40,
+        "profundidade": 20
+      }
+    },
+    "sequencia_cima": {
+      "nome": "Palma Celestial Ascendente",
+      "anim": "palma_ascendente",
+      "inicio": 13,
+      "ativo": 12,
+      "recuperacao": 15,
+      "dano": 50,
+      "custoChakra": 20,
+      "cooldown": 3,
+      "derruba": true,
+      "lanca": 420,
+      "empurrao": 10,
+      "pausa": 6,
+      "tremor": 0.008,
+      "ganhoChakra": 0,
+      "caixa": {
+        "x": 0,
+        "largura": 36,
+        "profundidade": 20,
+        "alturaMax": 120
+      },
+      "fxAcerto": "palma_impacto",
+      "fxGolpe": [
+        {
+          "chave": "fx:palma_ascendente",
+          "quando": "acerto",
+          "noAlvo": true,
+          "chao": true,
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "sequencia_baixo": {
+      "nome": "Ruptura de Chakra",
+      "anim": "ruptura",
+      "inicio": 9,
+      "ativo": 12,
+      "recuperacao": 17,
+      "dano": 30,
+      "custoChakra": 25,
+      "cooldown": 6,
+      "drenaChakra": 30,
+      "empurrao": 8,
+      "pausa": 8,
+      "ganhoChakra": 0,
+      "status": [
+        {
+          "tipo": "bloqueio_chakra",
+          "duracao": 4
+        }
+      ],
+      "caixa": {
+        "x": 8,
+        "largura": 42,
+        "profundidade": 20
+      },
+      "fxAcerto": "ruptura"
+    },
+    "sequencia_pulo": {
+      "nome": "Investida dos Oito Trigramas",
+      "anim": "investida_trigramas",
+      "inicio": 9,
+      "ativo": 10,
+      "recuperacao": 19,
+      "dano": 55,
+      "custoChakra": 25,
+      "cooldown": 3,
+      "derruba": true,
+      "empurrao": 44,
+      "avanco": 64,
+      "paraNoAcerto": true,
+      "pausa": 6,
+      "tremor": 0.01,
+      "ganhoChakra": 0,
+      "caixa": {
+        "x": 8,
+        "largura": 44,
+        "profundidade": 22
+      },
+      "rastroImagens": {
+        "cada": 3
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:investida_trigramas",
+          "x": 70,
+          "y": 53,
+          "origemX": 0
+        }
+      ]
+    },
+    "sequencia_cima_pulo": {
+      "nome": "Hakke Kūshō",
+      "anim": "kusho",
+      "inicio": 13,
+      "ativo": 4,
+      "recuperacao": 18,
+      "dano": 60,
+      "custoChakra": 35,
+      "cooldown": 6,
+      "derruba": true,
+      "empurrao": 50,
+      "pausa": 6,
+      "tremor": 0.01,
+      "ganhoChakra": 0,
+      "caixa": null,
+      "projetil": {
+        "forma": "bola",
+        "sprite": "fx:kusho",
+        "trecho": {
+          "entra": [
+            0,
+            2
+          ],
+          "laco": [
+            3,
+            3
+          ]
+        },
+        "saidaX": 110,
+        "altura": 68,
+        "velocidade": 420,
+        "alcance": 300,
+        "raio": 30,
+        "profundidade": 22,
+        "alturaMax": 90,
+        "atravessa": true
+      }
+    },
+    "sequencia_baixo_pulo": {
+      "nome": "Hakke: 64 Palmas",
+      "anim": "palmas64",
+      "inicio": 10,
+      "ativo": 151,
+      "recuperacao": 33,
+      "dano": 44,
+      "custoChakra": 45,
+      "cooldown": 8,
+      "derruba": true,
+      "empurrao": 70,
+      "empurraoParcial": 2,
+      "pausa": 6,
+      "tremor": 0.016,
+      "ganhoChakra": 0,
+      "status": [
+        {
+          "tipo": "bloqueio_chakra",
+          "duracao": 3
+        }
+      ],
+      "caixa": null,
+      "fxGolpe": [
+        {
+          "chave": "fx:campo_trigramas",
+          "quadro": 0,
+          "x": 0,
+          "y": -20,
+          "chao": true,
+          "atras": true,
+          "segura": [
+            3,
+            4
+          ]
+        }
+      ],
+      "lanca": 300,
+      "animFinal": {
+        "anim": "palmas_final",
+        "em": 156
+      },
+      "rajada": {
+        "total": 64,
+        "de": 10,
+        "duracao": 150,
+        "expoente": 0.6,
+        "alcance": [
+          -10,
+          80
+        ],
+        "prof": 26,
+        "alturaMax": 100,
+        "danoPalma": 1,
+        "marcos": [
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "laco": [
+          1,
+          12
+        ],
+        "fxPalma": "fx:palma_impacto",
+        "final": {
+          "dano": 36,
+          "derruba": true,
+          "lanca": 300,
+          "empurrao": 70,
+          "quebraDefesa": true,
+          "fxAcerto": "palmas_final",
+          "status": [
+            {
+              "tipo": "bloqueio_chakra",
+              "duracao": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  "amplificacoes": {
+    "byakugan": {
+      "nome": "Byakugan",
+      "passos": [],
+      "comando": "{defesa}+{chakra}",
+      "custoChakra": 15,
+      "duracao": 30,
+      "cooldown": 10,
+      "marcas": [
+        "byakugan"
+      ],
+      "veias": {
+        "y": 56,
+        "dx": 1
+      },
+      "fx": null,
+      "labaredas": false,
+      "cor": "#e8e4ff",
+      "buffs": {
+        "danoFisico": 1.25,
+        "alcance": 1.1,
+        "janelaDefesa": 1.3
+      },
+      "animEntrada": "byakugan",
+      "quadrosEntrada": 57,
+      "corteTela": {
+        "chave": "fx:byakugan_corte",
+        "cor": 659488,
+        "alpha": 0.45,
+        "duracao": 600,
+        "fade": 200,
+        "escala": 1
+      },
+      "golpes": {
+        "ataque1": {
+          "nome": "Punho Gentil: dois dedos",
+          "anim": "byakugan_c1",
+          "inicio": 11,
+          "ativo": 8,
+          "recuperacao": 11,
+          "dano": 20,
+          "empurrao": 3,
+          "caixa": {
+            "x": 8,
+            "largura": 50,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:palma_impacto",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 0.8
+            }
+          ],
+          "proximo": "ataque2"
+        },
+        "ataque2": {
+          "nome": "Punho Gentil: palma subindo",
+          "anim": "byakugan_c2",
+          "inicio": 4,
+          "ativo": 9,
+          "recuperacao": 13,
+          "dano": 22,
+          "empurrao": 4,
+          "caixa": {
+            "x": 8,
+            "largura": 50,
+            "profundidade": 16,
+            "alturaMax": 90
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:palma_impacto",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 56,
+              "escala": 0.9
+            }
+          ],
+          "proximo": "ataque3"
+        },
+        "ataque3": {
+          "nome": "Punho Gentil: chute e palma",
+          "anim": "byakugan_c3",
+          "inicio": 8,
+          "ativo": 11,
+          "recuperacao": 11,
+          "dano": 12,
+          "acertos": 2,
+          "intervaloAcerto": 4,
+          "empurrao": 4,
+          "caixa": {
+            "x": 6,
+            "largura": 54,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:palma_impacto",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 48,
+              "escala": 0.8,
+              "acerto": 2
+            }
+          ],
+          "proximo": "ataque4"
+        },
+        "ataque4": {
+          "nome": "Chute de costas do Byakugan",
+          "anim": "byakugan_c4",
+          "inicio": 11,
+          "ativo": 8,
+          "recuperacao": 7,
+          "dano": 26,
+          "empurrao": 5,
+          "caixa": {
+            "x": 4,
+            "largura": 56,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "proximo": "ataque5"
+        },
+        "ataque5": {
+          "nome": "Punho Gentil: palma dupla",
+          "anim": "byakugan_c5",
+          "inicio": 13,
+          "ativo": 10,
+          "recuperacao": 12,
+          "dano": 52,
+          "derruba": true,
+          "empurrao": 70,
+          "pausa": 9,
+          "tremor": 0.014,
+          "caixa": {
+            "x": 6,
+            "largura": 58,
+            "profundidade": 18,
+            "alturaMax": 90
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:palma_impacto",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 1.4
+            }
+          ]
+        }
+      }
+    }
+  },
+  "secretos": {
+    "palmas128": {
+      "nome": "Hakke: 128 Palmas",
+      "passos": [
+        "frente",
+        "frente",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {frente}, {frente}, {jutsu}",
+      "secreto": true,
+      "tipo": "golpe",
+      "requer": [
+        "byakugan"
+      ],
+      "custoChakra": 60,
+      "cooldown": 90,
+      "golpe": "palmas128",
+      "golpes": {
+        "palmas128": {
+          "nome": "Hakke: 128 Palmas",
+          "anim": "palmas128",
+          "inicio": 3,
+          "ativo": 334,
+          "recuperacao": 12,
+          "dano": 0,
+          "ganhoChakra": 0,
+          "naoCopiavel": true,
+          "superarmadura": true,
+          "caixa": null,
+          "palmasArea": {
+            "duracao": 300,
+            "rx": 150,
+            "ry": 46
+          }
+        }
+      },
+      "escurece": {
+        "alpha": 0.5,
+        "cor": "#0a0820"
+      }
+    },
+    "kaiten_supremo": {
+      "nome": "Kaiten Supremo",
+      "passos": [
+        "baixo",
+        "baixo",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {baixo}, {baixo}, {jutsu}",
+      "secreto": true,
+      "tipo": "golpe",
+      "custoChakra": 60,
+      "cooldown": 90,
+      "golpe": "kaiten_supremo",
+      "golpes": {
+        "kaiten_supremo": {
+          "nome": "Kaiten Supremo",
+          "anim": "kaiten",
+          "inicio": 3,
+          "ativo": 166,
+          "recuperacao": 14,
+          "dano": 0,
+          "ganhoChakra": 0,
+          "naoCopiavel": true,
+          "superarmadura": true,
+          "caixa": null,
+          "kaitenSupremo": {
+            "rx": 170,
+            "ry": 56
+          }
+        }
+      },
+      "escurece": {
+        "alpha": 0.5,
+        "cor": "#0a0820"
+      }
+    }
+  }
+}

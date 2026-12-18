@@ -1,0 +1,333 @@
+{
+  "id": "kagari",
+  "herda": "inimigo_comum",
+  "nome": "Kagari (trio da Chuva)",
+  "nomeCurto": "Kagari",
+  "cor": "#b8a888",
+  "descricao": "Especialista em genjutsu do trio da Chuva. Cabelo espetado e faixa nos olhos.",
+  "_nota": "Minichefe do trio da Chuva (Frente 2, 2026-12-05, decisão do usuário): usa a arte de chuva_ilusionista (referência do usuário); habilidades próprias em desenvolvimento. Os comuns da Chuva ficam sem esse sprite nas ondas.",
+  "atributos": {
+    "vida": 350
+  },
+  "golpes": {
+    "ataque1": {
+      "nome": "Estocada de kunai",
+      "caixa": {
+        "x": 8,
+        "largura": 50,
+        "alturaMax": 60
+      }
+    },
+    "ataque2": {
+      "nome": "Chute frontal",
+      "caixa": {
+        "x": 6,
+        "largura": 40,
+        "alturaMax": 60
+      }
+    },
+    "jutsu": {
+      "nome": "Onda de ilusão",
+      "anim": "jutsu",
+      "inicio": 10,
+      "ativo": 4,
+      "recuperacao": 18,
+      "dano": 16,
+      "empurrao": 6,
+      "custoChakra": 20,
+      "projetil": {
+        "forma": "onda",
+        "velocidade": 300,
+        "alcance": 220,
+        "quantidade": 1,
+        "altura": 50,
+        "profundidade": 12,
+        "alturaMax": 50,
+        "saidaX": 30
+      }
+    }
+  },
+  "ia": {
+    "chanceJutsu": 0.25
+  },
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/kagari/parado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "andar": {
+      "imagem": "assets/characters/kagari/andar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque1": {
+      "imagem": "assets/characters/kagari/ataque1.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "ataque2": {
+      "imagem": "assets/characters/kagari/ataque2.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "jutsu": {
+      "imagem": "assets/characters/kagari/jutsu.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "defesa": {
+      "imagem": "assets/characters/kagari/defesa.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "dano": {
+      "imagem": "assets/characters/kagari/dano.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "caido": {
+      "imagem": "assets/characters/kagari/caido.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "levantando": {
+      "imagem": "assets/characters/kagari/levantando.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pulo": {
+      "imagem": "assets/characters/kagari/pulo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pouso": {
+      "imagem": "assets/characters/kagari/pouso.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ko": {
+      "imagem": "assets/characters/kagari/ko.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "clones_ilusao": {
+      "imagem": "assets/characters/kagari/clones_ilusao.png",
+      "larguraQuadro": 352,
+      "alturaQuadro": 160
+    },
+    "onda_ilusao": {
+      "imagem": "assets/characters/kagari/onda_ilusao.png",
+      "larguraQuadro": 352,
+      "alturaQuadro": 160
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": true
+    },
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "0": 33,
+        "1": 33,
+        "2": 67,
+        "3": 17,
+        "4": 33
+      }
+    },
+    "ataque2": {
+      "folha": "ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "0": 33,
+        "1": 33,
+        "2": 50,
+        "3": 33,
+        "4": 17,
+        "5": 33,
+        "6": 50
+      }
+    },
+    "jutsu": {
+      "folha": "jutsu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "0": 33,
+        "1": 33,
+        "2": 33,
+        "3": 67,
+        "4": 50
+      }
+    },
+    "defesa": {
+      "folha": "defesa",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "caido": {
+      "folha": "caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "levantando": {
+      "folha": "levantando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "pulo": {
+      "folha": "pulo",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 8,
+      "repetir": false,
+      "segurar": {
+        "0": 63
+      }
+    },
+    "pouso": {
+      "folha": "pouso",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "ko": {
+      "folha": "ko",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "clones_ilusao": {
+      "folha": "clones_ilusao",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "onda_ilusao": {
+      "folha": "onda_ilusao",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    }
+  },
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.5,
+    "origemY": 0.96875,
+    "olhaEsquerda": false
+  }
+}

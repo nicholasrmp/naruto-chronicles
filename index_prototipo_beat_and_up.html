@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Naruto: Beat and Up</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0a0a0a;font-family:Arial,sans-serif;display:flex;justify-content:center;align-items:center;min-height:100vh;overflow:hidden}
+#gameContainer{position:relative;box-shadow:0 0 30px rgba(255,107,0,0.3);border-radius:8px;overflow:hidden}
+#gameCanvas{display:block;background:#1a1a2e}
+#ui{position:absolute;top:0;left:0;right:0;padding:20px;pointer-events:none}
+.health-bar{width:250px;height:24px;background:rgba(0,0,0,0.7);border:2px solid #ff6b00;border-radius:12px;overflow:hidden;margin-bottom:8px}
+.health-fill{height:100%;background:linear-gradient(90deg,#ff6b00,#ffa500);transition:width 0.3s ease;border-radius:10px}
+.chakra-fill{height:100%;background:linear-gradient(90deg,#0099ff,#00d4ff);transition:width 0.3s ease;border-radius:10px}
+.bar-label{color:#fff;font-size:14px;font-weight:bold;text-shadow:2px 2px 4px rgba(0,0,0,0.8);margin-bottom:4px}
+#score{position:absolute;top:20px;right:20px;color:#ffa500;font-size:24px;font-weight:bold;text-shadow:2px 2px 4px rgba(0,0,0,0.8)}
+#combo{position:absolute;top:60px;right:20px;color:#ff3366;font-size:18px;font-weight:bold;text-shadow:2px 2px 4px rgba(0,0,0,0.8);opacity:0;transition:opacity 0.3s}
+#combo.active{opacity:1}
+#startScreen{position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(135deg,#1a1a2e 0%,#16213e 100%);display:flex;flex-direction:column;justify-content:center;align-items:center;z-index:100}
+#startScreen h1{font-size:64px;color:#ff6b00;text-shadow:4px 4px 8px rgba(0,0,0,0.8);margin-bottom:10px;letter-spacing:4px}
+#startScreen h2{font-size:32px;color:#ffa500;margin-bottom:40px}
+#startScreen .controls{color:#ccc;font-size:16px;margin-bottom:30px;text-align:center;line-height:2}
+#startScreen .controls span{display:inline-block;background:rgba(255,107,0,0.2);padding:4px 12px;border-radius:4px;margin:0 4px;border:1px solid #ff6b00}
+#startBtn{padding:16px 48px;font-size:20px;background:linear-gradient(135deg,#ff6b00,#ffa500);color:white;border:none;border-radius:8px;cursor:pointer;font-weight:bold;letter-spacing:2px;transition:transform 0.2s,box-shadow 0.2s;pointer-events:all}
+#startBtn:hover{transform:scale(1.05);box-shadow:0 8px 24px rgba(255,107,0,0.4)}
+#gameOver{position:absolute;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.85);display:none;flex-direction:column;justify-content:center;align-items:center;z-index:100}
+#gameOver h1{font-size:48px;color:#ff3366;margin-bottom:20px}
+#gameOver p{color:#ffa500;font-size:24px;margin-bottom:30px}
+#restartBtn{padding:12px 36px;font-size:18px;background:linear-gradient(135deg,#ff6b00,#ffa500);color:white;border:none;border-radius:8px;cursor:pointer;font-weight:bold;pointer-events:all}
+</style>
+</head>
+<body>
+<div id="gameContainer">
+<canvas id="gameCanvas" width="960" height="540"></canvas>
+<div id="ui">
+<div class="bar-label">HP</div>
+<div class="health-bar"><div class="health-fill" id="hpFill" style="width:100%"></div></div>
+<div class="bar-label">Chakra</div>
+<div class="health-bar"><div class="chakra-fill" id="chakraFill" style="width:100%"></div></div>
+</div>
+<div id="score">Score: 0</div>
+<div id="combo"></div>
+<div id="startScreen">
+<h1>NARUTO</h1>
+<h2>Beat and Up</h2>
+<div class="controls">
+<span>A/D</span> or <span>Arrows</span> Move &nbsp;&nbsp;
+<span>W</span> or <span>Up</span> Jump &nbsp;&nbsp;
+<span>J</span> Punch &nbsp;&nbsp;
+<span>K</span> Kick<br>
+<span>L</span> Rasengan (costs 25 chakra)
+</div>
+<button id="startBtn">START</button>
+</div>
+<div id="gameOver">
+<h1>GAME OVER</h1>
+<p id="finalScore">Score: 0</p>
+<button id="restartBtn">TRY AGAIN</button>
+</div>
+</div>
+<script>
+const canvas=document.getElementById('gameCanvas');
+const ctx=canvas.getContext('2d');
+const hpFill=document.getElementById('hpFill');
+const chakraFill=document.getElementById('chakraFill');
+const scoreEl=document.getElementById('score');
+const comboEl=document.getElementById('combo');
+const startScreen=document.getElementById('startScreen');
+const gameOverScreen=document.getElementById('gameOver');
+let gameRunning=false,score=0,comboCount=0,comboTimer=0,cameraX=0,wave=1,enemiesDefeated=0,spawnTimer=0;
+const keys={};
+document.addEventListener('keydown',e=>{keys[e.key.toLowerCase()]=true});
+document.addEventListener('keyup',e=>{keys[e.key.toLowerCase()]=false});
+const player={x:100,y:380,width:50,height:80,vx:0,vy:0,speed:5,jumpForce:-14,hp:100,maxHp:100,chakra:100,maxChakra:100,facing:1,grounded:true,attacking:false,attackType:'',attackTimer:0,attackCooldown:0,invincible:0,animFrame:0,animTimer:0};
+let enemies=[];
+const enemyTypes={genin:{width:45,height:75,hp:30,speed:2,damage:8,color:'#4a9e4a',score:100},chunin:{width:48,height:78,hp:60,speed:2.5,damage:15,color:'#9e4a4a',score:250},jonin:{width:52,height:82,hp:100,speed:3,damage:22,color:'#4a4a9e',score:500}};
+let particles=[];
+class Particle{constructor(x,y,color,size,vx,vy,life){this.x=x;this.y=y;this.color=color;this.size=size;this.vx=vx;this.vy=vy;this.life=life;this.maxLife=life}update(){this.x+=this.vx;this.y+=this.vy;this.vy+=0.3;this.life--}draw(){ctx.globalAlpha=this.life/this.maxLife;ctx.fillStyle=this.color;ctx.fillRect(this.x-cameraX,this.y,this.size,this.size);ctx.globalAlpha=1}}
+function createHitParticles(x,y,color){for(let i=0;i<8;i++)particles.push(new Particle(x,y,color,Math.random()*6+2,(Math.random()-0.5)*8,(Math.random()-0.5)*8-3,30+Math.random()*20))}
+function spawnEnemy(){const types=['genin','genin','genin','chunin','chunin'];if(wave>3)types.push('jonin');const type=types[Math.floor(Math.random()*types.length)];const t=enemyTypes[type];const side=Math.random()>0.5?1:-1;const sx=side===1?cameraX+canvas.width+50:cameraX-50;enemies.push({x:sx,y:380,...t,type:t,maxHp:t.hp,facing:-side,attackTimer:0,attackCooldown:0,hit:false,hitTimer:0,animFrame:0,animTimer:0})}
+function spawnWave(){const c=Math.min(3+wave,8);for(let i=0;i<c;i++)setTimeout(()=>spawnEnemy(),i*500)}
+function drawChar(x,y,w,h,facing,color,isP,af,atk,at,hit){const sx=x-cameraX;ctx.fillStyle='rgba(0,0,0,0.3)';ctx.beginPath();ctx.ellipse(sx+w/2,y+h,w/2,8,0,0,Math.PI*2);ctx.fill();ctx.save();ctx.translate(sx+w/2,y);ctx.scale(facing,1);const bc=hit?'#fff':color;const lo=Math.sin(af*0.3)*5;ctx.fillStyle='#1a1a2e';ctx.fillRect(-12,h-35+lo,10,35);ctx.fillRect(2,h-35-lo,10,35);ctx.fillStyle=isP?'#ff6b00':'#2a2a3e';ctx.fillRect(-15,20,30,40);if(isP){ctx.fillStyle='#fff';ctx.fillRect(-8,20,16,10);ctx.fillStyle='#1a3a8a';ctx.fillRect(-12,5,24,8);ctx.fillStyle='#ccc';ctx.fillRect(-8,6,16,6)}else{ctx.fillStyle='#3a3a4e';ctx.fillRect(-12,20,24,8)}ctx.fillStyle=hit?'#fff':'#ffcc99';ctx.beginPath();ctx.arc(0,8,14,0,Math.PI*2);ctx.fill();if(isP){ctx.fillStyle='#ffdd44';ctx.beginPath();ctx.moveTo(-14,5);ctx.lineTo(-18,-8);ctx.lineTo(-8,-2);ctx.lineTo(-5,-12);ctx.lineTo(0,-4);ctx.lineTo(5,-12);ctx.lineTo(8,-2);ctx.lineTo(18,-8);ctx.lineTo(14,5);ctx.closePath();ctx.fill();ctx.fillStyle='#3366cc';ctx.fillRect(3,5,4,4);ctx.strokeStyle='#cc9966';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(5,10);ctx.lineTo(12,9);ctx.moveTo(5,13);ctx.lineTo(12,14);ctx.stroke()}else{ctx.fillStyle='#333';ctx.beginPath();ctx.arc(0,2,14,Math.PI,2*Math.PI);ctx.fill();ctx.fillStyle='#ff0000';ctx.fillRect(3,5,3,3)}ctx.fillStyle=isP?'#ff6b00':'#2a2a3e';if(atk&&at==='punch'){ctx.fillRect(15,25,30,10);ctx.fillStyle=hit?'#fff':'#ffcc99';ctx.fillRect(42,23,12,14)}else if(atk&&at==='kick'){ctx.fillRect(15,25,10,10);ctx.fillStyle='#1a1a2e';ctx.fillRect(10,h-20,30,10)}else if(atk&&at==='rasengan'){ctx.fillRect(15,15,25,10);const rs=20+Math.sin(af*0.5)*3;const g=ctx.createRadialGradient(45,25,0,45,25,rs);g.addColorStop(0,'#00ffff');g.addColorStop(0.5,'#0088ff');g.addColorStop(1,'rgba(0,136,255,0)');ctx.fillStyle=g;ctx.beginPath();ctx.arc(45,25,rs,0,Math.PI*2);ctx.fill()}else{ctx.fillRect(12,25,10,25);ctx.fillRect(-22,25,10,25)}ctx.restore()}
+function drawBg(){const sg=ctx.createLinearGradient(0,0,0,canvas.height);sg.addColorStop(0,'#0f1923');sg.addColorStop(0.6,'#1a2a3a');sg.addColorStop(1,'#2a3a2a');ctx.fillStyle=sg;ctx.fillRect(0,0,canvas.width,canvas.height);ctx.fillStyle='#ddeeff';ctx.beginPath();ctx.arc(700-cameraX*0.1,80,40,0,Math.PI*2);ctx.fill();ctx.fillStyle='#0f1923';ctx.beginPath();ctx.arc(715-cameraX*0.1,70,35,0,Math.PI*2);ctx.fill();ctx.fillStyle='#1a2a2a';for(let i=0;i<5;i++){const mx=i*300-(cameraX*0.2)%300;ctx.beginPath();ctx.moveTo(mx,350);ctx.lineTo(mx+150,200);ctx.lineTo(mx+300,350);ctx.fill()}ctx.fillStyle='#0a1a0a';for(let i=0;i<8;i++){const tx=i*200-(cameraX*0.5)%200;ctx.beginPath();ctx.moveTo(tx+20,380);ctx.lineTo(tx+40,280);ctx.lineTo(tx+60,380);ctx.fill();ctx.fillRect(tx+35,380,10,40)}ctx.fillStyle='#2a3a2a';ctx.fillRect(0,460,canvas.width,80);ctx.fillStyle='#1a2a1a';for(let i=0;i<20;i++){const gx=i*80-cameraX%80;ctx.fillRect(gx,460,40,3)}}
+function rectsOverlap(a,b){return a.x<b.x+b.width&&a.x+a.width>b.x&&a.y<b.y+b.height&&a.y+a.height>b.y}
+function checkHit(range,dmg){const hx=player.x+(player.facing===1?player.width:-range);const hb={x:hx,y:player.y,width:range,height:player.height};enemies.forEach(e=>{if(rectsOverlap(hb,{x:e.x,y:e.y,width:e.width,height:e.height})&&!e.hit){e.hp-=dmg;e.hit=true;e.hitTimer=10;e.x+=player.facing*20;createHitParticles(e.x+e.width/2,e.y+e.height/2,'#ffaa00');comboCount++;comboTimer=60;comboEl.textContent=comboCount+' COMBO!';comboEl.classList.add('active');if(e.hp<=0){score+=e.score*Math.max(1,Math.floor(comboCount/3));enemiesDefeated++;createHitParticles(e.x+e.width/2,e.y+e.height/2,'#ff3366')}}});enemies=enemies.filter(e=>e.hp>0)}
+function updatePlayer(){if(keys['a']||keys['arrowleft']){player.vx=-player.speed;player.facing=-1}else if(keys['d']||keys['arrowright']){player.vx=player.speed;player.facing=1}else{player.vx*=0.7}if((keys['w']||keys['arrowup'])&&player.grounded){player.vy=player.jumpForce;player.grounded=false}if(player.attackCooldown>0)player.attackCooldown--;if(keys['j']&&!player.attacking&&player.attackCooldown<=0){player.attacking=true;player.attackType='punch';player.attackTimer=15;player.attackCooldown=20;checkHit(60,20)}if(keys['k']&&!player.attacking&&player.attackCooldown<=0){player.attacking=true;player.attackType='kick';player.attackTimer=20;player.attackCooldown=25;checkHit(70,25)}if(keys['l']&&!player.attacking&&player.attackCooldown<=0&&player.chakra>=25){player.attacking=true;player.attackType='rasengan';player.attackTimer=25;player.attackCooldown=40;player.chakra-=25;checkHit(80,50)}if(player.attackTimer>0){player.attackTimer--;if(player.attackTimer<=0)player.attacking=false}player.vy+=0.7;player.x+=player.vx;player.y+=player.vy;if(player.y>=380){player.y=380;player.vy=0;player.grounded=true}const tc=player.x-canvas.width/3;cameraX+=(tc-cameraX)*0.05;if(cameraX<0)cameraX=0;if(player.chakra<player.maxChakra)player.chakra+=0.15;if(player.invincible>0)player.invincible--;player.animTimer++;if(player.animTimer>6){player.animTimer=0;player.animFrame++}if(comboTimer>0){comboTimer--;if(comboTimer<=0){comboCount=0;comboEl.classList.remove('active')}}}
+function updateEnemies(){enemies.forEach(e=>{const dx=player.x-e.x;const dist=Math.abs(dx);e.facing=dx>0?1:-1;if(e.hitTimer>0){e.hitTimer--;if(e.hitTimer<=0)e.hit=false}if(e.attackCooldown>0)e.attackCooldown--;if(dist>80){e.x+=e.facing*e.speed}else if(dist<80&&e.attackCooldown<=0){e.attackTimer=20;e.attackCooldown=60+Math.random()*40;if(player.invincible<=0&&dist<90){player.hp-=e.damage;player.invincible=30;createHitParticles(player.x+player.width/2,player.y+player.height/2,'#ff0000');comboCount=0;comboTimer=0;comboEl.classList.remove('active')}}if(e.attackTimer>0)e.attackTimer--;e.animTimer++;if(e.animTimer>8){e.animTimer=0;e.animFrame++}})}
+function updateParticles(){particles.forEach(p=>p.update());particles=particles.filter(p=>p.life>0)}
+function updateUI(){hpFill.style.width=(player.hp/player.maxHp*100)+'%';chakraFill.style.width=(player.chakra/player.maxChakra*100)+'%';scoreEl.textContent='Score: '+score}
+function gameLoop(){if(!gameRunning)return;ctx.clearRect(0,0,canvas.width,canvas.height);drawBg();spawnTimer++;if(spawnTimer>120&&enemies.length<5+wave){spawnTimer=0;spawnEnemy()}if(enemiesDefeated>=wave*5){wave++;enemiesDefeated=0;spawnWave()}updatePlayer();updateEnemies();updateParticles();updateUI();enemies.forEach(e=>{drawChar(e.x,e.y,e.width,e.height,e.facing,e.color,false,e.animFrame,e.attackTimer>0,'punch',e.hit);const bw=40;const hp=e.hp/e.maxHp;ctx.fillStyle='rgba(0,0,0,0.7)';ctx.fillRect(e.x-cameraX+e.width/2-bw/2,e.y-15,bw,6);ctx.fillStyle=hp>0.5?'#44ff44':hp>0.25?'#ffaa00':'#ff3333';ctx.fillRect(e.x-cameraX+e.width/2-bw/2,e.y-15,bw*hp,6)});if(player.invincible<=0||Math.floor(player.invincible/3)%2===0)drawChar(player.x,player.y,player.width,player.height,player.facing,'#ff6b00',true,player.animFrame,player.attacking,player.attackType,false);particles.forEach(p=>p.draw());ctx.fillStyle='rgba(255,165,0,0.8)';ctx.font='bold 16px Arial';ctx.fillText('Wave: '+wave,20,canvas.height-20);if(player.hp<=0){gameRunning=false;gameOverScreen.style.display='flex';document.getElementById('finalScore').textContent='Score: '+score;return}requestAnimationFrame(gameLoop)}
+function startGame(){player.hp=player.maxHp;player.chakra=player.maxChakra;player.x=100;player.y=380;enemies=[];particles=[];score=0;comboCount=0;wave=1;enemiesDefeated=0;cameraX=0;gameRunning=true;startScreen.style.display='none';gameOverScreen.style.display='none';spawnWave();gameLoop()}
+document.getElementById('startBtn').addEventListener('click',startGame);
+document.getElementById('restartBtn').addEventListener('click',startGame);
+</script>
+</body>
+</html>

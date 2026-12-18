@@ -1,0 +1,17 @@
+{
+ "personagem": "ac449075-6e54-4451-a62a-cd677e97e2d2",
+ "nome": "Neji clássico",
+ "origem": "efeitos personagens/46. ref_neji.png -> image_to_pixelart (sheet) -> create_character v3 importado (4 direções)",
+ "animacoes": {
+  "parado": {
+   "grupo": "c73e246a-dc80-4bc7-bb93-9319e9254d38",
+   "pixellab": "parado_guard",
+   "modo": "skeleton-v3 move guard energy 1.1 (direção east)",
+   "quadros": "todos",
+   "quadro_tamanho": [
+    160,
+    160
+   ]
+  }
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "fluxo": "folha de 4 vistas (ChatGPT) → image_to_pixelart da folha inteira (contorno escuro, como o Naruto) → perfil direito recortado em quadro 176 → animate_image_pixminimax (1 geração por animação; quadro inicial = guarda, final = guarda quando fecha) → tools/personagens/montar_soltos.py com tools/personagens/mapa_zabuza.json",
+ "ref": "efeitos personagens/ref_inimigo_zabuza.png",
+ "folha_px": "ee85d5a9-03fa-4489-b12b-045aeb7496d7",
+ "guarda": "30f33cb6-064c-4e19-8d40-bbd8956ce909",
+ "retrato": "bfa0be02-b5b4-4973-a8db-03c910afc682",
+ "anims": {
+  "parado": "42263911-9162-4ec9-8a78-ed8b0ffccf93",
+  "andar": "37f560e6-6c39-44e7-aecb-a19a232fb178",
+  "ataque1": "bdf21112-61ca-46c2-91b9-b0f36ed76699",
+  "ataque2": "3b0c70cf-4ac1-4d04-8915-92c219b9c82b",
+  "ataque3": "eb2d32a1-772c-4f8a-a9d4-72733ba7877a",
+  "jutsu": "0b560604-016a-4f7e-826f-49c6412a6f62",
+  "defesa": "f0be7053-ca5e-4917-8e8d-98efb870f66a",
+  "dano": "bbfc7327-e7b5-485c-a896-f5943c4e47a1",
+  "caido": "baabbbe9-2660-4aac-bde7-6e5660e5a797",
+  "pulo": "c6d6cb8e-27c6-48bb-a215-b40c8416b6d5",
+  "levantando": "5a7cec7c-4e6c-4d80-9bbb-39c93b377aad"
+ },
+ "retoque_base": "a conversão perdeu a máscara: faixas brancas da boca e do pescoço pintadas à mão; calça azul vivo → azul-acinzentado; lâmina atrás do corpo em cinza-aço (base_perfil_176_bruto.png = antes). Animações em quadro bruto de 240x240 (base_guarda_240.png).",
+ "descartado": "perfil isolado 925c7bcd… (sem máscara)",
+ "quadros_brutos": "_referencia/quadros/<animacao>_<i>.png (índice 0 = quadro inicial enviado)",
+ "estilo_naruto_2026-12-04": {
+  "fluxo": "RECEITA_moveset_estilo_naruto: edit_image sobre o quadro adulto_q0 do Naruto numa tela 256x224 (pad 48,56) -> esqueletos estimados das tiras antigas, retargetados -> animate_with_skeleton_v3 por animacao (tela 256x224, cx 112, pe 210) -> montar_soltos (celula 240x192)",
+  "base_edit_job": "589f367e-b052-41ff-a07b-1f3a8dfd7d61",
+  "base_edit_descartado": "dd41dd8b-5265-460d-bb58-4bdc11ef6ce6 (saiu realista/grande)",
+  "anims_skeleton_v3": {
+   "parado": "72a426b9-b141-474e-befe-7ea2f99e8fb2",
+   "andar": "42893302-3ec6-4089-851f-52b133efea9c",
+   "ataque1": "824808fc-1276-4a7a-9413-0d4c84dcefc6",
+   "ataque1_refeito": "6b77af74-f440-4758-8997-1e072af8f203",
+   "ataque2": "69f385c2-44dd-4d8e-9f9a-96d9b6085901",
+   "ataque2_refeito": "935a73d4-c913-4217-9fc9-c04f43b35dfb",
+   "ataque3": "27b31bc8-6c85-4203-9f41-52fc57242903",
+   "jutsu": "9a3fe97a-2800-4eba-8c86-03e65be5e2ef",
+   "dano": "61b07a3d-fc4f-4318-b700-1c9bb6330dc8",
+   "caido": "b868e0c7-8c46-4af2-83f1-19b55e1e50a7",
+   "levantando": "8c027fd0-2200-4b81-b3ac-4b6e834c6a83",
+   "pulo": "648ba348-78e6-444b-a3b6-74971688601d",
+   "defesa": "309cf100-4eb8-4405-b243-b46f1a2a6802",
+   "pouso": "d1c688f9-8567-4b0f-b048-e0ebae8445e7"
+  },
+  "retrato": "mantido o retrato antigo (frontal, mais detalhado)"
+ },
+ "estilo_naruto_v3_2026-12-04": {
+  "fluxo": "edit_image em modo texto sobre o quadro 0 da guarda da v1 (240x192, bracos/ombros engrossados) -> colocado na tela 256x224 (cx 112, pe 210) -> esqueleto estimado da propria base; kp_* da v2 reaproveitados (parado = guarda da base com respiracao) -> animate_with_skeleton_v3 por animacao -> limpeza (ilhas/fumaca, furos da lamina preenchidos, casco convexo) -> instalar/polir/montar_soltos. Mapa: so listas quadros e larguras (ataque1/ataque3 280, ataque3 altura 200, caido/ko 270).",
+  "base_edit_job": {
+   "seed_11_escolhido": "5810909f-9040-4834-b0a7-60e147d69494",
+   "seed_222_descartado": "0e6166e9-2d78-4750-a5a3-3807b89abeea"
+  },
+  "anims_skeleton_v3": {
+   "parado": "49abd8ad-d048-4048-b4c2-ca3e6feee795",
+   "andar": "3263648f-f7fa-4460-ae75-af59f59b696d",
+   "ataque1_seed5_usado": "f4c301cc-6f10-41a0-b87c-727defae2bbb",
+   "ataque1_seed777_so_guarda_final": "87dba3a5-0810-4631-963c-5c288a01f6f0",
+   "ataque2": "d865734e-c911-4cae-af99-e82c819b2687",
+   "ataque3": "3d8d49ab-e14e-4167-be60-bfcbde64b1ac",
+   "jutsu": "694686a1-5d6f-4681-8149-baefc0afb270",
+   "dano": "bc5729bc-2976-4228-b345-a47492ec2b67",
+   "caido": "a245575f-a218-4c3b-92af-061014c2adb5",
+   "defesa": "09762904-9cdf-4185-b025-ca4190b4b1b9",
+   "pouso": "8be4f86b-f96d-4127-ad0d-3389a7eb2191",
+   "levantando": "a94b3f3d-e293-458c-9ccf-2174fd1c67f8",
+   "pulo": "d73d9f8b-4ff0-42f4-9adc-e578aadb21c5"
+  }
+ }
+}

@@ -1,0 +1,1776 @@
+{
+ "_sobre": "kidomaru (2026-12-15, Frente 1): guarda do ChatGPT e Selo nível 2 (pele escura, cabelo branco, terceiro olho); PixMiniMax 192x160 a partir delas. Quadros com teia/arco/rastro desenhado pelo gerador ficaram de fora ou foram limpos (semCor/apagar). Forma nível 2 = prefixo selo2_. O arco do Kumosenkyū ficou desenhado no sprite de selo2_arco/selo2_secreto (arma segurada); a flecha é efeito.",
+ "_quadro": {
+  "largura": 192,
+  "altura": 160,
+  "chao": 156,
+  "centroBruto": 96,
+  "peBruto": 156
+ },
+ "parado": {
+  "quadros": [
+   [
+    "guardaG",
+    0
+   ],
+   [
+    "guardaG",
+    1
+   ],
+   [
+    "guardaG",
+    2
+   ],
+   [
+    "guardaG",
+    3
+   ]
+  ],
+  "fps": 5,
+  "repetir": true
+ },
+ "andar": {
+  "quadros": [
+   [
+    "andar",
+    1
+   ],
+   [
+    "andar",
+    2
+   ],
+   [
+    "andar",
+    3
+   ],
+   [
+    "andar",
+    4
+   ],
+   [
+    "andar",
+    5
+   ],
+   [
+    "andar",
+    6
+   ],
+   [
+    "andar",
+    7
+   ],
+   [
+    "andar",
+    8
+   ]
+  ],
+  "fps": 9,
+  "repetir": true
+ },
+ "correr": {
+  "quadros": [
+   [
+    "correr",
+    1
+   ],
+   [
+    "correr",
+    2
+   ],
+   [
+    "correr",
+    3
+   ],
+   [
+    "correr",
+    4
+   ],
+   [
+    "correr",
+    5
+   ],
+   [
+    "correr",
+    6
+   ],
+   [
+    "correr",
+    7
+   ],
+   [
+    "correr",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": true
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "pulo",
+    2
+   ],
+   [
+    "pulo",
+    3
+   ],
+   [
+    "pulo",
+    4
+   ],
+   [
+    "pulo",
+    6
+   ]
+  ],
+  "fps": 10,
+  "chao": "por_quadro"
+ },
+ "pouso": {
+  "quadros": [
+   [
+    "pulo",
+    1
+   ]
+  ],
+  "fps": 10
+ },
+ "aereo": {
+  "quadros": [
+   [
+    "aereo",
+    1
+   ],
+   [
+    "aereo",
+    2
+   ],
+   [
+    "aereo",
+    4
+   ],
+   [
+    "aereo",
+    5
+   ],
+   [
+    "aereo",
+    6
+   ]
+  ],
+  "fps": 14,
+  "chao": "por_quadro",
+  "segurar": {
+   "3": 80
+  }
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "ataque1",
+    1
+   ],
+   [
+    "ataque1",
+    2
+   ],
+   [
+    "ataque1",
+    3
+   ],
+   [
+    "ataque1",
+    4
+   ],
+   [
+    "ataque1",
+    5
+   ],
+   [
+    "ataque1",
+    6
+   ],
+   [
+    "ataque1",
+    7
+   ],
+   [
+    "ataque1",
+    8
+   ]
+  ],
+  "fps": 16
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "ataque2",
+    1
+   ],
+   [
+    "ataque2",
+    2
+   ],
+   [
+    "ataque2",
+    3
+   ],
+   [
+    "ataque2",
+    4
+   ],
+   [
+    "ataque2",
+    5
+   ],
+   [
+    "ataque2",
+    6
+   ],
+   [
+    "ataque2",
+    7
+   ],
+   [
+    "ataque2",
+    8
+   ]
+  ],
+  "fps": 16
+ },
+ "ataque3": {
+  "quadros": [
+   [
+    "ataque3",
+    1
+   ],
+   [
+    "ataque3",
+    3
+   ],
+   [
+    "ataque3",
+    4
+   ],
+   [
+    "ataque3",
+    6
+   ],
+   [
+    "ataque3",
+    7
+   ],
+   [
+    "ataque3",
+    8
+   ]
+  ],
+  "fps": 14,
+  "segurar": {
+   "2": 80
+  }
+ },
+ "ataque4": {
+  "quadros": [
+   [
+    "ataque4",
+    2
+   ],
+   [
+    "ataque4",
+    3
+   ],
+   [
+    "ataque4",
+    4
+   ],
+   [
+    "ataque4",
+    5
+   ],
+   [
+    "ataque4",
+    6
+   ],
+   [
+    "ataque4",
+    7
+   ],
+   [
+    "ataque4",
+    8
+   ]
+  ],
+  "fps": 14,
+  "segurar": {
+   "2": 90
+  }
+ },
+ "corrida_ataque": {
+  "quadros": [
+   [
+    "corrida",
+    0
+   ],
+   [
+    "corrida",
+    3
+   ],
+   [
+    "corrida",
+    4
+   ],
+   [
+    "corrida",
+    5
+   ],
+   [
+    "corrida",
+    6
+   ],
+   [
+    "corrida",
+    7
+   ],
+   [
+    "corrida",
+    8
+   ]
+  ],
+  "fps": 14,
+  "segurar": {
+   "3": 80
+  }
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "defesa",
+    2
+   ],
+   [
+    "defesa",
+    4
+   ]
+  ],
+  "fps": 8
+ },
+ "dano": {
+  "quadros": [
+   [
+    "dano",
+    3
+   ],
+   [
+    "dano",
+    4
+   ]
+  ],
+  "fps": 10
+ },
+ "caido": {
+  "quadros": [
+   [
+    "caido",
+    4
+   ],
+   [
+    "caido",
+    5
+   ],
+   [
+    "caido",
+    6
+   ],
+   [
+    "caido",
+    7
+   ],
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 12,
+  "chao": "por_quadro"
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "levantando",
+    1
+   ],
+   [
+    "levantando",
+    2
+   ],
+   [
+    "levantando",
+    3
+   ],
+   [
+    "levantando",
+    4
+   ],
+   [
+    "levantando",
+    5
+   ],
+   [
+    "levantando",
+    6
+   ],
+   [
+    "levantando",
+    7
+   ],
+   [
+    "levantando",
+    8
+   ]
+  ],
+  "fps": 12
+ },
+ "ko": {
+  "quadros": [
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 4
+ },
+ "jutsu": {
+  "quadros": [
+   [
+    "selo",
+    1
+   ],
+   [
+    "selo",
+    2
+   ],
+   [
+    "selo",
+    3
+   ],
+   [
+    "selo",
+    4
+   ],
+   [
+    "selo",
+    5
+   ],
+   [
+    "selo",
+    6
+   ],
+   [
+    "selo",
+    7
+   ],
+   [
+    "selo",
+    8
+   ]
+  ],
+  "fps": 12
+ },
+ "teia": {
+  "quadros": [
+   [
+    "k6teiaB",
+    1
+   ],
+   [
+    "k6teiaB",
+    2
+   ],
+   [
+    "k6teiaB",
+    3
+   ],
+   [
+    "k6teiaB",
+    4
+   ],
+   [
+    "k6teiaB",
+    5
+   ],
+   [
+    "k6teiaB",
+    6
+   ],
+   [
+    "k6teiaB",
+    7
+   ],
+   [
+    "k6teiaB",
+    9
+   ],
+   [
+    "k6teiaB",
+    11
+   ],
+   [
+    "k6teiaB",
+    13
+   ],
+   [
+    "k6teiaB",
+    15
+   ],
+   [
+    "k6teiaB",
+    16
+   ]
+  ],
+  "fps": 12,
+  "segurar": {
+   "4": 100
+  }
+ },
+ "kunai_ouro": {
+  "quadros": [
+   [
+    "k6kunai",
+    1
+   ],
+   [
+    "k6kunai",
+    2
+   ],
+   [
+    "k6kunai",
+    3
+   ],
+   [
+    "k6kunai",
+    4
+   ],
+   [
+    "k6kunai",
+    5
+   ],
+   [
+    "k6kunai",
+    6
+   ],
+   [
+    "k6kunai",
+    7
+   ],
+   [
+    "k6kunai",
+    8
+   ],
+   [
+    "k6kunai",
+    9
+   ],
+   [
+    "k6kunai",
+    10
+   ],
+   [
+    "k6kunai",
+    12
+   ],
+   [
+    "k6kunai",
+    13
+   ],
+   [
+    "k6kunai",
+    14
+   ],
+   [
+    "k6kunai",
+    15
+   ],
+   [
+    "k6kunai",
+    16
+   ]
+  ],
+  "fps": 14,
+  "segurar": {
+   "9": 100
+  }
+ },
+ "chuva_ouro": {
+  "quadros": [
+   [
+    "k6chuva",
+    1
+   ],
+   [
+    "k6chuva",
+    2
+   ],
+   [
+    "k6chuva",
+    3
+   ],
+   [
+    "k6chuva",
+    4
+   ],
+   [
+    "k6chuva",
+    5
+   ],
+   [
+    "k6chuva",
+    6
+   ],
+   [
+    "k6chuva",
+    7
+   ],
+   [
+    "k6chuva",
+    8
+   ],
+   [
+    "k6chuva",
+    9
+   ],
+   [
+    "k6chuva",
+    11
+   ],
+   [
+    "k6chuva",
+    12
+   ],
+   [
+    "k6chuva",
+    13
+   ],
+   [
+    "k6chuva",
+    14
+   ],
+   [
+    "k6chuva",
+    15
+   ],
+   [
+    "k6chuva",
+    16
+   ]
+  ],
+  "fps": 14,
+  "segurar": {
+   "8": 120
+  }
+ },
+ "teia_aerea": {
+  "quadros": [
+   [
+    "teia_aerea",
+    1
+   ],
+   [
+    "teia_aerea",
+    2
+   ],
+   [
+    "teia_aerea",
+    3
+   ],
+   [
+    "teia_aerea",
+    4
+   ],
+   [
+    "teia_aerea",
+    5
+   ],
+   [
+    "teia_aerea",
+    6
+   ],
+   [
+    "teia_aerea",
+    7
+   ],
+   [
+    "teia_aerea",
+    8
+   ]
+  ],
+  "fps": 12,
+  "chao": "por_quadro",
+  "semCor": [
+   [
+    160,
+    140,
+    205,
+    255,
+    245,
+    255
+   ]
+  ],
+  "apagar": {
+   "4": [
+    [
+     106,
+     100,
+     191,
+     159
+    ],
+    [
+     112,
+     80,
+     191,
+     159
+    ]
+   ]
+  },
+  "segurar": {
+   "4": 160
+  }
+ },
+ "armadura": {
+  "quadros": [
+   [
+    "armadura",
+    1
+   ],
+   [
+    "armadura",
+    2
+   ],
+   [
+    "armadura",
+    3
+   ],
+   [
+    "armadura",
+    4
+   ],
+   [
+    "armadura",
+    5
+   ],
+   [
+    "armadura",
+    6
+   ],
+   [
+    "armadura",
+    7
+   ],
+   [
+    "armadura",
+    8
+   ]
+  ],
+  "fps": 10,
+  "segurar": {
+   "5": 200
+  }
+ },
+ "agarrar": {
+  "quadros": [
+   [
+    "agarrar",
+    1
+   ],
+   [
+    "agarrar",
+    2
+   ],
+   [
+    "agarrar",
+    3
+   ],
+   [
+    "agarrar",
+    4
+   ],
+   [
+    "agarrar",
+    5
+   ],
+   [
+    "agarrar",
+    6
+   ],
+   [
+    "agarrar",
+    7
+   ],
+   [
+    "agarrar",
+    8
+   ]
+  ],
+  "fps": 12
+ },
+ "secreto": {
+  "quadros": [
+   [
+    "secreto",
+    1
+   ],
+   [
+    "secreto",
+    2
+   ],
+   [
+    "secreto",
+    3
+   ],
+   [
+    "secreto",
+    4
+   ],
+   [
+    "secreto",
+    5
+   ],
+   [
+    "secreto",
+    6
+   ],
+   [
+    "secreto",
+    8
+   ],
+   [
+    "secreto",
+    9
+   ],
+   [
+    "secreto",
+    10
+   ],
+   [
+    "secreto",
+    11
+   ],
+   [
+    "secreto",
+    12
+   ]
+  ],
+  "fps": 10,
+  "segurar": {
+   "6": 300
+  }
+ },
+ "transformar": {
+  "quadros": [
+   [
+    "transformar",
+    1
+   ],
+   [
+    "transformar",
+    2
+   ],
+   [
+    "transformar",
+    3
+   ],
+   [
+    "transformar",
+    4
+   ],
+   [
+    "transformar",
+    5
+   ],
+   [
+    "transformar",
+    6
+   ],
+   [
+    "transformar",
+    7
+   ],
+   [
+    "transformar",
+    8
+   ],
+   [
+    "transformar",
+    9
+   ],
+   [
+    "transformar",
+    10
+   ],
+   [
+    "transformar",
+    11
+   ],
+   [
+    "transformar",
+    12
+   ]
+  ],
+  "fps": 10
+ },
+ "vitoria": {
+  "quadros": [
+   [
+    "vitoria",
+    1
+   ],
+   [
+    "vitoria",
+    2
+   ],
+   [
+    "vitoria",
+    3
+   ],
+   [
+    "vitoria",
+    4
+   ],
+   [
+    "vitoria",
+    5
+   ],
+   [
+    "vitoria",
+    6
+   ],
+   [
+    "vitoria",
+    7
+   ],
+   [
+    "vitoria",
+    8
+   ]
+  ],
+  "fps": 8
+ },
+ "selo2_parado": {
+  "quadros": [
+   [
+    "s2guarda",
+    0
+   ],
+   [
+    "s2guarda",
+    1
+   ],
+   [
+    "s2guarda",
+    2
+   ],
+   [
+    "s2guarda",
+    3
+   ]
+  ],
+  "fps": 5,
+  "repetir": true
+ },
+ "selo2_andar": {
+  "quadros": [
+   [
+    "s2andar",
+    1
+   ],
+   [
+    "s2andar",
+    2
+   ],
+   [
+    "s2andar",
+    3
+   ],
+   [
+    "s2andar",
+    4
+   ],
+   [
+    "s2andar",
+    5
+   ],
+   [
+    "s2andar",
+    6
+   ],
+   [
+    "s2andar",
+    7
+   ],
+   [
+    "s2andar",
+    8
+   ]
+  ],
+  "fps": 9,
+  "repetir": true
+ },
+ "selo2_correr": {
+  "quadros": [
+   [
+    "s2correr",
+    1
+   ],
+   [
+    "s2correr",
+    2
+   ],
+   [
+    "s2correr",
+    3
+   ],
+   [
+    "s2correr",
+    4
+   ],
+   [
+    "s2correr",
+    5
+   ],
+   [
+    "s2correr",
+    6
+   ],
+   [
+    "s2correr",
+    7
+   ],
+   [
+    "s2correr",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": true
+ },
+ "selo2_pulo": {
+  "quadros": [
+   [
+    "s2pulo",
+    2
+   ],
+   [
+    "s2pulo",
+    3
+   ],
+   [
+    "s2pulo",
+    4
+   ],
+   [
+    "s2pulo",
+    6
+   ]
+  ],
+  "fps": 10,
+  "chao": "por_quadro"
+ },
+ "selo2_pouso": {
+  "quadros": [
+   [
+    "s2pulo",
+    1
+   ]
+  ],
+  "fps": 10
+ },
+ "selo2_aereo": {
+  "quadros": [
+   [
+    "s2aereo",
+    1
+   ],
+   [
+    "s2aereo",
+    2
+   ],
+   [
+    "s2aereo",
+    3
+   ],
+   [
+    "s2aereo",
+    4
+   ],
+   [
+    "s2aereo",
+    5
+   ],
+   [
+    "s2aereo",
+    6
+   ]
+  ],
+  "fps": 14,
+  "chao": "por_quadro",
+  "segurar": {
+   "3": 80
+  }
+ },
+ "selo2_c1": {
+  "quadros": [
+   [
+    "s2guarda",
+    0
+   ],
+   [
+    "s2c1",
+    2
+   ],
+   [
+    "s2c1",
+    4
+   ],
+   [
+    "s2c1",
+    7
+   ],
+   [
+    "s2c1",
+    8
+   ]
+  ],
+  "fps": 12,
+  "segurar": {
+   "1": 90
+  },
+  "apagar": {
+   "2": [
+    [
+     36,
+     126,
+     72,
+     134
+    ]
+   ]
+  }
+ },
+ "selo2_c2": {
+  "quadros": [
+   [
+    "s2secreto",
+    1
+   ],
+   [
+    "s2secreto",
+    2
+   ],
+   [
+    "k6tiroB",
+    2
+   ],
+   [
+    "k6tiroB",
+    3
+   ],
+   [
+    "k6tiroB",
+    4
+   ],
+   [
+    "k6tiroB",
+    5
+   ],
+   [
+    "k6tiroB",
+    6
+   ]
+  ],
+  "fps": 16
+ },
+ "selo2_c3": {
+  "quadros": [
+   [
+    "s2secreto",
+    1
+   ],
+   [
+    "s2secreto",
+    2
+   ],
+   [
+    "k6tiroB",
+    2
+   ],
+   [
+    "k6tiroB",
+    3
+   ],
+   [
+    "k6tiroB",
+    4
+   ],
+   [
+    "k6tiroB",
+    5
+   ],
+   [
+    "k6tiroB",
+    6
+   ],
+   [
+    "k6tiroB",
+    7
+   ],
+   [
+    "k6tiroB",
+    8
+   ],
+   [
+    "k6tiroB",
+    9
+   ],
+   [
+    "k6tiroB",
+    10
+   ],
+   [
+    "k6tiroB",
+    11
+   ],
+   [
+    "k6tiroB",
+    12
+   ],
+   [
+    "k6tiroB",
+    13
+   ],
+   [
+    "k6tiroB",
+    14
+   ],
+   [
+    "k6tiroB",
+    15
+   ],
+   [
+    "k6tiroB",
+    16
+   ]
+  ],
+  "fps": 16
+ },
+ "selo2_c4": {
+  "quadros": [
+   [
+    "s2c4",
+    1
+   ],
+   [
+    "s2c4",
+    2
+   ],
+   [
+    "s2c4",
+    3
+   ],
+   [
+    "s2c4",
+    4
+   ],
+   [
+    "s2c4",
+    5
+   ],
+   [
+    "s2c4",
+    6
+   ],
+   [
+    "s2c4",
+    7
+   ],
+   [
+    "s2c4",
+    8
+   ]
+  ],
+  "fps": 16
+ },
+ "selo2_c5": {
+  "quadros": [
+   [
+    "s2secreto",
+    1
+   ],
+   [
+    "s2secreto",
+    2
+   ],
+   [
+    "k6altoB",
+    2
+   ],
+   [
+    "k6altoB",
+    3
+   ],
+   [
+    "k6altoB",
+    4
+   ],
+   [
+    "k6altoB",
+    5
+   ],
+   [
+    "k6altoB",
+    6
+   ],
+   [
+    "k6altoB",
+    7
+   ],
+   [
+    "k6altoB",
+    8
+   ],
+   [
+    "k6altoB",
+    9
+   ],
+   [
+    "k6altoB",
+    10
+   ],
+   [
+    "k6altoB",
+    11
+   ],
+   [
+    "k6altoB",
+    12
+   ],
+   [
+    "k6altoB",
+    13
+   ],
+   [
+    "k6altoB",
+    14
+   ],
+   [
+    "k6altoB",
+    15
+   ],
+   [
+    "k6altoB",
+    16
+   ]
+  ],
+  "fps": 16
+ },
+ "selo2_c6": {
+  "quadros": [
+   [
+    "s2c6",
+    1
+   ],
+   [
+    "s2c6",
+    2
+   ],
+   [
+    "s2c6",
+    3
+   ],
+   [
+    "s2c6",
+    4
+   ],
+   [
+    "s2c6",
+    6
+   ],
+   [
+    "s2c6",
+    7
+   ],
+   [
+    "s2c6",
+    8
+   ]
+  ],
+  "fps": 14,
+  "semBrancoChao": 151,
+  "segurar": {
+   "4": 120
+  }
+ },
+ "selo2_corrida_ataque": {
+  "quadros": [
+   [
+    "s2corrida",
+    1
+   ],
+   [
+    "s2corrida",
+    2
+   ],
+   [
+    "s2corrida",
+    3
+   ],
+   [
+    "s2corrida",
+    4
+   ],
+   [
+    "s2corrida",
+    5
+   ],
+   [
+    "s2corrida",
+    6
+   ],
+   [
+    "s2corrida",
+    7
+   ],
+   [
+    "s2corrida",
+    8
+   ]
+  ],
+  "fps": 14
+ },
+ "selo2_defesa": {
+  "quadros": [
+   [
+    "s2defesa",
+    2
+   ],
+   [
+    "s2defesa",
+    4
+   ]
+  ],
+  "fps": 8
+ },
+ "selo2_dano": {
+  "quadros": [
+   [
+    "s2dano",
+    2
+   ],
+   [
+    "s2dano",
+    3
+   ]
+  ],
+  "fps": 10
+ },
+ "selo2_caido": {
+  "quadros": [
+   [
+    "s2caido",
+    2
+   ],
+   [
+    "s2caido",
+    3
+   ],
+   [
+    "s2caido",
+    4
+   ],
+   [
+    "s2caido",
+    5
+   ],
+   [
+    "s2caido",
+    6
+   ],
+   [
+    "s2caido",
+    7
+   ],
+   [
+    "s2caido",
+    8
+   ]
+  ],
+  "fps": 12,
+  "chao": "por_quadro"
+ },
+ "selo2_levantando": {
+  "quadros": [
+   [
+    "s2levantando",
+    1
+   ],
+   [
+    "s2levantando",
+    2
+   ],
+   [
+    "s2levantando",
+    3
+   ],
+   [
+    "s2levantando",
+    4
+   ],
+   [
+    "s2levantando",
+    5
+   ],
+   [
+    "s2levantando",
+    6
+   ],
+   [
+    "s2levantando",
+    7
+   ],
+   [
+    "s2levantando",
+    8
+   ]
+  ],
+  "fps": 12
+ },
+ "selo2_ko": {
+  "quadros": [
+   [
+    "s2caido",
+    8
+   ]
+  ],
+  "fps": 4
+ },
+ "selo2_arco": {
+  "quadros": [
+   [
+    "s2arco",
+    1
+   ],
+   [
+    "s2arco",
+    2
+   ],
+   [
+    "s2arco",
+    3
+   ],
+   [
+    "s2arco",
+    4
+   ],
+   [
+    "s2arco",
+    5
+   ],
+   [
+    "s2arco",
+    6
+   ],
+   [
+    "s2arco",
+    7
+   ],
+   [
+    "s2arco",
+    8
+   ],
+   [
+    "s2arco",
+    9
+   ],
+   [
+    "s2arco",
+    10
+   ],
+   [
+    "s2arco",
+    11
+   ],
+   [
+    "s2arco",
+    12
+   ]
+  ],
+  "fps": 10,
+  "segurar": {
+   "7": 220
+  }
+ },
+ "selo2_secreto": {
+  "quadros": [
+   [
+    "s2secreto",
+    1
+   ],
+   [
+    "s2secreto",
+    2
+   ],
+   [
+    "k6carga",
+    1
+   ],
+   [
+    "k6carga",
+    2
+   ],
+   [
+    "k6carga",
+    3
+   ],
+   [
+    "k6carga",
+    4
+   ],
+   [
+    "k6carga",
+    5
+   ],
+   [
+    "k6carga",
+    6
+   ],
+   [
+    "k6carga",
+    7
+   ],
+   [
+    "k6carga",
+    8
+   ],
+   [
+    "k6carga",
+    9
+   ],
+   [
+    "k6carga",
+    10
+   ],
+   [
+    "k6carga",
+    11
+   ],
+   [
+    "k6carga",
+    12
+   ],
+   [
+    "k6carga",
+    13
+   ],
+   [
+    "k6carga",
+    14
+   ],
+   [
+    "k6carga",
+    15
+   ],
+   [
+    "k6carga",
+    16
+   ],
+   [
+    "s2secreto",
+    9
+   ],
+   [
+    "s2secreto",
+    10
+   ],
+   [
+    "s2secreto",
+    11
+   ],
+   [
+    "s2secreto",
+    12
+   ]
+  ],
+  "fps": 12,
+  "segurar": {
+   "17": 600
+  }
+ },
+ "selo2_fim": {
+  "quadros": [
+   [
+    "k6fim",
+    1
+   ],
+   [
+    "k6fim",
+    2
+   ],
+   [
+    "k6fim",
+    3
+   ],
+   [
+    "k6fim",
+    4
+   ],
+   [
+    "k6fim",
+    5
+   ],
+   [
+    "k6fim",
+    6
+   ],
+   [
+    "k6fim",
+    7
+   ],
+   [
+    "k6fim",
+    8
+   ],
+   [
+    "k6fim",
+    9
+   ],
+   [
+    "k6fim",
+    10
+   ],
+   [
+    "k6fim",
+    11
+   ],
+   [
+    "k6fim",
+    12
+   ],
+   [
+    "k6fim",
+    13
+   ],
+   [
+    "k6fim",
+    14
+   ],
+   [
+    "k6fim",
+    15
+   ],
+   [
+    "k6fim",
+    16
+   ]
+  ],
+  "fps": 12
+ }
+}

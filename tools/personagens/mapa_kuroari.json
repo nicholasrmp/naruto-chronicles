@@ -1,0 +1,75 @@
+{
+ "_sobre": "Kuroari, a marionete de captura (2026-12-13): arte do ChatGPT (folha 307) em pixel, animada no PixelLab (pixminimax 192x160, do fechado ao abraçado). Quadro 224x160, pé em y=156, centro x=112. prender: abre o barril (q2-q5) e fecha abraçando (q6-q8).",
+ "_quadro": {
+  "largura": 224,
+  "altura": 160,
+  "chao": 156,
+  "centroBruto": 96,
+  "peBruto": 152
+ },
+ "parado": {
+  "quadros": [
+   [
+    "kuroari_prender",
+    0
+   ]
+  ],
+  "fps": 1,
+  "repetir": false
+ },
+ "prender": {
+  "quadros": [
+   [
+    "kuroari_prender",
+    0
+   ],
+   [
+    "kuroari_prender",
+    1
+   ],
+   [
+    "kuroari_prender",
+    2
+   ],
+   [
+    "kuroari_prender",
+    3
+   ],
+   [
+    "kuroari_prender",
+    4
+   ],
+   [
+    "kuroari_prender",
+    5
+   ],
+   [
+    "kuroari_prender",
+    6
+   ],
+   [
+    "kuroari_prender",
+    7
+   ],
+   [
+    "kuroari_prender",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "segurar": {
+   "3": 200
+  }
+ },
+ "preso": {
+  "quadros": [
+   [
+    "kuroari_prender",
+    8
+   ]
+  ],
+  "fps": 1,
+  "repetir": false
+ }
+}

@@ -1,0 +1,287 @@
+{
+  "desafios": [
+    {
+      "id": "lee_sem_jutsu",
+      "nome": "Pura Força de Vontade",
+      "descricao": "Vencer a Floresta de Konoha sem jutsus.",
+      "dica": "Na floresta escura, só o corpo e a vontade bastam...",
+      "condicao": {
+        "fase": "floresta_konoha_noite",
+        "vitoria": true,
+        "semJutsu": true
+      },
+      "recompensa": {
+        "ryo": 800
+      }
+    },
+    {
+      "id": "haku_rank_s",
+      "nome": "Um Caminho Ninja",
+      "descricao": "Rank S em A Grande Ponte.",
+      "dica": "Na ponte coberta de névoa, só a perfeição abre o caminho.",
+      "condicao": {
+        "fase": "ponte_naruto",
+        "vitoria": true,
+        "rankMinimo": "S"
+      },
+      "recompensa": {
+        "ryo": 800
+      }
+    },
+    {
+      "id": "gaara_300",
+      "nome": "Areia Sem Fim",
+      "descricao": "Derrotar 150 inimigos no total.",
+      "dica": "Quanto mais inimigos você derrota, mais a areia se move...",
+      "condicao": {
+        "fase": "qualquer",
+        "vitoria": true,
+        "totalInimigos": 150
+      },
+      "recompensa": {
+        "ryo": 1000
+      }
+    },
+    {
+      "id": "intocavel",
+      "nome": "Intocável",
+      "descricao": "Vencer qualquer missão sem levar dano.",
+      "dica": "Não deixe ninguém te tocar.",
+      "condicao": {
+        "fase": "qualquer",
+        "vitoria": true,
+        "semDano": true
+      },
+      "recompensa": {
+        "ryo": 600
+      }
+    },
+    {
+      "id": "aula_do_iruka",
+      "nome": "Aula do Iruka-sensei",
+      "descricao": "Rank A ou melhor no Campo de Treinamento com o Iruka.",
+      "dica": "O professor também treina.",
+      "condicao": {
+        "fase": "campo_treinamento",
+        "personagem": "iruka",
+        "vitoria": true,
+        "rankMinimo": "A"
+      },
+      "recompensa": {
+        "ryo": 300
+      }
+    },
+    {
+      "id": "recruta_konoha",
+      "nome": "Recruta de Konoha",
+      "descricao": "Concluir 3 missões diferentes.",
+      "dica": "Todo ninja começa com as primeiras missões.",
+      "condicao": {
+        "fase": "qualquer",
+        "vitoria": true,
+        "fasesConcluidas": 3
+      },
+      "recompensa": {
+        "ryo": 300
+      }
+    },
+    {
+      "id": "veterano_missoes",
+      "nome": "Veterano de Missões",
+      "descricao": "Concluir as 5 missões.",
+      "dica": "Termine tudo o que o Hokage já te passou.",
+      "condicao": {
+        "fase": "qualquer",
+        "vitoria": true,
+        "fasesConcluidas": 5
+      },
+      "recompensa": {
+        "ryo": 600
+      }
+    },
+    {
+      "id": "relampago_treino",
+      "nome": "Mais Rápido que um Relâmpago",
+      "descricao": "Vencer o Campo de Treinamento em até 60 segundos.",
+      "dica": "O Iruka-sensei nunca viu ninguém terminar o treino tão rápido.",
+      "secreto": true,
+      "condicao": {
+        "fase": "campo_treinamento",
+        "vitoria": true,
+        "tempoMaximo": 60
+      },
+      "recompensa": {
+        "ryo": 250
+      }
+    },
+    {
+      "id": "combo_20",
+      "nome": "Furacão de Golpes",
+      "descricao": "Acertar um combo de 20 ou mais golpes.",
+      "dica": "Não deixe o inimigo respirar: encadeie golpes sem parar.",
+      "secreto": true,
+      "condicao": {
+        "fase": "qualquer",
+        "vitoria": true,
+        "maiorComboMinimo": 20
+      },
+      "recompensa": {
+        "ryo": 300
+      }
+    },
+    {
+      "id": "punhos_de_aco",
+      "nome": "Punhos de Aço",
+      "descricao": "Rank A ou melhor em qualquer missão sem usar jutsus.",
+      "dica": "Guarde o chakra. Os punhos resolvem.",
+      "condicao": {
+        "fase": "qualquer",
+        "vitoria": true,
+        "semJutsu": true,
+        "rankMinimo": "A"
+      },
+      "recompensa": {
+        "ryo": 350
+      }
+    },
+    {
+      "id": "mestre_dos_ranks",
+      "nome": "Aluno Exemplar",
+      "descricao": "Rank A ou melhor em todas as missões.",
+      "dica": "Volte às missões antigas e faça melhor.",
+      "condicao": {
+        "fase": "qualquer",
+        "vitoria": true,
+        "todasFasesRank": "A"
+      },
+      "recompensa": {
+        "ryo": 1200
+      }
+    },
+    {
+      "id": "itachi_secreto",
+      "nome": "???",
+      "descricao": "Rank S em todas as missões.",
+      "dica": "Um prodígio não aceita nada menos que a perfeição em todo lugar.",
+      "secreto": true,
+      "condicao": {
+        "fase": "qualquer",
+        "vitoria": true,
+        "todasFasesRank": "S"
+      },
+      "recompensa": {
+        "personagem": "itachi"
+      },
+      "oculto": true
+    },
+    {
+      "id": "zabuza_demonio",
+      "nome": "O Demônio da Névoa Oculta",
+      "descricao": "Vencer o Lago da Névoa sem levar dano.",
+      "dica": "Na névoa, quem é tocado não sai vivo.",
+      "condicao": {
+        "fase": "lago_nevoa",
+        "vitoria": true,
+        "semDano": true
+      },
+      "recompensa": {
+        "ryo": 800
+      }
+    },
+    {
+      "id": "mizuki_traidor",
+      "nome": "O Traidor da Academia",
+      "descricao": "Rank S no Campo de Treinamento.",
+      "dica": "Quem domina o básico descobre quem traiu a Folha.",
+      "condicao": {
+        "fase": "campo_treinamento",
+        "vitoria": true,
+        "rankMinimo": "S"
+      },
+      "recompensa": {
+        "personagem": "mizuki"
+      },
+      "secreto": true,
+      "oculto": true
+    },
+    {
+      "id": "irmaos_demonio_dupla",
+      "nome": "Correntes Gêmeas",
+      "descricao": "Vencer a Estrada para as Ondas sem levar dano.",
+      "dica": "Na estrada, não deixe a corrente encostar em você.",
+      "condicao": {
+        "fase": "estrada_ondas",
+        "vitoria": true,
+        "semDano": true
+      },
+      "recompensa": {
+        "personagem": "irmaos_nevoa"
+      }
+    },
+    {
+      "id": "naruto_kyuubi",
+      "nome": "O Chakra da Raposa",
+      "descricao": "Vencer A Grande Ponte com o Naruto, rank A ou melhor.",
+      "dica": "Na ponte, quando tudo parece perdido, algo desperta dentro dele...",
+      "secreto": true,
+      "condicao": {
+        "fase": "ponte_naruto",
+        "personagem": "naruto",
+        "vitoria": true,
+        "rankMinimo": "A"
+      },
+      "recompensa": {
+        "transformacao": "naruto_kyuubi",
+        "texto": "Manto da Raposa liberado!"
+      }
+    },
+    {
+      "id": "torre_intocada",
+      "nome": "Silêncio na Torre",
+      "descricao": "Vencer a Arena da Torre sem levar dano.",
+      "dica": "",
+      "secreto": true,
+      "oculto": true,
+      "condicao": {
+        "fase": "arena_torre",
+        "vitoria": true,
+        "semDano": true
+      },
+      "recompensa": {
+        "personagem": "dosu"
+      }
+    },
+    {
+      "id": "floresta_combo",
+      "nome": "Vinte Seguidos",
+      "descricao": "Fazer um combo de 20 golpes e vencer a Floresta da Morte.",
+      "dica": "",
+      "secreto": true,
+      "oculto": true,
+      "condicao": {
+        "fase": "floresta_da_morte",
+        "vitoria": true,
+        "maiorComboMinimo": 20
+      },
+      "recompensa": {
+        "personagem": "zaku"
+      }
+    },
+    {
+      "id": "floresta_sem_jutsu",
+      "nome": "Só no Braço",
+      "descricao": "Vencer a Floresta da Morte sem usar jutsu.",
+      "dica": "",
+      "secreto": true,
+      "oculto": true,
+      "condicao": {
+        "fase": "floresta_da_morte",
+        "vitoria": true,
+        "semJutsu": true
+      },
+      "recompensa": {
+        "personagem": "kin"
+      }
+    }
+  ]
+}

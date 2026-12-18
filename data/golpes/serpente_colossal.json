@@ -1,0 +1,97 @@
+{
+  "_leia": "Lote 22 (docs/SPEC_ia_floresta.md): dados de combate da Floresta da Morte, mesclados por cima de data/characters/serpente_colossal.json. Valores provisórios. 2026-12-12 (Frente 2 apontou): ataque2 toca a tira própria `ataque2` (início 19 = quadro da mordida/golpe na tira); sem `animAtraso` (as tiras de golpe já têm a preparação desenhada, o atraso jogava a batida para depois do acerto). ataque1.proximo = ataque2: o combo de 2 golpes da IA agora sai ataque1 → ataque2.",
+  "id": "serpente_colossal",
+  "passiva": {
+    "nome": "Couraça",
+    "vidaAliado": 1,
+    "antiInterrupcao": 0.7
+  },
+  "golpes": {
+    "especial": {
+      "nome": "Varredura de cauda",
+      "anim": "varredura",
+      "provisorio": true,
+      "maior": true,
+      "cooldown": 6,
+      "inicio": 40,
+      "ativo": 8,
+      "recuperacao": 30,
+      "dano": 40,
+      "derruba": true,
+      "empurrao": 26,
+      "pausa": 6,
+      "tremor": 0.01,
+      "custoChakra": 0,
+      "ganhoChakra": 0,
+      "aviso": {
+        "quadros": 40,
+        "pisca": true
+      },
+      "caixa": {
+        "x": -130,
+        "largura": 260,
+        "profundidade": 18,
+        "alturaMax": 28
+      }
+    },
+    "jutsu": {
+      "nome": "Pancada",
+      "anim": "pancada",
+      "provisorio": true,
+      "maior": true,
+      "cooldown": 7,
+      "inicio": 45,
+      "ativo": 6,
+      "recuperacao": 34,
+      "dano": 55,
+      "derruba": true,
+      "empurrao": 30,
+      "pausa": 7,
+      "tremor": 0.014,
+      "custoChakra": 0,
+      "ganhoChakra": 0,
+      "naAlvo": true,
+      "aviso": {
+        "quadros": 45,
+        "pisca": true
+      },
+      "caixa": {
+        "x": 0,
+        "largura": 100,
+        "profundidade": 50,
+        "alturaMax": 40
+      }
+    },
+    "ataque2": {
+      "anim": "ataque2",
+      "inicio": 19
+    },
+    "ataque1": {
+      "proximo": "ataque2"
+    }
+  },
+  "ia": {
+    "repertorio": [
+      {
+        "golpe": "especial",
+        "dist": [
+          0,
+          130
+        ],
+        "alinhado": 18,
+        "chance": 0.8,
+        "recarga": 6
+      },
+      {
+        "golpe": "jutsu",
+        "dist": [
+          60,
+          260
+        ],
+        "alinhado": 60,
+        "chance": 0.7,
+        "recarga": 7
+      }
+    ]
+  }
+}

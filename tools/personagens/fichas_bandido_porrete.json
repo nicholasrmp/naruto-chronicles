@@ -1,0 +1,14 @@
+{
+ "parado": "guarda pesada em 3/4, pernas abertas, clava erguida atrás da cabeça com as duas mãos (laço de respiração)",
+ "andar": "anda pesado para a direita com a clava erguida (laço)",
+ "ataque1": "clavada: ergue a clava e desce com força à frente até a altura do joelho, segura, ergue de volta (derruba)",
+ "ataque2": "varrida: desce a clava ao ombro e varre de lado na altura do peito até apontar à frente, segura, volta à guarda",
+ "defesa": "bloqueio com a clava na horizontal à frente do peito (pose segurada)",
+ "dano": "leva um golpe: cabeça e tronco vão para trás, a barriga balança, começa a se recompor",
+ "caido": "é derrubado: cai pesado de costas, a clava cai ao lado, fica deitado",
+ "ko": "deitado de costas no chão, desacordado",
+ "levantando": "senta, pega a clava, fica de joelho, levanta com esforço e volta à guarda",
+ "pulo": "no ar: joelhos encolhidos sob a barriga, clava erguida atrás da cabeça, rosto à vista (a altura vem do jogo)",
+ "pouso": "toca o chão agachado, joelhos dobrados (1 quadro) antes de voltar à guarda",
+ "jutsu": "ombrada: abaixa a cabeça, avança dois passos pesados e trombe com o ombro (o deslocamento vem do jogo), volta à guarda (derruba)"
+}

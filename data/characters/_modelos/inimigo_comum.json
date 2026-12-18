@@ -1,0 +1,57 @@
+{
+  "tipo": "inimigo",
+  "atributos": {
+    "vida": 160,
+    "ataque": 70,
+    "defesa": 10,
+    "velocidade": 70,
+    "chakra": 40,
+    "regenChakra": 1,
+    "pulo": 380
+  },
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.5,
+    "origemY": 1,
+    "olhaEsquerda": false
+  },
+  "ia": {
+    "tipo": "agressivo",
+    "reacao": 650,
+    "distancia": 32,
+    "chanceJutsu": 0,
+    "chanceDefesa": 0.08
+  },
+  "golpes": {
+    "ataque1": {
+      "nome": "Kunai",
+      "anim": "ataque1",
+      "inicio": 10,
+      "ativo": 4,
+      "recuperacao": 16,
+      "dano": 26,
+      "empurrao": 6,
+      "caixa": {
+        "x": 6,
+        "largura": 30
+      },
+      "proximo": "ataque2"
+    },
+    "ataque2": {
+      "nome": "Chute",
+      "anim": "ataque2",
+      "inicio": 10,
+      "ativo": 4,
+      "recuperacao": 22,
+      "dano": 32,
+      "empurrao": 18,
+      "derruba": true,
+      "caixa": {
+        "x": 6,
+        "largura": 34
+      }
+    }
+  },
+  "folhas": {},
+  "animacoes": {}
+}

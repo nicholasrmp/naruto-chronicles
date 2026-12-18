@@ -1,0 +1,120 @@
+{
+  "_leia": "Lote 23 (docs/SPEC_equipe_som.md §5): dados de combate do trio da Chuva (Kagari, genjutsu), mesclados por cima de data/characters/kagari.json. Valores provisórios.",
+  "id": "kagari",
+  "atributos": {
+    "chakra": 100,
+    "regenChakra": 3
+  },
+  "golpes": {
+    "especial": {
+      "nome": "Clones de ilusão",
+      "anim": "clones_ilusao",
+      "provisorio": true,
+      "cooldown": 12,
+      "inicio": 48,
+      "ativo": 2,
+      "recuperacao": 10,
+      "dano": 0,
+      "custoChakra": 30,
+      "ganhoChakra": 0,
+      "clonesIlusao": {
+        "quantidade": 2,
+        "max": 2,
+        "quadros": 480,
+        "velocidade": 55,
+        "equipe": true
+      }
+    },
+    "jutsu": {
+      "nome": "Onda de ilusão",
+      "anim": "onda_ilusao",
+      "provisorio": true,
+      "maior": true,
+      "cooldown": 6,
+      "inicio": 14,
+      "ativo": 12,
+      "recuperacao": 14,
+      "dano": 16,
+      "custoChakra": 25,
+      "ganhoChakra": 0,
+      "derruba": false,
+      "empurrao": 6,
+      "pausa": 4,
+      "tremor": 0.004,
+      "projetil": null,
+      "caixa": {
+        "x": 20,
+        "largura": 130,
+        "profundidade": 30,
+        "alturaMax": 90
+      },
+      "status": [
+        {
+          "tipo": "desorientacao",
+          "duracao": 2
+        }
+      ]
+    }
+  },
+  "ia": {
+    "_nota": "média distância; repertório como inimigo comum e como chefe",
+    "reacao": 520,
+    "distancia": 40,
+    "distanciaTiro": 120,
+    "tiroExtraMax": 10,
+    "tiroSoPronto": false,
+    "chanceDefesa": 0.1,
+    "chanceKawarimi": 0.25,
+    "chanceJutsu": 0,
+    "custoChakra": 0.5,
+    "fogeColado": {
+      "dist": 45,
+      "chance": 0.5,
+      "quadros": 40
+    },
+    "repertorio": [
+      {
+        "golpe": "especial",
+        "dist": [
+          60,
+          240
+        ],
+        "alinhado": 200,
+        "chance": 0.6,
+        "recarga": 12,
+        "reposiciona": 0
+      },
+      {
+        "golpe": "jutsu",
+        "dist": [
+          20,
+          170
+        ],
+        "alinhado": 14,
+        "chance": 0.8,
+        "recarga": 6,
+        "reposiciona": 0
+      }
+    ]
+  },
+  "comoChefe": {
+    "_nota": "Lote 23: mesclado por cima só quando opts.chefe (trio da Chuva, P6). Vida 350 (ficha); clones: 2 com os 3 vivos, 1 depois (clonesIlusao.equipe).",
+    "atributos": {
+      "chakra": 150,
+      "regenChakra": 10
+    },
+    "ia": {
+      "cerebro": "equipe",
+      "equipe": "chuva"
+    },
+    "golpes": {
+      "jutsu": {
+        "inicio": 24,
+        "aviso": {
+          "quadros": 20
+        },
+        "animAtraso": 10
+      }
+    }
+  }
+}

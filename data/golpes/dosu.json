@@ -1,0 +1,964 @@
+{
+  "escalaFx": 0.86,
+  "id": "dosu",
+  "atributos": {
+    "vida": 1000,
+    "ataque": 100,
+    "defesa": 28,
+    "velocidade": 95,
+    "chakra": 110,
+    "regenChakra": 4
+  },
+  "rastros": {
+    "soco": {
+      "chave": "fx:dosu_pulso_som",
+      "origemX": 0,
+      "x": 14,
+      "naMao": true,
+      "angulo": "braco"
+    }
+  },
+  "fxCarga": "fx:dosu_carga_chao",
+  "maos": {
+    "_nota": "Pontos da mão por quadro da tira [x à frente dos pés, y acima dos pés], medidos pela Frente 1 (2026-12-11); fxGolpe/rastro com naMao.",
+    "ataque1": [
+      [
+        25,
+        64
+      ],
+      [
+        48,
+        78
+      ],
+      [
+        39,
+        67
+      ],
+      [
+        45,
+        69
+      ]
+    ],
+    "ataque2": [
+      [
+        31,
+        62
+      ],
+      [
+        40,
+        78
+      ],
+      [
+        20,
+        112
+      ],
+      [
+        44,
+        69
+      ]
+    ],
+    "ataque3": [
+      [
+        30,
+        68
+      ],
+      [
+        37,
+        62
+      ],
+      [
+        48,
+        65
+      ],
+      [
+        30,
+        66
+      ],
+      [
+        43,
+        67
+      ]
+    ],
+    "kyomeisen": [
+      [
+        23,
+        64
+      ],
+      [
+        26,
+        58
+      ],
+      [
+        28,
+        59
+      ],
+      [
+        87,
+        72
+      ],
+      [
+        83,
+        72
+      ],
+      [
+        79,
+        72
+      ],
+      [
+        69,
+        72
+      ],
+      [
+        50,
+        73
+      ]
+    ],
+    "onda_frequencia": [
+      [
+        46,
+        90
+      ],
+      [
+        46,
+        103
+      ],
+      [
+        41,
+        104
+      ],
+      [
+        46,
+        108
+      ],
+      [
+        37,
+        105
+      ],
+      [
+        35,
+        104
+      ],
+      [
+        46,
+        110
+      ],
+      [
+        46,
+        110
+      ],
+      [
+        46,
+        110
+      ],
+      [
+        46,
+        110
+      ],
+      [
+        46,
+        109
+      ],
+      [
+        46,
+        108
+      ]
+    ]
+  },
+  "passiva": {
+    "nome": "Eco Residual",
+    "statusFinalizador": {
+      "tipo": "surdez",
+      "duracao": 2
+    }
+  },
+  "golpes": {
+    "ataque1": {
+      "nome": "Soco do Amplificador",
+      "anim": "ataque1",
+      "inicio": 9,
+      "ativo": 5,
+      "recuperacao": 14,
+      "dano": 34,
+      "empurrao": 6,
+      "danoGuarda": 1.5,
+      "pausa": 5,
+      "tremor": 0.004,
+      "caixa": {
+        "x": 8,
+        "largura": 34
+      },
+      "proximo": "ataque2",
+      "fxGolpe": [
+        {
+          "chave": "fx:dosu_pulso_som",
+          "naMao": true,
+          "origemX": 0,
+          "segue": true,
+          "angulo": "braco",
+          "quadro": 9,
+          "x": 14,
+          "y": 46
+        }
+      ]
+    },
+    "ataque2": {
+      "nome": "Gancho Sônico",
+      "anim": "ataque2",
+      "inicio": 13,
+      "ativo": 5,
+      "recuperacao": 14,
+      "dano": 38,
+      "empurrao": 8,
+      "danoGuarda": 1.5,
+      "pausa": 5,
+      "tremor": 0.005,
+      "caixa": {
+        "x": 8,
+        "largura": 36
+      },
+      "proximo": "ataque3",
+      "fxGolpe": [
+        {
+          "chave": "fx:dosu_pulso_som",
+          "naMao": true,
+          "origemX": 0,
+          "segue": true,
+          "angulo": "braco",
+          "quadro": 13,
+          "x": 14,
+          "y": 46
+        }
+      ]
+    },
+    "ataque3": {
+      "nome": "Onda do Amplificador",
+      "anim": "ataque3",
+      "inicio": 8,
+      "ativo": 6,
+      "recuperacao": 22,
+      "dano": 40,
+      "empurrao": 10,
+      "derruba": false,
+      "atordoamento": 10,
+      "danoGuarda": 2.5,
+      "pausa": 7,
+      "tremor": 0.008,
+      "status": [
+        {
+          "tipo": "surdez",
+          "duracao": 1.5
+        }
+      ],
+      "caixa": {
+        "x": 10,
+        "largura": 60,
+        "profundidade": 20
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:dosu_pulso_som",
+          "naMao": true,
+          "origemX": 0,
+          "segue": true,
+          "angulo": "braco",
+          "quadro": 8,
+          "x": 14,
+          "y": 46
+        }
+      ]
+    },
+    "especial": {
+      "cooldown": 5,
+      "nome": "Ressonância Sonora",
+      "anim": "ressonancia",
+      "maior": true,
+      "inicio": 6,
+      "ativo": 16,
+      "recuperacao": 18,
+      "dano": 45,
+      "custoChakra": 60,
+      "derruba": false,
+      "quebraDefesa": false,
+      "danoGuarda": 2,
+      "empurrao": 60,
+      "empurraRadial": true,
+      "atordoamento": 24,
+      "pausa": 5,
+      "tremor": 0.006,
+      "ganhoChakra": 0,
+      "anel": {
+        "raio": 110,
+        "quadros": 22,
+        "invisivel": true
+      },
+      "caixa": {
+        "x": -110,
+        "largura": 220,
+        "profundidade": 40,
+        "alturaMax": 90
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:dosu_aneis",
+          "quadro": 6,
+          "x": 0,
+          "y": 34
+        }
+      ],
+      "fxAcerto": "dosu_impacto_som"
+    },
+    "jutsu": {
+      "cooldown": 4,
+      "nome": "Kyōmeisen",
+      "anim": "kyomeisen",
+      "inicio": 11,
+      "ativo": 4,
+      "recuperacao": 15,
+      "dano": 40,
+      "custoChakra": 25,
+      "derruba": false,
+      "quebraDefesa": false,
+      "danoGuarda": 2.5,
+      "caixa": null,
+      "empurrao": 8,
+      "pausa": 4,
+      "tremor": 0.004,
+      "ganhoChakra": 0,
+      "projetil": {
+        "forma": "onda",
+        "velocidade": 600,
+        "alcance": 140,
+        "invisivel": true,
+        "atravessa": true,
+        "raio": 10,
+        "altura": 34,
+        "profundidade": 18,
+        "alturaMax": 60,
+        "saidaX": 14
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:dosu_kyomeisen",
+          "naMao": true,
+          "origemX": 0,
+          "segue": true,
+          "angulo": "braco",
+          "quadroTira": 3
+        }
+      ],
+      "fxAcerto": "dosu_impacto_som"
+    },
+    "sequencia": {
+      "cooldown": 3,
+      "nome": "Combo Ressonância",
+      "anim": "combo_ressonancia",
+      "inicio": 5,
+      "ativo": 42,
+      "recuperacao": 6,
+      "dano": 40,
+      "custoChakra": 8,
+      "acertos": 5,
+      "intervaloAcerto": 10,
+      "temposAcerto": [
+        5,
+        15,
+        31,
+        40,
+        45
+      ],
+      "derruba": true,
+      "quebraDefesa": true,
+      "empurrao": 18,
+      "empurraoParcial": 0,
+      "avanco": 30,
+      "investida": {
+        "recuperacaoErro": 12,
+        "desliza": 0
+      },
+      "pausa": 4,
+      "tremor": 0.008,
+      "ganhoChakra": 1,
+      "explode": {
+        "raio": 40,
+        "dano": 20,
+        "empurrao": 14,
+        "invisivel": true,
+        "fx": "fx:dosu_impacto_som"
+      },
+      "parcial": [
+        {
+          "dano": 14,
+          "quebraDefesa": false
+        },
+        {
+          "dano": 14,
+          "quebraDefesa": false
+        },
+        {
+          "dano": 16,
+          "quebraDefesa": false
+        },
+        {
+          "dano": 18,
+          "quebraDefesa": false
+        }
+      ],
+      "caixa": {
+        "x": 4,
+        "largura": 64,
+        "profundidade": 20,
+        "alturaMax": 70
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:dosu_pulso_som",
+          "quadro": 5,
+          "x": 12,
+          "y": 40,
+          "origemX": 0,
+          "segue": true
+        },
+        {
+          "chave": "fx:dosu_pulso_som",
+          "quadro": 15,
+          "x": 12,
+          "y": 40,
+          "origemX": 0,
+          "segue": true
+        },
+        {
+          "chave": "fx:dosu_pulso_som",
+          "quadro": 31,
+          "x": 12,
+          "y": 40,
+          "origemX": 0,
+          "segue": true
+        },
+        {
+          "chave": "fx:dosu_pulso_som",
+          "quadro": 40,
+          "x": 12,
+          "y": 40,
+          "origemX": 0,
+          "segue": true
+        },
+        {
+          "chave": "fx:dosu_pulso_som",
+          "quadro": 45,
+          "x": 12,
+          "y": 40,
+          "origemX": 0,
+          "segue": true
+        }
+      ]
+    },
+    "sequencia_cima": {
+      "cooldown": 3,
+      "nome": "Impacto Ascendente",
+      "anim": "impacto_ascendente",
+      "inicio": 8,
+      "ativo": 6,
+      "recuperacao": 20,
+      "dano": 55,
+      "custoChakra": 20,
+      "derruba": true,
+      "lanca": 380,
+      "noAr": true,
+      "empurrao": 6,
+      "pausa": 6,
+      "tremor": 0.008,
+      "ganhoChakra": 0,
+      "caixa": {
+        "x": 0,
+        "largura": 36,
+        "profundidade": 20,
+        "alturaMax": 110
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:dosu_pulso_som",
+          "quadro": 8,
+          "x": 12,
+          "y": 48,
+          "origemX": 0,
+          "segue": true
+        }
+      ]
+    },
+    "sequencia_baixo": {
+      "cooldown": 6,
+      "nome": "Vibração Subterrânea",
+      "anim": "vibracao_subterranea",
+      "inicio": 6,
+      "ativo": 4,
+      "recuperacao": 30,
+      "dano": 45,
+      "custoChakra": 25,
+      "derruba": true,
+      "empurrao": 12,
+      "pausa": 5,
+      "tremor": 0.006,
+      "ganhoChakra": 0,
+      "projetil": {
+        "forma": "onda_solo",
+        "velocidade": 430,
+        "alcance": 160,
+        "invisivel": true,
+        "atravessa": true,
+        "raio": 12,
+        "altura": 4,
+        "profundidade": 18,
+        "alturaMax": 16,
+        "saidaX": 16
+      }
+    },
+    "sequencia_pulo": {
+      "cooldown": 3,
+      "nome": "Investida Sonora",
+      "anim": "investida_sonora",
+      "inicio": 4,
+      "ativo": 20,
+      "recuperacao": 10,
+      "dano": 60,
+      "custoChakra": 25,
+      "derruba": true,
+      "quebraDefesa": true,
+      "empurrao": 26,
+      "avanco": 130,
+      "investida": {
+        "recuperacaoErro": 16,
+        "desliza": 0
+      },
+      "pausa": 6,
+      "tremor": 0.01,
+      "ganhoChakra": 0,
+      "caixa": {
+        "x": 2,
+        "largura": 80,
+        "profundidade": 20,
+        "alturaMax": 70
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:dosu_pulso_som",
+          "quadro": 4,
+          "x": 12,
+          "y": 40,
+          "origemX": 0,
+          "segue": true
+        }
+      ]
+    },
+    "sequencia_cima_pulo": {
+      "cooldown": 7,
+      "nome": "Onda de Frequência",
+      "anim": "onda_frequencia",
+      "inicio": 2,
+      "ativo": 24,
+      "recuperacao": 25,
+      "dano": 40,
+      "custoChakra": 35,
+      "derruba": false,
+      "danoGuarda": 1.5,
+      "empurrao": 10,
+      "pausa": 3,
+      "tremor": 0.004,
+      "ganhoChakra": 0,
+      "projetil": {
+        "forma": "onda",
+        "velocidade": 260,
+        "alcance": 150,
+        "atravessa": true,
+        "raio": 12,
+        "altura": 34,
+        "profundidade": 20,
+        "alturaMax": 60,
+        "rajada": {
+          "quantidade": 3,
+          "intervalo": 9,
+          "cresce": 0.4,
+          "perde": 0.3
+        },
+        "sprite": "fx:dosu_projetil_som",
+        "visual": {
+          "x": 30,
+          "y": 72,
+          "alcance": 90
+        }
+      },
+      "fxAcerto": "dosu_impacto_som"
+    },
+    "sequencia_baixo_pulo": {
+      "cooldown": 7,
+      "nome": "Ruptura Auditiva",
+      "anim": "ruptura_auditiva",
+      "maior": true,
+      "inicio": 13,
+      "ativo": 8,
+      "recuperacao": 13,
+      "dano": 60,
+      "custoChakra": 45,
+      "derruba": false,
+      "empurrao": 30,
+      "empurraRadial": true,
+      "atordoamento": 26,
+      "pausa": 6,
+      "tremor": 0.01,
+      "ganhoChakra": 0,
+      "status": [
+        {
+          "tipo": "desorientacao",
+          "duracao": 3
+        }
+      ],
+      "anel": {
+        "raio": 60,
+        "quadros": 22,
+        "invisivel": true
+      },
+      "caixa": {
+        "x": -40,
+        "largura": 150,
+        "profundidade": 32,
+        "alturaMax": 90
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:dosu_aneis",
+          "quadro": 13,
+          "x": 0,
+          "y": 34
+        }
+      ],
+      "fxAcerto": "dosu_impacto_som"
+    }
+  },
+  "ia": {
+    "_nota": "Lote 23 (docs/SPEC_equipe_som.md §1): repertório como INIMIGO (o jogável ignora `ia`). Dosu pressiona de perto. Valores provisórios.",
+    "reacao": 380,
+    "distancia": 40,
+    "chanceDefesa": 0.15,
+    "chanceKawarimi": 0.15,
+    "comboMax": 3,
+    "custoChakra": 0.5,
+    "repertorio": [
+      {
+        "golpe": "sequencia_pulo",
+        "dist": [
+          60,
+          170
+        ],
+        "alinhado": 12,
+        "chance": 0.7,
+        "recarga": 4
+      },
+      {
+        "golpe": "jutsu",
+        "dist": [
+          80,
+          160
+        ],
+        "alinhado": 14,
+        "chance": 0.7,
+        "recarga": 4
+      },
+      {
+        "golpe": "sequencia_baixo",
+        "dist": [
+          80,
+          180
+        ],
+        "alinhado": 14,
+        "chance": 0.6,
+        "recarga": 6
+      },
+      {
+        "golpe": "sequencia_cima_pulo",
+        "dist": [
+          90,
+          170
+        ],
+        "alinhado": 14,
+        "chance": 0.6,
+        "recarga": 6
+      },
+      {
+        "golpe": "especial",
+        "dist": [
+          0,
+          55
+        ],
+        "chance": 0.5,
+        "recarga": 6
+      },
+      {
+        "golpe": "especial",
+        "dist": [
+          55,
+          90
+        ],
+        "chance": 0.7,
+        "recarga": 6,
+        "condicao": "cercado",
+        "reposiciona": 0
+      },
+      {
+        "golpe": "sequencia_baixo_pulo",
+        "dist": [
+          0,
+          110
+        ],
+        "chance": 0.5,
+        "recarga": 5,
+        "reposiciona": 0
+      },
+      {
+        "golpe": "sequencia_cima",
+        "dist": [
+          0,
+          45
+        ],
+        "chance": 0.6,
+        "recarga": 3
+      },
+      {
+        "golpe": "sequencia",
+        "dist": [
+          0,
+          60
+        ],
+        "chance": 0.8,
+        "recarga": 3
+      }
+    ]
+  },
+  "comoChefe": {
+    "_nota": "Lote 23: mesclado por cima do jogável só quando opts.chefe (Equipe do Som, P5 da floresta_da_morte). Vida 850 (design); os ataques de área ganham aviso no chão.",
+    "atributos": {
+      "vida": 850,
+      "chakra": 150,
+      "regenChakra": 10
+    },
+    "ia": {
+      "cerebro": "equipe",
+      "equipe": "som"
+    },
+    "golpes": {
+      "especial": {
+        "inicio": 30,
+        "aviso": {
+          "quadros": 24
+        },
+        "animAtraso": 24
+      },
+      "sequencia_baixo_pulo": {
+        "inicio": 30,
+        "aviso": {
+          "quadros": 24
+        },
+        "animAtraso": 17
+      }
+    }
+  },
+  "secretos": {
+    "ressonancia_maxima": {
+      "nome": "Ressonância Máxima",
+      "passos": [
+        "frente",
+        "baixo",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {frente}, {baixo}, {jutsu}",
+      "secreto": true,
+      "provisorio": true,
+      "tipo": "golpe",
+      "custoChakra": 45,
+      "cooldown": 90,
+      "golpe": "rm_carga",
+      "golpes": {
+        "rm_carga": {
+          "nome": "Carga de Ressonância",
+          "anim": "rm_carga",
+          "provisorio": true,
+          "inicio": 30,
+          "ativo": 4,
+          "recuperacao": 6,
+          "dano": 0,
+          "superarmadura": true,
+          "pausa": 0,
+          "ganhoChakra": 0,
+          "fxGolpe": [
+            {
+              "chave": "fx:dosu_carga_chao",
+              "quadro": 2,
+              "x": 0,
+              "y": 0,
+              "chao": true
+            },
+            {
+              "chave": "fx:dosu_rm_aura",
+              "quadro": 2,
+              "x": 0,
+              "y": 0,
+              "chao": true,
+              "atras": true,
+              "segue": true,
+              "laco": true
+            }
+          ],
+          "encadeia": "rm_pulso",
+          "escurece": {
+            "alpha": 0.4
+          }
+        },
+        "rm_pulso": {
+          "nome": "Pulso de Ressonância",
+          "anim": "rm_pulso",
+          "provisorio": true,
+          "inicio": 4,
+          "ativo": 160,
+          "recuperacao": 6,
+          "dano": 14,
+          "acertos": 10,
+          "intervaloAcerto": 15,
+          "derruba": false,
+          "quebraDefesa": true,
+          "superarmadura": true,
+          "empurrao": 0,
+          "empurraoParcial": 0,
+          "pausa": 3,
+          "tremor": 0.004,
+          "ganhoChakra": 0,
+          "status": [
+            {
+              "tipo": "desorientacao",
+              "duracao": 3
+            }
+          ],
+          "anel": {
+            "raio": 120,
+            "quadros": 160,
+            "ondas": 6,
+            "invisivel": true
+          },
+          "caixa": {
+            "x": -120,
+            "largura": 240,
+            "profundidade": 50,
+            "alturaMax": 90
+          },
+          "encadeia": "rm_final",
+          "fxGolpe": [
+            {
+              "chave": "fx:dosu_rm_aura",
+              "quadro": 0,
+              "x": 0,
+              "y": 0,
+              "chao": true,
+              "atras": true,
+              "segue": true,
+              "laco": true
+            },
+            {
+              "chave": "fx:dosu_aneis",
+              "quadro": 4,
+              "x": 0,
+              "y": 34
+            },
+            {
+              "chave": "fx:dosu_aneis",
+              "quadro": 31,
+              "x": 0,
+              "y": 34
+            },
+            {
+              "chave": "fx:dosu_aneis",
+              "quadro": 57,
+              "x": 0,
+              "y": 34
+            },
+            {
+              "chave": "fx:dosu_aneis",
+              "quadro": 84,
+              "x": 0,
+              "y": 34
+            },
+            {
+              "chave": "fx:dosu_aneis",
+              "quadro": 111,
+              "x": 0,
+              "y": 34
+            },
+            {
+              "chave": "fx:dosu_aneis",
+              "quadro": 137,
+              "x": 0,
+              "y": 34
+            }
+          ],
+          "fxAcerto": "dosu_impacto_som",
+          "escurece": {
+            "alpha": 0.4
+          }
+        },
+        "rm_final": {
+          "nome": "Estouro de Ressonância",
+          "anim": "rm_final",
+          "provisorio": true,
+          "inicio": 8,
+          "ativo": 6,
+          "recuperacao": 6,
+          "dano": 120,
+          "derruba": true,
+          "quebraDefesa": true,
+          "lanca": 420,
+          "empurrao": 70,
+          "empurraRadial": true,
+          "pausa": 12,
+          "tremor": 0.024,
+          "ganhoChakra": 0,
+          "anel": {
+            "raio": 130,
+            "quadros": 24,
+            "invisivel": true
+          },
+          "caixa": {
+            "x": -120,
+            "largura": 420,
+            "profundidade": 56,
+            "alturaMax": 110
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:dosu_rm_domo",
+              "quadro": 8,
+              "x": 0,
+              "y": 0,
+              "chao": true,
+              "escala": 1.3
+            },
+            {
+              "chave": "fx:dosu_rm_canhao",
+              "quadro": 8,
+              "x": 26,
+              "y": 53,
+              "origemX": 0
+            }
+          ],
+          "fxAcerto": "dosu_impacto_som",
+          "corteTela": {
+            "chave": null,
+            "quadro": 12,
+            "cor": 16777215,
+            "alpha": 0.6,
+            "duracao": 50,
+            "fade": 160
+          },
+          "escurece": {
+            "alpha": 0.4
+          }
+        }
+      }
+    }
+  }
+}

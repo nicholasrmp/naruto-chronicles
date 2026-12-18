@@ -1,0 +1,13 @@
+{
+ "parado": "guarda de luta, respirando (laço)",
+ "andar": "anda para a direita mantendo a guarda (laço)",
+ "defesa": "bloqueio (pose segurada enquanto defende)",
+ "dano": "leva um golpe: recua, cambaleia e começa a se recompor",
+ "caido": "é derrubado: voa para trás e cai de costas, cabeça à esquerda (a altura do voo vem do jogo; cada quadro fica apoiado na base)",
+ "ko": "nocauteado: deitado de costas, parado",
+ "levantando": "levanta do chão e volta à guarda",
+ "pulo": "no ar: sobe esticado, encolhe os joelhos no alto e estica as pernas para pousar (a altura vem do jogo)",
+ "pouso": "toca o chão agachado (1 quadro) antes de voltar à guarda",
+ "ataque1": "estocada com a manopla de garras: recolhe no quadril, estoca à frente na altura do peito, segura, volta",
+ "ataque2": "garras descendentes: ergue a manopla À FRENTE acima da cabeça (antecipação), desce rasgando em diagonal até a altura da cintura (contato), segura, volta à guarda (derruba)"
+}

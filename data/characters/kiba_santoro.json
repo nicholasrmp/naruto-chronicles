@@ -1,0 +1,245 @@
+{
+  "id": "kiba_santoro",
+  "nome": "Santōrō (Lobo de Três Cabeças)",
+  "nomeCurto": "Santōrō",
+  "herda": "genin",
+  "cor": "#f2ece0",
+  "descricao": "Forma do secreto do Kiba: Kiba + kage bunshin + Akamaru fundidos num lobo gigante de três cabeças (60 s). Não aparece na seleção. Quadro 256x192; âncora nas patas (x=128, y=188).",
+  "formaDe": "kiba",
+  "naoSelecionavel": true,
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.5,
+    "origemY": 0.97917,
+    "olhaEsquerda": false
+  },
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/kiba_santoro/parado.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 192
+    },
+    "andar": {
+      "imagem": "assets/characters/kiba_santoro/andar.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 192
+    },
+    "correr": {
+      "imagem": "assets/characters/kiba_santoro/correr.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 192
+    },
+    "pulo": {
+      "imagem": "assets/characters/kiba_santoro/pulo.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 192
+    },
+    "ataque1": {
+      "imagem": "assets/characters/kiba_santoro/ataque1.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 192
+    },
+    "ataque2": {
+      "imagem": "assets/characters/kiba_santoro/ataque2.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 192
+    },
+    "ataque3": {
+      "imagem": "assets/characters/kiba_santoro/ataque3.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 192
+    },
+    "especial": {
+      "imagem": "assets/characters/kiba_santoro/especial.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 192
+    },
+    "uivo": {
+      "imagem": "assets/characters/kiba_santoro/uivo.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 192
+    },
+    "dano": {
+      "imagem": "assets/characters/kiba_santoro/dano.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 192
+    },
+    "garoga_entrada": {
+      "imagem": "assets/characters/kiba_santoro/garoga_entrada.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 192
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 6,
+      "repetir": true
+    },
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "correr": {
+      "folha": "correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": true
+    },
+    "pulo": {
+      "folha": "pulo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "3": 80
+      }
+    },
+    "ataque2": {
+      "folha": "ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "3": 80
+      }
+    },
+    "ataque3": {
+      "folha": "ataque3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "3": 100,
+        "4": 120
+      }
+    },
+    "especial": {
+      "folha": "especial",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "3": 120
+      }
+    },
+    "uivo": {
+      "folha": "uivo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": false,
+      "segurar": {
+        "4": 300
+      }
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "garoga_entrada": {
+      "folha": "garoga_entrada",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": false
+    }
+  },
+  "retrato": "assets/characters/kiba_santoro/retrato.png"
+}

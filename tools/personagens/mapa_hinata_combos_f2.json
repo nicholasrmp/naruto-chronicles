@@ -1,0 +1,189 @@
+{
+ "_quadro": {
+  "largura": 160,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 96,
+  "peBruto": 152,
+  "semAmarelo": false,
+  "semVermelho": false
+ },
+ "byakugan_c1": {
+  "quadros": [
+   [
+    "cfhb1",
+    1
+   ],
+   [
+    "cfhb1",
+    2
+   ],
+   [
+    "cfhb1",
+    3
+   ],
+   [
+    "cfhb1",
+    4
+   ],
+   [
+    "cfhb1",
+    5
+   ],
+   [
+    "cfhb1",
+    6
+   ],
+   [
+    "cfhb1",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "4": 60
+  }
+ },
+ "byakugan_c2": {
+  "quadros": [
+   [
+    "cfhb2",
+    1
+   ],
+   [
+    "cfhb2",
+    2
+   ],
+   [
+    "cfhb2",
+    3
+   ],
+   [
+    "cfhb2",
+    4
+   ],
+   [
+    "cfhb2",
+    5
+   ],
+   [
+    "cfhb2",
+    6
+   ],
+   [
+    "cfhb2",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "3": 60
+  }
+ },
+ "byakugan_c3": {
+  "quadros": [
+   [
+    "cfhb3",
+    1
+   ],
+   [
+    "cfhb3",
+    2
+   ],
+   [
+    "cfhb3",
+    3
+   ],
+   [
+    "cfhb3",
+    4
+   ],
+   [
+    "cfhb3",
+    5
+   ],
+   [
+    "cfhb3",
+    6
+   ],
+   [
+    "cfhb3",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "4": 70
+  }
+ },
+ "byakugan_c4": {
+  "quadros": [
+   [
+    "cfhb4",
+    1
+   ],
+   [
+    "cfhb4",
+    2
+   ],
+   [
+    "cfhb4",
+    3
+   ],
+   [
+    "cfhb4",
+    4
+   ],
+   [
+    "cfhb4",
+    5
+   ],
+   [
+    "cfhb4L",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "4": 60
+  }
+ },
+ "byakugan_c5": {
+  "quadros": [
+   [
+    "cfhb6",
+    1
+   ],
+   [
+    "cfhb6",
+    4
+   ],
+   [
+    "cfhb6",
+    5
+   ],
+   [
+    "cfhb6",
+    6
+   ],
+   [
+    "cfhb6",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "1": 90
+  }
+ }
+}

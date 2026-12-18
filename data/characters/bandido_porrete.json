@@ -1,0 +1,292 @@
+{
+  "id": "bandido_porrete",
+  "herda": "inimigo_comum",
+  "nome": "Bandido de Porrete",
+  "nomeCurto": "Bandido",
+  "cor": "#6a3d24",
+  "desenho": {
+    "escala": 1.0,
+    "origemX": 0.5,
+    "origemY": 0.94792,
+    "olhaEsquerda": false
+  },
+  "descricao": "Bandido de estrada grandalhão: lento, aguenta muito e derruba com a clava.",
+  "atributos": {
+    "vida": 260,
+    "ataque": 85,
+    "defesa": 16,
+    "velocidade": 52,
+    "chakra": 40,
+    "regenChakra": 1,
+    "pulo": 320
+  },
+  "ia": {
+    "tipo": "agressivo",
+    "reacao": 800,
+    "distancia": 46,
+    "chanceJutsu": 0.22,
+    "chanceDefesa": 0.06
+  },
+  "golpes": {
+    "ataque1": {
+      "nome": "Clavada",
+      "inicio": 16,
+      "ativo": 4,
+      "recuperacao": 24,
+      "dano": 44,
+      "empurrao": 22,
+      "derruba": true,
+      "caixa": {
+        "x": 10,
+        "largura": 60,
+        "alturaMax": 80
+      }
+    },
+    "ataque2": {
+      "nome": "Varrida de clava",
+      "inicio": 14,
+      "ativo": 5,
+      "recuperacao": 22,
+      "dano": 36,
+      "empurrao": 16,
+      "caixa": {
+        "x": 10,
+        "largura": 67,
+        "alturaMax": 69
+      }
+    },
+    "jutsu": {
+      "nome": "Ombrada",
+      "anim": "jutsu",
+      "inicio": 10,
+      "ativo": 12,
+      "recuperacao": 24,
+      "dano": 36,
+      "empurrao": 24,
+      "derruba": true,
+      "avanco": 60,
+      "custoChakra": 20,
+      "caixa": {
+        "x": 4,
+        "largura": 53,
+        "alturaMax": 80
+      }
+    }
+  },
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/bandido_porrete/parado.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 192
+    },
+    "andar": {
+      "imagem": "assets/characters/bandido_porrete/andar.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 192
+    },
+    "ataque1": {
+      "imagem": "assets/characters/bandido_porrete/ataque1.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 192
+    },
+    "ataque2": {
+      "imagem": "assets/characters/bandido_porrete/ataque2.png",
+      "larguraQuadro": 288,
+      "alturaQuadro": 192
+    },
+    "jutsu": {
+      "imagem": "assets/characters/bandido_porrete/jutsu.png",
+      "larguraQuadro": 220,
+      "alturaQuadro": 192
+    },
+    "defesa": {
+      "imagem": "assets/characters/bandido_porrete/defesa.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 192
+    },
+    "dano": {
+      "imagem": "assets/characters/bandido_porrete/dano.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 192
+    },
+    "caido": {
+      "imagem": "assets/characters/bandido_porrete/caido.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 192
+    },
+    "levantando": {
+      "imagem": "assets/characters/bandido_porrete/levantando.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 192
+    },
+    "pulo": {
+      "imagem": "assets/characters/bandido_porrete/pulo.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 192
+    },
+    "pouso": {
+      "imagem": "assets/characters/bandido_porrete/pouso.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 192
+    },
+    "ko": {
+      "imagem": "assets/characters/bandido_porrete/ko.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 192
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 6,
+      "repetir": true
+    },
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "0": 150,
+        "1": 100,
+        "2": 60,
+        "3": 50
+      }
+    },
+    "ataque2": {
+      "folha": "ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "0": 133,
+        "1": 83,
+        "4": 50
+      }
+    },
+    "jutsu": {
+      "folha": "jutsu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "2": 100,
+        "4": 50
+      }
+    },
+    "defesa": {
+      "folha": "defesa",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "caido": {
+      "folha": "caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "levantando": {
+      "folha": "levantando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "pulo": {
+      "folha": "pulo",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 8,
+      "repetir": false,
+      "segurar": {
+        "0": 63
+      }
+    },
+    "pouso": {
+      "folha": "pouso",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "ko": {
+      "folha": "ko",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    }
+  }
+}

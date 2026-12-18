@@ -1,0 +1,1480 @@
+{
+  "id": "choji",
+  "herda": "genin",
+  "nome": "Chōji Akimichi",
+  "nomeCurto": "Chōji",
+  "cor": "#6e7a4f",
+  "descricao": "Do clã Akimichi, forte e leal. Expande o corpo (Baika), rola como um tanque de carne (Nikudan Sensha) e come as pílulas do clã para ficar cada vez mais forte, até a forma Borboleta.",
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.5,
+    "origemY": 0.96875,
+    "olhaEsquerda": false
+  },
+  "retrato": "assets/characters/choji/retrato.png",
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/choji/parado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "andar": {
+      "imagem": "assets/characters/choji/andar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "correr": {
+      "imagem": "assets/characters/choji/correr.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pulo": {
+      "imagem": "assets/characters/choji/pulo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pouso": {
+      "imagem": "assets/characters/choji/pouso.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "aereo": {
+      "imagem": "assets/characters/choji/aereo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque1": {
+      "imagem": "assets/characters/choji/ataque1.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque2": {
+      "imagem": "assets/characters/choji/ataque2.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque3": {
+      "imagem": "assets/characters/choji/ataque3.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "corrida_ataque": {
+      "imagem": "assets/characters/choji/corrida_ataque.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "jutsu": {
+      "imagem": "assets/characters/choji/jutsu.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "defesa": {
+      "imagem": "assets/characters/choji/defesa.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "dano": {
+      "imagem": "assets/characters/choji/dano.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "caido": {
+      "imagem": "assets/characters/choji/caido.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "levantando": {
+      "imagem": "assets/characters/choji/levantando.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ko": {
+      "imagem": "assets/characters/choji/ko.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "carregar": {
+      "imagem": "assets/characters/choji/carregar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "vitoria": {
+      "imagem": "assets/characters/choji/vitoria.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "esmagamento": {
+      "imagem": "assets/characters/choji/esmagamento.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "combo_akimichi": {
+      "imagem": "assets/characters/choji/combo_akimichi.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "salto_esmagamento": {
+      "imagem": "assets/characters/choji/salto_esmagamento.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "comer_pilula": {
+      "imagem": "assets/characters/choji/comer_pilula.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "punho_estendido": {
+      "imagem": "assets/characters/choji/punho_estendido.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "nikudan_entrada": {
+      "imagem": "assets/characters/choji/nikudan_entrada.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "nikudan_rolar": {
+      "imagem": "assets/characters/choji/nikudan_rolar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "nikudan_hari_rolar": {
+      "imagem": "assets/characters/choji/nikudan_hari_rolar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "borboleta_parado": {
+      "imagem": "assets/characters/choji/borboleta_parado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "borboleta_andar": {
+      "imagem": "assets/characters/choji/borboleta_andar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "borboleta_correr": {
+      "imagem": "assets/characters/choji/borboleta_correr.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "borboleta_pulo": {
+      "imagem": "assets/characters/choji/borboleta_pulo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "borboleta_aereo": {
+      "imagem": "assets/characters/choji/borboleta_aereo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "borboleta_ataque1": {
+      "imagem": "assets/characters/choji/borboleta_ataque1.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "borboleta_ataque2": {
+      "imagem": "assets/characters/choji/borboleta_ataque2.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "borboleta_ataque3": {
+      "imagem": "assets/characters/choji/borboleta_ataque3.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "borboleta_corrida_ataque": {
+      "imagem": "assets/characters/choji/borboleta_corrida_ataque.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "borboleta_explosao": {
+      "imagem": "assets/characters/choji/borboleta_explosao.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "borboleta_punho": {
+      "imagem": "assets/characters/choji/borboleta_punho.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "borboleta_cinco_socos": {
+      "imagem": "assets/characters/choji/borboleta_cinco_socos.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "borboleta_esmagamento": {
+      "imagem": "assets/characters/choji/borboleta_esmagamento.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "borboleta_varrer": {
+      "imagem": "assets/characters/choji/borboleta_varrer.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "borboleta_chodan": {
+      "imagem": "assets/characters/choji/borboleta_chodan.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "borboleta_defesa": {
+      "imagem": "assets/characters/choji/borboleta_defesa.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "borboleta_dano": {
+      "imagem": "assets/characters/choji/borboleta_dano.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "borboleta_caido": {
+      "imagem": "assets/characters/choji/borboleta_caido.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "borboleta_exausto": {
+      "imagem": "assets/characters/choji/borboleta_exausto.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "borboleta_pouso": {
+      "imagem": "assets/characters/choji/borboleta_pouso.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "borboleta_levantando": {
+      "imagem": "assets/characters/choji/borboleta_levantando.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "borboleta_carregar": {
+      "imagem": "assets/characters/choji/borboleta_carregar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "borboleta_ko": {
+      "imagem": "assets/characters/choji/borboleta_ko.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "bubun_varrer": {
+      "imagem": "assets/characters/choji/bubun_varrer.png",
+      "larguraQuadro": 208,
+      "alturaQuadro": 128
+    },
+    "bubun_punho": {
+      "imagem": "assets/characters/choji/bubun_punho.png",
+      "larguraQuadro": 208,
+      "alturaQuadro": 128
+    },
+    "borboleta_transformar": {
+      "imagem": "assets/characters/choji/borboleta_transformar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "borboleta_fim": {
+      "imagem": "assets/characters/choji/borboleta_fim.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "borboleta_combo1": {
+      "imagem": "assets/characters/choji/borboleta_combo1.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 144
+    },
+    "borboleta_combo2": {
+      "imagem": "assets/characters/choji/borboleta_combo2.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 144
+    },
+    "borboleta_combo3": {
+      "imagem": "assets/characters/choji/borboleta_combo3.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 144
+    },
+    "borboleta_combo4": {
+      "imagem": "assets/characters/choji/borboleta_combo4.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 144
+    },
+    "borboleta_combo5": {
+      "imagem": "assets/characters/choji/borboleta_combo5.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 144
+    },
+    "borboleta_combo6": {
+      "imagem": "assets/characters/choji/borboleta_combo6.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 144
+    },
+    "borboleta_combo7": {
+      "imagem": "assets/characters/choji/borboleta_combo7.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 144
+    },
+    "borboleta_combo8": {
+      "imagem": "assets/characters/choji/borboleta_combo8.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 144
+    },
+    "borboleta_combo9": {
+      "imagem": "assets/characters/choji/borboleta_combo9.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 144
+    },
+    "verde_c1": {
+      "imagem": "assets/characters/choji/verde_c1.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "verde_c2": {
+      "imagem": "assets/characters/choji/verde_c2.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "verde_c3": {
+      "imagem": "assets/characters/choji/verde_c3.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "verde_c4": {
+      "imagem": "assets/characters/choji/verde_c4.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "verde_c5": {
+      "imagem": "assets/characters/choji/verde_c5.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "amarela_c1": {
+      "imagem": "assets/characters/choji/amarela_c1.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "amarela_c2": {
+      "imagem": "assets/characters/choji/amarela_c2.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "amarela_c3": {
+      "imagem": "assets/characters/choji/amarela_c3.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "amarela_c5": {
+      "imagem": "assets/characters/choji/amarela_c5.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "amarela_c6": {
+      "imagem": "assets/characters/choji/amarela_c6.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "amarela_c4": {
+      "imagem": "assets/characters/choji/amarela_c4.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 5,
+      "repetir": true
+    },
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 9,
+      "repetir": true
+    },
+    "correr": {
+      "folha": "correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 13,
+      "repetir": true
+    },
+    "pulo": {
+      "folha": "pulo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "pouso": {
+      "folha": "pouso",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "aereo": {
+      "folha": "aereo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "2": 90,
+        "3": 120
+      }
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "1": 67
+      }
+    },
+    "ataque2": {
+      "folha": "ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "3": 67
+      }
+    },
+    "ataque3": {
+      "folha": "ataque3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 15,
+      "repetir": false,
+      "segurar": {
+        "1": 100
+      }
+    },
+    "corrida_ataque": {
+      "folha": "corrida_ataque",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 15,
+      "repetir": false,
+      "segurar": {
+        "1": 100
+      }
+    },
+    "jutsu": {
+      "folha": "jutsu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "3": 200
+      }
+    },
+    "defesa": {
+      "folha": "defesa",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "caido": {
+      "folha": "caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "levantando": {
+      "folha": "levantando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "ko": {
+      "folha": "ko",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "carregar": {
+      "folha": "carregar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 8,
+      "repetir": true
+    },
+    "vitoria": {
+      "folha": "vitoria",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 8,
+      "repetir": false
+    },
+    "esmagamento": {
+      "folha": "esmagamento",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "2": 120,
+        "3": 150
+      }
+    },
+    "combo_akimichi": {
+      "folha": "combo_akimichi",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "salto_esmagamento": {
+      "folha": "salto_esmagamento",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "4": 150
+      }
+    },
+    "comer_pilula": {
+      "folha": "comer_pilula",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": false,
+      "segurar": {
+        "4": 150
+      }
+    },
+    "punho_estendido": {
+      "folha": "punho_estendido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "3": 200
+      }
+    },
+    "nikudan_entrada": {
+      "folha": "nikudan_entrada",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "nikudan_rolar": {
+      "folha": "nikudan_rolar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 16,
+      "repetir": true
+    },
+    "nikudan_hari_rolar": {
+      "folha": "nikudan_hari_rolar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 16,
+      "repetir": true
+    },
+    "borboleta_parado": {
+      "folha": "borboleta_parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 6,
+      "repetir": true
+    },
+    "borboleta_andar": {
+      "folha": "borboleta_andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 13,
+      "repetir": true
+    },
+    "borboleta_correr": {
+      "folha": "borboleta_correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 18,
+      "repetir": true
+    },
+    "borboleta_pulo": {
+      "folha": "borboleta_pulo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "borboleta_aereo": {
+      "folha": "borboleta_aereo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 15,
+      "repetir": false,
+      "segurar": {
+        "3": 100
+      }
+    },
+    "borboleta_ataque1": {
+      "folha": "borboleta_ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 24,
+      "repetir": false
+    },
+    "borboleta_ataque2": {
+      "folha": "borboleta_ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 22,
+      "repetir": false
+    },
+    "borboleta_ataque3": {
+      "folha": "borboleta_ataque3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 19,
+      "repetir": false
+    },
+    "borboleta_corrida_ataque": {
+      "folha": "borboleta_corrida_ataque",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 19,
+      "repetir": false
+    },
+    "borboleta_explosao": {
+      "folha": "borboleta_explosao",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 13,
+      "repetir": false,
+      "segurar": {
+        "4": 170
+      }
+    },
+    "borboleta_punho": {
+      "folha": "borboleta_punho",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "5": 80
+      }
+    },
+    "borboleta_cinco_socos": {
+      "folha": "borboleta_cinco_socos",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 20,
+      "repetir": false
+    },
+    "borboleta_esmagamento": {
+      "folha": "borboleta_esmagamento",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "2": 80,
+        "3": 100
+      }
+    },
+    "borboleta_varrer": {
+      "folha": "borboleta_varrer",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 19,
+      "repetir": false
+    },
+    "borboleta_chodan": {
+      "folha": "borboleta_chodan",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 15,
+      "repetir": false,
+      "segurar": {
+        "3": 100,
+        "4": 140
+      }
+    },
+    "borboleta_defesa": {
+      "folha": "borboleta_defesa",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "borboleta_dano": {
+      "folha": "borboleta_dano",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "borboleta_caido": {
+      "folha": "borboleta_caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "borboleta_exausto": {
+      "folha": "borboleta_exausto",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": false
+    },
+    "borboleta_pouso": {
+      "folha": "borboleta_pouso",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "borboleta_levantando": {
+      "folha": "borboleta_levantando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 15,
+      "repetir": false
+    },
+    "borboleta_carregar": {
+      "folha": "borboleta_carregar",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 6,
+      "repetir": true
+    },
+    "borboleta_ko": {
+      "folha": "borboleta_ko",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "bubun_varrer": {
+      "folha": "bubun_varrer",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "5": 120
+      }
+    },
+    "bubun_punho": {
+      "folha": "bubun_punho",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "5": 200
+      }
+    },
+    "borboleta_transformar": {
+      "folha": "borboleta_transformar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 10,
+      "repetir": false,
+      "segurar": {
+        "3": 150,
+        "5": 200,
+        "11": 150
+      }
+    },
+    "borboleta_fim": {
+      "folha": "borboleta_fim",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 10,
+      "repetir": false,
+      "segurar": {
+        "4": 250
+      }
+    },
+    "borboleta_combo1": {
+      "folha": "borboleta_combo1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "1": 60
+      }
+    },
+    "borboleta_combo2": {
+      "folha": "borboleta_combo2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "4": 60
+      }
+    },
+    "borboleta_combo3": {
+      "folha": "borboleta_combo3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "3": 60
+      }
+    },
+    "borboleta_combo4": {
+      "folha": "borboleta_combo4",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "3": 70
+      }
+    },
+    "borboleta_combo5": {
+      "folha": "borboleta_combo5",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "4": 60
+      }
+    },
+    "borboleta_combo6": {
+      "folha": "borboleta_combo6",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "2": 60
+      }
+    },
+    "borboleta_combo7": {
+      "folha": "borboleta_combo7",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "1": 70
+      }
+    },
+    "borboleta_combo8": {
+      "folha": "borboleta_combo8",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "3": 80
+      }
+    },
+    "borboleta_combo9": {
+      "folha": "borboleta_combo9",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "2": 250,
+        "3": 250
+      }
+    },
+    "verde_c1": {
+      "folha": "verde_c1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "4": 70
+      }
+    },
+    "verde_c2": {
+      "folha": "verde_c2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "4": 70
+      }
+    },
+    "verde_c3": {
+      "folha": "verde_c3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "2": 70
+      }
+    },
+    "verde_c4": {
+      "folha": "verde_c4",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "3": 70
+      }
+    },
+    "verde_c5": {
+      "folha": "verde_c5",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "3": 120
+      }
+    },
+    "amarela_c1": {
+      "folha": "amarela_c1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "5": 60
+      }
+    },
+    "amarela_c2": {
+      "folha": "amarela_c2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "4": 70
+      }
+    },
+    "amarela_c3": {
+      "folha": "amarela_c3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "2": 80
+      }
+    },
+    "amarela_c5": {
+      "folha": "amarela_c5",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "4": 80
+      }
+    },
+    "amarela_c6": {
+      "folha": "amarela_c6",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "4": 150
+      }
+    },
+    "amarela_c4": {
+      "folha": "amarela_c4",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "4": 70
+      }
+    }
+  },
+  "desgaste": {
+    "niveis": [
+      0.6,
+      -1
+    ],
+    "ferido": 0.3,
+    "ativo": true
+  }
+}

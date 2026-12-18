@@ -1,0 +1,17 @@
+{
+ "personagem": "782a879d-324e-4fb4-896f-01368aa376f5",
+ "nome": "Kiba clássico",
+ "origem": "efeitos personagens/48. ref_kiba.png -> image_to_pixelart (sheet) -> create_character v3 importado (4 direções)",
+ "animacoes": {
+  "parado": {
+   "grupo": "b2532226-89da-4d47-bafe-b8758612d230",
+   "pixellab": "parado_guard",
+   "modo": "skeleton-v3 move guard energy 1.1 (direção east)",
+   "quadros": "todos",
+   "quadro_tamanho": [
+    160,
+    160
+   ]
+  }
+ }
+}

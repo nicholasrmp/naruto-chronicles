@@ -1,0 +1,141 @@
+{
+ "_leia": "Frente 4 (2026-12-14, nota comuns_som_areia_para_frente4.md): Ninja da Areia, comum da invasão. Fica a meia distância (foge de quem cola). Jutsu = Rajada de vento (da PALMA; empurra forte sem derrubar e devolve projéteis comuns, via `sopro.desvia`); especial = Areia nos olhos (lentidão 3 s com fx:areia_cegueira na cabeça enquanto durar).",
+ "id": "ninja_areia",
+ "golpes": {
+  "ataque1": {
+   "inicio": 11,
+   "ativo": 5,
+   "recuperacao": 26,
+   "dano": 16
+  },
+  "ataque2": {
+   "inicio": 11,
+   "ativo": 5,
+   "recuperacao": 32,
+   "dano": 18
+  },
+  "jutsu": {
+   "nome": "Rajada de vento",
+   "anim": "rajada_vento",
+   "inicio": 15,
+   "ativo": 18,
+   "recuperacao": 14,
+   "dano": 12,
+   "empurrao": 75,
+   "atordoamento": 16,
+   "custoChakra": 20,
+   "cooldown": 6,
+   "caixa": {
+    "x": 16,
+    "largura": 120,
+    "profundidade": 22,
+    "alturaMax": 80
+   },
+   "sopro": {
+    "x": 10,
+    "largura": 140,
+    "profundidade": 30,
+    "forca": 300,
+    "duracao": 18,
+    "desvia": true,
+    "semDesenho": true
+   },
+   "fxGolpe": [
+    {
+     "chave": "fx:areia_vento_rajada",
+     "quadro": 15,
+     "x": 15,
+     "y": 66,
+     "origemX": 0,
+     "segue": true
+    }
+   ],
+   "fxAcerto": false
+  },
+  "especial": {
+   "nome": "Areia nos olhos",
+   "anim": "areia_olhos",
+   "inicio": 13,
+   "ativo": 8,
+   "recuperacao": 16,
+   "dano": 6,
+   "empurrao": 4,
+   "atordoamento": 18,
+   "custoChakra": 0,
+   "caixa": {
+    "x": 20,
+    "largura": 80,
+    "profundidade": 20,
+    "alturaMax": 100
+   },
+   "status": [
+    {
+     "tipo": "lentidao",
+     "duracao": 3,
+     "valor": 0.5
+    }
+   ],
+   "fxGolpe": [
+    {
+     "chave": "fx:areia_punhado",
+     "quadro": 13,
+     "x": 48,
+     "y": 92,
+     "origemX": 0
+    },
+    {
+     "chave": "fx:areia_cegueira",
+     "quando": "acerto",
+     "noAlvo": true,
+     "x": 0,
+     "y": 80,
+     "segue": true,
+     "segura": [
+      0,
+      3
+     ],
+     "enquantoStatus": "lentidao"
+    }
+   ],
+   "fxAcerto": false
+  }
+ },
+ "ia": {
+  "reacao": 650,
+  "distancia": 40,
+  "chanceJutsu": 0,
+  "comboMax": 1,
+  "recargaAtaque": 5000,
+  "fogeColado": {
+   "dist": 75,
+   "chance": 0.7,
+   "quadros": 45
+  },
+  "repertorio": [
+   {
+    "golpe": "jutsu",
+    "dist": [
+     0,
+     90
+    ],
+    "alinhado": 20,
+    "chance": 0.5,
+    "recarga": 6,
+    "recuaApos": 35
+   },
+   {
+    "golpe": "especial",
+    "dist": [
+     70,
+     130
+    ],
+    "alinhado": 18,
+    "chance": 0.45,
+    "recarga": 8,
+    "reposiciona": 0.6,
+    "recuaApos": 30
+   }
+  ],
+  "recuaApos": 30
+ }
+}

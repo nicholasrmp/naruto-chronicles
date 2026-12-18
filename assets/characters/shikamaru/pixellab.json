@@ -1,0 +1,11 @@
+{
+ "personagem": "47d7a406-0f57-4cf9-beb2-cf667ac84118",
+ "nome": "Shikamaru clássico",
+ "origem": "efeitos personagens/50. ref_shikamaru.png -> image_to_pixelart (job 20c27dcd-c198-4387-b68f-5cd33fbe8c97) -> 4 vistas importadas",
+ "animacoes": {
+  "parado": {
+   "grupo": "707cd1e3-5ad2-4793-b0cc-80653cb98ab4",
+   "modo": "skeleton-v3 move guard (east), energy 0.8"
+  }
+ }
+}

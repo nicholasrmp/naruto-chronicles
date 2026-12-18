@@ -1,0 +1,173 @@
+{
+  "_leia": "Lote 22 (docs/SPEC_ia_floresta.md): dados de combate da Floresta da Morte, mesclados por cima de data/characters/grama_elite.json. Valores provisórios.",
+  "id": "grama_elite",
+  "passiva": {
+    "nome": "Couraça",
+    "vidaAliado": 1,
+    "antiInterrupcao": 0.3
+  },
+  "golpes": {
+    "especial": {
+      "nome": "Investida do guarda-chuva",
+      "anim": "guarda_chuva",
+      "cooldown": 5,
+      "inicio": 14,
+      "ativo": 22,
+      "recuperacao": 18,
+      "dano": 16,
+      "acertos": 2,
+      "intervaloAcerto": 12,
+      "derruba": true,
+      "empurrao": 18,
+      "empurraoParcial": 3,
+      "pausa": 4,
+      "custoChakra": 0,
+      "ganhoChakra": 0,
+      "avanco": 110,
+      "avancoAte": 10,
+      "investida": {
+        "desliza": 0,
+        "recuperacaoErro": 14
+      },
+      "aviso": {
+        "quadros": 14,
+        "pisca": true,
+        "caixa": {
+          "x": 0,
+          "largura": 160,
+          "profundidade": 14
+        }
+      },
+      "caixa": {
+        "x": 6,
+        "largura": 46,
+        "profundidade": 14,
+        "alturaMax": 60
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:guarda_chuva_giro",
+          "quadro": 0,
+          "x": 76,
+          "y": 73,
+          "segue": true,
+          "segura": "tudo",
+          "soltaEm": 36,
+          "fecha": false
+        }
+      ],
+      "escudo": {
+        "x": 0,
+        "largura": 90,
+        "profundidade": 22,
+        "de": 1,
+        "ate": 36
+      }
+    },
+    "jutsu": {
+      "nome": "Rodopio do guarda-chuva",
+      "anim": "guarda_chuva",
+      "elemento": "vento",
+      "inicio": 16,
+      "ativo": 4,
+      "recuperacao": 22,
+      "dano": 24,
+      "empurrao": 10,
+      "pausa": 3,
+      "custoChakra": 22,
+      "projetil": {
+        "forma": "kunai",
+        "cor": "#bfe8ff",
+        "sprite": "fx:lamina_vento",
+        "saida": "mao",
+        "velocidade": 360,
+        "alcance": 320,
+        "quantidade": 1,
+        "espalhamento": 0,
+        "raio": 12,
+        "profundidade": 18,
+        "alturaMax": 70,
+        "atravessa": true,
+        "vz": -60
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:guarda_chuva_giro",
+          "quadro": 0,
+          "x": 76,
+          "y": 73,
+          "segue": true,
+          "segura": "tudo",
+          "soltaEm": 16,
+          "fecha": false
+        }
+      ]
+    }
+  },
+  "ia": {
+    "chanceKawarimi": 0.3,
+    "chanceDefesa": 0.25,
+    "reacao": 340,
+    "comboMax": 3,
+    "repertorio": [
+      {
+        "golpe": "especial",
+        "dist": [
+          60,
+          160
+        ],
+        "alinhado": 14,
+        "chance": 0.6,
+        "recarga": 5
+      }
+    ]
+  },
+  "_leia2": "Jutsus de verdade dos ninjas comuns (2026-12-12, lista aprovada pelo usuário via Frente 1): jutsu = Lâmina de vento (Fūton) que atravessa; a Investida de kunai segue no especial. maos medidas na tira jutsu (Frente 4). Guarda-chuva (pedido do usuário via Frente 1): jutsu Rodopio do guarda-chuva (gira o guarda-chuva na mão e solta a fx:lamina_vento); especial Investida do guarda-chuva (guarda-chuva aberto à frente; `escudo` bloqueia projéteis de frente durante o avanço; 2 acertos como antes). Poses da Frente 2 (2026-12-12): jutsu e especial na tira guarda_chuva (punho parado 58 à frente / 73 acima; a fx aberta gira presa 18 px à frente do punho). A lâmina de vento sai do punho no fim da preparação; o escudo cobre até 90 px à frente.",
+  "maos": {
+    "_nota": "[x à frente, y acima dos pés] da mão em cada quadro da tira (Frente 4, 2026-12-12)",
+    "jutsu": [
+      [
+        12,
+        47
+      ],
+      [
+        9,
+        66
+      ],
+      [
+        44,
+        81
+      ],
+      [
+        42,
+        83
+      ]
+    ],
+    "guarda_chuva": [
+      [
+        58,
+        73
+      ],
+      [
+        58,
+        73
+      ],
+      [
+        58,
+        73
+      ],
+      [
+        58,
+        73
+      ],
+      [
+        58,
+        73
+      ],
+      [
+        58,
+        73
+      ]
+    ]
+  }
+}

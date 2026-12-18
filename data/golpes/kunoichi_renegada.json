@@ -1,0 +1,92 @@
+{
+  "_leia": "Equilíbrio dos inimigos comuns (2026-12-06): a correção do relógio da IA fez todas as ondas atacarem; aqui o ritmo e a pressão voltam ao patamar jogável. Só os campos listados mudam em relação à ficha.",
+  "id": "kunoichi_renegada",
+  "golpes": {
+    "ataque1": {
+      "recuperacao": 20
+    },
+    "ataque2": {
+      "recuperacao": 26
+    },
+    "jutsu": {
+      "nome": "Flores de fogo",
+      "anim": "jutsu",
+      "elemento": "fogo",
+      "inicio": 13,
+      "ativo": 4,
+      "recuperacao": 18,
+      "dano": 12,
+      "empurrao": 4,
+      "derruba": false,
+      "avanco": 0,
+      "caixa": null,
+      "pausa": 3,
+      "custoChakra": 20,
+      "status": [
+        {
+          "tipo": "queimadura",
+          "valor": 3,
+          "duracao": 1.5
+        }
+      ],
+      "projetil": {
+        "forma": "bola",
+        "cor": "#ff7a1a",
+        "sprite": "fx:hosenka",
+        "saida": "boca",
+        "velocidade": 340,
+        "alcance": 280,
+        "quantidade": 1,
+        "espalhamento": 0,
+        "raio": 9,
+        "profundidade": 12,
+        "alturaMax": 50,
+        "eventoProprio": true,
+        "rajada": {
+          "quantidade": 3,
+          "intervalo": 7,
+          "angulos": [
+            0,
+            -20,
+            20
+          ]
+        }
+      }
+    }
+  },
+  "ia": {
+    "reacao": 600,
+    "chanceJutsu": 0.12,
+    "recargaAtaque": 4500
+  },
+  "_leia2": "Jutsus de verdade dos ninjas comuns (2026-12-12, lista aprovada pelo usuário via Frente 1): jutsu = Flores de fogo (Katon Hōsenka), 3 bolas da boca; substitui o Corte em disparada. bocas medidas na tira jutsu (Frente 4). Revisão do usuário: as 3 bolas saem em sequência (rajada, 7 quadros entre elas, nos quadros 2–4 da tira) em direções diferentes (0°, −20°, +20°; profundidade 12: na linha só a do meio pega).",
+  "bocas": {
+    "_nota": "[x à frente, y acima dos pés] da boca em cada quadro da tira (Frente 4, 2026-12-12)",
+    "jutsu": [
+      [
+        11,
+        78
+      ],
+      [
+        12,
+        81
+      ],
+      [
+        45,
+        72
+      ],
+      [
+        48,
+        71
+      ],
+      [
+        52,
+        67
+      ],
+      [
+        27,
+        76
+      ]
+    ]
+  }
+}

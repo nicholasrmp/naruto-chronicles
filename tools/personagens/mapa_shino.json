@@ -1,0 +1,918 @@
+{
+ "_sobre": "Shino Aburame (2026-12-13): guarda única do ChatGPT (folha 284, mãos nos bolsos) + básicos e golpes do PixelLab (pixminimax a partir do quadro 0 da guarda, 160x128, pé y=120, centro x=72). Brutos em assets/characters/shino/_referencia/quadros. Jobs: efeitos personagens/shino/pl/jobs.txt. Os insetos são efeitos à parte (nunca no corpo).",
+ "_quadro": {
+  "largura": 160,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 72,
+  "peBruto": 120
+ },
+ "parado": {
+  "quadros": [
+   [
+    "guarda",
+    0
+   ],
+   [
+    "guarda",
+    1
+   ],
+   [
+    "guarda",
+    2
+   ],
+   [
+    "guarda",
+    3
+   ]
+  ],
+  "fps": 5,
+  "repetir": true
+ },
+ "andar": {
+  "quadros": [
+   [
+    "andar",
+    1
+   ],
+   [
+    "andar",
+    2
+   ],
+   [
+    "andar",
+    3
+   ],
+   [
+    "andar",
+    4
+   ],
+   [
+    "andar",
+    5
+   ],
+   [
+    "andar",
+    6
+   ],
+   [
+    "andar",
+    7
+   ],
+   [
+    "andar",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": true
+ },
+ "correr": {
+  "quadros": [
+   [
+    "correr",
+    1
+   ],
+   [
+    "correr",
+    2
+   ],
+   [
+    "correr",
+    3
+   ],
+   [
+    "correr",
+    4
+   ],
+   [
+    "correr",
+    5
+   ],
+   [
+    "correr",
+    6
+   ],
+   [
+    "correr",
+    7
+   ],
+   [
+    "correr",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": true
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "pulo",
+    4
+   ],
+   [
+    "pulo",
+    5
+   ],
+   [
+    "pulo",
+    6
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "pouso": {
+  "quadros": [
+   [
+    "pulo",
+    2
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "aereo": {
+  "quadros": [
+   [
+    "aereo",
+    4
+   ],
+   [
+    "aereo",
+    5
+   ],
+   [
+    "aereo",
+    6
+   ],
+   [
+    "aereo",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "ataque1",
+    1
+   ],
+   [
+    "ataque1",
+    2
+   ],
+   [
+    "ataque1",
+    3
+   ],
+   [
+    "ataque1",
+    4
+   ],
+   [
+    "ataque1",
+    5
+   ],
+   [
+    "ataque1",
+    7
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "2": 67
+  }
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "ataque2",
+    1
+   ],
+   [
+    "ataque2",
+    2
+   ],
+   [
+    "ataque2",
+    3
+   ],
+   [
+    "ataque2",
+    4
+   ],
+   [
+    "ataque2",
+    6
+   ],
+   [
+    "ataque2",
+    7
+   ],
+   [
+    "ataque2",
+    8
+   ]
+  ],
+  "fps": 18,
+  "repetir": false,
+  "segurar": {
+   "3": 67
+  }
+ },
+ "ataque3": {
+  "quadros": [
+   [
+    "ataque3",
+    1
+   ],
+   [
+    "ataque3",
+    2
+   ],
+   [
+    "ataque3",
+    3
+   ],
+   [
+    "ataque3",
+    4
+   ],
+   [
+    "ataque3",
+    6
+   ],
+   [
+    "ataque3",
+    8
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "segurar": {
+   "2": 120
+  }
+ },
+ "corrida_ataque": {
+  "quadros": [
+   [
+    "corrida_ataque_v2",
+    3
+   ],
+   [
+    "corrida_ataque_v2",
+    4
+   ],
+   [
+    "corrida_ataque_v2",
+    5
+   ],
+   [
+    "corrida_ataque_v2",
+    6
+   ],
+   [
+    "corrida_ataque_v2",
+    7
+   ],
+   [
+    "corrida_ataque_v2",
+    8
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "segurar": {
+   "4": 83
+  }
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "defesa",
+    4
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "dano": {
+  "quadros": [
+   [
+    "dano",
+    2
+   ],
+   [
+    "dano",
+    3
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "caido": {
+  "quadros": [
+   [
+    "dano",
+    2
+   ],
+   [
+    "caido",
+    3
+   ],
+   [
+    "caido",
+    4
+   ],
+   [
+    "caido",
+    5
+   ],
+   [
+    "caido",
+    6
+   ],
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "levantando",
+    1
+   ],
+   [
+    "levantando",
+    2
+   ],
+   [
+    "levantando",
+    3
+   ],
+   [
+    "levantando",
+    4
+   ],
+   [
+    "levantando",
+    5
+   ],
+   [
+    "levantando",
+    6
+   ],
+   [
+    "levantando",
+    7
+   ],
+   [
+    "levantando",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "ko": {
+  "quadros": [
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 1,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "carregar": {
+  "quadros": [
+   [
+    "carregar",
+    2
+   ],
+   [
+    "carregar",
+    3
+   ],
+   [
+    "carregar",
+    4
+   ],
+   [
+    "carregar",
+    3
+   ]
+  ],
+  "fps": 8,
+  "repetir": true
+ },
+ "vitoria": {
+  "quadros": [
+   [
+    "vitoria",
+    2
+   ],
+   [
+    "vitoria",
+    3
+   ],
+   [
+    "vitoria",
+    4
+   ],
+   [
+    "vitoria",
+    5
+   ],
+   [
+    "vitoria",
+    6
+   ],
+   [
+    "vitoria",
+    7
+   ],
+   [
+    "vitoria",
+    8
+   ]
+  ],
+  "fps": 8,
+  "repetir": false
+ },
+ "jutsu": {
+  "quadros": [
+   [
+    "jutsu",
+    2
+   ],
+   [
+    "jutsu",
+    3
+   ],
+   [
+    "jutsu",
+    4
+   ],
+   [
+    "jutsu",
+    5
+   ],
+   [
+    "jutsu",
+    6
+   ],
+   [
+    "jutsu",
+    7
+   ],
+   [
+    "jutsu",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "segurar": {
+   "5": 200
+  }
+ },
+ "especial": {
+  "quadros": [
+   [
+    "jutsu",
+    2
+   ],
+   [
+    "jutsu",
+    3
+   ],
+   [
+    "jutsu",
+    4
+   ],
+   [
+    "jutsu",
+    5
+   ],
+   [
+    "jutsu",
+    6
+   ],
+   [
+    "jutsu",
+    7
+   ],
+   [
+    "jutsu",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "segurar": {
+   "5": 200
+  }
+ },
+ "explosao_insetos": {
+  "quadros": [
+   [
+    "explosao_insetos",
+    1
+   ],
+   [
+    "explosao_insetos",
+    2
+   ],
+   [
+    "explosao_insetos",
+    3
+   ],
+   [
+    "explosao_insetos",
+    4
+   ],
+   [
+    "explosao_insetos",
+    5
+   ],
+   [
+    "explosao_insetos",
+    6
+   ],
+   [
+    "explosao_insetos",
+    7
+   ],
+   [
+    "explosao_insetos",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "segurar": {
+   "4": 300
+  }
+ },
+ "enxame": {
+  "quadros": [
+   [
+    "enxame",
+    2
+   ],
+   [
+    "enxame",
+    3
+   ],
+   [
+    "enxame",
+    4
+   ],
+   [
+    "enxame",
+    5
+   ],
+   [
+    "enxame",
+    6
+   ],
+   [
+    "enxame",
+    7
+   ],
+   [
+    "enxame",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "segurar": {
+   "3": 220
+  }
+ },
+ "combo_aburame": {
+  "quadros": [
+   [
+    "ataque1",
+    1
+   ],
+   [
+    "ataque1",
+    2
+   ],
+   [
+    "ataque1",
+    3
+   ],
+   [
+    "ataque2",
+    2
+   ],
+   [
+    "ataque2",
+    3
+   ],
+   [
+    "ataque2",
+    4
+   ],
+   [
+    "ataque3",
+    1
+   ],
+   [
+    "ataque3",
+    2
+   ],
+   [
+    "ataque3",
+    3
+   ],
+   [
+    "corrida_ataque_v2",
+    6
+   ],
+   [
+    "corrida_ataque_v2",
+    7
+   ],
+   [
+    "corrida_ataque_v2",
+    8
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "segurar": {
+   "1": 60,
+   "4": 60,
+   "7": 90,
+   "10": 120
+  }
+ },
+ "coluna": {
+  "quadros": [
+   [
+    "coluna",
+    1
+   ],
+   [
+    "coluna",
+    2
+   ],
+   [
+    "coluna",
+    3
+   ],
+   [
+    "coluna",
+    4
+   ],
+   [
+    "coluna",
+    5
+   ],
+   [
+    "coluna",
+    6
+   ],
+   [
+    "coluna",
+    7
+   ],
+   [
+    "coluna",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "segurar": {
+   "2": 260
+  }
+ },
+ "armadilha": {
+  "quadros": [
+   [
+    "armadilha",
+    1
+   ],
+   [
+    "armadilha",
+    2
+   ],
+   [
+    "armadilha",
+    3
+   ],
+   [
+    "armadilha",
+    4
+   ],
+   [
+    "armadilha",
+    5
+   ],
+   [
+    "armadilha",
+    6
+   ],
+   [
+    "armadilha",
+    7
+   ],
+   [
+    "armadilha",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "3": 260
+  }
+ },
+ "mushi_bunshin": {
+  "quadros": [
+   [
+    "jutsu",
+    2
+   ],
+   [
+    "jutsu",
+    3
+   ],
+   [
+    "jutsu",
+    4
+   ],
+   [
+    "jutsu",
+    5
+   ],
+   [
+    "jutsu",
+    6
+   ],
+   [
+    "jutsu",
+    7
+   ],
+   [
+    "jutsu",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "segurar": {
+   "5": 160
+  }
+ },
+ "nuvem": {
+  "quadros": [
+   [
+    "nuvem",
+    2
+   ],
+   [
+    "nuvem",
+    3
+   ],
+   [
+    "nuvem",
+    4
+   ],
+   [
+    "nuvem",
+    5
+   ],
+   [
+    "nuvem",
+    6
+   ],
+   [
+    "nuvem",
+    7
+   ],
+   [
+    "nuvem",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "segurar": {
+   "2": 240
+  }
+ },
+ "mushi_dama": {
+  "quadros": [
+   [
+    "mushi_dama",
+    1
+   ],
+   [
+    "mushi_dama",
+    2
+   ],
+   [
+    "mushi_dama",
+    3
+   ],
+   [
+    "mushi_dama",
+    4
+   ],
+   [
+    "mushi_dama",
+    5
+   ],
+   [
+    "mushi_dama",
+    6
+   ],
+   [
+    "mushi_dama",
+    7
+   ],
+   [
+    "mushi_dama",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "segurar": {
+   "4": 280
+  }
+ },
+ "infestacao": {
+  "quadros": [
+   [
+    "jutsu",
+    2
+   ],
+   [
+    "jutsu",
+    3
+   ],
+   [
+    "jutsu",
+    4
+   ],
+   [
+    "jutsu",
+    5
+   ],
+   [
+    "explosao_insetos",
+    3
+   ],
+   [
+    "explosao_insetos",
+    4
+   ],
+   [
+    "explosao_insetos",
+    5
+   ],
+   [
+    "explosao_insetos",
+    6
+   ],
+   [
+    "explosao_insetos",
+    7
+   ],
+   [
+    "explosao_insetos",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "segurar": {
+   "3": 200,
+   "6": 600
+  }
+ },
+ "_revisao": "2026-12-13: revisor de anatomia (APROVADO COM AJUSTES) -> corrida_ataque refeito (v2, casaco caindo normal; o v1 tinha a barra em tubo), combo_aburame termina no v2, dano sem o quadro com o impacto pintado no peito"
+}

@@ -1,0 +1,35 @@
+{
+ "fluxo": "folha de 4 vistas (ChatGPT, gerada pela Frente 2 em 2026-12-04) → image_to_pixelart da folha → perfil direito em quadro 176 → guarda 3/4 → animate_image_pixminimax (quadro inicial = guarda; levantando = caído alinhado → guarda) → tools/personagens/montar_soltos.py com tools/personagens/mapa_arqueiro_gato.json",
+ "ref": "efeitos personagens/ref_inimigo_arqueiro_gato.png",
+ "anims": {
+  "parado": "6209450e-62ae-48bc-ac0a-fbb5f84bc023",
+  "andar": "02fbb8ab-dfcc-4925-b151-4d295d02a28d",
+  "ataque1": "bb6caf5c-235e-4636-b13f-ef4addd7926d",
+  "ataque2": "d2c6fb96-21ac-45ea-86cc-bb165e967670",
+  "especial": "332a42df-fae4-4a0f-9eb4-742976c59848",
+  "defesa": "179105d6-e349-41f7-8cfa-97e6ca8ac669",
+  "dano": "2e563f09-77fd-4b3c-8cee-c87b911e0973",
+  "caido": "0d2fc784-e444-4315-9fee-fac67f19b93a",
+  "pulo": "321a7ef2-2032-4d25-af0a-b9513d78df4c",
+  "levantando": "880eb399-5d5a-4db1-aabf-fa1b402cd557"
+ },
+ "quadros_brutos": "_referencia/quadros/<animacao>_<i>.png (índice 0 = quadro inicial enviado)",
+ "estilo_naruto": {
+  "data": "2026-12-04",
+  "fluxo": "edit_image sobre adulto_q0 (tela 160x144, pad 16,16) + animate_with_skeleton_v3 (tela 192x176, pe 166, esqueletos estimados dos quadros antigos incl. parado)",
+  "animacoes": {
+   "parado": "457b89c5-3352-486f-a69a-16ef7a1a2515",
+   "ataque1": "5090bcd0-5f89-494d-ab6b-09305f0dad90",
+   "andar": "0c652572-7cd6-4983-a77e-9df1f79b62ff",
+   "ataque2": "0e251516-9ddd-4b42-839b-a6bf98338d9f",
+   "jutsu": "de53c2e0-6abe-43ee-8bf8-ed9db5493d7d",
+   "defesa": "5f404b50-3d03-471c-8901-2a0694cf4231",
+   "dano": "436c3730-9810-44f3-8ec8-7ba554e6d9cf",
+   "caido": "d51a89e7-b598-4eaa-9c78-32b718ec0641",
+   "pulo": "170919fe-68c7-40c4-ac46-472f7f81bee9",
+   "pouso": "805c2cae-bcc0-492b-8d82-cd093c1a6294",
+   "levantando": "e6ac781b-fdc6-4640-b0b8-dac1152bac5d"
+  },
+  "edit_base": "71e96565-763e-4a46-a2b0-73e9b31c49b6"
+ }
+}

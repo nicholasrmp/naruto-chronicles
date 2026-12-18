@@ -1,0 +1,352 @@
+{
+  "personagens": [
+    {
+      "id": "naruto",
+      "desbloqueio": {
+        "tipo": "inicial"
+      }
+    },
+    {
+      "id": "sasuke",
+      "desbloqueio": {
+        "tipo": "inicial"
+      }
+    },
+    {
+      "id": "sakura",
+      "desbloqueio": {
+        "tipo": "inicial"
+      }
+    },
+    {
+      "id": "iruka",
+      "desbloqueio": {
+        "tipo": "inicial"
+      }
+    },
+    {
+      "id": "kakashi",
+      "desbloqueio": {
+        "tipo": "ryo",
+        "preco": 1200,
+        "requisito": {
+          "fase": "campo_treinamento"
+        }
+      }
+    },
+    {
+      "id": "rock_lee",
+      "desbloqueio": {
+        "tipo": "ryo",
+        "preco": 1500,
+        "requisito": {
+          "fase": "floresta_da_morte"
+        }
+      }
+    },
+    {
+      "id": "dosu",
+      "desbloqueio": {
+        "tipo": "secreto",
+        "desafio": "torre_intocada"
+      }
+    },
+    {
+      "id": "zaku",
+      "desbloqueio": {
+        "tipo": "secreto",
+        "desafio": "floresta_combo"
+      }
+    },
+    {
+      "id": "kin",
+      "desbloqueio": {
+        "tipo": "secreto",
+        "desafio": "floresta_sem_jutsu"
+      }
+    },
+    {
+      "id": "gaara",
+      "desbloqueio": {
+        "tipo": "ryo",
+        "preco": 3000,
+        "requisito": {
+          "fase": "floresta_gaara"
+        }
+      }
+    },
+    {
+      "id": "haku",
+      "desbloqueio": {
+        "tipo": "ryo",
+        "preco": 2400,
+        "requisito": {
+          "fase": "ponte_naruto"
+        }
+      }
+    },
+    {
+      "id": "zabuza",
+      "desbloqueio": {
+        "tipo": "ryo",
+        "preco": 2800,
+        "requisito": {
+          "fase": "lago_nevoa"
+        }
+      }
+    },
+    {
+      "id": "mizuki",
+      "desbloqueio": {
+        "tipo": "secreto",
+        "desafio": "mizuki_traidor"
+      }
+    },
+    {
+      "id": "itachi",
+      "desbloqueio": {
+        "tipo": "secreto",
+        "desafio": "itachi_secreto"
+      }
+    },
+    {
+      "id": "irmaos_nevoa",
+      "desbloqueio": {
+        "tipo": "desafio",
+        "desafio": "irmaos_demonio_dupla",
+        "dica": "Vença a Estrada para as Ondas sem levar dano."
+      },
+      "_nota": "Frente 1, 2026-12-12: Gōzu e Meizu num personagem só. Golpes e a mecânica da dupla: Frente 4; desafio: Frente 3."
+    },
+    {
+      "id": "neji",
+      "desbloqueio": {
+        "tipo": "ryo",
+        "preco": 1800,
+        "requisito": {
+          "fase": "arena_torre"
+        }
+      },
+      "_nota": "Frente 1, 2026-12-13: arte básica pronta; golpes próprios com a Frente 4 (data/golpes/neji.json)"
+    },
+    {
+      "id": "shino",
+      "desbloqueio": {
+        "tipo": "ryo",
+        "preco": 1100,
+        "requisito": {
+          "fase": "arena_torre"
+        }
+      },
+      "_nota": "Frente 1, 2026-12-13: arte básica e poses dos golpes prontas; golpes próprios com a Frente 4 (data/golpes/shino.json)"
+    },
+    {
+      "id": "hinata",
+      "desbloqueio": {
+        "tipo": "ryo",
+        "preco": 900,
+        "requisito": {
+          "fase": "arena_torre"
+        }
+      }
+    },
+    {
+      "id": "kankuro",
+      "desbloqueio": {
+        "tipo": "ryo",
+        "preco": 2000,
+        "requisito": {
+          "fase": "arena_chunin"
+        }
+      },
+      "_nota": "Frente 4, 2026-12-13: entrou no elenco com a arte da Frente 1 (Kankurō, Karasu e Kuroari); golpes em data/golpes/kankuro.json"
+    },
+    {
+      "id": "kiba",
+      "desbloqueio": {
+        "tipo": "ryo",
+        "preco": 1000,
+        "requisito": {
+          "fase": "arena_torre"
+        }
+      },
+      "_nota": "Frente 1, 2026-12-13: arte básica e poses dos golpes prontas, com o Akamaru (data/characters/akamaru.json); golpes próprios com a Frente 4 (data/golpes/kiba.json)"
+    },
+    {
+      "id": "shikamaru",
+      "desbloqueio": {
+        "tipo": "ryo",
+        "preco": 1100,
+        "requisito": {
+          "fase": "arena_torre"
+        }
+      },
+      "_nota": "Frente 1, 2026-12-13: arte básica e poses dos golpes prontas (guarda própria preguiçosa); golpes próprios com a Frente 4 (data/golpes/shikamaru.json)"
+    },
+    {
+      "id": "choji",
+      "desbloqueio": {
+        "tipo": "ryo",
+        "preco": 1000,
+        "requisito": {
+          "fase": "arena_torre"
+        }
+      },
+      "_nota": "Frente 1, 2026-12-13: arte básica, Nikudan (bola e bola de espinhos) e forma Borboleta prontas; golpes próprios com a Frente 4 (data/golpes/choji.json)"
+    },
+    {
+      "id": "kabuto",
+      "desbloqueio": {
+        "tipo": "ryo",
+        "preco": 1600,
+        "requisito": {
+          "fase": "telhados_konoha"
+        }
+      },
+      "_nota": "Frente 1, 2026-12-14: arte básica e poses dos golpes prontas; golpes próprios com a Frente 4 (data/golpes/kabuto.json). Preço provisório: a Frente 3 decide se vira desafio (chefe de telhados_konoha)"
+    },
+    {
+      "id": "jiraiya",
+      "desbloqueio": {
+        "tipo": "minijogo",
+        "minijogo": "equilibrio",
+        "dica": "Dizem que um sapo se esconde na Grande Ponte..."
+      },
+      "_nota": "Frente 1, 2026-12-14: arte básica, poses dos golpes e Modo Sábio (sabio_*) prontos; golpes próprios com a Frente 4 (data/golpes/jiraiya.json). Preço provisório: em planejados.secretos ele é secreto (rank S em Tanzaku); a Frente 3 decide quando o desafio existir"
+    },
+    {
+      "id": "kisame",
+      "desbloqueio": {
+        "tipo": "ryo",
+        "preco": 2600,
+        "requisito": {
+          "fase": "margem_rio"
+        }
+      },
+      "_nota": "Frente 1, 2026-12-14: normal + forma Fusão com a Samehada (tubarao_*), poses de Suikōdan, Goshokuzame, Bakusui Shōha, Mizu Bunshin, Samehada devora e secreto Suirō Same Odori; golpes com a Frente 4 (data/golpes/kisame.json). Preço provisório: a Frente 3 decide (chefe da fase 11)."
+    },
+    {
+      "id": "tsunade",
+      "desbloqueio": {
+        "tipo": "ryo",
+        "preco": 2800,
+        "requisito": {
+          "fase": "margem_rio"
+        }
+      },
+      "_nota": "Frente 1, 2026-12-15: normal + forma Byakugō (byakugo_*), poses de Ōkashō, Katsuyu, cura, Byakugō no In e secreto Tsūtenkyaku; golpes com a Frente 4 (data/golpes/tsunade.json). Preço provisório: a Frente 3 decide."
+    },
+    {
+      "id": "jirobo",
+      "desbloqueio": {
+        "tipo": "ryo",
+        "preco": 2800,
+        "requisito": {
+          "fase": "mata_barreira"
+        }
+      },
+      "_nota": "Frente 1, 2026-12-15: normal + Selo Amaldiçoado nível 2 (selo2_*), poses de Domo, absorção, Rakan Ken, bloco de terra, pisão e secretos; golpes com a Frente 4 (data/golpes/jirobo.json). Chefe da fase 15 (mata_barreira, ainda não existe); preço provisório: a Frente 3 decide."
+    },
+    {
+      "id": "kidomaru",
+      "desbloqueio": {
+        "tipo": "ryo",
+        "preco": 2800,
+        "requisito": {
+          "fase": "mata_barreira"
+        }
+      },
+      "_nota": "Quarteto do Som; chefe da fase 15 (mata_barreira) com o Jirōbō"
+    },
+    {
+      "id": "sakon",
+      "desbloqueio": {
+        "tipo": "ryo",
+        "preco": 2800,
+        "requisito": {
+          "fase": "desfiladeiro"
+        }
+      },
+      "_nota": "Quarteto do Som; chefe da fase 16 (desfiladeiro) com a Tayuya"
+    },
+    {
+      "id": "tayuya",
+      "desbloqueio": {
+        "tipo": "ryo",
+        "preco": 2800,
+        "requisito": {
+          "fase": "desfiladeiro"
+        }
+      },
+      "_nota": "Quarteto do Som; chefe da fase 16 (desfiladeiro) com o Sakon"
+    },
+    {
+      "id": "kimimaro",
+      "desbloqueio": {
+        "tipo": "ryo",
+        "preco": 2800,
+        "requisito": {
+          "fase": "campo_ossos"
+        }
+      },
+      "_nota": "Líder do Quarteto do Som; chefe da fase 17 (campo_ossos)"
+    }
+  ],
+  "_elenco_decidido": "Elenco aprovado pelo usuário em 2026-12-03. \"personagens\" = os que já têm data/characters/<id>.json (o BootScene carrega cada um). \"planejados\" = entram em \"personagens\" quando ganharem ficha e arte.",
+  "planejados": {
+    "loja": [],
+    "secretos": [
+      {
+        "id": "orochimaru",
+        "desafio_proposto": "rank S na Floresta da Morte"
+      },
+      {
+        "id": "jiraiya",
+        "desafio_proposto": "rank S em Tanzaku"
+      },
+      {
+        "nota": "outros vilões de fases (chefes) viram secretos quando a fase deles existir"
+      }
+    ],
+    "transformacoes_secretas": [
+      {
+        "id": "naruto",
+        "forma": "chakra da Kyuubi"
+      },
+      {
+        "id": "sasuke",
+        "forma": "selo amaldiçoado"
+      },
+      {
+        "id": "choji",
+        "forma": "pílulas (Chōji grande / asas de borboleta)"
+      },
+      {
+        "id": "jiraiya",
+        "forma": "a definir"
+      },
+      {
+        "id": "itachi",
+        "forma": "Mangekyō Sharingan"
+      },
+      {
+        "id": "zabuza",
+        "forma": "a definir (Demônio da Névoa)"
+      }
+    ],
+    "skins": [
+      {
+        "id": "sasuke",
+        "skin": "roupa preta (final do Exame Chūnin)"
+      },
+      {
+        "id": "shikamaru",
+        "skin": "colete de chūnin"
+      },
+      {
+        "id": "kakashi",
+        "skin": "ANBU"
+      }
+    ]
+  }
+}

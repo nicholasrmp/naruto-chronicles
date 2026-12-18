@@ -1,0 +1,17 @@
+{
+ "personagem": "8a9f2c78-197c-48dd-9499-5b8c1e9bc90a",
+ "nome": "Sakura clássica",
+ "origem": "efeitos personagens/42. ref_sakura.png -> image_to_pixelart (sheet) -> create_character v3 importado (4 direções)",
+ "animacoes": {
+  "parado": {
+   "grupo": "4acd0701-b2b8-4204-8014-824f5b6a6e7a",
+   "pixellab": "parado_guard",
+   "modo": "skeleton-v3 move guard energy 1.1 (direção east)",
+   "quadros": "todos",
+   "quadro_tamanho": [
+    160,
+    160
+   ]
+  }
+ }
+}

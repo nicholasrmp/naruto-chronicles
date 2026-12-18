@@ -1,0 +1,1078 @@
+{
+ "_sobre": "Itachi Uchiha (2026-12-06): adulto 100 px; esqueletos dos quadros do Naruto retargetados (animate_with_skeleton_v3) + texto (pixminimax). Brutos 256x224, chão y=214, centro x=128. Efeitos desenhados tirados por limpar_efeitos.py (*_l). Montar: efeitos personagens/itachi/montar_itachi.py",
+ "_quadro": {
+  "largura": 192,
+  "altura": 136,
+  "chao": 132,
+  "centroBruto": 128,
+  "peBruto": 214,
+  "semVermelho": false,
+  "semAmarelo": false
+ },
+ "andar": {
+  "quadros": [
+   [
+    "andar_r2_gpt",
+    0
+   ],
+   [
+    "andar_r2_gpt",
+    1
+   ],
+   [
+    "andar_r2_gpt",
+    2
+   ],
+   [
+    "andar_r2_gpt",
+    3
+   ],
+   [
+    "andar_r2_gpt",
+    4
+   ],
+   [
+    "andar_r2_gpt",
+    5
+   ],
+   [
+    "andar_r2_gpt",
+    6
+   ],
+   [
+    "andar_r2_gpt",
+    7
+   ]
+  ],
+  "fps": 9,
+  "repetir": true,
+  "chao": "fixo"
+ },
+ "correr": {
+  "quadros": [
+   [
+    "correr_l",
+    1
+   ],
+   [
+    "correr_l",
+    3
+   ],
+   [
+    "correr_l",
+    4
+   ],
+   [
+    "correr_l",
+    6
+   ]
+  ],
+  "fps": 10,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "pulo",
+    1
+   ],
+   [
+    "pulo",
+    2
+   ],
+   [
+    "pulo",
+    3
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "2": 83
+  }
+ },
+ "pouso": {
+  "quadros": [
+   [
+    "pouso",
+    1
+   ],
+   [
+    "pouso",
+    2
+   ],
+   [
+    "pouso",
+    3
+   ]
+  ],
+  "fps": 30,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "1": 33
+  }
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "ataque1_facada_gpt",
+    1
+   ],
+   [
+    "ataque1_facada_gpt",
+    2
+   ],
+   [
+    "ataque1_facada_gpt",
+    3
+   ],
+   [
+    "ataque1_facada_gpt",
+    4
+   ]
+  ],
+  "fps": 13.33,
+  "repetir": false,
+  "chao": "fixo"
+ },
+ "aereo": {
+  "quadros": [
+   [
+    "aereo_l",
+    1
+   ],
+   [
+    "aereo_l",
+    2
+   ],
+   [
+    "aereo_l",
+    3
+   ]
+  ],
+  "fps": 30,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "2": 17
+  }
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "defesa",
+    1
+   ],
+   [
+    "defesa",
+    2
+   ],
+   [
+    "defesa",
+    3
+   ]
+  ],
+  "fps": 30,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "dano": {
+  "quadros": [
+   [
+    "dano_l",
+    1
+   ],
+   [
+    "dano_l",
+    2
+   ],
+   [
+    "dano_l",
+    3
+   ],
+   [
+    "dano_l",
+    4
+   ],
+   [
+    "dano_l",
+    5
+   ]
+  ],
+  "fps": 22,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "0": 33
+  }
+ },
+ "caido": {
+  "quadros": [
+   [
+    "caido",
+    1
+   ],
+   [
+    "caido",
+    2
+   ],
+   [
+    "caido",
+    3
+   ],
+   [
+    "caido",
+    4
+   ],
+   [
+    "caido",
+    5
+   ],
+   [
+    "caido",
+    6
+   ],
+   [
+    "caido",
+    7
+   ],
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 13,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "levantando",
+    1
+   ],
+   [
+    "levantando",
+    2
+   ],
+   [
+    "levantando",
+    3
+   ],
+   [
+    "levantando",
+    4
+   ],
+   [
+    "levantando",
+    5
+   ],
+   [
+    "levantando",
+    6
+   ],
+   [
+    "levantando",
+    7
+   ],
+   [
+    "levantando",
+    8
+   ],
+   [
+    "levantando",
+    9
+   ]
+  ],
+  "fps": 26,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "parado": {
+  "quadros": [
+   [
+    "parado",
+    0
+   ],
+   [
+    "parado",
+    1
+   ],
+   [
+    "parado",
+    2
+   ],
+   [
+    "parado",
+    3
+   ],
+   [
+    "parado",
+    4
+   ],
+   [
+    "parado",
+    5
+   ],
+   [
+    "parado",
+    6
+   ],
+   [
+    "parado",
+    7
+   ]
+  ],
+  "fps": 8,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "carregar": {
+  "quadros": [
+   [
+    "carregar_r2_gpt",
+    0
+   ],
+   [
+    "carregar_r2_gpt",
+    5
+   ],
+   [
+    "carregar_r2_gpt",
+    4
+   ],
+   [
+    "carregar_r2_gpt",
+    5
+   ]
+  ],
+  "fps": 4,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "vitoria": {
+  "quadros": [
+   [
+    "vitoria_r3_gpt",
+    0
+   ],
+   [
+    "vitoria_r3_gpt",
+    1
+   ],
+   [
+    "vitoria_r3_gpt",
+    2
+   ],
+   [
+    "vitoria_r3_gpt",
+    3
+   ],
+   [
+    "vitoria_r3_gpt",
+    4
+   ],
+   [
+    "vitoria_r3_gpt",
+    5
+   ]
+  ],
+  "fps": 5,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "2": 150,
+   "3": 200,
+   "4": 200,
+   "5": 600
+  }
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "ataque2_r3_gpt",
+    0
+   ],
+   [
+    "ataque2_r3_gpt",
+    1
+   ],
+   [
+    "ataque2_r3_gpt",
+    2
+   ],
+   [
+    "ataque2_r3_gpt",
+    3
+   ],
+   [
+    "ataque2_r3_gpt",
+    4
+   ],
+   [
+    "ataque2_r3_gpt",
+    5
+   ]
+  ],
+  "fps": 17,
+  "repetir": false,
+  "chao": "por_quadro",
+  "largura": 192
+ },
+ "ataque3": {
+  "quadros": [
+   [
+    "ataque3_l",
+    3
+   ],
+   [
+    "ataque3_l",
+    4
+   ],
+   [
+    "ataque3_l",
+    5
+   ],
+   [
+    "ataque3_l",
+    6
+   ],
+   [
+    "ataque3_l",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "gokakyu": {
+  "quadros": [
+   [
+    "gokakyu_r2_gpt",
+    0
+   ],
+   [
+    "gokakyu_r2_gpt",
+    1
+   ],
+   [
+    "gokakyu_r2_gpt",
+    2
+   ],
+   [
+    "gokakyu_r2_gpt",
+    3
+   ],
+   [
+    "gokakyu_r2_gpt",
+    4
+   ],
+   [
+    "gokakyu_r2_gpt",
+    5
+   ],
+   [
+    "gokakyu_r2_gpt",
+    6
+   ],
+   [
+    "gokakyu_r2_gpt",
+    7
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "6": 133
+  }
+ },
+ "hosenka": {
+  "quadros": [
+   [
+    "hosenka_l",
+    1
+   ],
+   [
+    "hosenka_l",
+    2
+   ],
+   [
+    "hosenka_l",
+    3
+   ],
+   [
+    "hosenka_l",
+    4
+   ],
+   [
+    "hosenka_l",
+    5
+   ],
+   [
+    "hosenka_l",
+    6
+   ],
+   [
+    "hosenka_l",
+    7
+   ],
+   [
+    "hosenka_l",
+    8
+   ],
+   [
+    "hosenka_l",
+    9
+   ],
+   [
+    "hosenka_l",
+    10
+   ],
+   [
+    "hosenka_l",
+    11
+   ],
+   [
+    "hosenka_l",
+    12
+   ]
+  ],
+  "fps": 15,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "contra_corvos": {
+  "quadros": [
+   [
+    "contra_corvos_r2_gpt",
+    0
+   ],
+   [
+    "contra_corvos_r2_gpt",
+    1
+   ],
+   [
+    "contra_corvos_r2_gpt",
+    2
+   ],
+   [
+    "contra_corvos_r2_gpt",
+    3
+   ],
+   [
+    "contra_corvos_r2_gpt",
+    4
+   ],
+   [
+    "contra_corvos_r2_gpt",
+    5
+   ]
+  ],
+  "fps": 6,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "combo_uchiha": {
+  "quadros": [
+   [
+    "combo_uchiha_r3_gpt",
+    0
+   ],
+   [
+    "combo_uchiha_r3_gpt",
+    1
+   ],
+   [
+    "combo_uchiha_r3_gpt",
+    2
+   ],
+   [
+    "combo_uchiha_r3_gpt",
+    3
+   ],
+   [
+    "combo_uchiha_r3_gpt",
+    4
+   ],
+   [
+    "combo_uchiha_r3_gpt",
+    5
+   ],
+   [
+    "combo_uchiha_r3_gpt",
+    6
+   ],
+   [
+    "combo_uchiha_r3_gpt",
+    7
+   ]
+  ],
+  "fps": 7.33,
+  "repetir": false,
+  "chao": "por_quadro",
+  "largura": 224
+ },
+ "chuva_shurikens": {
+  "quadros": [
+   [
+    "chuva_shurikens_l",
+    1
+   ],
+   [
+    "chuva_shurikens_l",
+    2
+   ],
+   [
+    "chuva_shurikens_l",
+    3
+   ],
+   [
+    "chuva_shurikens_l",
+    7
+   ],
+   [
+    "chuva_shurikens_l",
+    8
+   ],
+   [
+    "chuva_shurikens_l",
+    9
+   ],
+   [
+    "chuva_shurikens_l",
+    10
+   ],
+   [
+    "chuva_shurikens_l",
+    11
+   ],
+   [
+    "chuva_shurikens_l",
+    12
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "genjutsu_corvos": {
+  "quadros": [
+   [
+    "genjutsu_corvos",
+    1
+   ],
+   [
+    "genjutsu_corvos",
+    2
+   ],
+   [
+    "genjutsu_corvos",
+    3
+   ],
+   [
+    "genjutsu_corvos",
+    4
+   ],
+   [
+    "genjutsu_corvos",
+    5
+   ],
+   [
+    "genjutsu_corvos",
+    6
+   ],
+   [
+    "genjutsu_corvos",
+    7
+   ],
+   [
+    "genjutsu_corvos",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "karasu_bunshin": {
+  "quadros": [
+   [
+    "karasu_bunshin_r2_gpt",
+    0
+   ],
+   [
+    "karasu_bunshin_r2_gpt",
+    1
+   ],
+   [
+    "karasu_bunshin_r2_gpt",
+    2
+   ],
+   [
+    "karasu_bunshin_r2_gpt",
+    3
+   ],
+   [
+    "karasu_bunshin_r2_gpt",
+    4
+   ],
+   [
+    "karasu_bunshin_r2_gpt",
+    5
+   ]
+  ],
+  "fps": 7.33,
+  "repetir": false,
+  "chao": "por_quadro",
+  "largura": 224
+ },
+ "amaterasu": {
+  "quadros": [
+   [
+    "amaterasu_r2_gpt",
+    0
+   ],
+   [
+    "amaterasu_r2_gpt",
+    1
+   ],
+   [
+    "amaterasu_r2_gpt",
+    2
+   ],
+   [
+    "amaterasu_r2_gpt",
+    3
+   ],
+   [
+    "amaterasu_r2_gpt",
+    4
+   ],
+   [
+    "amaterasu_r2_gpt",
+    5
+   ],
+   [
+    "amaterasu_r2_gpt",
+    6
+   ],
+   [
+    "amaterasu_r2_gpt",
+    7
+   ]
+  ],
+  "fps": 5.33,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "5": 100
+  }
+ },
+ "tsukuyomi": {
+  "quadros": [
+   [
+    "tsukuyomi_r2_gpt",
+    0
+   ],
+   [
+    "tsukuyomi_r2_gpt",
+    1
+   ],
+   [
+    "tsukuyomi_r2_gpt",
+    2
+   ],
+   [
+    "tsukuyomi_r2_gpt",
+    3
+   ],
+   [
+    "tsukuyomi_r2_gpt",
+    4
+   ],
+   [
+    "tsukuyomi_r2_gpt",
+    5
+   ]
+  ],
+  "fps": 6.67,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "corrida_ataque": {
+  "quadros": [
+   [
+    "corrida_gpt",
+    0
+   ],
+   [
+    "corrida_gpt",
+    1
+   ],
+   [
+    "corrida_gpt",
+    2
+   ],
+   [
+    "corrida_gpt",
+    3
+   ],
+   [
+    "corrida_gpt",
+    4
+   ],
+   [
+    "corrida_gpt",
+    5
+   ]
+  ],
+  "fps": 13,
+  "repetir": false,
+  "chao": "por_quadro",
+  "largura": 192
+ },
+ "bote": {
+  "quadros": [
+   [
+    "bote_r2_gpt",
+    0
+   ],
+   [
+    "bote_r2_gpt",
+    1
+   ],
+   [
+    "bote_r2_gpt",
+    2
+   ],
+   [
+    "bote_r2_gpt",
+    3
+   ],
+   [
+    "bote_r2_gpt",
+    4
+   ],
+   [
+    "bote_r2_gpt",
+    5
+   ]
+  ],
+  "fps": 10.67,
+  "repetir": false,
+  "chao": "por_quadro",
+  "largura": 192
+ },
+ "giro_baixo": {
+  "quadros": [
+   [
+    "giro_gpt",
+    0
+   ],
+   [
+    "giro_gpt",
+    1
+   ],
+   [
+    "giro_gpt",
+    2
+   ],
+   [
+    "giro_gpt",
+    3
+   ],
+   [
+    "giro_gpt",
+    4
+   ],
+   [
+    "giro_gpt",
+    5
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro",
+  "largura": 192
+ },
+ "chute_forte": {
+  "quadros": [
+   [
+    "chute_gpt",
+    0
+   ],
+   [
+    "chute_gpt",
+    1
+   ],
+   [
+    "chute_gpt",
+    2
+   ],
+   [
+    "chute_gpt",
+    3
+   ],
+   [
+    "chute_gpt",
+    4
+   ],
+   [
+    "chute_gpt",
+    5
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro",
+  "largura": 192
+ },
+ "revoada": {
+  "quadros": [
+   [
+    "revoada_gpt",
+    1
+   ],
+   [
+    "revoada_gpt",
+    2
+   ],
+   [
+    "revoada_gpt",
+    3
+   ],
+   [
+    "revoada_gpt",
+    4
+   ],
+   [
+    "revoada_gpt",
+    5
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "jutsu": {
+  "quadros": [
+   [
+    "gokakyu_r2_gpt",
+    0
+   ],
+   [
+    "gokakyu_r2_gpt",
+    1
+   ],
+   [
+    "gokakyu_r2_gpt",
+    2
+   ],
+   [
+    "gokakyu_r2_gpt",
+    3
+   ],
+   [
+    "gokakyu_r2_gpt",
+    4
+   ],
+   [
+    "gokakyu_r2_gpt",
+    5
+   ],
+   [
+    "gokakyu_r2_gpt",
+    6
+   ],
+   [
+    "gokakyu_r2_gpt",
+    7
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "6": 133
+  }
+ },
+ "especial": {
+  "quadros": [
+   [
+    "contra_corvos_r2_gpt",
+    0
+   ],
+   [
+    "contra_corvos_r2_gpt",
+    1
+   ],
+   [
+    "contra_corvos_r2_gpt",
+    2
+   ],
+   [
+    "contra_corvos_r2_gpt",
+    3
+   ],
+   [
+    "contra_corvos_r2_gpt",
+    4
+   ],
+   [
+    "contra_corvos_r2_gpt",
+    5
+   ]
+  ],
+  "fps": 6,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "contra_corvos_golpe": {
+  "quadros": [
+   [
+    "ataque2_r3_gpt",
+    0
+   ],
+   [
+    "ataque2_r3_gpt",
+    1
+   ],
+   [
+    "ataque2_r3_gpt",
+    2
+   ],
+   [
+    "ataque2_r3_gpt",
+    3
+   ],
+   [
+    "ataque2_r3_gpt",
+    4
+   ],
+   [
+    "ataque2_r3_gpt",
+    5
+   ]
+  ],
+  "fps": 11.33,
+  "repetir": false,
+  "chao": "por_quadro",
+  "largura": 192
+ },
+ "ko": {
+  "quadros": [
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 1,
+  "repetir": false,
+  "chao": "por_quadro"
+ }
+}

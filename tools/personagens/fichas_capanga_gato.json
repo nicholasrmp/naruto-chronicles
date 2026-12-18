@@ -1,0 +1,14 @@
+{
+ "parado": "guarda de espadachim em 3/4, base baixa, katana nas duas mãos apontando à frente (laço de respiração)",
+ "andar": "anda para a direita mantendo a katana à frente (laço)",
+ "ataque1": "estocada: ergue a katana atrás, avança o pé da frente e estoca reto à frente na altura do peito (de perfil), segura e volta à guarda",
+ "ataque2": "corte de cima: ergue a katana sobre o ombro direito e corta na diagonal até a cintura à frente, segura, volta à guarda (derruba)",
+ "defesa": "bloqueio com a katana erguida na diagonal, rosto à vista (pose segurada)",
+ "dano": "leva um golpe: cabeça e tronco vão para trás, cambaleia e começa a se recompor",
+ "caido": "é derrubado: voa para trás e cai de costas no chão, a katana cai ao lado",
+ "ko": "deitado de costas no chão, desacordado",
+ "levantando": "senta, pega a katana, fica de joelho, ergue-se e volta à guarda",
+ "pulo": "no ar: sobe, encolhe os joelhos e estica as pernas para pousar (a altura vem do jogo)",
+ "pouso": "toca o chão agachado (1 quadro) antes de voltar à guarda",
+ "jutsu": "investida: corre agachado com a katana apontada à frente e termina num afundo fundo com a lâmina estendida (o deslocamento vem do jogo), volta à guarda (derruba)"
+}

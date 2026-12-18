@@ -1,0 +1,2406 @@
+{
+  "id": "kabuto",
+  "_nota": "Frente 4 (2026-12-14): Kabuto jogável (DESIGN_v0.2 §4.20). Tempos medidos nas tiras (nota kabuto_arte_para_frente4.md); Shōsen, Bisturi na mão e a passiva em src/combat/TecnicasKabuto.js; `maos` medida automaticamente nas tiras (frente da silhueta).",
+  "atributos": {
+    "vida": 960,
+    "ataque": 104,
+    "defesa": 20,
+    "velocidade": 112,
+    "chakra": 130,
+    "regenChakra": 5
+  },
+  "passiva": {
+    "nome": "Regeneração Médica",
+    "regenRecente": {
+      "fracao": 0.4,
+      "teto": 0.12,
+      "espera": 4,
+      "porSeg": 0.03
+    }
+  },
+  "maos": {
+    "_nota": "v3, 2026-12-14 (Frente 1, marcado à mão quadro a quadro): mão que golpeia / da frente.",
+    "_ombro": [
+      18,
+      68
+    ],
+    "parado": [
+      [
+        11,
+        67
+      ],
+      [
+        11,
+        67
+      ],
+      [
+        11,
+        67
+      ],
+      [
+        11,
+        67
+      ]
+    ],
+    "andar": [
+      [
+        13,
+        64
+      ],
+      [
+        13,
+        64
+      ],
+      [
+        10,
+        64
+      ],
+      [
+        12,
+        64
+      ],
+      [
+        12,
+        66
+      ],
+      [
+        12,
+        66
+      ],
+      [
+        10,
+        66
+      ],
+      [
+        12,
+        66
+      ]
+    ],
+    "correr": [
+      [
+        -28,
+        57
+      ],
+      [
+        -28,
+        57
+      ],
+      [
+        -28,
+        54
+      ],
+      [
+        -28,
+        54
+      ],
+      [
+        -28,
+        54
+      ],
+      [
+        -28,
+        52
+      ],
+      [
+        -28,
+        52
+      ]
+    ],
+    "pulo": [
+      [
+        18,
+        53
+      ],
+      [
+        22,
+        43
+      ],
+      [
+        23,
+        43
+      ],
+      [
+        22,
+        43
+      ],
+      [
+        22,
+        43
+      ]
+    ],
+    "pouso": [
+      [
+        25,
+        41
+      ]
+    ],
+    "aereo": [
+      [
+        38,
+        17
+      ],
+      [
+        38,
+        16
+      ],
+      [
+        38,
+        16
+      ],
+      [
+        32,
+        28
+      ],
+      [
+        17,
+        52
+      ]
+    ],
+    "ataque1": [
+      [
+        10,
+        66
+      ],
+      [
+        48,
+        65
+      ],
+      [
+        47,
+        64
+      ],
+      [
+        45,
+        68
+      ],
+      [
+        22,
+        70
+      ],
+      [
+        12,
+        66
+      ]
+    ],
+    "ataque2": [
+      [
+        17,
+        65
+      ],
+      [
+        45,
+        69
+      ],
+      [
+        47,
+        69
+      ],
+      [
+        -48,
+        69
+      ],
+      [
+        -47,
+        69
+      ],
+      [
+        -33,
+        60
+      ]
+    ],
+    "ataque3": [
+      [
+        3,
+        50
+      ],
+      [
+        2,
+        51
+      ],
+      [
+        52,
+        60
+      ],
+      [
+        49,
+        60
+      ],
+      [
+        49,
+        59
+      ],
+      [
+        40,
+        68
+      ],
+      [
+        23,
+        68
+      ]
+    ],
+    "corrida_ataque": [
+      [
+        33,
+        47
+      ],
+      [
+        42,
+        42
+      ],
+      [
+        47,
+        20
+      ],
+      [
+        45,
+        55
+      ],
+      [
+        30,
+        65
+      ],
+      [
+        17,
+        65
+      ],
+      [
+        13,
+        68
+      ]
+    ],
+    "jutsu": [
+      [
+        12,
+        66
+      ],
+      [
+        7,
+        68
+      ],
+      [
+        12,
+        65
+      ],
+      [
+        8,
+        65
+      ],
+      [
+        8,
+        65
+      ],
+      [
+        17,
+        63
+      ],
+      [
+        35,
+        63
+      ],
+      [
+        37,
+        61
+      ]
+    ],
+    "defesa": [
+      [
+        25,
+        79
+      ]
+    ],
+    "dano": [
+      [
+        -8,
+        61
+      ]
+    ],
+    "caido": [
+      [
+        -30,
+        20
+      ],
+      [
+        -16,
+        33
+      ],
+      [
+        -36,
+        47
+      ],
+      [
+        -44,
+        47
+      ],
+      [
+        -18,
+        31
+      ],
+      [
+        -4,
+        23
+      ],
+      [
+        -2,
+        21
+      ]
+    ],
+    "levantando": [
+      [
+        12,
+        6
+      ],
+      [
+        28,
+        8
+      ],
+      [
+        30,
+        8
+      ],
+      [
+        30,
+        8
+      ],
+      [
+        28,
+        10
+      ],
+      [
+        24,
+        20
+      ],
+      [
+        16,
+        42
+      ],
+      [
+        10,
+        68
+      ]
+    ],
+    "ko": [
+      [
+        0,
+        10
+      ]
+    ],
+    "carregar": [
+      [
+        16,
+        67
+      ],
+      [
+        16,
+        67
+      ],
+      [
+        16,
+        67
+      ],
+      [
+        16,
+        67
+      ],
+      [
+        16,
+        67
+      ],
+      [
+        16,
+        67
+      ]
+    ],
+    "vitoria": [
+      [
+        20,
+        55
+      ],
+      [
+        15,
+        70
+      ],
+      [
+        12,
+        80
+      ],
+      [
+        12,
+        80
+      ],
+      [
+        12,
+        80
+      ],
+      [
+        12,
+        80
+      ],
+      [
+        12,
+        80
+      ]
+    ],
+    "cortes_bisturi": [
+      [
+        27,
+        70
+      ],
+      [
+        47,
+        68
+      ],
+      [
+        47,
+        65
+      ],
+      [
+        47,
+        65
+      ],
+      [
+        40,
+        62
+      ],
+      [
+        15,
+        65
+      ]
+    ],
+    "corte_cirurgico": [
+      [
+        13,
+        40
+      ],
+      [
+        13,
+        41
+      ],
+      [
+        37,
+        55
+      ],
+      [
+        38,
+        51
+      ],
+      [
+        38,
+        51
+      ],
+      [
+        45,
+        86
+      ],
+      [
+        45,
+        87
+      ],
+      [
+        47,
+        28
+      ],
+      [
+        45,
+        28
+      ],
+      [
+        32,
+        42
+      ]
+    ],
+    "combo_cirurgico": [
+      [
+        13,
+        61
+      ],
+      [
+        48,
+        63
+      ],
+      [
+        45,
+        61
+      ],
+      [
+        -48,
+        68
+      ],
+      [
+        -47,
+        68
+      ],
+      [
+        -45,
+        81
+      ],
+      [
+        27,
+        28
+      ],
+      [
+        12,
+        32
+      ],
+      [
+        48,
+        60
+      ],
+      [
+        48,
+        58
+      ],
+      [
+        48,
+        60
+      ],
+      [
+        47,
+        60
+      ],
+      [
+        13,
+        68
+      ]
+    ],
+    "corte_ascendente": [
+      [
+        28,
+        20
+      ],
+      [
+        28,
+        8
+      ],
+      [
+        28,
+        8
+      ],
+      [
+        27,
+        8
+      ],
+      [
+        22,
+        88
+      ],
+      [
+        10,
+        95
+      ],
+      [
+        10,
+        91
+      ],
+      [
+        10,
+        91
+      ],
+      [
+        26,
+        48
+      ],
+      [
+        9,
+        62
+      ],
+      [
+        12,
+        63
+      ]
+    ],
+    "deslocamento": [
+      [
+        26,
+        40
+      ],
+      [
+        30,
+        40
+      ],
+      [
+        -30,
+        41
+      ],
+      [
+        -32,
+        40
+      ],
+      [
+        -32,
+        40
+      ],
+      [
+        30,
+        40
+      ],
+      [
+        24,
+        55
+      ],
+      [
+        12,
+        69
+      ]
+    ],
+    "shosen": [
+      [
+        10,
+        66
+      ],
+      [
+        6,
+        64
+      ],
+      [
+        6,
+        64
+      ],
+      [
+        6,
+        64
+      ],
+      [
+        6,
+        64
+      ],
+      [
+        6,
+        64
+      ],
+      [
+        6,
+        64
+      ],
+      [
+        6,
+        64
+      ]
+    ],
+    "nehan_shoja": [
+      [
+        12,
+        69
+      ],
+      [
+        12,
+        69
+      ],
+      [
+        12,
+        69
+      ],
+      [
+        12,
+        69
+      ],
+      [
+        12,
+        69
+      ],
+      [
+        12,
+        69
+      ],
+      [
+        12,
+        69
+      ],
+      [
+        12,
+        69
+      ]
+    ],
+    "ranshinsho": [
+      [
+        12,
+        69
+      ],
+      [
+        11,
+        68
+      ],
+      [
+        12,
+        68
+      ],
+      [
+        11,
+        68
+      ],
+      [
+        11,
+        68
+      ],
+      [
+        31,
+        61
+      ],
+      [
+        56,
+        52
+      ],
+      [
+        43,
+        46
+      ],
+      [
+        20,
+        55
+      ],
+      [
+        50,
+        65
+      ],
+      [
+        30,
+        56
+      ],
+      [
+        20,
+        55
+      ],
+      [
+        50,
+        65
+      ],
+      [
+        30,
+        56
+      ],
+      [
+        20,
+        55
+      ],
+      [
+        50,
+        65
+      ],
+      [
+        57,
+        62
+      ],
+      [
+        50,
+        65
+      ],
+      [
+        11,
+        60
+      ]
+    ],
+    "ruptura_muscular": [
+      [
+        17,
+        34
+      ],
+      [
+        48,
+        22
+      ],
+      [
+        65,
+        25
+      ],
+      [
+        65,
+        25
+      ],
+      [
+        64,
+        25
+      ],
+      [
+        64,
+        25
+      ],
+      [
+        63,
+        25
+      ],
+      [
+        17,
+        42
+      ],
+      [
+        34,
+        62
+      ]
+    ],
+    "bisturi_c1": [
+      [
+        5,
+        55
+      ],
+      [
+        1,
+        55
+      ],
+      [
+        61,
+        62
+      ],
+      [
+        61,
+        62
+      ],
+      [
+        61,
+        62
+      ],
+      [
+        33,
+        71
+      ],
+      [
+        18,
+        38
+      ]
+    ],
+    "bisturi_c2": [
+      [
+        17,
+        52
+      ],
+      [
+        27,
+        48
+      ],
+      [
+        49,
+        38
+      ],
+      [
+        45,
+        39
+      ],
+      [
+        39,
+        40
+      ],
+      [
+        29,
+        40
+      ]
+    ],
+    "bisturi_c3": [
+      [
+        27,
+        76
+      ],
+      [
+        17,
+        112
+      ],
+      [
+        18,
+        100
+      ],
+      [
+        20,
+        68
+      ],
+      [
+        17,
+        72
+      ]
+    ],
+    "bisturi_c4": [
+      [
+        28,
+        48
+      ],
+      [
+        17,
+        55
+      ],
+      [
+        -76,
+        61
+      ],
+      [
+        -76,
+        61
+      ],
+      [
+        30,
+        81
+      ],
+      [
+        21,
+        76
+      ]
+    ],
+    "bisturi_c5": [
+      [
+        49,
+        62
+      ],
+      [
+        69,
+        66
+      ],
+      [
+        69,
+        64
+      ],
+      [
+        69,
+        66
+      ],
+      [
+        69,
+        66
+      ],
+      [
+        69,
+        64
+      ],
+      [
+        47,
+        58
+      ]
+    ]
+  },
+  "golpes": {
+    "ataque1": {
+      "nome": "Palma",
+      "anim": "ataque1",
+      "inicio": 3,
+      "ativo": 9,
+      "recuperacao": 9,
+      "dano": 22,
+      "empurrao": 3,
+      "caixa": {
+        "x": 10,
+        "largura": 40,
+        "profundidade": 20
+      },
+      "proximo": "ataque2"
+    },
+    "ataque2": {
+      "nome": "Estocada da mão",
+      "anim": "ataque2",
+      "inicio": 3,
+      "ativo": 9,
+      "recuperacao": 9,
+      "dano": 25,
+      "empurrao": 4,
+      "caixa": {
+        "x": 10,
+        "largura": 42,
+        "profundidade": 20
+      },
+      "proximo": "ataque3"
+    },
+    "ataque3": {
+      "nome": "Estocada longa",
+      "anim": "ataque3",
+      "inicio": 7,
+      "ativo": 12,
+      "recuperacao": 11,
+      "dano": 36,
+      "empurrao": 34,
+      "derruba": true,
+      "pausa": 5,
+      "tremor": 0.006,
+      "caixa": {
+        "x": 12,
+        "largura": 56,
+        "profundidade": 20,
+        "alturaMax": 80
+      }
+    },
+    "corrida": {
+      "nome": "Investida da mão",
+      "anim": "corrida_ataque",
+      "inicio": 7,
+      "ativo": 12,
+      "recuperacao": 10,
+      "dano": 38,
+      "avanco": 24,
+      "derruba": true,
+      "empurrao": 30,
+      "pausa": 5,
+      "caixa": {
+        "x": 10,
+        "largura": 48,
+        "profundidade": 20
+      }
+    },
+    "aereo": {
+      "nome": "Corte aéreo",
+      "anim": "aereo",
+      "inicio": 4,
+      "ativo": 13,
+      "recuperacao": 8,
+      "dano": 32,
+      "derruba": true,
+      "fxAcerto": "corte",
+      "caixa": {
+        "x": 6,
+        "largura": 46,
+        "profundidade": 20,
+        "alturaMax": 80
+      }
+    },
+    "especial": {
+      "nome": "Corte Cirúrgico",
+      "anim": "corte_cirurgico",
+      "inicio": 24,
+      "ativo": 8,
+      "recuperacao": 19,
+      "dano": 52,
+      "custoChakra": 10,
+      "cooldown": 4,
+      "corte": true,
+      "empurrao": 16,
+      "pausa": 7,
+      "tremor": 0.008,
+      "fxAcerto": "kabuto_corte_x",
+      "status": [
+        {
+          "tipo": "fragilizado",
+          "duracao": 6
+        }
+      ],
+      "caixa": {
+        "x": 4,
+        "largura": 50,
+        "profundidade": 22,
+        "alturaMax": 90
+      },
+      "deslizeInicial": {
+        "de": 8,
+        "ate": 24,
+        "distancia": 40,
+        "parar": 26
+      }
+    },
+    "jutsu": {
+      "nome": "Cortes de Bisturi",
+      "anim": "cortes_bisturi",
+      "inicio": 3,
+      "ativo": 12,
+      "recuperacao": 13,
+      "dano": 28,
+      "custoChakra": 8,
+      "cooldown": 1.5,
+      "corte": true,
+      "acertos": 2,
+      "temposAcerto": [
+        3,
+        14
+      ],
+      "parcial": {
+        "dano": 20
+      },
+      "empurraoParcial": 3,
+      "empurrao": 14,
+      "pausa": 5,
+      "fxAcerto": "kabuto_corte",
+      "caixa": {
+        "x": 8,
+        "largura": 48,
+        "profundidade": 20,
+        "alturaMax": 80
+      },
+      "avanco": 10
+    },
+    "sequencia": {
+      "nome": "Combo Cirúrgico",
+      "anim": "combo_cirurgico",
+      "inicio": 3,
+      "ativo": 37,
+      "recuperacao": 20,
+      "dano": 48,
+      "custoChakra": 15,
+      "cooldown": 3,
+      "corte": true,
+      "acertos": 4,
+      "temposAcerto": [
+        3,
+        13,
+        26,
+        39
+      ],
+      "parcial": {
+        "dano": 16
+      },
+      "empurraoParcial": 2,
+      "derruba": true,
+      "empurrao": 38,
+      "avanco": 24,
+      "pausa": 7,
+      "tremor": 0.01,
+      "ganhoChakra": 0,
+      "fxAcerto": "kabuto_corte",
+      "fxGolpe": [
+        {
+          "chave": "fx:kabuto_corte_x",
+          "quando": "acerto",
+          "acerto": 4,
+          "noAlvo": true,
+          "x": 0,
+          "y": 42
+        }
+      ],
+      "caixa": {
+        "x": -10,
+        "largura": 62,
+        "profundidade": 20,
+        "alturaMax": 90
+      }
+    },
+    "sequencia_cima": {
+      "nome": "Corte Ascendente",
+      "anim": "corte_ascendente",
+      "inicio": 21,
+      "ativo": 14,
+      "recuperacao": 20,
+      "dano": 54,
+      "custoChakra": 15,
+      "cooldown": 3,
+      "corte": true,
+      "derruba": true,
+      "lanca": 340,
+      "empurrao": 16,
+      "pausa": 7,
+      "tremor": 0.01,
+      "ganhoChakra": 0,
+      "fxAcerto": "kabuto_corte",
+      "fxGolpe": [
+        {
+          "chave": "fx:kabuto_corte_subida_mao",
+          "quadro": 19,
+          "x": 19,
+          "y": 0,
+          "chao": true
+        }
+      ],
+      "caixa": {
+        "x": 0,
+        "largura": 48,
+        "profundidade": 22,
+        "alturaMax": 120
+      }
+    },
+    "sequencia_baixo": {
+      "nome": "Ruptura Muscular",
+      "anim": "ruptura_muscular",
+      "inicio": 9,
+      "ativo": 22,
+      "recuperacao": 22,
+      "dano": 42,
+      "custoChakra": 15,
+      "cooldown": 4,
+      "corte": true,
+      "empurrao": 10,
+      "pausa": 7,
+      "tremor": 0.008,
+      "ganhoChakra": 0,
+      "fxAcerto": "kabuto_ruptura",
+      "status": [
+        {
+          "tipo": "lentidao",
+          "duracao": 5
+        }
+      ],
+      "caixa": {
+        "x": 8,
+        "largura": 64,
+        "profundidade": 20,
+        "alturaMax": 50
+      }
+    },
+    "sequencia_pulo": {
+      "nome": "Deslocamento Médico",
+      "anim": "deslocamento",
+      "inicio": 19,
+      "ativo": 8,
+      "recuperacao": 3,
+      "dano": 0,
+      "custoChakra": 10,
+      "cooldown": 2,
+      "ganhoChakra": 0,
+      "naoCopiavel": true,
+      "caixa": null,
+      "invencivelAte": 28,
+      "deslizeInicial": {
+        "de": 19,
+        "ate": 27,
+        "distancia": 130,
+        "parar": -60
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:poeira",
+          "quadro": 19,
+          "x": -8,
+          "y": 0,
+          "chao": true
+        }
+      ]
+    },
+    "sequencia_cima_pulo": {
+      "nome": "Shōsen no Jutsu",
+      "anim": "shosen",
+      "inicio": 38,
+      "ativo": 31,
+      "recuperacao": 15,
+      "dano": 0,
+      "custoChakra": 25,
+      "cooldown": 12,
+      "tipoDano": "jutsu",
+      "ganhoChakra": 0,
+      "naoCopiavel": true,
+      "caixa": null,
+      "shosen": {
+        "cura": 0.12,
+        "raio": 130
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:kabuto_shosen",
+          "quadro": 8,
+          "naMao": true,
+          "segue": true,
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "sequencia_baixo_pulo": {
+      "nome": "Nehan Shōja no Jutsu",
+      "anim": "nehan_shoja",
+      "inicio": 30,
+      "ativo": 32,
+      "recuperacao": 22,
+      "dano": 0,
+      "custoChakra": 30,
+      "cooldown": 14,
+      "tipoDano": "jutsu",
+      "ganhoChakra": 0,
+      "naoCopiavel": true,
+      "soStatus": true,
+      "status": [
+        {
+          "tipo": "sono",
+          "duracao": 3
+        }
+      ],
+      "contraChefe": {
+        "status": [
+          {
+            "tipo": "lentidao",
+            "duracao": 3
+          }
+        ]
+      },
+      "caixa": {
+        "x": -150,
+        "largura": 300,
+        "profundidade": 70,
+        "alturaMax": 140
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:kabuto_penas",
+          "quando": "acerto",
+          "cadaAcerto": true,
+          "noAlvo": true,
+          "chao": true,
+          "x": 0,
+          "y": 66,
+          "segura": "tudo",
+          "enquantoStatus": "sono",
+          "fecha": false
+        }
+      ]
+    }
+  },
+  "amplificacoes": {
+    "bisturi": {
+      "nome": "Bisturi de Chakra",
+      "passos": [],
+      "comando": "{defesa}+{chakra}",
+      "custoChakra": 15,
+      "duracao": 30,
+      "cooldown": 10,
+      "marcas": [
+        "bisturi"
+      ],
+      "fx": null,
+      "labaredas": false,
+      "cor": "#5ad8ff",
+      "buffs": {
+        "danoBasico": 1.25,
+        "danoCorte": 1.2,
+        "penetracao": 0.15,
+        "velAtaque": 1.15
+      },
+      "bisturiMao": {
+        "chave": "fx:kabuto_bisturi",
+        "origemX": 0.37,
+        "desdeQuadro": 5
+      },
+      "fxAcertoBasicos": "kabuto_corte",
+      "animEntrada": "jutsu",
+      "quadrosEntrada": 46,
+      "golpes": {
+        "ataque1": {
+          "nome": "Bisturi: estocada",
+          "anim": "bisturi_c1",
+          "inicio": 15,
+          "ativo": 7,
+          "recuperacao": 8,
+          "dano": 22,
+          "empurrao": 3,
+          "caixa": {
+            "x": 8,
+            "largura": 58,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:kabuto_corte_x",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 0.8
+            }
+          ],
+          "proximo": "ataque2"
+        },
+        "ataque2": {
+          "nome": "Bisturi: rasteira",
+          "anim": "bisturi_c2",
+          "inicio": 8,
+          "ativo": 7,
+          "recuperacao": 12,
+          "dano": 22,
+          "empurrao": 4,
+          "caixa": {
+            "x": 4,
+            "largura": 58,
+            "profundidade": 18,
+            "alturaMax": 40
+          },
+          "proximo": "ataque3"
+        },
+        "ataque3": {
+          "nome": "Bisturi: mão subindo",
+          "anim": "bisturi_c3",
+          "inicio": 4,
+          "ativo": 9,
+          "recuperacao": 13,
+          "dano": 24,
+          "empurrao": 2,
+          "atordoamento": 30,
+          "caixa": {
+            "x": 6,
+            "largura": 50,
+            "profundidade": 16,
+            "alturaMax": 110
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:kabuto_corte_x",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 0.9
+            }
+          ],
+          "proximo": "ataque4"
+        },
+        "ataque4": {
+          "nome": "Bisturi: revés girando",
+          "anim": "bisturi_c4",
+          "inicio": 11,
+          "ativo": 8,
+          "recuperacao": 7,
+          "dano": 24,
+          "empurrao": 5,
+          "caixa": {
+            "x": -40,
+            "largura": 96,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:kabuto_corte_x",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 0.8
+            }
+          ],
+          "proximo": "ataque5"
+        },
+        "ataque5": {
+          "nome": "Bisturi: estocada dupla",
+          "anim": "bisturi_c5",
+          "inicio": 9,
+          "ativo": 14,
+          "recuperacao": 12,
+          "dano": 26,
+          "acertos": 2,
+          "intervaloAcerto": 4,
+          "derruba": true,
+          "empurrao": 44,
+          "pausa": 9,
+          "tremor": 0.014,
+          "caixa": {
+            "x": 8,
+            "largura": 62,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:kabuto_corte_x",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 1.0,
+              "cadaAcerto": true
+            }
+          ]
+        }
+      }
+    }
+  },
+  "secretos": {
+    "ranshinsho": {
+      "nome": "Ranshinshō no Jutsu",
+      "passos": [
+        "frente",
+        "tras",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {frente}, {tras}, {jutsu}",
+      "secreto": true,
+      "tipo": "golpe",
+      "custoChakra": 50,
+      "cooldown": 90,
+      "golpe": "ranshinsho",
+      "golpes": {
+        "ranshinsho": {
+          "nome": "Ranshinshō no Jutsu",
+          "anim": "ranshinsho",
+          "inicio": 76,
+          "ativo": 45,
+          "recuperacao": 76,
+          "dano": 150,
+          "tipoDano": "jutsu",
+          "ganhoChakra": 0,
+          "naoCopiavel": true,
+          "superarmadura": true,
+          "invencivelAte": 76,
+          "deslizeInicial": {
+            "de": 63,
+            "ate": 76,
+            "distancia": 120,
+            "parar": 26
+          },
+          "acertos": 9,
+          "temposAcerto": [
+            76,
+            81,
+            85,
+            93,
+            97,
+            101,
+            109,
+            113,
+            118
+          ],
+          "parcial": {
+            "dano": 12,
+            "status": []
+          },
+          "empurraoParcial": 2,
+          "empurrao": 10,
+          "pausa": 14,
+          "tremor": 0.024,
+          "fxAcerto": "kabuto_corte",
+          "status": [
+            {
+              "tipo": "distracao",
+              "duracao": 2.5
+            }
+          ],
+          "caixa": {
+            "x": 4,
+            "largura": 56,
+            "profundidade": 22,
+            "alturaMax": 100
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:kabuto_ranshinsho_mao",
+              "quadro": 13,
+              "naMao": true,
+              "segue": true,
+              "segura": "tudo",
+              "soltaEm": 118,
+              "fecha": false
+            },
+            {
+              "chave": "fx:kabuto_corte_x",
+              "quando": "acerto",
+              "acerto": 3,
+              "noAlvo": true,
+              "x": 0,
+              "y": 42
+            },
+            {
+              "chave": "fx:kabuto_corte_x",
+              "quando": "acerto",
+              "acerto": 6,
+              "noAlvo": true,
+              "x": 0,
+              "y": 42
+            },
+            {
+              "chave": "fx:kabuto_corte_x",
+              "quando": "acerto",
+              "acerto": 8,
+              "noAlvo": true,
+              "x": 0,
+              "y": 42
+            },
+            {
+              "chave": "fx:kabuto_ranshinsho_choque",
+              "quando": "acerto",
+              "acerto": 9,
+              "noAlvo": true,
+              "x": 0,
+              "y": 44
+            },
+            {
+              "chave": "fx:kabuto_ranshinsho_nervos",
+              "quando": "acerto",
+              "acerto": 9,
+              "noAlvo": true,
+              "chao": true,
+              "x": 0,
+              "y": 0,
+              "segura": "tudo",
+              "enquantoStatus": "distracao",
+              "fecha": false
+            }
+          ],
+          "atordoamento": 150
+        }
+      }
+    }
+  },
+  "maos2": {
+    "_nota": "v3, 2026-12-14 (Frente 1): a outra mão (bisturi nas duas mãos).",
+    "parado": [
+      [
+        14,
+        41
+      ],
+      [
+        14,
+        41
+      ],
+      [
+        14,
+        41
+      ],
+      [
+        14,
+        41
+      ]
+    ],
+    "andar": [
+      [
+        11,
+        42
+      ],
+      [
+        10,
+        42
+      ],
+      [
+        12,
+        40
+      ],
+      [
+        17,
+        40
+      ],
+      [
+        23,
+        40
+      ],
+      [
+        23,
+        40
+      ],
+      [
+        20,
+        40
+      ],
+      [
+        15,
+        40
+      ]
+    ],
+    "correr": [
+      [
+        -22,
+        58
+      ],
+      [
+        -22,
+        58
+      ],
+      [
+        -22,
+        55
+      ],
+      [
+        -22,
+        55
+      ],
+      [
+        -22,
+        55
+      ],
+      [
+        -22,
+        53
+      ],
+      [
+        -22,
+        53
+      ]
+    ],
+    "pulo": [
+      [
+        -12,
+        50
+      ],
+      [
+        -20,
+        43
+      ],
+      [
+        -18,
+        43
+      ],
+      [
+        -20,
+        43
+      ],
+      [
+        -20,
+        43
+      ]
+    ],
+    "pouso": [
+      [
+        -10,
+        42
+      ]
+    ],
+    "aereo": [
+      [
+        2,
+        40
+      ],
+      [
+        2,
+        40
+      ],
+      [
+        2,
+        40
+      ],
+      [
+        10,
+        40
+      ],
+      [
+        5,
+        40
+      ]
+    ],
+    "ataque1": [
+      [
+        13,
+        41
+      ],
+      [
+        5,
+        45
+      ],
+      [
+        5,
+        45
+      ],
+      [
+        5,
+        45
+      ],
+      [
+        13,
+        43
+      ],
+      [
+        13,
+        41
+      ]
+    ],
+    "ataque2": [
+      [
+        12,
+        42
+      ],
+      [
+        -8,
+        43
+      ],
+      [
+        -10,
+        43
+      ],
+      [
+        20,
+        43
+      ],
+      [
+        20,
+        43
+      ],
+      [
+        17,
+        42
+      ]
+    ],
+    "ataque3": [
+      [
+        -37,
+        56
+      ],
+      [
+        -42,
+        61
+      ],
+      [
+        -2,
+        48
+      ],
+      [
+        0,
+        48
+      ],
+      [
+        -2,
+        48
+      ],
+      [
+        2,
+        55
+      ],
+      [
+        -2,
+        41
+      ]
+    ],
+    "corrida_ataque": [
+      [
+        -25,
+        45
+      ],
+      [
+        -18,
+        47
+      ],
+      [
+        0,
+        43
+      ],
+      [
+        -5,
+        42
+      ],
+      [
+        -2,
+        47
+      ],
+      [
+        17,
+        42
+      ],
+      [
+        15,
+        42
+      ]
+    ],
+    "jutsu": [
+      [
+        13,
+        41
+      ],
+      [
+        22,
+        55
+      ],
+      [
+        5,
+        61
+      ],
+      [
+        5,
+        60
+      ],
+      [
+        5,
+        60
+      ],
+      [
+        13,
+        60
+      ],
+      [
+        28,
+        61
+      ],
+      [
+        30,
+        60
+      ]
+    ],
+    "defesa": [
+      [
+        22,
+        63
+      ]
+    ],
+    "dano": [
+      [
+        -17,
+        59
+      ]
+    ],
+    "caido": [
+      [
+        -10,
+        15
+      ],
+      [
+        -35,
+        25
+      ],
+      [
+        -24,
+        33
+      ],
+      [
+        -36,
+        35
+      ],
+      [
+        -8,
+        29
+      ],
+      [
+        -12,
+        21
+      ],
+      [
+        -12,
+        21
+      ]
+    ],
+    "levantando": [
+      [
+        6,
+        8
+      ],
+      [
+        20,
+        6
+      ],
+      [
+        22,
+        6
+      ],
+      [
+        22,
+        10
+      ],
+      [
+        22,
+        12
+      ],
+      [
+        16,
+        18
+      ],
+      [
+        6,
+        40
+      ],
+      [
+        12,
+        40
+      ]
+    ],
+    "ko": [
+      [
+        0,
+        10
+      ]
+    ],
+    "carregar": [
+      [
+        14,
+        58
+      ],
+      [
+        14,
+        58
+      ],
+      [
+        14,
+        58
+      ],
+      [
+        14,
+        58
+      ],
+      [
+        14,
+        58
+      ],
+      [
+        14,
+        58
+      ]
+    ],
+    "vitoria": [
+      [
+        -12,
+        45
+      ],
+      [
+        -8,
+        41
+      ],
+      [
+        -15,
+        40
+      ],
+      [
+        -15,
+        40
+      ],
+      [
+        -15,
+        40
+      ],
+      [
+        -15,
+        40
+      ],
+      [
+        -15,
+        40
+      ]
+    ],
+    "cortes_bisturi": [
+      [
+        12,
+        45
+      ],
+      [
+        -3,
+        50
+      ],
+      [
+        -5,
+        48
+      ],
+      [
+        -5,
+        48
+      ],
+      [
+        -13,
+        48
+      ],
+      [
+        13,
+        42
+      ]
+    ],
+    "corte_cirurgico": [
+      [
+        -15,
+        41
+      ],
+      [
+        -28,
+        45
+      ],
+      [
+        27,
+        51
+      ],
+      [
+        23,
+        56
+      ],
+      [
+        23,
+        56
+      ],
+      [
+        -45,
+        51
+      ],
+      [
+        -40,
+        50
+      ],
+      [
+        -40,
+        67
+      ],
+      [
+        -38,
+        68
+      ],
+      [
+        -3,
+        53
+      ]
+    ],
+    "combo_cirurgico": [
+      [
+        23,
+        46
+      ],
+      [
+        -3,
+        43
+      ],
+      [
+        -10,
+        58
+      ],
+      [
+        -3,
+        41
+      ],
+      [
+        -3,
+        56
+      ],
+      [
+        -47,
+        68
+      ],
+      [
+        -27,
+        58
+      ],
+      [
+        -32,
+        62
+      ],
+      [
+        5,
+        50
+      ],
+      [
+        5,
+        50
+      ],
+      [
+        5,
+        50
+      ],
+      [
+        0,
+        47
+      ],
+      [
+        13,
+        42
+      ]
+    ],
+    "corte_ascendente": [
+      [
+        -17,
+        40
+      ],
+      [
+        -17,
+        36
+      ],
+      [
+        -15,
+        35
+      ],
+      [
+        -15,
+        35
+      ],
+      [
+        -27,
+        65
+      ],
+      [
+        -13,
+        48
+      ],
+      [
+        -13,
+        48
+      ],
+      [
+        -13,
+        48
+      ],
+      [
+        8,
+        58
+      ],
+      [
+        19,
+        43
+      ],
+      [
+        14,
+        41
+      ]
+    ],
+    "deslocamento": [
+      [
+        -8,
+        47
+      ],
+      [
+        -18,
+        40
+      ],
+      [
+        20,
+        41
+      ],
+      [
+        18,
+        41
+      ],
+      [
+        18,
+        41
+      ],
+      [
+        -18,
+        40
+      ],
+      [
+        -6,
+        67
+      ],
+      [
+        14,
+        39
+      ]
+    ],
+    "shosen": [
+      [
+        18,
+        54
+      ],
+      [
+        -4,
+        58
+      ],
+      [
+        -4,
+        58
+      ],
+      [
+        -4,
+        58
+      ],
+      [
+        -4,
+        58
+      ],
+      [
+        -4,
+        58
+      ],
+      [
+        -4,
+        58
+      ],
+      [
+        -4,
+        58
+      ]
+    ],
+    "nehan_shoja": [
+      [
+        14,
+        39
+      ],
+      [
+        14,
+        39
+      ],
+      [
+        14,
+        39
+      ],
+      [
+        14,
+        39
+      ],
+      [
+        14,
+        39
+      ],
+      [
+        14,
+        39
+      ],
+      [
+        14,
+        39
+      ],
+      [
+        14,
+        39
+      ]
+    ],
+    "ranshinsho": [
+      [
+        21,
+        59
+      ],
+      [
+        9,
+        59
+      ],
+      [
+        10,
+        59
+      ],
+      [
+        10,
+        59
+      ],
+      [
+        10,
+        59
+      ],
+      [
+        -16,
+        52
+      ],
+      [
+        -8,
+        62
+      ],
+      [
+        -7,
+        60
+      ],
+      [
+        11,
+        46
+      ],
+      [
+        -11,
+        55
+      ],
+      [
+        -12,
+        49
+      ],
+      [
+        11,
+        46
+      ],
+      [
+        -11,
+        55
+      ],
+      [
+        -12,
+        49
+      ],
+      [
+        11,
+        46
+      ],
+      [
+        -11,
+        55
+      ],
+      [
+        -1,
+        41
+      ],
+      [
+        -6,
+        46
+      ],
+      [
+        9,
+        70
+      ]
+    ],
+    "ruptura_muscular": [
+      [
+        -27,
+        58
+      ],
+      [
+        -20,
+        45
+      ],
+      [
+        -5,
+        42
+      ],
+      [
+        -5,
+        42
+      ],
+      [
+        -5,
+        42
+      ],
+      [
+        -5,
+        42
+      ],
+      [
+        -5,
+        42
+      ],
+      [
+        -15,
+        40
+      ],
+      [
+        14,
+        40
+      ]
+    ]
+  }
+}

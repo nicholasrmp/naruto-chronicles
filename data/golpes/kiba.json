@@ -1,0 +1,1206 @@
+{
+  "id": "kiba",
+  "_nota": "Frente 4 (2026-12-13): Kiba jogável. O Akamaru é o companheiro de src/combat/TecnicasKiba.js (fica em L.marionete); `akamaru` no golpe manda nele, e caixas com deMarionete saem do x dele. Tempos medidos nas tiras (nota kiba_arte_para_frente4.md).",
+  "atributos": {
+    "vida": 980,
+    "ataque": 104,
+    "defesa": 18,
+    "velocidade": 122,
+    "chakra": 100,
+    "regenChakra": 4
+  },
+  "akamaru": {
+    "atras": 36,
+    "prof": 6
+  },
+  "amplificacoes": {
+    "shikyaku": {
+      "nome": "Shikyaku no Jutsu",
+      "passos": [],
+      "comando": "{defesa}+{chakra}",
+      "custoChakra": 20,
+      "duracao": 30,
+      "cooldown": 10,
+      "marcas": [
+        "shikyaku"
+      ],
+      "fx": null,
+      "labaredas": false,
+      "cor": "#ff7a5a",
+      "buffs": {
+        "danoFisico": 1.2,
+        "velAtaque": 1.15,
+        "movimento": 1.2,
+        "corrida": 1.2
+      },
+      "animEntrada": "shikyaku",
+      "quadrosEntrada": 34,
+      "trocaAnims": {
+        "parado": "parado_fera",
+        "correr": "correr_fera"
+      },
+      "golpes": {
+        "ataque1": {
+          "nome": "Bote com garra",
+          "anim": "shikyaku_c1",
+          "inicio": 11,
+          "ativo": 8,
+          "recuperacao": 7,
+          "dano": 22,
+          "empurrao": 4,
+          "avanco": 14,
+          "caixa": {
+            "x": 6,
+            "largura": 54,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:kiba_garra",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 0.8
+            }
+          ],
+          "proximo": "ataque2"
+        },
+        "ataque2": {
+          "nome": "Garras em X",
+          "anim": "shikyaku_c2",
+          "inicio": 4,
+          "ativo": 8,
+          "recuperacao": 12,
+          "dano": 24,
+          "empurrao": 4,
+          "caixa": {
+            "x": 6,
+            "largura": 52,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:kiba_garra",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 0.9
+            }
+          ],
+          "proximo": "ataque3"
+        },
+        "ataque3": {
+          "nome": "Rasteira de garra",
+          "anim": "shikyaku_c3",
+          "inicio": 11,
+          "ativo": 8,
+          "recuperacao": 4,
+          "dano": 22,
+          "empurrao": 4,
+          "caixa": {
+            "x": 4,
+            "largura": 58,
+            "profundidade": 18,
+            "alturaMax": 36
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:kiba_garra",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 24,
+              "escala": 0.8
+            }
+          ],
+          "proximo": "ataque4"
+        },
+        "ataque4": {
+          "nome": "Chute alto do Quatro Patas",
+          "anim": "shikyaku_c4",
+          "inicio": 11,
+          "ativo": 8,
+          "recuperacao": 11,
+          "dano": 24,
+          "empurrao": 5,
+          "caixa": {
+            "x": 4,
+            "largura": 56,
+            "profundidade": 16,
+            "alturaMax": 100
+          },
+          "proximo": "ataque5"
+        },
+        "ataque5": {
+          "nome": "Giro de garras",
+          "anim": "shikyaku_c5",
+          "inicio": 15,
+          "ativo": 7,
+          "recuperacao": 8,
+          "dano": 46,
+          "derruba": true,
+          "empurrao": 44,
+          "pausa": 9,
+          "tremor": 0.014,
+          "caixa": {
+            "x": -56,
+            "largura": 112,
+            "profundidade": 20,
+            "alturaMax": 90
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:kiba_garra",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 1.1
+            }
+          ]
+        }
+      }
+    },
+    "jujin": {
+      "nome": "Jūjin Bunshin",
+      "passos": [
+        "baixo"
+      ],
+      "comando": "{defesa}+{chakra}, {baixo}",
+      "requer": [
+        "shikyaku"
+      ],
+      "custoChakra": 30,
+      "duracao": 20,
+      "cooldown": 25,
+      "marcas": [
+        "shikyaku",
+        "jujin"
+      ],
+      "fx": null,
+      "labaredas": false,
+      "cor": "#ff5a3a",
+      "buffs": {
+        "danoFisico": 1.4,
+        "velAtaque": 1.2,
+        "movimento": 1.2,
+        "corrida": 1.2
+      },
+      "animEntrada": "jutsu",
+      "quadrosEntrada": 52,
+      "trocaAnims": {
+        "parado": "parado_fera",
+        "correr": "correr_fera"
+      },
+      "golpes": {
+        "ataque1": {
+          "nome": "Investida de garra",
+          "anim": "jujin_c1",
+          "inicio": 4,
+          "ativo": 8,
+          "recuperacao": 12,
+          "dano": 22,
+          "empurrao": 4,
+          "avanco": 12,
+          "caixa": {
+            "x": 6,
+            "largura": 54,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:kiba_garra",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 0.8
+            }
+          ],
+          "proximo": "ataque2"
+        },
+        "ataque2": {
+          "nome": "Chute baixo do Homem-Fera",
+          "anim": "jujin_c2",
+          "inicio": 8,
+          "ativo": 7,
+          "recuperacao": 8,
+          "dano": 22,
+          "empurrao": 4,
+          "caixa": {
+            "x": 4,
+            "largura": 56,
+            "profundidade": 18,
+            "alturaMax": 40
+          },
+          "proximo": "ataque3"
+        },
+        "ataque3": {
+          "nome": "Bote do Homem-Fera",
+          "anim": "jujin_c3",
+          "inicio": 4,
+          "ativo": 7,
+          "recuperacao": 15,
+          "dano": 24,
+          "empurrao": 4,
+          "avanco": 20,
+          "caixa": {
+            "x": 6,
+            "largura": 56,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:kiba_garra",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 0.8
+            }
+          ],
+          "proximo": "ataque4"
+        },
+        "ataque4": {
+          "nome": "Salto com garra",
+          "anim": "jujin_c4",
+          "inicio": 4,
+          "ativo": 9,
+          "recuperacao": 13,
+          "dano": 26,
+          "empurrao": 2,
+          "atordoamento": 34,
+          "caixa": {
+            "x": 4,
+            "largura": 52,
+            "profundidade": 18,
+            "alturaMax": 110
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:kiba_garra",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 0.9
+            }
+          ],
+          "proximo": "ataque5"
+        },
+        "ataque5": {
+          "nome": "Garra caindo do alto",
+          "anim": "jujin_c5",
+          "inicio": 13,
+          "ativo": 8,
+          "recuperacao": 5,
+          "dano": 28,
+          "empurrao": 3,
+          "caixa": {
+            "x": 4,
+            "largura": 56,
+            "profundidade": 18,
+            "alturaMax": 120
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:kiba_garra",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 1.0
+            }
+          ],
+          "proximo": "ataque6"
+        },
+        "ataque6": {
+          "nome": "Pouso esmagando",
+          "anim": "jujin_c6",
+          "inicio": 10,
+          "ativo": 14,
+          "recuperacao": 10,
+          "dano": 58,
+          "derruba": true,
+          "empurrao": 40,
+          "pausa": 12,
+          "tremor": 0.022,
+          "caixa": {
+            "x": -10,
+            "largura": 80,
+            "profundidade": 22,
+            "alturaMax": 90
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:rachadura",
+              "quando": "acerto",
+              "x": 30,
+              "chao": true,
+              "escala": 0.8
+            },
+            {
+              "chave": "fx:impacto_forte",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 40,
+              "escala": 0.9
+            }
+          ]
+        }
+      }
+    }
+  },
+  "golpes": {
+    "ataque1": {
+      "nome": "Garra",
+      "anim": "ataque1",
+      "inicio": 3,
+      "ativo": 6,
+      "recuperacao": 13,
+      "dano": 20,
+      "empurrao": 3,
+      "caixa": {
+        "x": 8,
+        "largura": 56
+      },
+      "fxAcerto": "corte",
+      "proximo": "ataque2"
+    },
+    "ataque2": {
+      "nome": "Garra de Revés",
+      "anim": "ataque2",
+      "inicio": 7,
+      "ativo": 6,
+      "recuperacao": 8,
+      "dano": 22,
+      "empurrao": 4,
+      "caixa": {
+        "x": 8,
+        "largura": 46
+      },
+      "fxAcerto": "corte",
+      "proximo": "ataque3"
+    },
+    "ataque3": {
+      "nome": "Garra Dupla Baixa",
+      "anim": "ataque3",
+      "inicio": 2,
+      "ativo": 10,
+      "recuperacao": 20,
+      "dano": 32,
+      "empurrao": 8,
+      "caixa": {
+        "x": 8,
+        "largura": 52
+      },
+      "fxAcerto": "corte",
+      "proximo": "ataque4",
+      "derruba": false
+    },
+    "corrida": {
+      "nome": "Bote Selvagem",
+      "anim": "corrida_ataque",
+      "inicio": 2,
+      "ativo": 14,
+      "recuperacao": 13,
+      "dano": 38,
+      "avanco": 36,
+      "derruba": true,
+      "lanca": 260,
+      "caixa": {
+        "x": 6,
+        "largura": 60
+      },
+      "fxAcerto": "corte"
+    },
+    "aereo": {
+      "nome": "Garra Aérea",
+      "anim": "aereo",
+      "inicio": 8,
+      "ativo": 9,
+      "recuperacao": 5,
+      "dano": 30,
+      "derruba": true,
+      "caixa": {
+        "x": 6,
+        "largura": 50,
+        "alturaMax": 70
+      },
+      "fxAcerto": "corte"
+    },
+    "especial": {
+      "nome": "Ataque Selvagem Duplo",
+      "anim": "garra_cruzada",
+      "inicio": 5,
+      "ativo": 10,
+      "recuperacao": 14,
+      "dano": 30,
+      "acertos": 2,
+      "temposAcerto": [
+        5,
+        10
+      ],
+      "parcial": {
+        "dano": 26,
+        "atordoamento": 20
+      },
+      "custoChakra": 20,
+      "derruba": true,
+      "empurrao": 40,
+      "avanco": 24,
+      "pausa": 5,
+      "caixa": {
+        "x": 0,
+        "largura": 84,
+        "profundidade": 20
+      },
+      "fxAcerto": "corte",
+      "akamaru": {
+        "anim": "garra",
+        "contato": 4,
+        "acompanha": 50
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:kiba_garra",
+          "quadro": 5,
+          "x": 50,
+          "y": 40
+        },
+        {
+          "chave": "fx:kiba_garra",
+          "quadro": 10,
+          "x": 72,
+          "y": 20,
+          "escala": 0.6
+        }
+      ]
+    },
+    "jutsu": {
+      "nome": "Ataque do Akamaru",
+      "anim": "comando",
+      "inicio": 26,
+      "ativo": 10,
+      "recuperacao": 13,
+      "dano": 45,
+      "custoChakra": 10,
+      "cooldown": 2,
+      "empurrao": 20,
+      "atordoamento": 30,
+      "pausa": 5,
+      "ganhoChakra": 0,
+      "deMarionete": true,
+      "caixa": {
+        "x": -6,
+        "largura": 44,
+        "profundidade": 20,
+        "alturaMax": 50
+      },
+      "fxAcerto": "corte",
+      "akamaru": {
+        "anim": "morder",
+        "contato": 2,
+        "alvo": true,
+        "alcance": 230,
+        "dx": 30,
+        "avanco": 130
+      }
+    },
+    "sequencia": {
+      "nome": "Combo Presas",
+      "anim": "combo_presas",
+      "inicio": 1,
+      "ativo": 21,
+      "recuperacao": 8,
+      "dano": 34,
+      "acertos": 4,
+      "temposAcerto": [
+        1,
+        8,
+        16,
+        20
+      ],
+      "parcial": {
+        "dano": 14,
+        "atordoamento": 18
+      },
+      "custoChakra": 20,
+      "cooldown": 2,
+      "derruba": true,
+      "empurrao": 30,
+      "avanco": 36,
+      "caixa": {
+        "x": 6,
+        "largura": 64
+      },
+      "fxAcerto": "corte"
+    },
+    "sequencia_cima": {
+      "nome": "Garra Ascendente",
+      "anim": "garra_ascendente",
+      "inicio": 9,
+      "ativo": 8,
+      "recuperacao": 19,
+      "dano": 44,
+      "custoChakra": 20,
+      "cooldown": 2,
+      "lanca": 420,
+      "derruba": true,
+      "pausa": 6,
+      "caixa": {
+        "x": 0,
+        "largura": 56,
+        "alturaMax": 100
+      },
+      "fxAcerto": "corte",
+      "akamaru": {
+        "anim": "garra",
+        "contato": 4,
+        "acompanha": 40
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:kiba_garra",
+          "quadro": 9,
+          "x": 36,
+          "y": 70,
+          "angulo": -60
+        }
+      ]
+    },
+    "sequencia_baixo": {
+      "nome": "Dynamic Marking",
+      "anim": "jutsu",
+      "inicio": 34,
+      "ativo": 10,
+      "recuperacao": 8,
+      "dano": 10,
+      "custoChakra": 15,
+      "cooldown": 4,
+      "empurrao": 6,
+      "ganhoChakra": 0,
+      "status": [
+        {
+          "tipo": "marcado",
+          "duracao": 10
+        }
+      ],
+      "deMarionete": true,
+      "caixa": {
+        "x": -6,
+        "largura": 46,
+        "profundidade": 22,
+        "alturaMax": 60
+      },
+      "fxAcerto": false,
+      "akamaru": {
+        "anim": "marcar",
+        "contato": 5,
+        "alvo": true,
+        "alcance": 260,
+        "dx": 34,
+        "avanco": 140
+      }
+    },
+    "sequencia_pulo": {
+      "nome": "Tsūga",
+      "anim": "tsuga_entrada",
+      "animFinal": {
+        "em": 15,
+        "anim": "pouso"
+      },
+      "ocultoEntre": [
+        15,
+        50
+      ],
+      "broca": {
+        "de": 15,
+        "ate": 50,
+        "dist": 260,
+        "y": 45,
+        "chega": 8,
+        "sai": 9,
+        "alem": 90,
+        "alcance": 260
+      },
+      "inicio": 24,
+      "ativo": 17,
+      "recuperacao": 19,
+      "dano": 44,
+      "acertos": 5,
+      "temposAcerto": [
+        24,
+        28,
+        32,
+        36,
+        40
+      ],
+      "parcial": {
+        "dano": 13,
+        "atordoamento": 24,
+        "empurrao": 0
+      },
+      "custoChakra": 25,
+      "cooldown": 3,
+      "derruba": true,
+      "lanca": 300,
+      "empurrao": 50,
+      "superarmadura": true,
+      "pausa": 3,
+      "tremor": 0.005,
+      "caixa": {
+        "x": -40,
+        "largura": 96,
+        "profundidade": 20,
+        "alturaMax": 90
+      },
+      "fxAcerto": "corte",
+      "invencivelAte": 30
+    },
+    "sequencia_cima_pulo": {
+      "nome": "Ataque Aéreo Duplo",
+      "anim": "ataque_aereo",
+      "inicio": 24,
+      "ativo": 12,
+      "recuperacao": 6,
+      "dano": 50,
+      "custoChakra": 20,
+      "cooldown": 3,
+      "derruba": true,
+      "empurrao": 24,
+      "pausa": 6,
+      "tremor": 0.006,
+      "salto": {
+        "vz": 330,
+        "vx": 130,
+        "vxFrente": 170
+      },
+      "caixa": {
+        "x": 0,
+        "largura": 74,
+        "profundidade": 22,
+        "alturaMax": 90
+      },
+      "fxAcerto": "corte",
+      "akamaru": {
+        "anim": "pulo",
+        "contato": 4,
+        "acompanha": 40,
+        "salto": {
+          "altura": 46,
+          "de": 4,
+          "ate": 34
+        }
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:kiba_garra",
+          "quadro": 22,
+          "x": 40,
+          "y": 30,
+          "segue": true
+        }
+      ]
+    },
+    "sequencia_baixo_pulo": {
+      "nome": "Gatsūga",
+      "anim": "tsuga_entrada",
+      "animFinal": {
+        "em": 15,
+        "anim": "pouso"
+      },
+      "ocultoEntre": [
+        15,
+        63
+      ],
+      "broca": {
+        "de": 15,
+        "y": 45,
+        "alcance": 240,
+        "cruza": {
+          "passes": 3,
+          "dur": 16,
+          "meia": 110
+        }
+      },
+      "inicio": 22,
+      "ativo": 35,
+      "recuperacao": 16,
+      "dano": 46,
+      "acertos": 6,
+      "temposAcerto": [
+        22,
+        24,
+        38,
+        40,
+        54,
+        56
+      ],
+      "parcial": {
+        "dano": 15,
+        "atordoamento": 24,
+        "empurrao": 0
+      },
+      "custoChakra": 40,
+      "cooldown": 5,
+      "derruba": true,
+      "lanca": 380,
+      "empurrao": 60,
+      "superarmadura": true,
+      "pausa": 4,
+      "tremor": 0.008,
+      "caixa": {
+        "x": -130,
+        "largura": 260,
+        "profundidade": 24,
+        "alturaMax": 90
+      },
+      "fxAcerto": "corte",
+      "invencivelAte": 40
+    },
+    "ataque4": {
+      "nome": "Garra Dupla Descendente",
+      "anim": "ataque4",
+      "inicio": 12,
+      "ativo": 6,
+      "recuperacao": 12,
+      "dano": 38,
+      "empurrao": 36,
+      "derruba": true,
+      "pausa": 5,
+      "tremor": 0.005,
+      "caixa": {
+        "x": 6,
+        "largura": 58,
+        "profundidade": 20
+      },
+      "fxAcerto": "corte"
+    }
+  },
+  "secretos": {
+    "santoro": {
+      "nome": "Santōrō: Lobo de Três Cabeças",
+      "passos": [
+        "baixo",
+        "cima",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {baixo}, {cima}, {jutsu}",
+      "secreto": true,
+      "tipo": "estado",
+      "duracao": 60,
+      "custoChakra": 50,
+      "cooldown": 120,
+      "invencivelEntrada": 40,
+      "escurece": {
+        "alpha": 0.5,
+        "cor": "#140a06",
+        "duracao": 1.5
+      },
+      "buffs": {
+        "danoFisico": 1.5,
+        "resistencia": 1.8,
+        "movimento": 1.1,
+        "corrida": 1.25
+      },
+      "trocaAnims": {
+        "defesa": "parado",
+        "pouso": "parado",
+        "frear": "parado",
+        "levantando": "parado",
+        "carregar": "uivo",
+        "parado_ferido": "parado",
+        "ferido_entra": "parado",
+        "aereo": "pulo",
+        "corrida_ataque": "pulo",
+        "cansado": "parado"
+      },
+      "golpeEntrada": "santoro_uivo",
+      "golpes": {
+        "ataque1": {
+          "nome": "Mordida (cabeça de baixo)",
+          "anim": "ataque1",
+          "inicio": 10,
+          "ativo": 6,
+          "recuperacao": 15,
+          "dano": 34,
+          "empurrao": 8,
+          "pausa": 4,
+          "caixa": {
+            "x": 40,
+            "largura": 90,
+            "profundidade": 30,
+            "alturaMax": 110
+          },
+          "fxAcerto": "corte",
+          "proximo": "ataque2"
+        },
+        "ataque2": {
+          "nome": "Mordida Dupla",
+          "anim": "ataque2",
+          "inicio": 10,
+          "ativo": 6,
+          "recuperacao": 15,
+          "dano": 40,
+          "empurrao": 10,
+          "pausa": 4,
+          "caixa": {
+            "x": 40,
+            "largura": 96,
+            "profundidade": 30,
+            "alturaMax": 130
+          },
+          "fxAcerto": "corte",
+          "proximo": "ataque3"
+        },
+        "ataque3": {
+          "nome": "Três Bocas",
+          "anim": "ataque3",
+          "inicio": 23,
+          "ativo": 8,
+          "recuperacao": 12,
+          "dano": 64,
+          "empurrao": 44,
+          "derruba": true,
+          "pausa": 6,
+          "tremor": 0.008,
+          "caixa": {
+            "x": 20,
+            "largura": 120,
+            "profundidade": 30,
+            "alturaMax": 140
+          },
+          "fxAcerto": "corte"
+        },
+        "especial": {
+          "nome": "Patada do Lobo",
+          "anim": "especial",
+          "inicio": 13,
+          "ativo": 7,
+          "recuperacao": 13,
+          "dano": 58,
+          "empurrao": 50,
+          "derruba": true,
+          "custoChakra": 10,
+          "pausa": 6,
+          "tremor": 0.008,
+          "caixa": {
+            "x": 10,
+            "largura": 140,
+            "profundidade": 40,
+            "alturaMax": 140
+          },
+          "fxAcerto": "corte",
+          "fxGolpe": [
+            {
+              "chave": "fx:kiba_garra",
+              "quadro": 13,
+              "x": 100,
+              "y": 60,
+              "escala": 1.6
+            }
+          ]
+        },
+        "corrida": {
+          "nome": "Bote do Lobo",
+          "anim": "pulo",
+          "inicio": 16,
+          "ativo": 14,
+          "recuperacao": 10,
+          "dano": 56,
+          "empurrao": 46,
+          "derruba": true,
+          "avanco": 130,
+          "avancoAte": 30,
+          "pausa": 5,
+          "caixa": {
+            "x": 30,
+            "largura": 110,
+            "profundidade": 30,
+            "alturaMax": 140
+          },
+          "fxAcerto": "corte"
+        },
+        "aereo": {
+          "nome": "Bote no Ar",
+          "anim": "pulo",
+          "inicio": 10,
+          "ativo": 12,
+          "recuperacao": 6,
+          "dano": 40,
+          "empurrao": 30,
+          "caixa": {
+            "x": 30,
+            "largura": 100,
+            "profundidade": 30,
+            "alturaMax": 140
+          },
+          "fxAcerto": "corte"
+        },
+        "jutsu": {
+          "nome": "Uivo",
+          "anim": "uivo",
+          "inicio": 24,
+          "ativo": 18,
+          "recuperacao": 24,
+          "dano": 12,
+          "empurrao": 20,
+          "atordoamento": 70,
+          "custoChakra": 15,
+          "cooldown": 6,
+          "tremor": 0.01,
+          "caixa": {
+            "x": -130,
+            "largura": 300,
+            "profundidade": 70,
+            "alturaMax": 200
+          }
+        },
+        "santoro_uivo": {
+          "nome": "Uivo do Santōrō",
+          "anim": "uivo",
+          "inicio": 24,
+          "ativo": 18,
+          "recuperacao": 24,
+          "dano": 12,
+          "empurrao": 20,
+          "atordoamento": 70,
+          "custoChakra": 0,
+          "cooldown": 0,
+          "tremor": 0.01,
+          "caixa": {
+            "x": -130,
+            "largura": 300,
+            "profundidade": 70,
+            "alturaMax": 200
+          }
+        },
+        "sequencia": {
+          "nome": "Investida das Três Cabeças",
+          "anim": "pulo",
+          "inicio": 16,
+          "ativo": 14,
+          "recuperacao": 10,
+          "dano": 56,
+          "empurrao": 46,
+          "derruba": true,
+          "avanco": 130,
+          "avancoAte": 30,
+          "pausa": 5,
+          "caixa": {
+            "x": 30,
+            "largura": 110,
+            "profundidade": 30,
+            "alturaMax": 140
+          },
+          "fxAcerto": "corte",
+          "custoChakra": 10
+        },
+        "sequencia_cima": {
+          "nome": "Empinada",
+          "anim": "ataque3",
+          "inicio": 23,
+          "ativo": 8,
+          "recuperacao": 12,
+          "dano": 64,
+          "empurrao": 44,
+          "derruba": true,
+          "pausa": 6,
+          "tremor": 0.008,
+          "caixa": {
+            "x": 20,
+            "largura": 120,
+            "profundidade": 30,
+            "alturaMax": 140
+          },
+          "fxAcerto": "corte",
+          "custoChakra": 10,
+          "lanca": 360
+        },
+        "sequencia_baixo": {
+          "nome": "Uivo",
+          "anim": "uivo",
+          "inicio": 24,
+          "ativo": 18,
+          "recuperacao": 24,
+          "dano": 12,
+          "empurrao": 20,
+          "atordoamento": 70,
+          "custoChakra": 15,
+          "cooldown": 6,
+          "tremor": 0.01,
+          "caixa": {
+            "x": -130,
+            "largura": 300,
+            "profundidade": 70,
+            "alturaMax": 200
+          }
+        },
+        "sequencia_pulo": {
+          "nome": "Bote Longo",
+          "anim": "pulo",
+          "inicio": 16,
+          "ativo": 14,
+          "recuperacao": 10,
+          "dano": 56,
+          "empurrao": 46,
+          "derruba": true,
+          "avanco": 200,
+          "avancoAte": 30,
+          "pausa": 5,
+          "caixa": {
+            "x": 30,
+            "largura": 110,
+            "profundidade": 30,
+            "alturaMax": 140
+          },
+          "fxAcerto": "corte",
+          "custoChakra": 10
+        },
+        "sequencia_cima_pulo": {
+          "nome": "Salto das Três Cabeças",
+          "anim": "ataque3",
+          "inicio": 23,
+          "ativo": 8,
+          "recuperacao": 12,
+          "dano": 64,
+          "empurrao": 44,
+          "derruba": true,
+          "pausa": 6,
+          "tremor": 0.008,
+          "caixa": {
+            "x": 20,
+            "largura": 120,
+            "profundidade": 30,
+            "alturaMax": 140
+          },
+          "fxAcerto": "corte",
+          "custoChakra": 10
+        },
+        "sequencia_baixo_pulo": {
+          "nome": "Patada Esmagadora",
+          "anim": "especial",
+          "inicio": 13,
+          "ativo": 7,
+          "recuperacao": 13,
+          "dano": 58,
+          "empurrao": 50,
+          "derruba": true,
+          "custoChakra": 15,
+          "pausa": 6,
+          "tremor": 0.008,
+          "caixa": {
+            "x": 10,
+            "largura": 140,
+            "profundidade": 40,
+            "alturaMax": 140
+          },
+          "fxAcerto": "corte",
+          "fxGolpe": [
+            {
+              "chave": "fx:kiba_garra",
+              "quadro": 13,
+              "x": 100,
+              "y": 60,
+              "escala": 1.6
+            }
+          ]
+        },
+        "ataque4": {
+          "nome": "Três Bocas",
+          "anim": "ataque3",
+          "inicio": 23,
+          "ativo": 8,
+          "recuperacao": 12,
+          "dano": 64,
+          "empurrao": 44,
+          "derruba": true,
+          "pausa": 6,
+          "tremor": 0.008,
+          "caixa": {
+            "x": 20,
+            "largura": 120,
+            "profundidade": 30,
+            "alturaMax": 140
+          },
+          "fxAcerto": "corte"
+        }
+      }
+    },
+    "garoga": {
+      "nome": "Garōga: Presa do Lobo",
+      "passos": [
+        "baixo",
+        "frente",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {baixo}, {frente}, {jutsu}",
+      "secreto": true,
+      "tipo": "golpe",
+      "custoChakra": 60,
+      "cooldown": 90,
+      "golpe": "garoga",
+      "escurece": {
+        "alpha": 0.65,
+        "cor": "#140a06"
+      },
+      "golpes": {
+        "garoga": {
+          "nome": "Garōga",
+          "anim": "garoga_entrada",
+          "lobo": true,
+          "ocultoEntre": [
+            34,
+            154
+          ],
+          "garoga": {
+            "de": 34,
+            "ate": 154,
+            "velocidade": 320,
+            "prof": 140,
+            "alem": 70,
+            "y": 62,
+            "escala": 1
+          },
+          "inicio": 40,
+          "ativo": 110,
+          "recuperacao": 20,
+          "dano": 70,
+          "acertos": 12,
+          "temposAcerto": [
+            40,
+            50,
+            60,
+            70,
+            80,
+            90,
+            100,
+            110,
+            120,
+            130,
+            140,
+            150
+          ],
+          "parcial": {
+            "dano": 22,
+            "atordoamento": 30,
+            "empurrao": 0
+          },
+          "derruba": true,
+          "lanca": 420,
+          "empurrao": 70,
+          "superarmadura": true,
+          "pausa": 4,
+          "tremor": 0.012,
+          "caixa": {
+            "x": -110,
+            "largura": 220,
+            "profundidade": 40,
+            "alturaMax": 140
+          },
+          "fxAcerto": "corte",
+          "invencivelAte": 154
+        }
+      }
+    }
+  }
+}

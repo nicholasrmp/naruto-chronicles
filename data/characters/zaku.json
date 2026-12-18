@@ -1,0 +1,624 @@
+{
+  "id": "zaku",
+  "herda": "genin",
+  "nome": "Zaku Abumi",
+  "nomeCurto": "Zaku",
+  "retrato": "assets/characters/zaku/retrato.png",
+  "cor": "#8a7a5a",
+  "descricao": "Genin do Som. Canos de ar nas palmas: pressão que empurra e arremessa.",
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/zaku/parado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "andar": {
+      "imagem": "assets/characters/zaku/andar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "correr": {
+      "imagem": "assets/characters/zaku/correr.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque1": {
+      "imagem": "assets/characters/zaku/ataque1.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque2": {
+      "imagem": "assets/characters/zaku/ataque2.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque3": {
+      "imagem": "assets/characters/zaku/ataque3.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "defesa": {
+      "imagem": "assets/characters/zaku/defesa.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "dano": {
+      "imagem": "assets/characters/zaku/dano.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "caido": {
+      "imagem": "assets/characters/zaku/caido.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "levantando": {
+      "imagem": "assets/characters/zaku/levantando.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pulo": {
+      "imagem": "assets/characters/zaku/pulo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pouso": {
+      "imagem": "assets/characters/zaku/pouso.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "explosao_pressao": {
+      "imagem": "assets/characters/zaku/explosao_pressao.png",
+      "larguraQuadro": 384,
+      "alturaQuadro": 160
+    },
+    "zankuha": {
+      "imagem": "assets/characters/zaku/zankuha.png",
+      "larguraQuadro": 384,
+      "alturaQuadro": 160
+    },
+    "combo_pressao": {
+      "imagem": "assets/characters/zaku/combo_pressao.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 160
+    },
+    "propulsao_ascendente": {
+      "imagem": "assets/characters/zaku/propulsao_ascendente.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 160
+    },
+    "rajada_rasteira": {
+      "imagem": "assets/characters/zaku/rajada_rasteira.png",
+      "larguraQuadro": 384,
+      "alturaQuadro": 160
+    },
+    "impulso_ar": {
+      "imagem": "assets/characters/zaku/impulso_ar.png",
+      "larguraQuadro": 384,
+      "alturaQuadro": 160
+    },
+    "impulso_rajada": {
+      "imagem": "assets/characters/zaku/impulso_rajada.png",
+      "larguraQuadro": 384,
+      "alturaQuadro": 160
+    },
+    "bombardeio_aereo": {
+      "imagem": "assets/characters/zaku/bombardeio_aereo.png",
+      "larguraQuadro": 384,
+      "alturaQuadro": 160
+    },
+    "zankukyokuha": {
+      "imagem": "assets/characters/zaku/zankukyokuha.png",
+      "larguraQuadro": 384,
+      "alturaQuadro": 160
+    },
+    "pa_corrente": {
+      "imagem": "assets/characters/zaku/pa_corrente.png",
+      "larguraQuadro": 352,
+      "alturaQuadro": 160
+    },
+    "pa_final": {
+      "imagem": "assets/characters/zaku/pa_final.png",
+      "larguraQuadro": 352,
+      "alturaQuadro": 160
+    },
+    "corrida_ataque": {
+      "imagem": "assets/characters/zaku/corrida_ataque.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "aereo": {
+      "imagem": "assets/characters/zaku/aereo.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "bote": {
+      "imagem": "assets/characters/zaku/bote.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "giro_baixo": {
+      "imagem": "assets/characters/zaku/giro_baixo.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "chute_forte": {
+      "imagem": "assets/characters/zaku/chute_forte.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "carregar": {
+      "imagem": "assets/characters/zaku/carregar.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "carregar_laco": {
+      "imagem": "assets/characters/zaku/carregar_laco.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "vitoria": {
+      "imagem": "assets/characters/zaku/vitoria.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": true
+    },
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "correr": {
+      "folha": "correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": true
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 15,
+      "repetir": false,
+      "segurar": {
+        "2": 67
+      }
+    },
+    "ataque2": {
+      "folha": "ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 10,
+      "repetir": false,
+      "segurar": {
+        "2": 67
+      }
+    },
+    "ataque3": {
+      "folha": "ataque3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 15,
+      "repetir": false,
+      "segurar": {
+        "2": 33
+      }
+    },
+    "defesa": {
+      "folha": "defesa",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "caido": {
+      "folha": "caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "levantando": {
+      "folha": "levantando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "pulo": {
+      "folha": "pulo",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 8,
+      "repetir": false,
+      "segurar": {
+        "0": 63
+      }
+    },
+    "pouso": {
+      "folha": "pouso",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "explosao_pressao": {
+      "folha": "explosao_pressao",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "zankuha": {
+      "folha": "zankuha",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "combo_pressao": {
+      "folha": "combo_pressao",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "fps": 18,
+      "repetir": false
+    },
+    "propulsao_ascendente": {
+      "folha": "propulsao_ascendente",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "rajada_rasteira": {
+      "folha": "rajada_rasteira",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "impulso_ar": {
+      "folha": "impulso_ar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "impulso_rajada": {
+      "folha": "impulso_rajada",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "bombardeio_aereo": {
+      "folha": "bombardeio_aereo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "zankukyokuha": {
+      "folha": "zankukyokuha",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "ko": {
+      "folha": "caido",
+      "quadros": [
+        4
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "pa_corrente": {
+      "folha": "pa_corrente",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": true
+    },
+    "pa_final": {
+      "folha": "pa_final",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "corrida_ataque": {
+      "folha": "corrida_ataque",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "3": 100
+      }
+    },
+    "aereo": {
+      "folha": "aereo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "2": 100
+      }
+    },
+    "bote": {
+      "folha": "bote",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "4": 100
+      }
+    },
+    "giro_baixo": {
+      "folha": "giro_baixo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 15,
+      "repetir": false,
+      "segurar": {
+        "3": 100
+      }
+    },
+    "chute_forte": {
+      "folha": "chute_forte",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "3": 80
+      }
+    },
+    "carregar": {
+      "folha": "defesa",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "carregar_laco": {
+      "folha": "defesa",
+      "quadros": [
+        1
+      ],
+      "fps": 6,
+      "repetir": true
+    },
+    "vitoria": {
+      "folha": "vitoria",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 8,
+      "repetir": false,
+      "segurar": {
+        "5": 400
+      }
+    }
+  },
+  "desenho": {
+    "escala": 0.86,
+    "origemX": 0.5,
+    "origemY": 0.96875,
+    "olhaEsquerda": false
+  },
+  "_nota": "Arte do Zaku (Frente 2, 2026-12-05): base = zaku_pixelart do usuário; PixelLab por esqueleto (andar, ataque1/2, caido, levantando) e texto; golpes do SPEC_zaku_moveset §6 com as rajadas de ar desenhadas na própria tira.",
+  "_notas_anim": {
+    "carregar": "2026-12-11: o usuário pediu a carga com a mesma animação da defesa (folhas carregar/carregar_laco ficam sem uso)."
+  }
+}

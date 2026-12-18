@@ -1,0 +1,96 @@
+{
+  "id": "hashirama",
+  "nome": "Hashirama Senju",
+  "nomeCurto": "Hashirama",
+  "herda": "inimigo_comum",
+  "cor": "#8a2a24",
+  "descricao": "Primeiro Hokage revivido pelo Edo Tensei do Orochimaru (secreto). Não luta sozinho: só a arte é usada pela invocação autônoma (src/combat/TecnicasOrochimaru.js, FigurasEdo). Adulto ~99 px em quadro 160x128, pés em y=124. Referência: efeitos personagens/258. ref_hashirama_edo.png. jutsu = selo de mão e as duas palmas no chão (Mokuton: fx:mokuton_raizes).",
+  "invocacao": true,
+  "desenho": {
+    "origemX": 0.5,
+    "origemY": 0.96875
+  },
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/hashirama/parado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "jutsu": {
+      "imagem": "assets/characters/hashirama/jutsu.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "andar": {
+      "imagem": "assets/characters/hashirama/andar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque1": {
+      "imagem": "assets/characters/hashirama/ataque1.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": true
+    },
+    "jutsu": {
+      "folha": "jutsu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false
+    }
+  }
+}

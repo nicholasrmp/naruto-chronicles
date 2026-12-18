@@ -1,0 +1,7 @@
+{
+  "claudeMdExcludes": [
+    "C:/Users/Niczin/Downloads/CLAUDE.md",
+    "C:\\Users\\Niczin\\Downloads\\CLAUDE.md",
+    "**/Downloads/CLAUDE.md"
+  ]
+}

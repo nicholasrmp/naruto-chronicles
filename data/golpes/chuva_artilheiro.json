@@ -1,0 +1,149 @@
+{
+  "_leia": "Lote 22 (docs/SPEC_ia_floresta.md): dados de combate da Floresta da Morte, mesclados por cima de data/characters/chuva_artilheiro.json. Valores provisórios.",
+  "id": "chuva_artilheiro",
+  "golpes": {
+    "especial": {
+      "nome": "Chuva de senbon",
+      "anim": "lancar_cima",
+      "provisorio": true,
+      "cooldown": 8,
+      "inicio": 40,
+      "ativo": 22,
+      "recuperacao": 18,
+      "dano": 8,
+      "acertos": 3,
+      "intervaloAcerto": 8,
+      "empurrao": 0,
+      "pausa": 2,
+      "custoChakra": 0,
+      "ganhoChakra": 0,
+      "naAlvo": true,
+      "chuvaSenbon": true,
+      "aviso": {
+        "quadros": 40,
+        "pisca": true
+      },
+      "caixa": {
+        "x": 0,
+        "largura": 140,
+        "profundidade": 50,
+        "alturaMax": 40
+      },
+      "chuvaSenbonFx": "fx:chuva_senbon",
+      "fxGolpe": [
+        {
+          "chave": "fx:guarda_chuva_giro",
+          "quadro": 29,
+          "noAlvo": true,
+          "chao": true,
+          "y": 70,
+          "voa": 10,
+          "voaDe": [
+            48,
+            114
+          ],
+          "segura": "tudo",
+          "soltaEm": 62,
+          "fecha": false
+        }
+      ]
+    },
+    "jutsu": {
+      "nome": "Guarda-chuva giratório",
+      "anim": "lancar_frente",
+      "inicio": 20,
+      "ativo": 4,
+      "recuperacao": 20,
+      "dano": 8,
+      "empurrao": 6,
+      "pausa": 2,
+      "custoChakra": 20,
+      "projetil": {
+        "forma": "bola",
+        "cor": "#7a4a3a",
+        "sprite": "fx:guarda_chuva_giro",
+        "saida": "mao",
+        "velocidade": 260,
+        "alcance": 220,
+        "quantidade": 1,
+        "espalhamento": 0,
+        "raio": 18,
+        "profundidade": 16,
+        "alturaMax": 60,
+        "atravessa": true,
+        "acertosPorAlvo": 2,
+        "intervaloAcertos": 8,
+        "volta": true
+      }
+    }
+  },
+  "ia": {
+    "distanciaTiro": 190,
+    "repertorio": [
+      {
+        "golpe": "especial",
+        "dist": [
+          120,
+          300
+        ],
+        "alinhado": 200,
+        "chance": 0.5,
+        "recarga": 8
+      }
+    ]
+  },
+  "_leia2": "Jutsus de verdade dos ninjas comuns (2026-12-12, lista aprovada pelo usuário via Frente 1): jutsu = Bala d'água (Suiton) da boca; a Chuva de senbon segue no especial. bocas medidas na tira jutsu (Frente 4). Revisão do usuário: Chuva de senbon com área maior (círculo de 130 px, profundidade 55); todos dentro do círculo levam os 3 acertos. O efeito próprio da Frente 1 entra depois. Depois: folha fx:chuva_senbon (Frente 1) no lugar das agulhas em código; círculo 140 × 50 como o desenho. Guarda-chuva (pedido do usuário via Frente 1, ref. Shigure da Chuva): jutsu Guarda-chuva giratório (no lugar da Bala d'água) — sai da mão, atravessa, vai 220 px e volta para a mão, 2 acertos na ida + volta; especial Chuva de senbon com o guarda-chuva jogado para o alto, girando 70 px acima do círculo. Poses da Frente 2 (2026-12-12): jutsu na tira lancar_frente (solta no quadro 3 da tira = golpe q20, mão 67 à frente / 76 acima); especial na tira lancar_cima (o guarda-chuva fechado está desenhado; no quadro 5 da tira = golpe q29 a fx aberta nasce no topo, 48 à frente / 114 acima, e voa 10 quadros até 70 px acima do círculo).",
+  "bocas": {
+    "_nota": "[x à frente, y acima dos pés] da boca em cada quadro da tira (Frente 4, 2026-12-12)",
+    "jutsu": [
+      [
+        -2,
+        77
+      ],
+      [
+        -2,
+        77
+      ],
+      [
+        19,
+        77
+      ],
+      [
+        17,
+        81
+      ],
+      [
+        14,
+        81
+      ]
+    ]
+  },
+  "maos": {
+    "lancar_frente": [
+      [
+        20,
+        70
+      ],
+      [
+        10,
+        66
+      ],
+      [
+        30,
+        72
+      ],
+      [
+        67,
+        76
+      ],
+      [
+        63,
+        75
+      ],
+      [
+        50,
+        65
+      ]
+    ]
+  }
+}

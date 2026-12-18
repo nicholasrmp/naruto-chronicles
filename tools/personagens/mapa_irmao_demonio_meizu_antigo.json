@@ -1,0 +1,287 @@
+{
+ "_sobre": "Irmão Demônio Meizu (2 chifres, rabo de cavalo; manopla no braço de longe). Quadros soltos em assets/characters/irmao_demonio_meizu/_referencia/quadros/. Montar: python tools/personagens/montar_soltos.py irmao_demonio_meizu --json",
+ "_quadro": {
+  "largura": 160,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 88,
+  "peBruto": 150,
+  "semCor": [
+   [
+    150,
+    0,
+    0,
+    255,
+    62,
+    70
+   ]
+  ]
+ },
+ "parado": {
+  "quadros": [
+   [
+    "parado",
+    0
+   ],
+   [
+    "parado",
+    1
+   ],
+   [
+    "parado",
+    2
+   ],
+   [
+    "parado",
+    3
+   ]
+  ],
+  "fps": 6,
+  "repetir": true
+ },
+ "andar": {
+  "quadros": [
+   [
+    "andar",
+    1
+   ],
+   [
+    "andar",
+    2
+   ],
+   [
+    "andar",
+    3
+   ],
+   [
+    "andar",
+    4
+   ],
+   [
+    "andar",
+    5
+   ],
+   [
+    "andar",
+    6
+   ],
+   [
+    "andar",
+    7
+   ],
+   [
+    "andar",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "ataque1",
+    1
+   ],
+   [
+    "ataque1",
+    2
+   ],
+   [
+    "ataque1",
+    5
+   ],
+   [
+    "ataque1",
+    6
+   ],
+   [
+    "ataque1",
+    7
+   ],
+   [
+    "ataque1",
+    8
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 33,
+   "1": 17,
+   "2": 50,
+   "3": 17,
+   "4": 33,
+   "5": 50
+  }
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "ataque2",
+    1
+   ],
+   [
+    "ataque2",
+    2
+   ],
+   [
+    "ataque2",
+    6
+   ],
+   [
+    "ataque2",
+    7
+   ],
+   [
+    "ataque2",
+    8
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 33,
+   "1": 17,
+   "2": 83,
+   "3": 100,
+   "4": 117
+  },
+  "altura": 160
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "defesa",
+    4
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "dano": {
+  "quadros": [
+   [
+    "dano",
+    4
+   ],
+   [
+    "dano",
+    5
+   ],
+   [
+    "dano",
+    7
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "caido": {
+  "quadros": [
+   [
+    "caido2",
+    2
+   ],
+   [
+    "caido2",
+    3
+   ],
+   [
+    "caido2",
+    4
+   ],
+   [
+    "caido2",
+    5
+   ],
+   [
+    "caido2",
+    8
+   ]
+  ],
+  "fps": 9,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "ko": {
+  "quadros": [
+   [
+    "caido2",
+    8
+   ]
+  ],
+  "fps": 1,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "levantando2",
+    1
+   ],
+   [
+    "levantando2",
+    2
+   ],
+   [
+    "levantando2",
+    3
+   ],
+   [
+    "levantando2",
+    4
+   ],
+   [
+    "levantando2",
+    6
+   ],
+   [
+    "levantando2",
+    7
+   ],
+   [
+    "levantando2",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "pulo",
+    2
+   ],
+   [
+    "pulo",
+    3
+   ],
+   [
+    "pulo",
+    5
+   ],
+   [
+    "pulo",
+    6
+   ]
+  ],
+  "fps": 8,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "pouso": {
+  "quadros": [
+   [
+    "levantando2",
+    6
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ }
+}

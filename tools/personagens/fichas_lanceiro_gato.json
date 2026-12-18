@@ -1,0 +1,14 @@
+{
+ "parado": "guarda baixa de lanceiro em 3/4, yari nivelada à frente na altura do peito com as duas mãos (laço de respiração)",
+ "andar": "anda para a direita com a yari nivelada à frente (laço)",
+ "ataque1": "estocada de yari: recua a lança e estoca reto à frente na altura do peito, segura e volta à guarda",
+ "ataque2": "golpe de haste: ergue a lança na vertical e desce num golpe diagonal à frente, volta à guarda (derruba)",
+ "defesa": "ergue a haste na horizontal acima/à frente do rosto com as duas mãos para bloquear (pose segurada)",
+ "dano": "leva um golpe: cabeça e tronco vão para trás, a ponta da lança sobe, cambaleia e se recompõe",
+ "caido": "é derrubado: voa para trás e cai de costas no chão, a lança cai ao lado",
+ "ko": "deitado de costas no chão, desacordado, lança ao lado",
+ "levantando": "senta, pega a lança, fica de joelho apoiado nela, ergue-se e volta à guarda",
+ "pulo": "no ar: sobe encolhendo os joelhos com a lança junto ao corpo e estica as pernas para pousar (a altura vem do jogo)",
+ "pouso": "toca o chão (1 quadro) antes de voltar à guarda",
+ "jutsu": "investida de lança: ergue a lança, abaixa e avança num afundo longo cravando a lança à frente (o deslocamento vem do jogo), volta à guarda (derruba)"
+}

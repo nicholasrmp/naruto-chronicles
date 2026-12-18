@@ -1,0 +1,19 @@
+{
+  "_leia": "Equilíbrio dos inimigos comuns (2026-12-06): a correção do relógio da IA fez todas as ondas atacarem; aqui o ritmo e a pressão voltam ao patamar jogável. Só os campos listados mudam em relação à ficha.",
+  "id": "renegado_veterano",
+  "golpes": {
+    "ataque1": {
+      "recuperacao": 26,
+      "dano": 20
+    },
+    "ataque2": {
+      "recuperacao": 34,
+      "dano": 24
+    }
+  },
+  "ia": {
+    "reacao": 700,
+    "chanceJutsu": 0.06,
+    "recargaAtaque": 6000
+  }
+}

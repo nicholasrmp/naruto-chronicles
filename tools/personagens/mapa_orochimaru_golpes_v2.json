@@ -1,0 +1,242 @@
+{
+ "_quadro": {
+  "largura": 320,
+  "altura": 160,
+  "chao": 155,
+  "centroBruto": 60,
+  "peBruto": 150,
+  "semVermelho": false,
+  "semAmarelo": false
+ },
+ "combo_kusanagi": {
+  "quadros": [
+   [
+    "kusanagi_v2",
+    1
+   ],
+   [
+    "kusanagi_v2",
+    2
+   ],
+   [
+    "kusanagi_v2",
+    3
+   ],
+   [
+    "kusanagi_v2",
+    4
+   ],
+   [
+    "kusanagi_v2",
+    101
+   ],
+   [
+    "kusanagi_v2",
+    102
+   ],
+   [
+    "kusanagi_v2",
+    103
+   ],
+   [
+    "kusanagi_v2",
+    104
+   ],
+   [
+    "kusanagi_v2",
+    105
+   ],
+   [
+    "kusanagi_v2",
+    106
+   ],
+   [
+    "kusanagi_v2",
+    5
+   ],
+   [
+    "kusanagi_v2",
+    6
+   ],
+   [
+    "kusanagi_v2",
+    7
+   ],
+   [
+    "kusanagi_v2",
+    8
+   ],
+   [
+    "kusanagi_v2",
+    9
+   ],
+   [
+    "kusanagi_v2",
+    10
+   ],
+   [
+    "kusanagi_v2",
+    11
+   ],
+   [
+    "kusanagi_v2",
+    12
+   ],
+   [
+    "kusanagi_v2",
+    13
+   ],
+   [
+    "kusanagi_v2",
+    14
+   ],
+   [
+    "kusanagi_v2",
+    15
+   ],
+   [
+    "kusanagi_v2",
+    16
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 320,
+  "altura": 160
+ },
+ "extensao_pescoco": {
+  "quadros": [
+   [
+    "pescoco_v2",
+    1
+   ],
+   [
+    "pescoco_v2",
+    2
+   ],
+   [
+    "pescoco_v2",
+    101
+   ],
+   [
+    "pescoco_v2",
+    102
+   ],
+   [
+    "pescoco_v2",
+    103
+   ],
+   [
+    "pescoco_v2",
+    3
+   ],
+   [
+    "pescoco_v2",
+    4
+   ],
+   [
+    "pescoco_v2",
+    5
+   ],
+   [
+    "pescoco_v2",
+    6
+   ],
+   [
+    "pescoco_v2",
+    7
+   ],
+   [
+    "pescoco_v2",
+    112
+   ],
+   [
+    "pescoco_v2",
+    111
+   ],
+   [
+    "pescoco_v2",
+    8
+   ],
+   [
+    "pescoco_v2",
+    9
+   ],
+   [
+    "pescoco_v2",
+    10
+   ],
+   [
+    "pescoco_v2",
+    11
+   ],
+   [
+    "pescoco_v2",
+    12
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 384,
+  "altura": 160
+ },
+ "seneijashu": {
+  "quadros": [
+   [
+    "seneijashu_v2",
+    1
+   ],
+   [
+    "seneijashu_v2",
+    2
+   ],
+   [
+    "seneijashu_v2",
+    3
+   ],
+   [
+    "seneijashu_v2",
+    4
+   ],
+   [
+    "seneijashu_v2",
+    5
+   ],
+   [
+    "seneijashu_v2",
+    6
+   ],
+   [
+    "seneijashu_v2",
+    7
+   ],
+   [
+    "seneijashu_v2",
+    8
+   ],
+   [
+    "seneijashu_v2",
+    9
+   ],
+   [
+    "seneijashu_v2",
+    10
+   ],
+   [
+    "seneijashu_v2",
+    11
+   ],
+   [
+    "seneijashu_v2",
+    12
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 384,
+  "altura": 160
+ }
+}

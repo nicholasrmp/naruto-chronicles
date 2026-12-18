@@ -1,0 +1,133 @@
+{
+  "_comentario": "Tipos de objetos de cenário (quebráveis) e itens. 'imagem' é opcional: sem ela o jogo desenha um provisório. Itens: ryo (soma Ryō), ramen (cura % da vida), pilula (chakra). 'imagemRachado' (opcional): textura depois do 1º golpe. 'fx' (opcional): folha fx:<fx> tocada ao quebrar. 'perigos': arte dos perigos (perigo:<nome>). 'imagemRestos' (opcional): o que fica no chão depois de quebrar. Item 'guizo': segredo do Campo (2 guizos = +300 Ryō).",
+  "tipos": {
+    "caixote": {
+      "nome": "Caixote",
+      "vida": 3,
+      "imagem": "assets/stages/_comum/caixote.png",
+      "cor": "#9a6a3a",
+      "imagemRachado": "assets/stages/_comum/caixote_rachado.png",
+      "fx": "cen_lascas"
+    },
+    "barril": {
+      "nome": "Barril",
+      "vida": 3,
+      "imagem": "assets/stages/_comum/barril.png",
+      "cor": "#7a4f2a",
+      "imagemRachado": "assets/stages/_comum/barril_rachado.png",
+      "fx": "cen_lascas"
+    },
+    "jarro": {
+      "nome": "Jarro",
+      "vida": 1,
+      "imagem": "assets/stages/_comum/jarro.png",
+      "cor": "#b5653a",
+      "imagemRachado": "assets/stages/_comum/jarro_rachado.png",
+      "fx": "cen_cacos"
+    },
+    "lanterna": {
+      "nome": "Lanterna",
+      "vida": 1,
+      "imagem": null,
+      "cor": "#d9402a",
+      "fx": "cen_cacos"
+    },
+    "arbusto": {
+      "nome": "Arbusto",
+      "vida": 1,
+      "imagem": "assets/stages/_comum/arbusto.png",
+      "imagemRestos": "assets/stages/_comum/arbusto_cortado.png",
+      "fx": "cen_folhas",
+      "cor": "#5e9a44"
+    },
+    "boneco_palha": {
+      "nome": "Boneco de palha",
+      "vida": 2,
+      "imagem": "assets/stages/campo_treinamento/kit/boneco_palha.png",
+      "fx": "cen_palha",
+      "cor": "#c9a050"
+    },
+    "arbusto_noite": {
+      "nome": "Arbusto",
+      "vida": 1,
+      "imagem": "assets/stages/floresta_konoha_noite/kit/noite_arbusto.png",
+      "imagemRestos": "assets/stages/floresta_konoha_noite/kit/noite_arbusto_cortado.png",
+      "fx": "cen_folhas",
+      "cor": "#2f5a4a"
+    },
+    "sacos": {
+      "nome": "Sacos de arroz",
+      "vida": 2,
+      "imagem": "assets/stages/_comum/sacos.png",
+      "fx": "cen_palha",
+      "cor": "#c9a868"
+    },
+    "cesto_peixe": {
+      "nome": "Cesto de peixe",
+      "vida": 1,
+      "imagem": "assets/stages/_comum/cesto_peixe.png",
+      "fx": "cen_palha",
+      "cor": "#b08a4a"
+    },
+    "lenha": {
+      "nome": "Feixe de lenha",
+      "vida": 2,
+      "imagem": "assets/stages/_comum/lenha.png",
+      "fx": "cen_lascas",
+      "cor": "#7a5636"
+    },
+    "balde": {
+      "nome": "Balde",
+      "vida": 2,
+      "imagem": "assets/stages/_comum/balde.png",
+      "fx": "cen_lascas",
+      "cor": "#8a6a42"
+    },
+    "caixa_pano": {
+      "nome": "Caixa coberta",
+      "vida": 3,
+      "imagem": "assets/stages/_comum/caixa_pano.png",
+      "fx": "cen_lascas",
+      "cor": "#8a7a6a"
+    }
+  },
+  "itens": {
+    "ryo": {
+      "valor": 30,
+      "imagem": "assets/stages/_comum/item_ryo.png"
+    },
+    "ramen": {
+      "cura": 0.3,
+      "imagem": "assets/stages/_comum/item_ramen.png"
+    },
+    "pilula": {
+      "chakra": 50,
+      "imagem": "assets/stages/_comum/item_pilula.png"
+    },
+    "guizo": {
+      "imagem": "assets/stages/_comum/guizo.png"
+    }
+  },
+  "sorteio": {
+    "ryo": 6,
+    "ramen": 2,
+    "pilula": 2
+  },
+  "perigos": {
+    "carga": {
+      "imagem": "assets/stages/_comum/carga.png"
+    },
+    "selo": {
+      "imagem": "assets/stages/_comum/selo.png"
+    },
+    "selo_aceso": {
+      "imagem": "assets/stages/_comum/selo_aceso.png"
+    },
+    "corda": {
+      "imagem": "assets/stages/_comum/corda.png"
+    },
+    "corda_solta": {
+      "imagem": "assets/stages/_comum/corda_solta.png"
+    }
+  }
+}

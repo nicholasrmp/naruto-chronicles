@@ -1,0 +1,471 @@
+{
+  "id": "kin",
+  "herda": "genin",
+  "nome": "Kin Tsuchi",
+  "nomeCurto": "Kin",
+  "retrato": "assets/characters/kin/retrato.png",
+  "cor": "#6a5a7a",
+  "descricao": "Kunoichi do Som. Senbon com guizos: o som dos sinos confunde o inimigo.",
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/kin/parado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "andar": {
+      "imagem": "assets/characters/kin/andar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "correr": {
+      "imagem": "assets/characters/kin/correr.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque1": {
+      "imagem": "assets/characters/kin/ataque1.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque2": {
+      "imagem": "assets/characters/kin/ataque2.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque3": {
+      "imagem": "assets/characters/kin/ataque3.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "defesa": {
+      "imagem": "assets/characters/kin/defesa.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "dano": {
+      "imagem": "assets/characters/kin/dano.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "caido": {
+      "imagem": "assets/characters/kin/caido.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "levantando": {
+      "imagem": "assets/characters/kin/levantando.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pulo": {
+      "imagem": "assets/characters/kin/pulo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pouso": {
+      "imagem": "assets/characters/kin/pouso.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ilusao_sinos": {
+      "imagem": "assets/characters/kin/ilusao_sinos.png",
+      "larguraQuadro": 352,
+      "alturaQuadro": 160
+    },
+    "senbons_leque": {
+      "imagem": "assets/characters/kin/senbons_leque.png",
+      "larguraQuadro": 352,
+      "alturaQuadro": 160
+    },
+    "danca_agulhas": {
+      "imagem": "assets/characters/kin/danca_agulhas.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 160
+    },
+    "chuva_senbons": {
+      "imagem": "assets/characters/kin/chuva_senbons.png",
+      "larguraQuadro": 384,
+      "alturaQuadro": 160
+    },
+    "armadilha_fios": {
+      "imagem": "assets/characters/kin/armadilha_fios.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 160
+    },
+    "deslocamento_silencioso": {
+      "imagem": "assets/characters/kin/deslocamento_silencioso.png",
+      "larguraQuadro": 352,
+      "alturaQuadro": 160
+    },
+    "ds_senbons": {
+      "imagem": "assets/characters/kin/ds_senbons.png",
+      "larguraQuadro": 352,
+      "alturaQuadro": 160
+    },
+    "senbons_sonoros": {
+      "imagem": "assets/characters/kin/senbons_sonoros.png",
+      "larguraQuadro": 384,
+      "alturaQuadro": 160
+    },
+    "prisao_sonora": {
+      "imagem": "assets/characters/kin/prisao_sonora.png",
+      "larguraQuadro": 352,
+      "alturaQuadro": 160
+    },
+    "si_invocar": {
+      "imagem": "assets/characters/kin/si_invocar.png",
+      "larguraQuadro": 352,
+      "alturaQuadro": 160
+    },
+    "si_pulso": {
+      "imagem": "assets/characters/kin/si_pulso.png",
+      "larguraQuadro": 384,
+      "alturaQuadro": 160
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": true
+    },
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "correr": {
+      "folha": "correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": true
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 15,
+      "repetir": false,
+      "segurar": {
+        "1": 33
+      }
+    },
+    "ataque2": {
+      "folha": "ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 15,
+      "repetir": false,
+      "segurar": {
+        "1": 33
+      }
+    },
+    "ataque3": {
+      "folha": "ataque3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 18,
+      "repetir": false
+    },
+    "defesa": {
+      "folha": "defesa",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "caido": {
+      "folha": "caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "levantando": {
+      "folha": "levantando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "pulo": {
+      "folha": "pulo",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 8,
+      "repetir": false,
+      "segurar": {
+        "0": 63
+      }
+    },
+    "pouso": {
+      "folha": "pouso",
+      "quadros": [
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "ilusao_sinos": {
+      "folha": "ilusao_sinos",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "senbons_leque": {
+      "folha": "senbons_leque",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "danca_agulhas": {
+      "folha": "danca_agulhas",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "fps": 18,
+      "repetir": false
+    },
+    "chuva_senbons": {
+      "folha": "chuva_senbons",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "armadilha_fios": {
+      "folha": "armadilha_fios",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "deslocamento_silencioso": {
+      "folha": "deslocamento_silencioso",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "ds_senbons": {
+      "folha": "ds_senbons",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "senbons_sonoros": {
+      "folha": "senbons_sonoros",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "prisao_sonora": {
+      "folha": "prisao_sonora",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "ko": {
+      "folha": "caido",
+      "quadros": [
+        4
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "si_invocar": {
+      "folha": "si_invocar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "si_pulso": {
+      "folha": "si_pulso",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    }
+  },
+  "desenho": {
+    "escala": 0.88,
+    "origemX": 0.5,
+    "origemY": 0.96875,
+    "olhaEsquerda": false
+  },
+  "_nota": "Arte da Kin (Frente 2, 2026-12-05): base = kin_pixelart do usuário; PixelLab por esqueleto (andar, ataque1/2, caido, levantando) e texto; golpes do SPEC_kin_moveset §6, com senbons/fios/sons desenhados na própria tira."
+}

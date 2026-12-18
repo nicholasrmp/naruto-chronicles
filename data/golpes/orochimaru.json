@@ -1,0 +1,742 @@
+{
+  "id": "orochimaru",
+  "atributos": {
+    "vida": 1100,
+    "ataque": 110,
+    "defesa": 30,
+    "velocidade": 100,
+    "chakra": 140,
+    "regenChakra": 5
+  },
+  "golpes": {
+    "especial": {
+      "cooldown": 5,
+      "nome": "Erupção de Serpentes",
+      "anim": "erupcao_serpentes",
+      "inicio": 15,
+      "ativo": 14,
+      "recuperacao": 11,
+      "dano": 50,
+      "custoChakra": 60,
+      "derruba": true,
+      "lanca": 300,
+      "empurrao": 30,
+      "pausa": 6,
+      "tremor": 0.01,
+      "ganhoChakra": 0,
+      "serpentes": {
+        "quadros": 30,
+        "quantidade": 6,
+        "altura": 50,
+        "invisivel": true
+      },
+      "caixa": {
+        "x": -70,
+        "largura": 140,
+        "profundidade": 40,
+        "alturaMax": 90
+      }
+    },
+    "jutsu": {
+      "cooldown": 4,
+      "nome": "Sen'eijashu",
+      "anim": "seneijashu",
+      "inicio": 13,
+      "ativo": 4,
+      "recuperacao": 34,
+      "dano": 24,
+      "custoChakra": 25,
+      "derruba": false,
+      "empurrao": 4,
+      "pausa": 3,
+      "tremor": 0.002,
+      "ganhoChakra": 0,
+      "caixa": null,
+      "projetil": {
+        "forma": "serpente",
+        "recolhe": true,
+        "velocidade": 430,
+        "alcance": 160,
+        "raio": 8,
+        "altura": 30,
+        "profundidade": 12,
+        "alturaMax": 50,
+        "saidaX": 16,
+        "quantidade": 2,
+        "espalhamento": 10,
+        "eventoProprio": true,
+        "invisivel": true,
+        "sprite": "fx:orochimaru_serpente"
+      },
+      "fxAcerto": "fx:orochimaru_mordida"
+    },
+    "sequencia": {
+      "cooldown": 3,
+      "nome": "Combo Kusanagi",
+      "anim": "combo_kusanagi",
+      "inicio": 30,
+      "ativo": 18,
+      "recuperacao": 18,
+      "dano": 40,
+      "custoChakra": 8,
+      "acertos": 5,
+      "intervaloAcerto": 4,
+      "derruba": true,
+      "empurrao": 40,
+      "empurraoParcial": 0,
+      "avanco": 30,
+      "investida": {
+        "recuperacaoErro": 18,
+        "desliza": 0
+      },
+      "pausa": 4,
+      "tremor": 0.008,
+      "ganhoChakra": 1,
+      "parcial": [
+        {
+          "dano": 14
+        },
+        {
+          "dano": 14
+        },
+        {
+          "dano": 16
+        },
+        {
+          "dano": 16
+        }
+      ],
+      "caixa": {
+        "x": 4,
+        "largura": 100,
+        "profundidade": 22,
+        "alturaMax": 70
+      },
+      "fxAcerto": "fx:orochimaru_corte_espada"
+    },
+    "sequencia_cima": {
+      "cooldown": 3,
+      "nome": "Extensão do Pescoço",
+      "anim": "extensao_pescoco",
+      "inicio": 9,
+      "ativo": 4,
+      "recuperacao": 60,
+      "dano": 45,
+      "custoChakra": 20,
+      "derruba": true,
+      "lanca": 380,
+      "empurrao": 20,
+      "pausa": 6,
+      "tremor": 0.008,
+      "ganhoChakra": 0,
+      "caixa": null,
+      "projetil": {
+        "forma": "serpente",
+        "recolhe": true,
+        "velocidade": 950,
+        "alcance": 155,
+        "raio": 8,
+        "altura": 40,
+        "profundidade": 12,
+        "alturaMax": 50,
+        "saidaX": 14,
+        "invisivel": true,
+        "sprite": "fx:orochimaru_serpente"
+      },
+      "fxAcerto": "fx:orochimaru_mordida"
+    },
+    "sequencia_baixo": {
+      "cooldown": 6,
+      "nome": "Fūton: Daitoppa",
+      "anim": "daitoppa",
+      "_nota": "Frente 4 (2026-12-12, rodada 2): substitui a Prisão de Serpentes. Vendaval pela boca no 1º quadro de sopro (q3 a 12 fps = 15 q); empurra e derruba todos no cone.",
+      "inicio": 15,
+      "ativo": 16,
+      "recuperacao": 9,
+      "dano": 18,
+      "custoChakra": 25,
+      "derruba": true,
+      "empurrao": 60,
+      "pausa": 3,
+      "tremor": 0.004,
+      "ganhoChakra": 0,
+      "fxNoInicio": {
+        "chave": "fx:orochimaru_daitoppa",
+        "x": 30,
+        "y": 76,
+        "origem": [
+          0.02,
+          0.5
+        ]
+      },
+      "caixa": {
+        "x": 20,
+        "largura": 155,
+        "profundidade": 34,
+        "alturaMax": 100
+      }
+    },
+    "sequencia_pulo": {
+      "cooldown": 3,
+      "nome": "Deslocamento Serpentino",
+      "anim": "deslocamento_serpentino",
+      "inicio": 8,
+      "ativo": 14,
+      "recuperacao": 12,
+      "dano": 55,
+      "custoChakra": 25,
+      "derruba": true,
+      "empurrao": 60,
+      "pausa": 6,
+      "tremor": 0.01,
+      "ganhoChakra": 0,
+      "avanco": 140,
+      "invencivelAte": 10,
+      "investida": {
+        "recuperacaoErro": 12,
+        "desliza": 0
+      },
+      "caixa": {
+        "x": 6,
+        "largura": 70,
+        "profundidade": 22,
+        "alturaMax": 70
+      }
+    },
+    "sequencia_cima_pulo": {
+      "cooldown": 7,
+      "nome": "Invocação: Serpente Gigante",
+      "anim": "invocacao_serpente",
+      "inicio": 24,
+      "ativo": 4,
+      "recuperacao": 20,
+      "dano": 0,
+      "custoChakra": 40,
+      "ganhoChakra": 0,
+      "pausa": 0,
+      "caixa": null,
+      "serpenteGigante": {
+        "telegrafo": 24,
+        "largura": 240,
+        "profundidade": 40,
+        "quadros": 40,
+        "dano": 70,
+        "derruba": true,
+        "lanca": 260,
+        "sprite": "serpente_gigante"
+      }
+    },
+    "sequencia_baixo_pulo": {
+      "cooldown": 7,
+      "nome": "Sen'ei Tajashu",
+      "anim": "seneitajashu",
+      "inicio": 13,
+      "ativo": 13,
+      "recuperacao": 25,
+      "dano": 50,
+      "custoChakra": 45,
+      "derruba": true,
+      "lanca": 300,
+      "empurrao": 20,
+      "pausa": 6,
+      "tremor": 0.01,
+      "ganhoChakra": 0,
+      "caixa": {
+        "x": -90,
+        "largura": 180,
+        "profundidade": 40,
+        "alturaMax": 90
+      },
+      "serpentes": {
+        "quadros": 30,
+        "quantidade": 6,
+        "altura": 44,
+        "invisivel": true
+      },
+      "fxAcerto": "fx:orochimaru_mordida"
+    },
+    "corrida": {
+      "nome": "Investida",
+      "anim": "corrida_ataque",
+      "_nota": "Tempo do contato da arte própria (Frente 1, 2026-12-12): inicio = quadro de contato × 60/fps. q3 a 16 fps",
+      "inicio": 12,
+      "ativo": 8,
+      "recuperacao": 11,
+      "dano": 50,
+      "avanco": 30,
+      "derruba": true,
+      "caixa": {
+        "x": 10,
+        "largura": 48
+      }
+    },
+    "aereo": {
+      "nome": "Chute voador",
+      "anim": "aereo",
+      "_nota": "Tempo do contato da arte própria (Frente 1, 2026-12-12): inicio = quadro de contato × 60/fps. q2 a 14 fps",
+      "inicio": 9,
+      "ativo": 10,
+      "recuperacao": 6,
+      "dano": 40,
+      "derruba": true,
+      "caixa": {
+        "x": 6,
+        "largura": 40,
+        "alturaMax": 80
+      }
+    },
+    "bote": {
+      "nome": "Bote",
+      "anim": "bote",
+      "_nota": "Tempo do contato da arte própria (Frente 1, 2026-12-12): inicio = quadro de contato × 60/fps. q2 a 16 fps; braço esticado a +69",
+      "inicio": 8,
+      "ativo": 8,
+      "recuperacao": 12,
+      "dano": 40,
+      "derruba": true,
+      "empurrao": 22,
+      "pausa": 6,
+      "tremor": 0.005,
+      "avanco": 46,
+      "caixa": {
+        "x": 10,
+        "largura": 60,
+        "profundidade": 16,
+        "alturaMax": 80
+      }
+    },
+    "giro_baixo": {
+      "nome": "Giro baixo",
+      "anim": "giro_baixo",
+      "_nota": "Tempo do contato da arte própria (Frente 1, 2026-12-12): inicio = quadro de contato × 60/fps. q3 a 15 fps",
+      "inicio": 12,
+      "ativo": 10,
+      "recuperacao": 10,
+      "dano": 38,
+      "derruba": true,
+      "empurrao": 18,
+      "pausa": 6,
+      "tremor": 0.005,
+      "avanco": 30,
+      "caixa": {
+        "x": -14,
+        "largura": 72,
+        "profundidade": 20,
+        "alturaMax": 30
+      }
+    },
+    "chute_forte": {
+      "nome": "Chute forte",
+      "anim": "chute_forte",
+      "_nota": "Tempo do contato da arte própria (Frente 1, 2026-12-12): inicio = quadro de contato × 60/fps. q3 a 14 fps",
+      "inicio": 13,
+      "ativo": 6,
+      "recuperacao": 12,
+      "dano": 42,
+      "derruba": true,
+      "empurrao": 40,
+      "pausa": 7,
+      "tremor": 0.006,
+      "avanco": 24,
+      "caixa": {
+        "x": 10,
+        "largura": 56,
+        "profundidade": 16,
+        "alturaMax": 80
+      }
+    }
+  },
+  "amplificacoes": {
+    "regeneracao": {
+      "nome": "Regeneração",
+      "passos": [],
+      "comando": "{defesa}+{chakra}",
+      "custoChakra": 30,
+      "duracao": 20,
+      "umaVezPorFase": true,
+      "aoLigar": {
+        "cura": 0.15,
+        "limpaStatus": true
+      },
+      "buffs": {
+        "defesa": 1.2
+      },
+      "cor": "#9ab86a",
+      "fx": null,
+      "labaredas": false,
+      "golpes": {
+        "ataque1": {
+          "nome": "Palma presa",
+          "anim": "regen_c1",
+          "inicio": 8,
+          "ativo": 7,
+          "recuperacao": 11,
+          "dano": 22,
+          "empurrao": 3,
+          "caixa": {
+            "x": 8,
+            "largura": 50,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "proximo": "ataque2"
+        },
+        "ataque2": {
+          "nome": "Chute alto da serpente",
+          "anim": "regen_c2",
+          "inicio": 11,
+          "ativo": 8,
+          "recuperacao": 11,
+          "dano": 24,
+          "empurrao": 5,
+          "caixa": {
+            "x": 4,
+            "largura": 56,
+            "profundidade": 16,
+            "alturaMax": 100
+          },
+          "proximo": "ataque3"
+        },
+        "ataque3": {
+          "nome": "Revés de cobra",
+          "anim": "regen_c3",
+          "inicio": 15,
+          "ativo": 7,
+          "recuperacao": 4,
+          "dano": 24,
+          "empurrao": 5,
+          "caixa": {
+            "x": 4,
+            "largura": 58,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "proximo": "ataque4"
+        },
+        "ataque4": {
+          "nome": "Chute de costas da serpente",
+          "anim": "regen_c4",
+          "inicio": 11,
+          "ativo": 8,
+          "recuperacao": 11,
+          "dano": 26,
+          "empurrao": 6,
+          "caixa": {
+            "x": 4,
+            "largura": 58,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "proximo": "ataque5"
+        },
+        "ataque5": {
+          "nome": "Presas duplas",
+          "anim": "regen_c5",
+          "inicio": 13,
+          "ativo": 10,
+          "recuperacao": 12,
+          "dano": 52,
+          "derruba": true,
+          "empurrao": 44,
+          "pausa": 10,
+          "tremor": 0.016,
+          "caixa": {
+            "x": 8,
+            "largura": 58,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:orochimaru_mordida",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 1.0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "secretos": {
+    "edo_tensei": {
+      "nome": "Edo Tensei",
+      "passos": [
+        "tras",
+        "cima",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {tras}, {cima}, {jutsu}",
+      "secreto": true,
+      "provisorio": true,
+      "tipo": "invocacao",
+      "custoChakra": 60,
+      "cooldown": 120,
+      "duracao": 60,
+      "invocacao": {
+        "tipo": "autonoma",
+        "figuras": true,
+        "livre": {
+          "_nota": "Hokages aliados autônomos por 60 s (revisão do usuário 2026-12-12); padrões em TecnicasOrochimaru.js LIVRE. Invulneráveis e fora das listas de alvo."
+        }
+      }
+    },
+    "manda": {
+      "nome": "Kuchiyose: Manda",
+      "passos": [
+        "baixo",
+        "cima",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {baixo}, {cima}, {jutsu}",
+      "secreto": true,
+      "tipo": "invocacao",
+      "custoChakra": 55,
+      "cooldown": 100,
+      "duracao": 9,
+      "invocacao": {
+        "tipo": "autonoma",
+        "serpente": true,
+        "_nota": "Frente 4 (2026-12-12, rodada 2 — Manda v2): a serpente sobe atrás do Orochimaru (rolo 40 px atrás, olhando para onde ele olhava): bote → varredura → bote → varredura → bote final. `de` = instante do contato (bote: quadro 3, boca a +250..+405; varredura: quadro 2, cauda rente ao chão de −40 a +220).",
+        "linhaTempo": [
+          {
+            "de": 1.8,
+            "anim": "bote",
+            "golpe": {
+              "nome": "Bote da Manda",
+              "dano": 55,
+              "derruba": true,
+              "empurrao": 26
+            }
+          },
+          {
+            "de": 3.3,
+            "anim": "varredura",
+            "golpe": {
+              "nome": "Varredura da Manda",
+              "dano": 35,
+              "derruba": true,
+              "empurrao": 34
+            }
+          },
+          {
+            "de": 4.8,
+            "anim": "bote",
+            "golpe": {
+              "nome": "Bote da Manda",
+              "dano": 55,
+              "derruba": true,
+              "empurrao": 26
+            }
+          },
+          {
+            "de": 6.2,
+            "anim": "varredura",
+            "golpe": {
+              "nome": "Varredura da Manda",
+              "dano": 35,
+              "derruba": true,
+              "empurrao": 34
+            }
+          },
+          {
+            "de": 7.6,
+            "anim": "bote",
+            "aviso": 36,
+            "tremor": true,
+            "golpe": {
+              "nome": "Bote final da Manda",
+              "dano": 130,
+              "derruba": true,
+              "quebraDefesa": true,
+              "lanca": 320,
+              "empurrao": 34
+            },
+            "corteTela": {
+              "chave": null,
+              "cor": 16777215,
+              "alpha": 0.6,
+              "duracao": 50,
+              "fade": 160
+            }
+          }
+        ]
+      }
+    }
+  },
+  "comoChefe": {
+    "_nota": "Lote 20: mesclado por cima do jogável só quando opts.chefe (Lutador). Vida 2500; custo de chakra 0 (a IA só respeita recarga).",
+    "atributos": {
+      "vida": 2500,
+      "defesa": 34,
+      "ataque": 115
+    },
+    "ia": {
+      "cerebro": "orochimaru",
+      "reacao": 420,
+      "distancia": 46,
+      "chanceDefesa": 0.12,
+      "chanceJutsu": 0.15,
+      "chanceKawarimi": 0.25,
+      "maxAtacantes": 1
+    },
+    "golpes": {
+      "especial": {
+        "cooldown": 7,
+        "inicio": 36,
+        "custoChakra": 0,
+        "aviso": {
+          "quadros": 36
+        },
+        "animAtraso": 21
+      },
+      "jutsu": {
+        "custoChakra": 0
+      },
+      "sequencia": {
+        "custoChakra": 0
+      },
+      "sequencia_cima": {
+        "custoChakra": 0
+      },
+      "sequencia_pulo": {
+        "custoChakra": 0
+      },
+      "sequencia_baixo": {
+        "cooldown": 9,
+        "inicio": 40,
+        "custoChakra": 0,
+        "naAlvo": true,
+        "aviso": {
+          "quadros": 40
+        },
+        "caixa": {
+          "x": 0,
+          "largura": 80,
+          "profundidade": 40,
+          "alturaMax": 40
+        },
+        "animAtraso": 25,
+        "serpentes": {
+          "invisivel": false
+        }
+      },
+      "sequencia_cima_pulo": {
+        "cooldown": 14,
+        "custoChakra": 0
+      },
+      "sequencia_baixo_pulo": {
+        "cooldown": 8,
+        "inicio": 30,
+        "custoChakra": 0,
+        "aviso": {
+          "quadros": 30
+        },
+        "animAtraso": 17
+      }
+    },
+    "transformacoes": {
+      "disfarce": {
+        "nome": "Disfarce de Shiore",
+        "prefixo": "disfarce_",
+        "silenciosa": true,
+        "fx": null,
+        "bolhas": false,
+        "labaredas": false,
+        "chakraCheio": false,
+        "invencivelEntrada": 0,
+        "duracao": 99999,
+        "golpes": {
+          "ataque1": {
+            "base": "ataque1",
+            "nome": "Estocada de kunai",
+            "anim": "ataque1",
+            "dano": 22,
+            "custoChakra": 0,
+            "caixa": {
+              "x": 8,
+              "largura": 50,
+              "alturaMax": 60
+            }
+          },
+          "ataque2": {
+            "base": "ataque2",
+            "nome": "Chute frontal",
+            "anim": "ataque2",
+            "dano": 26,
+            "derruba": true,
+            "empurrao": 14,
+            "custoChakra": 0,
+            "proximo": null,
+            "caixa": {
+              "x": 6,
+              "largura": 42,
+              "alturaMax": 60
+            }
+          },
+          "jutsu": {
+            "nome": "Arremesso de kunais",
+            "anim": "jutsu",
+            "inicio": 10,
+            "ativo": 4,
+            "recuperacao": 18,
+            "dano": 20,
+            "empurrao": 4,
+            "pausa": 3,
+            "cooldown": 3,
+            "custoChakra": 0,
+            "ganhoChakra": 0,
+            "projetil": {
+              "forma": "kunai",
+              "velocidade": 420,
+              "alcance": 300,
+              "quantidade": 2,
+              "espalhamento": 8,
+              "altura": 40,
+              "profundidade": 12,
+              "alturaMax": 50,
+              "saidaX": 20,
+              "eventoProprio": true
+            }
+          },
+          "especial": {
+            "nome": "Leque de shurikens",
+            "anim": "jutsu",
+            "inicio": 12,
+            "ativo": 4,
+            "recuperacao": 20,
+            "dano": 16,
+            "empurrao": 4,
+            "pausa": 3,
+            "cooldown": 5,
+            "custoChakra": 0,
+            "ganhoChakra": 0,
+            "projetil": {
+              "forma": "shuriken",
+              "velocidade": 380,
+              "alcance": 300,
+              "quantidade": 2,
+              "espalhamento": 22,
+              "altura": 40,
+              "profundidade": 12,
+              "alturaMax": 50,
+              "saidaX": 20,
+              "eventoProprio": true
+            }
+          },
+          "sequencia": null,
+          "sequencia_cima": null,
+          "sequencia_baixo": null,
+          "sequencia_pulo": null,
+          "sequencia_cima_pulo": null,
+          "sequencia_baixo_pulo": null
+        }
+      }
+    }
+  },
+  "substitutas": {
+    "_nota": "Fixa (Frente 1, 2026-12-12): o especial usa a tira erupcao_serpentes, que combina; sem tira 'especial' própria salvo pedido do usuário.",
+    "especial": "erupcao_serpentes"
+  }
+}

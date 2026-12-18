@@ -1,0 +1,374 @@
+{
+ "_quadro": {
+  "largura": 192,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 80,
+  "peBruto": 150,
+  "semVermelho": false,
+  "semAmarelo": false
+ },
+ "combo_kusanagi": {
+  "quadros": [
+   [
+    "combo_kusanagi",
+    1
+   ],
+   [
+    "combo_kusanagi",
+    2
+   ],
+   [
+    "combo_kusanagi",
+    3
+   ],
+   [
+    "combo_kusanagi",
+    4
+   ],
+   [
+    "combo_kusanagi",
+    5
+   ],
+   [
+    "combo_kusanagi",
+    6
+   ],
+   [
+    "combo_kusanagi",
+    7
+   ],
+   [
+    "combo_kusanagi",
+    8
+   ],
+   [
+    "combo_kusanagi",
+    9
+   ],
+   [
+    "combo_kusanagi",
+    10
+   ],
+   [
+    "combo_kusanagi",
+    12
+   ],
+   [
+    "combo_kusanagi",
+    13
+   ],
+   [
+    "combo_kusanagi",
+    15
+   ],
+   [
+    "combo_kusanagi",
+    16
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 192,
+  "altura": 160
+ },
+ "seneijashu": {
+  "quadros": [
+   [
+    "seneijashu",
+    1
+   ],
+   [
+    "seneijashu",
+    2
+   ],
+   [
+    "seneijashu",
+    3
+   ],
+   [
+    "seneijashu",
+    4
+   ],
+   [
+    "seneijashu",
+    5
+   ],
+   [
+    "seneijashu",
+    6
+   ],
+   [
+    "seneijashu",
+    7
+   ],
+   [
+    "seneijashu",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 192
+ },
+ "erupcao_serpentes": {
+  "quadros": [
+   [
+    "erupcao_serpentes",
+    1
+   ],
+   [
+    "erupcao_serpentes",
+    2
+   ],
+   [
+    "erupcao_serpentes",
+    3
+   ],
+   [
+    "erupcao_serpentes",
+    4
+   ],
+   [
+    "erupcao_serpentes",
+    5
+   ],
+   [
+    "erupcao_serpentes",
+    6
+   ],
+   [
+    "erupcao_serpentes",
+    7
+   ],
+   [
+    "erupcao_serpentes",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 192
+ },
+ "prisao_serpentes": {
+  "quadros": [
+   [
+    "prisao_serpentes",
+    1
+   ],
+   [
+    "prisao_serpentes",
+    2
+   ],
+   [
+    "prisao_serpentes",
+    3
+   ],
+   [
+    "prisao_serpentes",
+    4
+   ],
+   [
+    "prisao_serpentes",
+    5
+   ],
+   [
+    "prisao_serpentes",
+    6
+   ],
+   [
+    "prisao_serpentes",
+    7
+   ],
+   [
+    "prisao_serpentes",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 192
+ },
+ "extensao_pescoco": {
+  "quadros": [
+   [
+    "extensao_pescoco",
+    1
+   ],
+   [
+    "extensao_pescoco",
+    2
+   ],
+   [
+    "extensao_pescoco",
+    3
+   ],
+   [
+    "extensao_pescoco",
+    4
+   ],
+   [
+    "extensao_pescoco",
+    5
+   ],
+   [
+    "extensao_pescoco",
+    6
+   ],
+   [
+    "extensao_pescoco",
+    7
+   ],
+   [
+    "extensao_pescoco",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 192
+ },
+ "seneitajashu": {
+  "quadros": [
+   [
+    "seneitajashu",
+    1
+   ],
+   [
+    "seneitajashu",
+    2
+   ],
+   [
+    "seneitajashu",
+    3
+   ],
+   [
+    "seneitajashu",
+    4
+   ],
+   [
+    "seneitajashu",
+    5
+   ],
+   [
+    "seneitajashu",
+    6
+   ],
+   [
+    "seneitajashu",
+    7
+   ],
+   [
+    "seneitajashu",
+    8
+   ],
+   [
+    "seneitajashu",
+    9
+   ],
+   [
+    "seneitajashu",
+    10
+   ],
+   [
+    "seneitajashu",
+    11
+   ],
+   [
+    "seneitajashu",
+    12
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 192,
+  "altura": 160
+ },
+ "deslocamento_serpentino": {
+  "quadros": [
+   [
+    "deslocamento_serpentino",
+    1
+   ],
+   [
+    "deslocamento_serpentino",
+    2
+   ],
+   [
+    "deslocamento_serpentino",
+    3
+   ],
+   [
+    "deslocamento_serpentino",
+    4
+   ],
+   [
+    "deslocamento_serpentino",
+    5
+   ],
+   [
+    "deslocamento_serpentino",
+    6
+   ],
+   [
+    "deslocamento_serpentino",
+    7
+   ],
+   [
+    "deslocamento_serpentino",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 224,
+  "altura": 160
+ },
+ "invocacao_serpente": {
+  "quadros": [
+   [
+    "invocacao_serpente",
+    1
+   ],
+   [
+    "invocacao_serpente",
+    2
+   ],
+   [
+    "invocacao_serpente",
+    3
+   ],
+   [
+    "invocacao_serpente",
+    4
+   ],
+   [
+    "invocacao_serpente",
+    5
+   ],
+   [
+    "invocacao_serpente",
+    6
+   ],
+   [
+    "invocacao_serpente",
+    7
+   ],
+   [
+    "invocacao_serpente",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 192
+ }
+}

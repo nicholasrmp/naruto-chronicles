@@ -1,0 +1,1892 @@
+{
+  "id": "kakashi",
+  "herda": "genin",
+  "nome": "Kakashi Hatake",
+  "nomeCurto": "Kakashi",
+  "cor": "#8a9bb0",
+  "descricao": "Jōnin do Time 7, o Ninja Copiador.",
+  "folhas": {
+    "andar": {
+      "imagem": "assets/characters/kakashi/andar.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "correr": {
+      "imagem": "assets/characters/kakashi/correr.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "pulo": {
+      "imagem": "assets/characters/kakashi/pulo.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "pouso": {
+      "imagem": "assets/characters/kakashi/pouso.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "ataque1": {
+      "imagem": "assets/characters/kakashi/ataque1.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "ataque2": {
+      "imagem": "assets/characters/kakashi/ataque2.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "ataque3": {
+      "imagem": "assets/characters/kakashi/ataque3.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "corrida_ataque": {
+      "imagem": "assets/characters/kakashi/corrida_ataque.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "aereo": {
+      "imagem": "assets/characters/kakashi/aereo.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "defesa": {
+      "imagem": "assets/characters/kakashi/defesa.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "dano": {
+      "imagem": "assets/characters/kakashi/dano.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "caido": {
+      "imagem": "assets/characters/kakashi/caido.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "levantando": {
+      "imagem": "assets/characters/kakashi/levantando.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "carregar": {
+      "imagem": "assets/characters/kakashi/carregar.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "raikiri": {
+      "imagem": "assets/characters/kakashi/raikiri.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "raikiri_correr": {
+      "imagem": "assets/characters/kakashi/raikiri_correr.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "parado": {
+      "imagem": "assets/characters/kakashi/parado.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "vitoria": {
+      "imagem": "assets/characters/kakashi/vitoria.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "katon": {
+      "imagem": "assets/characters/kakashi/katon.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "suiryudan": {
+      "imagem": "assets/characters/kakashi/suiryudan.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "raiju_tsuiga": {
+      "imagem": "assets/characters/kakashi/raiju_tsuiga.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "raiden": {
+      "imagem": "assets/characters/kakashi/raiden.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "shinju_zanshu": {
+      "imagem": "assets/characters/kakashi/shinju_zanshu.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "raiton_bunshin": {
+      "imagem": "assets/characters/kakashi/raiton_bunshin.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "ninken": {
+      "imagem": "assets/characters/kakashi/ninken.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "raikiri_carga": {
+      "imagem": "assets/characters/kakashi/raikiri_carga.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "kamui": {
+      "imagem": "assets/characters/kakashi/kamui.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "copia": {
+      "imagem": "assets/characters/kakashi/copia.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "jutsu": {
+      "imagem": "assets/characters/kakashi/jutsu.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "especial": {
+      "imagem": "assets/characters/kakashi/especial.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "ko": {
+      "imagem": "assets/characters/kakashi/ko.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "bote": {
+      "imagem": "assets/characters/kakashi/bote.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "giro_baixo": {
+      "imagem": "assets/characters/kakashi/giro_baixo.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "chute_forte": {
+      "imagem": "assets/characters/kakashi/chute_forte.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "sharingan_c1": {
+      "imagem": "assets/characters/kakashi/sharingan_c1.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "sharingan_c2": {
+      "imagem": "assets/characters/kakashi/sharingan_c2.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "sharingan_c3": {
+      "imagem": "assets/characters/kakashi/sharingan_c3.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "sharingan_c4": {
+      "imagem": "assets/characters/kakashi/sharingan_c4.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "sharingan_c5": {
+      "imagem": "assets/characters/kakashi/sharingan_c5.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "mangekyo_c1": {
+      "imagem": "assets/characters/kakashi/mangekyo_c1.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "mangekyo_c2": {
+      "imagem": "assets/characters/kakashi/mangekyo_c2.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "mangekyo_c3": {
+      "imagem": "assets/characters/kakashi/mangekyo_c3.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "mangekyo_c4": {
+      "imagem": "assets/characters/kakashi/mangekyo_c4.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    },
+    "mangekyo_c5": {
+      "imagem": "assets/characters/kakashi/mangekyo_c5.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "mangekyo_c6": {
+      "imagem": "assets/characters/kakashi/mangekyo_c6.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 136
+    }
+  },
+  "animacoes": {
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "correr": {
+      "folha": "correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 10.5,
+      "repetir": true
+    },
+    "pulo": {
+      "folha": "pulo",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "2": 83
+      }
+    },
+    "pouso": {
+      "folha": "pouso",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 30,
+      "repetir": false,
+      "segurar": {
+        "1": 33
+      }
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "2": 50
+      }
+    },
+    "ataque2": {
+      "folha": "ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "2": 50
+      }
+    },
+    "ataque3": {
+      "folha": "ataque3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "2": 120,
+        "3": 60
+      }
+    },
+    "corrida_ataque": {
+      "folha": "corrida_ataque",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "aereo": {
+      "folha": "aereo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 30,
+      "repetir": false,
+      "segurar": {
+        "2": 17
+      }
+    },
+    "defesa": {
+      "folha": "defesa",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 30,
+      "repetir": false
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "caido": {
+      "folha": "caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 13,
+      "repetir": false
+    },
+    "levantando": {
+      "folha": "levantando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 26,
+      "repetir": false
+    },
+    "carregar": {
+      "folha": "carregar",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 67,
+        "1": 50
+      }
+    },
+    "raikiri": {
+      "folha": "raikiri",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "4": 83,
+        "5": 300
+      }
+    },
+    "raikiri_correr": {
+      "folha": "raikiri_correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": true
+    },
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 8,
+      "repetir": true
+    },
+    "vitoria": {
+      "folha": "vitoria",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": false
+    },
+    "katon": {
+      "folha": "katon",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "suiryudan": {
+      "folha": "suiryudan",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "8": 250
+      }
+    },
+    "raiju_tsuiga": {
+      "folha": "raiju_tsuiga",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "raiden": {
+      "folha": "raiden",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 9.33,
+      "repetir": false
+    },
+    "shinju_zanshu": {
+      "folha": "shinju_zanshu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "raiton_bunshin": {
+      "folha": "raiton_bunshin",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "ninken": {
+      "folha": "ninken",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "5": 200
+      }
+    },
+    "raikiri_carga": {
+      "folha": "raikiri_carga",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 8,
+      "repetir": true
+    },
+    "kamui": {
+      "folha": "kamui",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "1": 83,
+        "4": 1184,
+        "5": 150
+      }
+    },
+    "copia": {
+      "folha": "copia",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "3": 250
+      }
+    },
+    "jutsu": {
+      "folha": "jutsu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "especial": {
+      "folha": "especial",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "ko": {
+      "folha": "ko",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "bote": {
+      "folha": "bote",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "giro_baixo": {
+      "folha": "giro_baixo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "chute_forte": {
+      "folha": "chute_forte",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "sharingan_c1": {
+      "folha": "sharingan_c1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "4": 60
+      }
+    },
+    "sharingan_c2": {
+      "folha": "sharingan_c2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "1": 90
+      }
+    },
+    "sharingan_c3": {
+      "folha": "sharingan_c3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "4": 70
+      }
+    },
+    "sharingan_c4": {
+      "folha": "sharingan_c4",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "4": 70
+      }
+    },
+    "sharingan_c5": {
+      "folha": "sharingan_c5",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "2": 220,
+        "4": 200
+      }
+    },
+    "mangekyo_c1": {
+      "folha": "mangekyo_c1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "3": 60
+      }
+    },
+    "mangekyo_c2": {
+      "folha": "mangekyo_c2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "2": 70
+      }
+    },
+    "mangekyo_c3": {
+      "folha": "mangekyo_c3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "3": 70
+      }
+    },
+    "mangekyo_c4": {
+      "folha": "mangekyo_c4",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "0": 80,
+        "2": 70
+      }
+    },
+    "mangekyo_c5": {
+      "folha": "mangekyo_c5",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "3": 70
+      }
+    },
+    "mangekyo_c6": {
+      "folha": "mangekyo_c6",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 10,
+      "repetir": false,
+      "segurar": {
+        "3": 350
+      }
+    }
+  },
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.5,
+    "origemY": 0.97059,
+    "olhaEsquerda": false
+  },
+  "retrato": "assets/characters/kakashi/retrato.png",
+  "skins": {
+    "anbu": {
+      "nome": "ANBU",
+      "pasta": "skins/anbu"
+    }
+  },
+  "olhos": {
+    "_": "olho COBERTO pela bandana (onde fica o Sharingan) por quadro [x, y] na tira (null = rosto escondido); gerado por efeitos personagens/kakashi_shippuden/olhos/achar_olho.py",
+    "sharingan": "fx:olho_sharingan",
+    "mangekyo": "fx:olho_mangekyo",
+    "pos": {
+      "andar": [
+        [
+          103,
+          55
+        ],
+        [
+          103,
+          55
+        ],
+        [
+          103,
+          54
+        ],
+        [
+          103,
+          56
+        ],
+        [
+          103,
+          56
+        ],
+        [
+          102,
+          52
+        ],
+        [
+          103,
+          53
+        ],
+        [
+          103,
+          54
+        ]
+      ],
+      "correr": [
+        [
+          134,
+          64
+        ],
+        [
+          133,
+          64
+        ],
+        [
+          133,
+          64
+        ],
+        [
+          134,
+          61
+        ],
+        [
+          134,
+          66
+        ],
+        [
+          133,
+          64
+        ]
+      ],
+      "pulo": [
+        [
+          111,
+          76
+        ],
+        [
+          101,
+          44
+        ],
+        [
+          99,
+          47
+        ]
+      ],
+      "pouso": [
+        [
+          98,
+          49
+        ],
+        [
+          109,
+          72
+        ],
+        [
+          106,
+          59
+        ]
+      ],
+      "ataque1": [
+        [
+          105,
+          52
+        ],
+        [
+          105,
+          52
+        ],
+        [
+          114,
+          56
+        ],
+        [
+          114,
+          56
+        ],
+        [
+          113,
+          55
+        ],
+        [
+          107,
+          52
+        ]
+      ],
+      "ataque2": [
+        [
+          109,
+          52
+        ],
+        [
+          110,
+          53
+        ],
+        [
+          110,
+          54
+        ],
+        [
+          110,
+          54
+        ],
+        [
+          108,
+          52
+        ]
+      ],
+      "ataque3": [
+        [
+          96,
+          54
+        ],
+        [
+          86,
+          59
+        ],
+        null,
+        null,
+        [
+          96,
+          54
+        ],
+        [
+          112,
+          52
+        ]
+      ],
+      "corrida_ataque": [
+        [
+          129,
+          55
+        ],
+        [
+          113,
+          57
+        ],
+        null,
+        null,
+        [
+          118,
+          58
+        ],
+        [
+          118,
+          52
+        ]
+      ],
+      "aereo": [
+        [
+          104,
+          46
+        ],
+        [
+          104,
+          49
+        ],
+        [
+          104,
+          61
+        ],
+        [
+          91,
+          70
+        ]
+      ],
+      "defesa": [
+        [
+          116,
+          57
+        ],
+        [
+          116,
+          57
+        ],
+        [
+          116,
+          57
+        ]
+      ],
+      "dano": [
+        [
+          84,
+          51
+        ],
+        null,
+        [
+          81,
+          51
+        ],
+        [
+          94,
+          52
+        ]
+      ],
+      "caido": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "levantando": [
+        null,
+        null,
+        null,
+        [
+          107,
+          87
+        ],
+        [
+          122,
+          92
+        ],
+        [
+          121,
+          89
+        ],
+        [
+          123,
+          86
+        ],
+        [
+          115,
+          70
+        ],
+        [
+          101,
+          52
+        ]
+      ],
+      "carregar": [
+        [
+          103,
+          61
+        ],
+        [
+          105,
+          66
+        ]
+      ],
+      "raikiri": [
+        [
+          113,
+          63
+        ],
+        [
+          114,
+          64
+        ],
+        [
+          116,
+          65
+        ],
+        [
+          117,
+          66
+        ],
+        [
+          128,
+          67
+        ],
+        [
+          128,
+          67
+        ]
+      ],
+      "raikiri_correr": [
+        [
+          134,
+          64
+        ],
+        [
+          134,
+          64
+        ],
+        [
+          134,
+          64
+        ],
+        [
+          134,
+          61
+        ],
+        [
+          134,
+          66
+        ],
+        [
+          134,
+          64
+        ]
+      ],
+      "parado": [
+        [
+          106,
+          52
+        ],
+        [
+          106,
+          51
+        ],
+        [
+          106,
+          50
+        ],
+        [
+          106,
+          50
+        ],
+        [
+          106,
+          52
+        ],
+        [
+          106,
+          53
+        ],
+        [
+          106,
+          52
+        ],
+        [
+          106,
+          51
+        ],
+        [
+          106,
+          50
+        ]
+      ],
+      "vitoria": [
+        [
+          102,
+          48
+        ],
+        [
+          97,
+          43
+        ],
+        [
+          96,
+          42
+        ],
+        [
+          99,
+          44
+        ],
+        [
+          99,
+          44
+        ],
+        [
+          99,
+          44
+        ],
+        [
+          99,
+          44
+        ],
+        [
+          99,
+          44
+        ]
+      ],
+      "katon": [
+        [
+          105,
+          53
+        ],
+        [
+          105,
+          55
+        ],
+        [
+          106,
+          57
+        ],
+        [
+          106,
+          58
+        ],
+        [
+          106,
+          60
+        ],
+        [
+          105,
+          61
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        [
+          118,
+          57
+        ]
+      ],
+      "suiryudan": [
+        [
+          107,
+          55
+        ],
+        [
+          110,
+          60
+        ],
+        [
+          107,
+          55
+        ],
+        [
+          100,
+          50
+        ],
+        [
+          121,
+          77
+        ],
+        [
+          108,
+          61
+        ],
+        [
+          89,
+          57
+        ],
+        null,
+        [
+          126,
+          72
+        ]
+      ],
+      "raiju_tsuiga": [
+        [
+          113,
+          54
+        ],
+        [
+          114,
+          69
+        ],
+        [
+          114,
+          69
+        ],
+        [
+          114,
+          69
+        ],
+        [
+          138,
+          82
+        ],
+        [
+          138,
+          82
+        ],
+        [
+          138,
+          82
+        ],
+        [
+          138,
+          82
+        ],
+        [
+          138,
+          82
+        ],
+        [
+          138,
+          82
+        ]
+      ],
+      "raiden": [
+        [
+          124,
+          73
+        ],
+        [
+          123,
+          61
+        ],
+        [
+          126,
+          65
+        ],
+        [
+          127,
+          60
+        ],
+        [
+          124,
+          73
+        ],
+        [
+          123,
+          61
+        ],
+        [
+          114,
+          66
+        ]
+      ],
+      "shinju_zanshu": [
+        [
+          106,
+          52
+        ],
+        [
+          121,
+          72
+        ],
+        [
+          121,
+          72
+        ],
+        [
+          121,
+          72
+        ],
+        [
+          103,
+          51
+        ],
+        [
+          131,
+          68
+        ],
+        [
+          131,
+          68
+        ],
+        [
+          131,
+          68
+        ],
+        [
+          131,
+          68
+        ]
+      ],
+      "raiton_bunshin": [
+        [
+          105,
+          45
+        ],
+        [
+          105,
+          44
+        ],
+        [
+          105,
+          47
+        ],
+        [
+          113,
+          57
+        ],
+        [
+          111,
+          56
+        ],
+        [
+          109,
+          54
+        ],
+        [
+          109,
+          54
+        ],
+        [
+          109,
+          55
+        ]
+      ],
+      "ninken": [
+        [
+          104,
+          50
+        ],
+        [
+          124,
+          79
+        ],
+        [
+          124,
+          79
+        ],
+        [
+          124,
+          79
+        ],
+        [
+          124,
+          79
+        ],
+        [
+          124,
+          79
+        ]
+      ],
+      "raikiri_carga": [
+        [
+          113,
+          63
+        ],
+        [
+          113,
+          64
+        ],
+        [
+          113,
+          63
+        ],
+        [
+          113,
+          64
+        ]
+      ],
+      "kamui": [
+        [
+          103,
+          52
+        ],
+        [
+          98,
+          53
+        ],
+        [
+          111,
+          63
+        ],
+        [
+          114,
+          67
+        ],
+        [
+          117,
+          71
+        ],
+        [
+          111,
+          64
+        ],
+        [
+          117,
+          71
+        ],
+        [
+          114,
+          67
+        ],
+        [
+          117,
+          71
+        ],
+        [
+          111,
+          64
+        ],
+        [
+          117,
+          71
+        ],
+        [
+          114,
+          67
+        ],
+        [
+          117,
+          71
+        ],
+        [
+          111,
+          64
+        ],
+        [
+          117,
+          71
+        ],
+        [
+          114,
+          67
+        ],
+        [
+          117,
+          71
+        ],
+        [
+          111,
+          64
+        ],
+        [
+          117,
+          71
+        ],
+        [
+          107,
+          58
+        ],
+        [
+          105,
+          52
+        ]
+      ],
+      "copia": [
+        [
+          106,
+          52
+        ],
+        [
+          107,
+          55
+        ],
+        [
+          107,
+          55
+        ],
+        [
+          107,
+          55
+        ],
+        [
+          107,
+          55
+        ],
+        [
+          106,
+          52
+        ]
+      ],
+      "jutsu": [
+        [
+          105,
+          53
+        ],
+        [
+          105,
+          55
+        ],
+        [
+          106,
+          57
+        ],
+        [
+          106,
+          58
+        ],
+        [
+          106,
+          60
+        ],
+        [
+          105,
+          61
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        [
+          118,
+          57
+        ]
+      ],
+      "especial": [
+        [
+          113,
+          54
+        ],
+        [
+          114,
+          69
+        ],
+        [
+          114,
+          69
+        ],
+        [
+          114,
+          69
+        ],
+        [
+          138,
+          82
+        ],
+        [
+          138,
+          82
+        ],
+        [
+          138,
+          82
+        ],
+        [
+          138,
+          82
+        ],
+        [
+          138,
+          82
+        ],
+        [
+          138,
+          82
+        ]
+      ],
+      "ko": [
+        null
+      ],
+      "bote": [
+        [
+          117,
+          83
+        ],
+        [
+          108,
+          65
+        ],
+        null,
+        null,
+        [
+          106,
+          63
+        ],
+        [
+          119,
+          52
+        ]
+      ],
+      "giro_baixo": [
+        [
+          122,
+          83
+        ],
+        null,
+        [
+          121,
+          83
+        ],
+        [
+          92,
+          77
+        ],
+        [
+          117,
+          70
+        ],
+        [
+          119,
+          53
+        ]
+      ],
+      "chute_forte": [
+        [
+          120,
+          56
+        ],
+        [
+          99,
+          48
+        ],
+        null,
+        null,
+        [
+          117,
+          57
+        ],
+        [
+          119,
+          52
+        ]
+      ]
+    }
+  },
+  "rastros": {
+    "_": "Frente 1, 2026-12-13: rastros próprios (prata e branco com faíscas), no lugar dos azuis padrão",
+    "soco": {
+      "chave": "fx:kakashi_rastro_soco",
+      "origemX": 0,
+      "x": 14
+    },
+    "chute": "fx:kakashi_rastro_chute",
+    "giro": "fx:kakashi_rastro_giro"
+  },
+  "fxCarga": "fx:kakashi_carga",
+  "amplificacoes": {
+    "sharingan": {
+      "corteTela": {
+        "chave": "fx:kakashi_sharingan_olhos",
+        "cor": 11534336,
+        "alpha": 0.5,
+        "duracao": 800,
+        "fade": 300,
+        "escala": 1.6
+      }
+    },
+    "mangekyo": {
+      "corteTela": {
+        "chave": "fx:kakashi_mangekyo_olhos",
+        "cor": 7340032,
+        "alpha": 0.6,
+        "duracao": 900,
+        "fade": 300,
+        "escala": 1.6
+      }
+    }
+  },
+  "golpes": {
+    "sequencia_pulo": {
+      "cloneExplosivo": {
+        "explode": {
+          "fx": "fx:kakashi_raio_explosao"
+        },
+        "aura": {
+          "chave": "fx:kakashi_clone_raio",
+          "escala": 1
+        }
+      }
+    }
+  }
+}

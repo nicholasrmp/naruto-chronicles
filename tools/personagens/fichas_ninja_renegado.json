@@ -1,0 +1,14 @@
+{
+ "parado": "guarda de luta com a kunai na mão direita (pegada invertida) e o punho esquerdo erguido, respirando (laço)",
+ "andar": "anda para a direita mantendo a guarda (laço de 8 quadros)",
+ "ataque1": "estocada curta de kunai: arma a kunai, avança o pé e estoca à frente na altura do peito com o cotovelo levemente dobrado, segura, recolhe e volta à guarda",
+ "ataque2": "chute lateral: joelho sobe, perna estica à frente na altura da barriga, segura, recolhe e volta à guarda (derruba)",
+ "defesa": "bloqueio: antebraços cruzados na frente do rosto, joelhos dobrados (pose segurada enquanto defende)",
+ "dano": "leva um golpe: cabeça e tronco vão para trás, cambaleia e começa a se recompor",
+ "caido": "é derrubado: voa para trás com as pernas para cima e cai de costas, cabeça à esquerda (a altura do voo vem do jogo; cada quadro fica apoiado na base)",
+ "ko": "nocauteado: deitado de costas, parado",
+ "levantando": "levanta do chão: senta, apoia a mão, fica de joelho, ergue-se e volta à guarda",
+ "pulo": "no ar: sobe esticado, encolhe os joelhos no alto e estica as pernas para descer (a altura vem do jogo)",
+ "pouso": "toca o chão e volta à guarda (1 quadro)",
+ "jutsu": "arremesso de kunai: puxa a kunai para trás, avança e arremessa por cima, a mão termina aberta e vazia à frente (a kunai que voa é projétil do jogo), volta à guarda"
+}

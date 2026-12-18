@@ -1,0 +1,1826 @@
+{
+  "id": "floresta_da_morte",
+  "nome": "Floresta da Morte",
+  "subtitulo": "Segunda prova do Exame Chūnin. Algo enorme observa das sombras.",
+  "largura": 12200,
+  "chao": {
+    "yMin": 250,
+    "yMax": 345
+  },
+  "ceu": [
+    "#0c1a12",
+    "#2c4a2e"
+  ],
+  "camadas": [],
+  "corLonge": "#14281a",
+  "corPerto": "#0d1c12",
+  "corChao": "#2a3a22",
+  "musica": "assets/audio/musica/fases/floresta_morte.mp3",
+  "miniatura": null,
+  "tempoPar": 600,
+  "recompensa": {
+    "ryo": 500,
+    "bonusPrimeiraVez": 600
+  },
+  "requisito": {
+    "fase": "ponte_naruto"
+  },
+  "ondas": [
+    {
+      "gatilhoX": 360,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 3,
+          "lado": "ambos",
+          "multVida": 1.1
+        }
+      ]
+    },
+    {
+      "gatilhoX": 800,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 3,
+          "lado": "ambos",
+          "multVida": 1.1
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1250,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 2,
+          "lado": "ambos",
+          "multVida": 1.15
+        },
+        {
+          "id": "ninja_renegado",
+          "qtd": 2,
+          "multVida": 1.15
+        }
+      ]
+    },
+    {
+      "gatilhoX": 380,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 3,
+          "lado": "ambos",
+          "multVida": 1.15
+        }
+      ]
+    },
+    {
+      "gatilhoX": 880,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 4,
+          "lado": "ambos",
+          "multVida": 1.15
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1500,
+      "inimigos": [
+        {
+          "id": "kunoichi_renegada",
+          "qtd": 2,
+          "multVida": 1.15
+        },
+        {
+          "id": "atirador_shuriken",
+          "qtd": 2,
+          "multVida": 1.1
+        }
+      ]
+    },
+    {
+      "gatilhoX": 380,
+      "inimigos": [
+        {
+          "id": "renegado_veterano",
+          "qtd": 1,
+          "multVida": 1.1
+        },
+        {
+          "id": "ninja_nevoa",
+          "qtd": 3,
+          "lado": "ambos",
+          "multVida": 1.2
+        }
+      ]
+    },
+    {
+      "gatilhoX": 980,
+      "inimigos": [
+        {
+          "id": "irmao_demonio",
+          "qtd": 2,
+          "lado": "ambos",
+          "multVida": 1.1
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1700,
+      "inimigos": [
+        {
+          "id": "renegado_veterano",
+          "qtd": 2,
+          "lado": "ambos",
+          "multVida": 1.2
+        }
+      ],
+      "chefe": true,
+      "fala": {
+        "quem": "Floresta",
+        "texto": "Algo enorme se move entre as raízes..."
+      },
+      "_chefePlanejado": "serpente_colossal"
+    },
+    {
+      "gatilhoX": 420,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 2,
+          "lado": "ambos",
+          "multVida": 1.2
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1000,
+      "inimigos": [
+        {
+          "id": "itachi",
+          "qtd": 1,
+          "multVida": 1.25
+        }
+      ],
+      "chefe": true,
+      "fala": {
+        "quem": "Orochimaru",
+        "texto": "Kukuku... que olhos interessantes você tem, garoto."
+      },
+      "_chefePlanejado": "orochimaru"
+    },
+    {
+      "gatilhoX": 420,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 3,
+          "lado": "ambos",
+          "multVida": 1.2
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1000,
+      "inimigos": [
+        {
+          "id": "irmao_demonio",
+          "qtd": 2,
+          "lado": "ambos",
+          "multVida": 1.1
+        },
+        {
+          "id": "kunoichi_renegada",
+          "qtd": 1,
+          "multVida": 1.2
+        }
+      ],
+      "chefe": true,
+      "fala": {
+        "quem": "Dosu",
+        "texto": "Entregue o pergaminho e talvez a gente deixe você viver."
+      },
+      "_chefePlanejado": "equipe_som"
+    },
+    {
+      "gatilhoX": 420,
+      "inimigos": [
+        {
+          "id": "renegado_veterano",
+          "qtd": 2,
+          "lado": "ambos",
+          "multVida": 1.2
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1100,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 3,
+          "lado": "ambos",
+          "multVida": 1.25
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1650,
+      "inimigos": [
+        {
+          "id": "renegado_veterano",
+          "qtd": 3,
+          "multVida": 1.1
+        }
+      ],
+      "chefe": true,
+      "fala": {
+        "quem": "Oboro",
+        "texto": "Ninguém passa por aqui com o pergaminho."
+      },
+      "_chefePlanejado": "trio_chuva"
+    }
+  ],
+  "partes": [
+    {
+      "nome": "Portão 44",
+      "largura": 1800,
+      "chao": {
+        "yMin": 232,
+        "yMax": 347
+      },
+      "ceu": [
+        "#2c4a2e",
+        "#6a8a4a"
+      ],
+      "ondas": [
+        {
+          "gatilhoX": 360,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 1,
+              "multVida": 1.1
+            },
+            {
+              "id": "chuva_artilheiro",
+              "qtd": 1,
+              "multVida": 1.1
+            },
+            {
+              "id": "ninja_renegado",
+              "qtd": 1,
+              "lado": "ambos",
+              "multVida": 1.1
+            }
+          ]
+        },
+        {
+          "gatilhoX": 800,
+          "inimigos": [
+            {
+              "id": "grama_armadilheiro",
+              "qtd": 2,
+              "lado": "ambos",
+              "multVida": 1.1
+            },
+            {
+              "id": "ninja_nevoa",
+              "qtd": 1,
+              "multVida": 1.1
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1250,
+          "inimigos": [
+            {
+              "id": "grama_armadilheiro",
+              "qtd": 1,
+              "multVida": 1.15
+            },
+            {
+              "id": "chuva_artilheiro",
+              "qtd": 1,
+              "multVida": 1.15
+            },
+            {
+              "id": "ninja_renegado",
+              "qtd": 1,
+              "lado": "ambos",
+              "multVida": 1.15
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "caixote",
+          "x": 560,
+          "y": 300,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "lenha",
+          "x": 1040,
+          "y": 282,
+          "conteudo": "pilula"
+        },
+        {
+          "tipo": "arbusto",
+          "x": 1500,
+          "y": 244,
+          "conteudo": "aleatorio"
+        }
+      ],
+      "camadas": [
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/mata_p2.png",
+          "rolagem": 1,
+          "x": -1440,
+          "y": 0,
+          "repetir": false,
+          "loop": 2880,
+          "xFim": 1800,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/mata_abertura.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/cerca_p1.png",
+          "rolagem": 1,
+          "x": 640,
+          "y": 71,
+          "repetir": false,
+          "loop": 568,
+          "xFim": 1800,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/chao_largo.png",
+          "rolagem": 1,
+          "y": 198
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/borda.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 174,
+          "repetir": false,
+          "loop": 2394,
+          "xFim": 1800,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/tronco_caido.png",
+          "rolagem": 1,
+          "x": 980,
+          "y": 187,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/raiz_arco.png",
+          "rolagem": 1,
+          "x": 1400,
+          "y": 182,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/raios_p2.png",
+          "rolagem": 0.85,
+          "x": 0,
+          "y": 0,
+          "repetir": false,
+          "loop": 960,
+          "xFim": 2230,
+          "alfa": 1,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/pedra_musgo.png",
+          "rolagem": 1,
+          "x": 980,
+          "y": 198,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/cipos_frente.png",
+          "rolagem": 1.15,
+          "x": 720,
+          "y": -24,
+          "repetir": false,
+          "frente": true,
+          "alfa": 0.95,
+          "balanco": 1.2,
+          "livre": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/samambaia_g.png",
+          "rolagem": 1.25,
+          "x": 1330,
+          "y": 300,
+          "repetir": false,
+          "frente": true,
+          "alfa": 0.95
+        }
+      ],
+      "clima": {
+        "folhas": {
+          "qtd": 5,
+          "cores": [
+            "#2f5a2a",
+            "#6a8a2a"
+          ]
+        }
+      },
+      "ambiente": {
+        "vento": {
+          "intervalo": [
+            8,
+            14
+          ],
+          "folhas": 10
+        }
+      },
+      "decalques": {
+        "imagens": [
+          "assets/stages/floresta_da_morte/kit/decal_mancha_esc.png",
+          "assets/stages/floresta_da_morte/kit/decal_pedrinhas.png",
+          "assets/stages/floresta_da_morte/kit/decal_tufo.png",
+          "assets/stages/floresta_da_morte/kit/decal_graveto.png",
+          "assets/stages/floresta_da_morte/kit/decal_mancha_g1.png",
+          "assets/stages/floresta_da_morte/kit/decal_mancha_g2.png",
+          "assets/stages/floresta_da_morte/kit/decal_raiz_chao.png",
+          "assets/stages/floresta_da_morte/kit/decal_folhas.png"
+        ],
+        "porMil": 8,
+        "semente": 5
+      },
+      "sombraForca": 1.2
+    },
+    {
+      "nome": "Mata e animais",
+      "largura": 2400,
+      "chao": {
+        "yMin": 232,
+        "yMax": 347
+      },
+      "ceu": [
+        "#16301c",
+        "#3c5a34"
+      ],
+      "_planejado": "protótipo do mapa vivo (patrulhas rivais, cobra, colmeia...) — só dados",
+      "ondas": [
+        {
+          "gatilhoX": 380,
+          "inimigos": [
+            {
+              "id": "chuva_artilheiro",
+              "qtd": 2,
+              "lado": "ambos",
+              "multVida": 1.15
+            },
+            {
+              "id": "ninja_renegado",
+              "qtd": 1,
+              "multVida": 1.15
+            }
+          ]
+        },
+        {
+          "gatilhoX": 880,
+          "inimigos": [
+            {
+              "id": "grama_armadilheiro",
+              "qtd": 2,
+              "lado": "ambos",
+              "multVida": 1.15
+            },
+            {
+              "id": "ninja_nevoa",
+              "qtd": 1,
+              "lado": "ambos",
+              "multVida": 1.15
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1180,
+          "inimigos": [
+            {
+              "id": "sanguessuga",
+              "qtd": 4,
+              "lado": "ambos",
+              "multVida": 1.0
+            },
+            {
+              "id": "aranha_gigante",
+              "qtd": 1,
+              "multVida": 1.1
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1500,
+          "inimigos": [
+            {
+              "id": "kunoichi_renegada",
+              "qtd": 2,
+              "multVida": 1.15
+            },
+            {
+              "id": "atirador_shuriken",
+              "qtd": 2,
+              "multVida": 1.1
+            }
+          ]
+        },
+        {
+          "gatilhoX": 2000,
+          "inimigos": [
+            {
+              "id": "tigre_selvagem",
+              "qtd": 1,
+              "multVida": 1.1
+            },
+            {
+              "id": "sanguessuga",
+              "qtd": 2,
+              "lado": "ambos",
+              "multVida": 1.0
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "barril",
+          "x": 700,
+          "y": 310,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "jarro",
+          "x": 1300,
+          "y": 285,
+          "conteudo": "ramen"
+        },
+        {
+          "tipo": "sacos",
+          "x": 1900,
+          "y": 300,
+          "conteudo": "pilula"
+        }
+      ],
+      "camadas": [
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/mata_p2.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 0,
+          "repetir": false,
+          "loop": 2880,
+          "xFim": 2400,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/chao_p2_largo.png",
+          "rolagem": 1,
+          "y": 198
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/borda_p2.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 174,
+          "repetir": false,
+          "loop": 2448,
+          "xFim": 2400,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/raios_p2.png",
+          "rolagem": 0.85,
+          "x": -300,
+          "y": 0,
+          "repetir": false,
+          "loop": 960,
+          "xFim": 2740,
+          "alfa": 1,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/tronco_caido.png",
+          "rolagem": 1,
+          "x": 540,
+          "y": 187,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/raiz_arco.png",
+          "rolagem": 1,
+          "x": 1180,
+          "y": 182,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/raizes_baixas.png",
+          "rolagem": 1,
+          "x": 1680,
+          "y": 201,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/cogumelos_g.png",
+          "rolagem": 1,
+          "x": 2050,
+          "y": 183,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/cipos_frente.png",
+          "rolagem": 1.15,
+          "x": 900,
+          "y": -24,
+          "repetir": false,
+          "frente": true,
+          "alfa": 0.95,
+          "balanco": 1.2,
+          "livre": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/cipos_frente.png",
+          "rolagem": 1.15,
+          "x": 1850,
+          "y": -24,
+          "repetir": false,
+          "frente": true,
+          "alfa": 0.95,
+          "balanco": 1.2,
+          "espelhar": true,
+          "livre": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/marco_santuario.png",
+          "rolagem": 1,
+          "x": 1480,
+          "y": 111,
+          "repetir": false,
+          "fixo": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/cipo_cobra.png",
+          "rolagem": 1,
+          "x": 1400,
+          "y": 0,
+          "repetir": false,
+          "frente": true,
+          "livre": true,
+          "balanco": 1.2
+        }
+      ],
+      "clima": {
+        "folhas": {
+          "qtd": 5,
+          "cores": [
+            "#2f5a2a",
+            "#4a6b2a"
+          ]
+        },
+        "vagalumes": 8,
+        "nevoa": {
+          "cor": "#9fc0a0",
+          "alfa": 0.2,
+          "frente": 0.06,
+          "velocidade": 5,
+          "altura": 140
+        }
+      },
+      "decalques": {
+        "imagens": [
+          "assets/stages/floresta_da_morte/kit/decal_mancha_esc_p2.png",
+          "assets/stages/floresta_da_morte/kit/decal_pedrinhas_p2.png",
+          "assets/stages/floresta_da_morte/kit/decal_tufo_p2.png",
+          "assets/stages/floresta_da_morte/kit/decal_graveto_p2.png",
+          "assets/stages/floresta_da_morte/kit/decal_mancha_g1_p2.png",
+          "assets/stages/floresta_da_morte/kit/decal_mancha_g2_p2.png",
+          "assets/stages/floresta_da_morte/kit/decal_raiz_chao.png",
+          "assets/stages/floresta_da_morte/kit/decal_lama.png",
+          "assets/stages/floresta_da_morte/kit/decal_folhas.png",
+          "assets/stages/floresta_da_morte/kit/decal_garras.png"
+        ],
+        "porMil": 8,
+        "semente": 6
+      },
+      "ambiente": {
+        "vento": {
+          "intervalo": [
+            10,
+            16
+          ],
+          "folhas": 12
+        }
+      },
+      "sombraForca": 1.3,
+      "eventos": [
+        {
+          "tipo": "olhos",
+          "pontos": [
+            [
+              420,
+              150
+            ],
+            [
+              1010,
+              138
+            ],
+            [
+              1620,
+              160
+            ],
+            [
+              2200,
+              145
+            ]
+          ]
+        }
+      ],
+      "efeitos": [
+        {
+          "fx": "cen_enxame",
+          "x": 1072,
+          "y": 132,
+          "alfa": 0.95,
+          "escala": 0.55
+        },
+        {
+          "fx": "cen_esporos",
+          "x": 2085,
+          "y": 182,
+          "alfa": 0.85
+        },
+        {
+          "fx": "cen_morcego",
+          "y": 92,
+          "intervalo": [
+            14,
+            24
+          ],
+          "velocidade": 50,
+          "ondula": 7,
+          "de": 0,
+          "ate": 2400
+        }
+      ]
+    },
+    {
+      "nome": "Território das serpentes",
+      "largura": 2400,
+      "chao": {
+        "yMin": 232,
+        "yMax": 347
+      },
+      "ceu": [
+        "#0f2a1c",
+        "#2c4a36"
+      ],
+      "_planejado": "fauna e serpente colossal no fim — só dados",
+      "ondas": [
+        {
+          "gatilhoX": 380,
+          "inimigos": [
+            {
+              "id": "grama_elite",
+              "qtd": 1,
+              "multVida": 1.1
+            },
+            {
+              "id": "ninja_nevoa",
+              "qtd": 2,
+              "lado": "ambos",
+              "multVida": 1.2
+            }
+          ]
+        },
+        {
+          "gatilhoX": 720,
+          "inimigos": [
+            {
+              "id": "serpente_gigante",
+              "qtd": 1,
+              "multVida": 1.1
+            },
+            {
+              "id": "centopeia_gigante",
+              "qtd": 2,
+              "lado": "ambos",
+              "multVida": 1.1
+            }
+          ]
+        },
+        {
+          "gatilhoX": 980,
+          "inimigos": [
+            {
+              "id": "irmao_demonio",
+              "qtd": 2,
+              "lado": "ambos",
+              "multVida": 1.1
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1700,
+          "inimigos": [
+            {
+              "id": "serpente_colossal",
+              "qtd": 1,
+              "multVida": 1.0
+            },
+            {
+              "id": "sanguessuga",
+              "qtd": 3,
+              "lado": "ambos",
+              "multVida": 1.0
+            }
+          ],
+          "chefe": true,
+          "fala": {
+            "quem": "Floresta",
+            "texto": "Algo enorme se move entre as raízes..."
+          },
+          "_obs": "serpente_colossal (500 HP, elite da Frente 1)"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "balde",
+          "x": 760,
+          "y": 290,
+          "conteudo": "pilula"
+        },
+        {
+          "tipo": "caixa_pano",
+          "x": 1400,
+          "y": 312,
+          "conteudo": "ryo"
+        }
+      ],
+      "camadas": [
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/mata_p3.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 0,
+          "repetir": false,
+          "loop": 2880,
+          "xFim": 2400,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/chao_p3_largo.png",
+          "rolagem": 1,
+          "y": 198
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/borda_p3.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 174,
+          "repetir": false,
+          "loop": 2448,
+          "xFim": 2400,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/raios_p3.png",
+          "rolagem": 0.85,
+          "x": 0,
+          "y": 0,
+          "repetir": false,
+          "loop": 960,
+          "xFim": 2740,
+          "alfa": 1,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/ninho_ovos.png",
+          "rolagem": 1,
+          "x": 500,
+          "y": 191,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/raizes_baixas.png",
+          "rolagem": 1,
+          "x": 760,
+          "y": 201,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/cogumelos_g.png",
+          "rolagem": 1,
+          "x": 2150,
+          "y": 183,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/pele_cobra.png",
+          "rolagem": 1.15,
+          "x": 930,
+          "y": 0,
+          "repetir": false,
+          "frente": true,
+          "alfa": 0.95,
+          "balanco": 1.2
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/pele_cobra.png",
+          "rolagem": 1.15,
+          "x": 1700,
+          "y": 0,
+          "repetir": false,
+          "frente": true,
+          "alfa": 0.95,
+          "balanco": 1.2,
+          "espelhar": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/cipos_frente.png",
+          "rolagem": 1.15,
+          "x": 350,
+          "y": -24,
+          "repetir": false,
+          "frente": true,
+          "alfa": 0.95,
+          "balanco": 1.2,
+          "livre": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/samambaia_g.png",
+          "rolagem": 1.25,
+          "x": 1450,
+          "y": 300,
+          "repetir": false,
+          "frente": true,
+          "alfa": 0.95
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/marco_casca_ovo.png",
+          "rolagem": 1,
+          "x": 1180,
+          "y": 164,
+          "repetir": false,
+          "fixo": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/cipo_cobra.png",
+          "rolagem": 1,
+          "x": 1040,
+          "y": 0,
+          "repetir": false,
+          "frente": true,
+          "livre": true,
+          "balanco": 1.2
+        }
+      ],
+      "clima": {
+        "nevoa": {
+          "cor": "#9fc0a0",
+          "alfa": 0.32,
+          "frente": 0.1,
+          "velocidade": 5,
+          "altura": 150
+        },
+        "folhas": {
+          "qtd": 2,
+          "cores": [
+            "#2f4a3a",
+            "#4a6a3a"
+          ]
+        },
+        "vagalumes": 6
+      },
+      "decalques": {
+        "imagens": [
+          "assets/stages/floresta_da_morte/kit/decal_mancha_esc_p3.png",
+          "assets/stages/floresta_da_morte/kit/decal_pedrinhas_p3.png",
+          "assets/stages/floresta_da_morte/kit/decal_tufo_p3.png",
+          "assets/stages/floresta_da_morte/kit/decal_graveto_p3.png",
+          "assets/stages/floresta_da_morte/kit/decal_mancha_g1_p3.png",
+          "assets/stages/floresta_da_morte/kit/decal_mancha_g2_p3.png",
+          "assets/stages/floresta_da_morte/kit/decal_lama.png",
+          "assets/stages/floresta_da_morte/kit/decal_raiz_chao.png",
+          "assets/stages/floresta_da_morte/kit/decal_ossos.png",
+          "assets/stages/floresta_da_morte/kit/decal_garras.png"
+        ],
+        "porMil": 8,
+        "semente": 7
+      },
+      "ambiente": {
+        "vento": {
+          "intervalo": [
+            7,
+            13
+          ],
+          "folhas": 6
+        }
+      },
+      "sombraForca": 2.0,
+      "eventos": [
+        {
+          "tipo": "serpenteFundo",
+          "x": 1350,
+          "imagem": "assets/stages/floresta_da_morte/kit/serpente_corpo.png",
+          "y": 128,
+          "duracao": 11
+        },
+        {
+          "tipo": "olhos",
+          "pontos": [
+            [
+              300,
+              150
+            ],
+            [
+              900,
+              140
+            ],
+            [
+              1500,
+              155
+            ],
+            [
+              2100,
+              142
+            ]
+          ]
+        }
+      ],
+      "efeitos": [
+        {
+          "fx": "cen_esporos",
+          "x": 2155,
+          "y": 182,
+          "alfa": 0.85
+        },
+        {
+          "fx": "cen_morcego",
+          "y": 88,
+          "intervalo": [
+            12,
+            20
+          ],
+          "velocidade": 46,
+          "ondula": 8,
+          "de": 0,
+          "ate": 2400,
+          "alfa": 0.9
+        }
+      ]
+    },
+    {
+      "nome": "Clareira de Orochimaru",
+      "largura": 1800,
+      "chao": {
+        "yMin": 232,
+        "yMax": 347
+      },
+      "ceu": [
+        "#0c1a12",
+        "#2c4a2e"
+      ],
+      "_planejado": "Orochimaru (itachi como substituto)",
+      "ondas": [
+        {
+          "gatilhoX": 420,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 1,
+              "lado": "ambos",
+              "multVida": 1.2
+            }
+          ]
+        },
+        {
+          "gatilhoX": 700,
+          "inimigos": [
+            {
+              "id": "centopeia_gigante",
+              "qtd": 1,
+              "multVida": 1.1
+            },
+            {
+              "id": "sanguessuga",
+              "qtd": 3,
+              "lado": "ambos",
+              "multVida": 1.0
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1000,
+          "inimigos": [
+            {
+              "id": "orochimaru",
+              "qtd": 1,
+              "multVida": 1.0
+            }
+          ],
+          "chefe": true,
+          "fala": {
+            "quem": "Orochimaru",
+            "texto": "Kukuku... que olhos interessantes você tem, garoto."
+          }
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "arbusto",
+          "x": 700,
+          "y": 244,
+          "conteudo": "ramen"
+        }
+      ],
+      "camadas": [
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/mata_p4.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 0,
+          "repetir": false,
+          "loop": 2304,
+          "xFim": 1800,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/chao_p4_largo.png",
+          "rolagem": 1,
+          "y": 198
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/borda_p4.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 174,
+          "repetir": false,
+          "loop": 2478,
+          "xFim": 1800,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/raios_p4.png",
+          "rolagem": 0.85,
+          "x": 0,
+          "y": 0,
+          "repetir": false,
+          "loop": 960,
+          "xFim": 2230,
+          "alfa": 1,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/raios_clareira_p4.png",
+          "rolagem": 0.85,
+          "x": 640,
+          "y": 0,
+          "repetir": false,
+          "alfa": 0.6,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/raizes_baixas.png",
+          "rolagem": 1,
+          "x": 300,
+          "y": 201,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/raiz_arco.png",
+          "rolagem": 1,
+          "x": 720,
+          "y": 182,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/cipos_frente.png",
+          "rolagem": 1.15,
+          "x": 520,
+          "y": -24,
+          "repetir": false,
+          "frente": true,
+          "alfa": 0.95,
+          "balanco": 1.2,
+          "livre": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/marco_tronco_oco.png",
+          "rolagem": 1,
+          "x": 900,
+          "y": 110,
+          "repetir": false,
+          "fixo": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/pedra_musgo.png",
+          "rolagem": 1,
+          "x": 1480,
+          "y": 198,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/cipo_cobra.png",
+          "rolagem": 1,
+          "x": 1300,
+          "y": 0,
+          "repetir": false,
+          "frente": true,
+          "livre": true,
+          "balanco": 1.2
+        }
+      ],
+      "clima": {
+        "tom": {
+          "cor": "#04140a",
+          "alfa": 0.18
+        },
+        "folhas": {
+          "qtd": 3,
+          "cores": [
+            "#3a4a2a",
+            "#5a5a2a"
+          ]
+        },
+        "vagalumes": 8
+      },
+      "decalques": {
+        "imagens": [
+          "assets/stages/floresta_da_morte/kit/decal_mancha_esc_p4.png",
+          "assets/stages/floresta_da_morte/kit/decal_pedrinhas_p4.png",
+          "assets/stages/floresta_da_morte/kit/decal_tufo_p4.png",
+          "assets/stages/floresta_da_morte/kit/decal_graveto_p4.png",
+          "assets/stages/floresta_da_morte/kit/decal_mancha_g1_p4.png",
+          "assets/stages/floresta_da_morte/kit/decal_mancha_g2_p4.png",
+          "assets/stages/floresta_da_morte/kit/decal_raiz_chao.png",
+          "assets/stages/floresta_da_morte/kit/decal_folhas.png",
+          "assets/stages/floresta_da_morte/kit/decal_garras.png"
+        ],
+        "porMil": 8,
+        "semente": 23
+      },
+      "ambiente": {
+        "vento": {
+          "intervalo": [
+            9,
+            15
+          ],
+          "folhas": 8
+        }
+      },
+      "sombraForca": 2.2,
+      "eventos": [
+        {
+          "tipo": "serpenteFundo",
+          "imagem": "assets/stages/floresta_da_morte/kit/serpente_corpo.png",
+          "y": 132,
+          "duracao": 13,
+          "alfa": 0.8,
+          "aoEvento": "orochimaru30"
+        },
+        {
+          "tipo": "olhos",
+          "pontos": [
+            [
+              250,
+              150
+            ],
+            [
+              760,
+              135
+            ],
+            [
+              1400,
+              150
+            ]
+          ]
+        }
+      ],
+      "efeitos": [
+        {
+          "fx": "cen_morcego",
+          "y": 96,
+          "intervalo": [
+            10,
+            18
+          ],
+          "velocidade": 52,
+          "ondula": 8,
+          "de": 0,
+          "ate": 1800
+        }
+      ]
+    },
+    {
+      "nome": "Equipe do Som",
+      "largura": 1800,
+      "chao": {
+        "yMin": 232,
+        "yMax": 347
+      },
+      "ceu": [
+        "#0c1a12",
+        "#2c4a2e"
+      ],
+      "_planejado": "Dosu, Zaku e Kin (substitutos)",
+      "ondas": [
+        {
+          "gatilhoX": 420,
+          "inimigos": [
+            {
+              "id": "chuva_artilheiro",
+              "qtd": 2,
+              "lado": "ambos",
+              "multVida": 1.2
+            },
+            {
+              "id": "ninja_nevoa",
+              "qtd": 1,
+              "multVida": 1.2
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1000,
+          "inimigos": [
+            {
+              "id": "dosu",
+              "qtd": 1,
+              "multVida": 1.0
+            },
+            {
+              "id": "zaku",
+              "qtd": 1,
+              "multVida": 1.0
+            },
+            {
+              "id": "kin",
+              "qtd": 1,
+              "multVida": 1.0
+            }
+          ],
+          "chefe": true,
+          "fala": {
+            "quem": "Dosu",
+            "texto": "Entregue o pergaminho e talvez a gente deixe você viver."
+          },
+          "_obs": "Equipe do Som: 3 barras independentes (850/700/550 pelo comoChefe)"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "lenha",
+          "x": 800,
+          "y": 310,
+          "conteudo": "ryo"
+        }
+      ],
+      "camadas": [
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/mata_p5.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 0,
+          "repetir": false,
+          "loop": 1728,
+          "xFim": 1800,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/chao_p4_largo.png",
+          "rolagem": 1,
+          "y": 198
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/borda_p4.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 174,
+          "repetir": false,
+          "loop": 2478,
+          "xFim": 1800,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/raios_p4.png",
+          "rolagem": 0.85,
+          "x": -480,
+          "y": 0,
+          "repetir": false,
+          "loop": 960,
+          "xFim": 2230,
+          "alfa": 1,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/pedra_musgo.png",
+          "rolagem": 1,
+          "x": 880,
+          "y": 198,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/toco_kunai.png",
+          "rolagem": 1,
+          "x": 1280,
+          "y": 181,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/raizes_baixas.png",
+          "rolagem": 1,
+          "x": 1500,
+          "y": 201,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/cipos_frente.png",
+          "rolagem": 1.15,
+          "x": 1000,
+          "y": -24,
+          "repetir": false,
+          "frente": true,
+          "alfa": 0.95,
+          "balanco": 1.2,
+          "livre": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/samambaia_g.png",
+          "rolagem": 1.25,
+          "x": 250,
+          "y": 300,
+          "repetir": false,
+          "frente": true,
+          "alfa": 0.95,
+          "espelhar": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/armadilha_fio.png",
+          "rolagem": 1,
+          "x": 1130,
+          "y": 208,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/marco_postes_tags.png",
+          "rolagem": 1,
+          "x": 620,
+          "y": 118,
+          "repetir": false,
+          "fixo": true
+        }
+      ],
+      "clima": {
+        "tom": {
+          "cor": "#04140a",
+          "alfa": 0.15
+        },
+        "nevoa": {
+          "cor": "#8a7aa8",
+          "alfa": 0.14,
+          "velocidade": 4,
+          "altura": 150
+        },
+        "vagalumes": 6
+      },
+      "decalques": {
+        "imagens": [
+          "assets/stages/floresta_da_morte/kit/decal_mancha_esc_p4.png",
+          "assets/stages/floresta_da_morte/kit/decal_pedrinhas_p4.png",
+          "assets/stages/floresta_da_morte/kit/decal_tufo_p4.png",
+          "assets/stages/floresta_da_morte/kit/decal_graveto_p4.png",
+          "assets/stages/floresta_da_morte/kit/decal_mancha_g1_p4.png",
+          "assets/stages/floresta_da_morte/kit/decal_mancha_g2_p4.png",
+          "assets/stages/floresta_da_morte/kit/decal_folhas.png",
+          "assets/stages/floresta_da_morte/kit/decal_garras.png"
+        ],
+        "porMil": 8,
+        "semente": 24
+      },
+      "ambiente": {
+        "vento": {
+          "intervalo": [
+            9,
+            15
+          ],
+          "folhas": 6
+        }
+      },
+      "sombraForca": 2.2,
+      "eventos": [
+        {
+          "tipo": "olhos",
+          "pontos": [
+            [
+              330,
+              150
+            ],
+            [
+              1150,
+              140
+            ],
+            [
+              1600,
+              150
+            ]
+          ]
+        }
+      ],
+      "efeitos": [
+        {
+          "fx": "cen_morcego",
+          "y": 90,
+          "intervalo": [
+            12,
+            22
+          ],
+          "velocidade": 48,
+          "ondula": 8,
+          "de": 0,
+          "ate": 1800
+        }
+      ]
+    },
+    {
+      "nome": "Caminho da torre",
+      "largura": 2000,
+      "chao": {
+        "yMin": 232,
+        "yMax": 347
+      },
+      "ceu": [
+        "#2c4a2e",
+        "#6a8a4a"
+      ],
+      "_planejado": "trio da Chuva Oboro/Kagari/Mubi (substitutos)",
+      "ondas": [
+        {
+          "gatilhoX": 420,
+          "inimigos": [
+            {
+              "id": "grama_elite",
+              "qtd": 1,
+              "multVida": 1.2
+            },
+            {
+              "id": "ninja_renegado",
+              "qtd": 1,
+              "multVida": 1.2
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1100,
+          "inimigos": [
+            {
+              "id": "chuva_artilheiro",
+              "qtd": 2,
+              "lado": "ambos",
+              "multVida": 1.25
+            },
+            {
+              "id": "ninja_nevoa",
+              "qtd": 1,
+              "multVida": 1.25
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1650,
+          "inimigos": [
+            {
+              "id": "oboro",
+              "qtd": 1,
+              "multVida": 1.0
+            },
+            {
+              "id": "kagari",
+              "qtd": 1,
+              "multVida": 1.0
+            },
+            {
+              "id": "mubi",
+              "qtd": 1,
+              "multVida": 1.0
+            }
+          ],
+          "chefe": true,
+          "fala": {
+            "quem": "Oboro",
+            "texto": "Ninguém passa por aqui com o pergaminho."
+          },
+          "_obs": "trio da Chuva (Oboro 400 / Kagari 350 / Mubi 350); clones diminuem conforme caem (Frente 4)"
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "caixote",
+          "x": 760,
+          "y": 300,
+          "conteudo": "ramen"
+        },
+        {
+          "tipo": "jarro",
+          "x": 1400,
+          "y": 315,
+          "conteudo": "pilula"
+        }
+      ],
+      "camadas": [
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/mata_p6.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 0,
+          "repetir": false,
+          "loop": 1706,
+          "xFim": 2000,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/mata_abertura_p6.png",
+          "rolagem": 1,
+          "x": 1560,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/copa_torre.png",
+          "rolagem": 1,
+          "x": 1680,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/chao_p6_largo.png",
+          "rolagem": 1,
+          "y": 198
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/borda_p6.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 174,
+          "repetir": false,
+          "loop": 2904,
+          "xFim": 2000,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/pedra_musgo.png",
+          "rolagem": 1,
+          "x": 820,
+          "y": 198,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/pergaminho_ceu.png",
+          "rolagem": 1,
+          "x": 1790,
+          "y": 215,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/pergaminho_terra.png",
+          "rolagem": 1,
+          "x": 1830,
+          "y": 215,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/cipos_frente.png",
+          "rolagem": 1.15,
+          "x": 600,
+          "y": -24,
+          "repetir": false,
+          "frente": true,
+          "alfa": 0.95,
+          "balanco": 1.2,
+          "livre": true
+        },
+        {
+          "imagem": "assets/stages/floresta_da_morte/kit/samambaia_g.png",
+          "rolagem": 1.25,
+          "x": 1750,
+          "y": 300,
+          "repetir": false,
+          "frente": true,
+          "alfa": 0.95,
+          "espelhar": true
+        }
+      ],
+      "clima": {
+        "folhas": {
+          "qtd": 4,
+          "cores": [
+            "#2f5a2a",
+            "#6a8a2a"
+          ]
+        }
+      },
+      "decalques": {
+        "imagens": [
+          "assets/stages/floresta_da_morte/kit/decal_mancha_esc_p6.png",
+          "assets/stages/floresta_da_morte/kit/decal_pedrinhas_p6.png",
+          "assets/stages/floresta_da_morte/kit/decal_tufo_p6.png",
+          "assets/stages/floresta_da_morte/kit/decal_graveto_p6.png",
+          "assets/stages/floresta_da_morte/kit/decal_mancha_g1_p6.png",
+          "assets/stages/floresta_da_morte/kit/decal_mancha_g2_p6.png",
+          "assets/stages/floresta_da_morte/kit/decal_folhas.png",
+          "assets/stages/floresta_da_morte/kit/decal_raiz_chao.png"
+        ],
+        "porMil": 8,
+        "semente": 26
+      },
+      "ambiente": {
+        "vento": {
+          "intervalo": [
+            10,
+            16
+          ],
+          "folhas": 10
+        }
+      },
+      "sombraForca": 1.3,
+      "eventos": [
+        {
+          "tipo": "olhos",
+          "pontos": [
+            [
+              300,
+              150
+            ],
+            [
+              760,
+              138
+            ],
+            [
+              1180,
+              160
+            ],
+            [
+              1480,
+              145
+            ]
+          ]
+        }
+      ],
+      "efeitos": [
+        {
+          "fx": "cen_morcego",
+          "y": 90,
+          "intervalo": [
+            12,
+            22
+          ],
+          "velocidade": 48,
+          "ondula": 8,
+          "de": 0,
+          "ate": 2000
+        },
+        {
+          "fx": "cen_esporos",
+          "x": 1240,
+          "y": 182,
+          "alfa": 0.8
+        }
+      ]
+    }
+  ],
+  "decalques": {
+    "imagens": [
+      "assets/stages/floresta_da_morte/kit/decal_mancha_esc.png",
+      "assets/stages/floresta_da_morte/kit/decal_pedrinhas.png",
+      "assets/stages/floresta_da_morte/kit/decal_tufo.png",
+      "assets/stages/floresta_da_morte/kit/decal_graveto.png",
+      "assets/stages/floresta_da_morte/kit/decal_mancha_g1.png",
+      "assets/stages/floresta_da_morte/kit/decal_mancha_g2.png"
+    ],
+    "porMil": 8,
+    "semente": 5
+  }
+}

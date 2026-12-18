@@ -1,0 +1,21 @@
+{
+  "_leia": "Lote 22 (docs/SPEC_ia_floresta.md): dados de combate da Floresta da Morte, mesclados por cima de data/characters/sanguessuga.json. Valores provisórios. 2026-12-12 (Frente 2 apontou): ataque2 toca a tira própria `ataque2` (início 10 = quadro da mordida/golpe na tira); sem `animAtraso` (as tiras de golpe já têm a preparação desenhada, o atraso jogava a batida para depois do acerto). ataque1.proximo = ataque2: o combo de 2 golpes da IA agora sai ataque1 → ataque2.",
+  "id": "sanguessuga",
+  "golpes": {
+    "ataque1": {
+      "nome": "Sugar",
+      "provisorio": true,
+      "drenaVida": 1.0,
+      "drenaChakra": 6,
+      "proximo": "ataque2"
+    },
+    "ataque2": {
+      "anim": "ataque2",
+      "inicio": 10
+    }
+  },
+  "ia": {
+    "maxAtacantes": 3,
+    "reacao": 600
+  }
+}

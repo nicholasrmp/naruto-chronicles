@@ -1,0 +1,112 @@
+{
+ "_leia": "Frente 4 (2026-12-14, nota comuns_som_areia_para_frente4.md): Ninja do Som, comum da invasão. Luta colado e em grupo (flanco). Jutsu = Grito sonoro (cone curto da BOCA, atordoa, recarga 7 s); especial = Kunai em zigue-zague (avança trocando de profundidade com `zigueY`, 2 cortes).",
+ "id": "ninja_som",
+ "golpes": {
+  "ataque1": {
+   "inicio": 8,
+   "ativo": 5,
+   "recuperacao": 24,
+   "dano": 16
+  },
+  "ataque2": {
+   "inicio": 11,
+   "ativo": 5,
+   "recuperacao": 30,
+   "dano": 20
+  },
+  "jutsu": {
+   "nome": "Grito sonoro",
+   "anim": "grito_sonoro",
+   "inicio": 10,
+   "ativo": 20,
+   "recuperacao": 14,
+   "dano": 10,
+   "empurrao": 10,
+   "atordoamento": 40,
+   "custoChakra": 20,
+   "cooldown": 7,
+   "caixa": {
+    "x": 16,
+    "largura": 70,
+    "profundidade": 20,
+    "alturaMax": 80
+   },
+   "fxGolpe": [
+    {
+     "chave": "fx:som_grito",
+     "quadro": 10,
+     "x": 35,
+     "y": 66,
+     "origemX": 0,
+     "segue": true,
+     "segura": [
+      2,
+      4
+     ],
+     "soltaEm": 30
+    }
+   ],
+   "fxAcerto": false
+  },
+  "especial": {
+   "nome": "Kunai em zigue-zague",
+   "anim": "kunai_zigue",
+   "inicio": 4,
+   "ativo": 14,
+   "recuperacao": 20,
+   "dano": 14,
+   "empurrao": 8,
+   "atordoamento": 14,
+   "custoChakra": 0,
+   "acertos": 2,
+   "temposAcerto": [
+    4,
+    15
+   ],
+   "avanco": 80,
+   "avancoExato": true,
+   "zigueY": {
+    "amplitude": 14,
+    "ciclos": 1
+   },
+   "caixa": {
+    "x": 6,
+    "largura": 56,
+    "profundidade": 22,
+    "alturaMax": 60
+   }
+  }
+ },
+ "ia": {
+  "reacao": 500,
+  "distancia": 34,
+  "chanceJutsu": 0,
+  "comboMax": 2,
+  "flanco": true,
+  "recargaAtaque": 2800,
+  "maxAtacantes": 3,
+  "repertorio": [
+   {
+    "golpe": "jutsu",
+    "dist": [
+     0,
+     60
+    ],
+    "alinhado": 16,
+    "chance": 0.45,
+    "recarga": 7
+   },
+   {
+    "golpe": "especial",
+    "dist": [
+     60,
+     150
+    ],
+    "alinhado": 30,
+    "chance": 0.35,
+    "recarga": 6,
+    "reposiciona": 0
+   }
+  ]
+ }
+}

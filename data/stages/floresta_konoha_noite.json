@@ -1,0 +1,1382 @@
+{
+  "id": "floresta_konoha_noite",
+  "nome": "Floresta de Konoha",
+  "subtitulo": "A noite do Pergaminho Proibido: do muro da vila à clareira na mata.",
+  "largura": 12400,
+  "chao": {
+    "yMin": 232,
+    "yMax": 347
+  },
+  "ceu": [
+    "#070b22",
+    "#1d2752"
+  ],
+  "corLonge": "#101a2c",
+  "corPerto": "#0b1420",
+  "corChao": "#26331f",
+  "tempoPar": 840,
+  "recompensa": {
+    "ryo": 200,
+    "bonusPrimeiraVez": 300
+  },
+  "requisito": {
+    "fase": "campo_treinamento"
+  },
+  "ondas": [
+    {
+      "gatilhoX": 380,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 3
+        }
+      ],
+      "fala": {
+        "quem": "Iruka",
+        "texto": "Naruto! O que você fez com o Pergaminho Proibido?!"
+      }
+    },
+    {
+      "gatilhoX": 950,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 3,
+          "lado": "ambos"
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1550,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 4,
+          "lado": "ambos",
+          "entrada": "arbusto",
+          "x": 1560
+        }
+      ],
+      "fala": {
+        "quem": "Iruka",
+        "texto": "Esses ninjas estão atrás do pergaminho. Para a floresta!"
+      }
+    },
+    {
+      "gatilhoX": 400,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 3
+        }
+      ]
+    },
+    {
+      "gatilhoX": 950,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 3,
+          "lado": "ambos",
+          "entrada": "cima",
+          "x": 1000,
+          "fxEntrada": {
+            "chave": "cen_folhas",
+            "y": 70,
+            "ancora": "centro",
+            "escala": 1.4
+          }
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1500,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 3,
+          "lado": "ambos"
+        },
+        {
+          "id": "ninja_nevoa",
+          "qtd": 1
+        }
+      ],
+      "itens": [
+        {
+          "tipo": "ramen",
+          "x": 400
+        }
+      ]
+    },
+    {
+      "gatilhoX": 2050,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 4,
+          "lado": "ambos",
+          "entrada": "arbusto",
+          "x": 2150
+        }
+      ],
+      "fala": {
+        "quem": "Iruka",
+        "texto": "Cuidado, eles se escondem nas árvores!"
+      }
+    },
+    {
+      "gatilhoX": 400,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 3
+        }
+      ]
+    },
+    {
+      "gatilhoX": 620,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 4,
+          "lado": "ambos"
+        }
+      ],
+      "itens": [
+        {
+          "tipo": "ramen",
+          "x": 320
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1000,
+      "chefe": true,
+      "inimigos": [
+        {
+          "id": "mizuki",
+          "qtd": 1,
+          "multVida": 0.85,
+          "entrada": "roteiro"
+        }
+      ]
+    }
+  ],
+  "camadas": [
+    {
+      "imagem": "assets/stages/floresta_konoha_noite/ntsd/p1/ceu.png",
+      "rolagem": 0.0143,
+      "y": -8,
+      "longe": true
+    },
+    {
+      "imagem": "assets/stages/floresta_konoha_noite/ntsd/p1/longe0.png",
+      "rolagem": 0.3,
+      "x": 220,
+      "y": 44,
+      "longe": true,
+      "repetir": false,
+      "fixo": true,
+      "semSombra": true,
+      "balanco": 0
+    },
+    {
+      "imagem": "assets/stages/floresta_konoha_noite/ntsd/p1/copas.png",
+      "rolagem": 0.45,
+      "y": -8,
+      "longe": true
+    },
+    {
+      "imagem": "assets/stages/floresta_konoha_noite/ntsd/p1/meio0.png",
+      "rolagem": 1,
+      "x": 0,
+      "y": 0,
+      "repetir": false,
+      "fixo": true,
+      "semSombra": true,
+      "balanco": 0
+    },
+    {
+      "imagem": "assets/stages/floresta_konoha_noite/ntsd/p1/meio1.png",
+      "rolagem": 1,
+      "x": 2000,
+      "y": 0,
+      "repetir": false,
+      "fixo": true,
+      "semSombra": true,
+      "balanco": 0
+    }
+  ],
+  "musica": "assets/audio/musica/fases/vila_konoha.mp3",
+  "miniatura": null,
+  "clima": {
+    "vagalumes": 14,
+    "tom": {
+      "cor": "#0a1030",
+      "alfa": 0.12
+    },
+    "folhas": {
+      "qtd": 3,
+      "cores": [
+        "#2f5a3a",
+        "#3c6b44"
+      ]
+    }
+  },
+  "objetos": [
+    {
+      "tipo": "jarro",
+      "x": 600,
+      "y": 270,
+      "conteudo": "ryo"
+    },
+    {
+      "tipo": "caixote",
+      "x": 950,
+      "y": 322,
+      "conteudo": "aleatorio"
+    },
+    {
+      "tipo": "jarro",
+      "x": 1080,
+      "y": 266,
+      "conteudo": "pilula"
+    },
+    {
+      "tipo": "caixote",
+      "x": 1340,
+      "y": 320,
+      "conteudo": "ramen"
+    },
+    {
+      "tipo": "jarro",
+      "x": 1560,
+      "y": 276,
+      "conteudo": "ryo"
+    }
+  ],
+  "partes": [
+    {
+      "nome": "Muro da Vila",
+      "largura": 4000,
+      "chao": {
+        "yMin": 232,
+        "yMax": 347
+      },
+      "ceu": [
+        "#070b22",
+        "#1d2752"
+      ],
+      "clima": {
+        "vagalumes": 14,
+        "tom": {
+          "cor": "#0a1030",
+          "alfa": 0.12
+        },
+        "folhas": {
+          "qtd": 3,
+          "cores": [
+            "#2f5a3a",
+            "#3c6b44"
+          ]
+        }
+      },
+      "ondas": [
+        {
+          "gatilhoX": 420,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 3
+            }
+          ],
+          "fala": {
+            "quem": "Iruka",
+            "texto": "Naruto! O que você fez com o Pergaminho Proibido?!"
+          }
+        },
+        {
+          "gatilhoX": 1185,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "ambos"
+            },
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "ambos"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1950,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 3,
+              "lado": "ambos"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 2715,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 4,
+              "lado": "ambos",
+              "entrada": "arbusto",
+              "x": 2725
+            }
+          ],
+          "fala": {
+            "quem": "Iruka",
+            "texto": "Esses ninjas estão atrás do pergaminho. Para a floresta!"
+          }
+        },
+        {
+          "gatilhoX": 3480,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "ambos"
+            },
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "ambos"
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "caixote",
+          "x": 130,
+          "y": 240,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "jarro",
+          "x": 1683,
+          "y": 240,
+          "conteudo": "pilula"
+        },
+        {
+          "tipo": "barril",
+          "x": 1721,
+          "y": 244,
+          "conteudo": "ramen"
+        },
+        {
+          "tipo": "arbusto_noite",
+          "x": 130,
+          "y": 253,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "arbusto_noite",
+          "x": 1643,
+          "y": 253,
+          "conteudo": "aleatorio"
+        },
+        {
+          "tipo": "caixote",
+          "x": 2564,
+          "y": 240,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "jarro",
+          "x": 2526,
+          "y": 244,
+          "conteudo": "pilula"
+        },
+        {
+          "tipo": "barril",
+          "x": 3870,
+          "y": 240,
+          "conteudo": "ramen"
+        },
+        {
+          "tipo": "arbusto_noite",
+          "x": 2604,
+          "y": 253,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "arbusto_noite",
+          "x": 3870,
+          "y": 253,
+          "conteudo": "aleatorio"
+        }
+      ],
+      "itensChao": [
+        {
+          "tipo": "leve",
+          "id": "shuriken",
+          "x": 1000,
+          "y": 290
+        },
+        {
+          "tipo": "leve",
+          "id": "shuriken",
+          "x": 3011,
+          "y": 290
+        }
+      ],
+      "ambiente": {
+        "bichos": [],
+        "vento": {
+          "intervalo": [
+            8,
+            14
+          ],
+          "folhas": 10
+        },
+        "interativos": []
+      },
+      "figurantes": [
+        {
+          "tipo": "gaivotas",
+          "qtd": 3,
+          "yMin": 30,
+          "yMax": 100,
+          "fx": "fx:cen_morcego"
+        }
+      ],
+      "eventos": [
+        {
+          "tipo": "alarme",
+          "x": 250,
+          "lanternas": [
+            [
+              588,
+              152
+            ],
+            [
+              1440,
+              68
+            ]
+          ],
+          "intervalo": 0.3,
+          "fala": "ALARME! Roubaram o Pergaminho Proibido!"
+        },
+        {
+          "tipo": "silhuetas",
+          "x": 200,
+          "y": 168,
+          "intervalo": [
+            3,
+            6
+          ],
+          "qtd": [
+            1,
+            3
+          ],
+          "atras": "meio0"
+        },
+        {
+          "tipo": "chuvaKunai",
+          "x": 900,
+          "ate": 4000,
+          "intervalo": [
+            3.5,
+            5.5
+          ],
+          "aviso": 0.9,
+          "raio": 34,
+          "dano": 25,
+          "qtd": 5
+        }
+      ],
+      "perigos": [
+        {
+          "tipo": "corda",
+          "x": 1250,
+          "y": 300,
+          "largura": 44,
+          "dano": 15
+        },
+        {
+          "tipo": "corda",
+          "x": 3191,
+          "y": 300,
+          "largura": 44,
+          "dano": 15
+        }
+      ],
+      "decalques": {
+        "imagens": []
+      },
+      "camadas": [
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/ntsd/p1/ceu.png",
+          "rolagem": 0.0143,
+          "y": -8,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/ntsd/p1/longe0.png",
+          "rolagem": 0.3,
+          "x": 220,
+          "y": 44,
+          "longe": true,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/ntsd/p1/copas.png",
+          "rolagem": 0.45,
+          "y": -8,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/ntsd/p1/meio0.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/ntsd/p1/meio1.png",
+          "rolagem": 1,
+          "x": 2000,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        }
+      ]
+    },
+    {
+      "nome": "Mata Fechada",
+      "largura": 4800,
+      "chao": {
+        "yMin": 232,
+        "yMax": 347
+      },
+      "ceu": [
+        "#070b22",
+        "#1d2752"
+      ],
+      "clima": {
+        "vagalumes": 20,
+        "tom": {
+          "cor": "#0a1030",
+          "alfa": 0.12
+        },
+        "folhas": {
+          "qtd": 3,
+          "cores": [
+            "#2f5a3a",
+            "#3c6b44"
+          ]
+        }
+      },
+      "ondas": [
+        {
+          "gatilhoX": 420,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 3
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1192,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "ambos"
+            },
+            {
+              "id": "bandido_porrete",
+              "qtd": 1,
+              "lado": "ambos"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1964,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "ambos",
+              "entrada": "cima",
+              "x": 2014,
+              "fxEntrada": {
+                "chave": "cen_folhas",
+                "y": 70,
+                "ancora": "centro",
+                "escala": 1.4
+              }
+            },
+            {
+              "id": "bandido_porrete",
+              "qtd": 1,
+              "lado": "ambos",
+              "entrada": "cima",
+              "x": 2014,
+              "fxEntrada": {
+                "chave": "cen_folhas",
+                "y": 70,
+                "ancora": "centro",
+                "escala": 1.4
+              }
+            }
+          ]
+        },
+        {
+          "gatilhoX": 2736,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 3,
+              "lado": "ambos"
+            },
+            {
+              "id": "ninja_nevoa",
+              "qtd": 1
+            }
+          ],
+          "itens": [
+            {
+              "tipo": "ramen",
+              "x": 400
+            }
+          ]
+        },
+        {
+          "gatilhoX": 3508,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "ambos"
+            },
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "ambos"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 4280,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 4,
+              "lado": "ambos",
+              "entrada": "arbusto",
+              "x": 4380
+            }
+          ],
+          "fala": {
+            "quem": "Iruka",
+            "texto": "Cuidado, eles se escondem nas árvores!"
+          }
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "jarro",
+          "x": 130,
+          "y": 240,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "caixote",
+          "x": 1465,
+          "y": 253,
+          "conteudo": "aleatorio"
+        },
+        {
+          "tipo": "caixote",
+          "x": 2250,
+          "y": 300,
+          "conteudo": "ryo",
+          "valor": 100,
+          "secreto": true
+        },
+        {
+          "tipo": "caixote",
+          "x": 1505,
+          "y": 240,
+          "conteudo": "aleatorio"
+        },
+        {
+          "tipo": "jarro",
+          "x": 1543,
+          "y": 244,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "jarro",
+          "x": 3061,
+          "y": 240,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "caixote",
+          "x": 3023,
+          "y": 244,
+          "conteudo": "aleatorio"
+        },
+        {
+          "tipo": "caixote",
+          "x": 4490,
+          "y": 253,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "caixote",
+          "x": 3101,
+          "y": 253,
+          "conteudo": "aleatorio"
+        },
+        {
+          "tipo": "jarro",
+          "x": 4530,
+          "y": 240,
+          "conteudo": "ryo"
+        }
+      ],
+      "itensChao": [
+        {
+          "tipo": "arma",
+          "id": "kunai",
+          "x": 1180,
+          "y": 300
+        },
+        {
+          "tipo": "arma",
+          "id": "kunai",
+          "x": 3609,
+          "y": 300
+        }
+      ],
+      "ambiente": {
+        "bichos": [],
+        "vento": {
+          "intervalo": [
+            7,
+            13
+          ],
+          "folhas": 12
+        },
+        "interativos": []
+      },
+      "figurantes": [
+        {
+          "tipo": "gaivotas",
+          "qtd": 3,
+          "yMin": 30,
+          "yMax": 100,
+          "fx": "fx:cen_morcego",
+          "tom": "#6a5a86"
+        }
+      ],
+      "perigos": [
+        {
+          "tipo": "tronco",
+          "x": 1320,
+          "y": 300,
+          "imagem": "assets/stages/floresta_konoha_noite/kit/noite_tronco.png",
+          "dano": 45,
+          "alcance": 420
+        },
+        {
+          "tipo": "selo",
+          "x": 1008,
+          "y": 240,
+          "alt": 70,
+          "raio": 64,
+          "dano": 60,
+          "aviso": 1.2,
+          "gatilho": 130
+        },
+        {
+          "tipo": "selo",
+          "x": 1177,
+          "y": 240,
+          "alt": 34,
+          "raio": 60,
+          "dano": 55,
+          "aviso": 1.2,
+          "gatilho": 130
+        },
+        {
+          "tipo": "selo",
+          "x": 1937,
+          "y": 240,
+          "alt": 70,
+          "raio": 64,
+          "dano": 60,
+          "aviso": 1.2,
+          "gatilho": 130
+        },
+        {
+          "tipo": "corda",
+          "x": 700,
+          "y": 282,
+          "largura": 44
+        },
+        {
+          "tipo": "corda",
+          "x": 1620,
+          "y": 320,
+          "largura": 44
+        },
+        {
+          "tipo": "corda",
+          "x": 2020,
+          "y": 262,
+          "largura": 44
+        },
+        {
+          "tipo": "tronco",
+          "x": 3706,
+          "y": 300,
+          "imagem": "assets/stages/floresta_konoha_noite/kit/noite_tronco.png",
+          "dano": 45,
+          "alcance": 420
+        },
+        {
+          "tipo": "selo",
+          "x": 3385,
+          "y": 240,
+          "alt": 70,
+          "raio": 64,
+          "dano": 60,
+          "aviso": 1.2,
+          "gatilho": 130
+        },
+        {
+          "tipo": "selo",
+          "x": 3622,
+          "y": 240,
+          "alt": 34,
+          "raio": 60,
+          "dano": 55,
+          "aviso": 1.2,
+          "gatilho": 130
+        },
+        {
+          "tipo": "selo",
+          "x": 4385,
+          "y": 240,
+          "alt": 70,
+          "raio": 64,
+          "dano": 60,
+          "aviso": 1.2,
+          "gatilho": 130
+        },
+        {
+          "tipo": "corda",
+          "x": 3094,
+          "y": 282,
+          "largura": 44
+        },
+        {
+          "tipo": "corda",
+          "x": 4050,
+          "y": 320,
+          "largura": 44
+        },
+        {
+          "tipo": "corda",
+          "x": 4463,
+          "y": 262,
+          "largura": 44
+        }
+      ],
+      "eventos": [
+        {
+          "tipo": "chuvaKunai",
+          "x": 400,
+          "ate": 4800,
+          "intervalo": [
+            4,
+            6
+          ],
+          "aviso": 0.9,
+          "raio": 34,
+          "dano": 25,
+          "qtd": 5
+        }
+      ],
+      "decalques": {
+        "imagens": []
+      },
+      "camadas": [
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/ntsd/p2/ceu.png",
+          "rolagem": 0.0115,
+          "y": -8,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/ntsd/p2/longe0.png",
+          "rolagem": 0.3,
+          "x": 1508,
+          "y": 34,
+          "longe": true,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/ntsd/p2/copas.png",
+          "rolagem": 0.45,
+          "y": -8,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/ntsd/p2/meio0.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/ntsd/p2/meio1.png",
+          "rolagem": 1,
+          "x": 2000,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/ntsd/p2/meio2.png",
+          "rolagem": 1,
+          "x": 4000,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/kit/caverna_fundo.png",
+          "rolagem": 1,
+          "x": 1875,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/kit/caverna_piso_suave.png",
+          "rolagem": 1,
+          "x": 1745,
+          "y": 168,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/kit/caverna_entrada.png",
+          "rolagem": 1,
+          "x": 1785,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/kit/caverna_saida.png",
+          "rolagem": 1,
+          "x": 2685,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/kit/caverna_frente_entrada.png",
+          "rolagem": 1,
+          "x": 1767,
+          "y": 0,
+          "repetir": false,
+          "frente": true,
+          "balanco": 0,
+          "fixo": true,
+          "semSombra": true,
+          "transparente": false
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/kit/caverna_frente_saida.png",
+          "rolagem": 1,
+          "x": 2815,
+          "y": 0,
+          "repetir": false,
+          "frente": true,
+          "balanco": 0,
+          "fixo": true,
+          "semSombra": true,
+          "transparente": false
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/kit/caverna_pedras.png",
+          "rolagem": 1,
+          "x": 1821,
+          "y": 326,
+          "repetir": false,
+          "frente": true,
+          "balanco": 0,
+          "fixo": true,
+          "semSombra": true,
+          "livre": true
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/kit/caverna_pedras.png",
+          "rolagem": 1,
+          "x": 2895,
+          "y": 328,
+          "repetir": false,
+          "frente": true,
+          "balanco": 0,
+          "fixo": true,
+          "semSombra": true,
+          "livre": true,
+          "espelhar": true
+        }
+      ]
+    },
+    {
+      "nome": "Clareira do Pergaminho",
+      "largura": 3600,
+      "chao": {
+        "yMin": 232,
+        "yMax": 347
+      },
+      "ceu": [
+        "#070b22",
+        "#1d2752"
+      ],
+      "clima": {
+        "vagalumes": 26,
+        "tom": {
+          "cor": "#0a1030",
+          "alfa": 0.12
+        },
+        "folhas": {
+          "qtd": 3,
+          "cores": [
+            "#2f5a3a",
+            "#3c6b44"
+          ]
+        }
+      },
+      "ondas": [
+        {
+          "gatilhoX": 420,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 3
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1306,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "ambos"
+            },
+            {
+              "id": "bandido_porrete",
+              "qtd": 2,
+              "lado": "ambos"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 2193,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "ambos"
+            },
+            {
+              "id": "bandido_porrete",
+              "qtd": 2,
+              "lado": "ambos"
+            }
+          ],
+          "itens": [
+            {
+              "tipo": "ramen",
+              "x": 320
+            }
+          ]
+        },
+        {
+          "gatilhoX": 3080,
+          "chefe": true,
+          "inimigos": [
+            {
+              "id": "mizuki",
+              "qtd": 1,
+              "multVida": 0.85,
+              "entrada": "roteiro"
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "barril",
+          "x": 130,
+          "y": 240,
+          "conteudo": "pilula"
+        },
+        {
+          "tipo": "jarro",
+          "x": 130,
+          "y": 253,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "barril",
+          "x": 2667,
+          "y": 240,
+          "conteudo": "pilula"
+        },
+        {
+          "tipo": "jarro",
+          "x": 2707,
+          "y": 253,
+          "conteudo": "ryo"
+        }
+      ],
+      "itensChao": [
+        {
+          "tipo": "pesado",
+          "id": "pedra_grande",
+          "x": 1180,
+          "y": 318
+        },
+        {
+          "tipo": "pesado",
+          "id": "pedra_grande",
+          "x": 2906,
+          "y": 318
+        }
+      ],
+      "ambiente": {
+        "bichos": [],
+        "vento": {
+          "intervalo": [
+            8,
+            15
+          ],
+          "folhas": 10
+        },
+        "interativos": []
+      },
+      "figurantes": [
+        {
+          "tipo": "gaivotas",
+          "qtd": 3,
+          "yMin": 30,
+          "yMax": 100,
+          "fx": "fx:cen_morcego",
+          "tom": "#6a5a86"
+        }
+      ],
+      "eventos": [
+        {
+          "tipo": "chegadaChefe",
+          "telhadoX": 2816,
+          "telhadoY": 80,
+          "fala": "Mizuki: Naruto! Me entregue o pergaminho... e eu te conto o segredo da Raposa!",
+          "fuuma": true
+        },
+        {
+          "tipo": "ferido",
+          "folha": "assets/stages/floresta_konoha_noite/kit/iruka_ferido.png",
+          "larguraQuadro": 40,
+          "alturaQuadro": 37,
+          "quadros": 2,
+          "x": 3118,
+          "y": 231,
+          "falaMetade": "Iruka: Naruto... você é um ninja de Konoha! Acabe com ele!"
+        },
+        {
+          "tipo": "chuvaKunai",
+          "x": 300,
+          "ate": 3600,
+          "intervalo": [
+            4.5,
+            6.5
+          ],
+          "aviso": 0.9,
+          "raio": 34,
+          "dano": 25,
+          "qtd": 4
+        }
+      ],
+      "perigos": [
+        {
+          "tipo": "corda",
+          "x": 520,
+          "y": 300,
+          "largura": 44
+        },
+        {
+          "tipo": "corda",
+          "x": 2310,
+          "y": 300,
+          "largura": 44
+        }
+      ],
+      "decalques": {
+        "imagens": []
+      },
+      "camadas": [
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/ntsd/p3/ceu.png",
+          "rolagem": 0.0162,
+          "y": -8,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/ntsd/p3/longe0.png",
+          "rolagem": 0.3,
+          "x": 1148,
+          "y": 38,
+          "longe": true,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/ntsd/p3/copas.png",
+          "rolagem": 0.45,
+          "y": -8,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/ntsd/p3/meio0.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/ntsd/p3/meio1.png",
+          "rolagem": 1,
+          "x": 2000,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/kit/arvore_fundo.png",
+          "rolagem": 1,
+          "x": 1172,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/kit/arvore_piso_suave.png",
+          "rolagem": 1,
+          "x": 1092,
+          "y": 168,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/kit/arvore_entrada.png",
+          "rolagem": 1,
+          "x": 1072,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/kit/arvore_saida.png",
+          "rolagem": 1,
+          "x": 1612,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/kit/arvore_pedras.png",
+          "rolagem": 1,
+          "x": 1132,
+          "y": 330,
+          "repetir": false,
+          "frente": true,
+          "balanco": 0,
+          "fixo": true,
+          "semSombra": true,
+          "livre": true
+        },
+        {
+          "imagem": "assets/stages/floresta_konoha_noite/kit/arvore_pedras.png",
+          "rolagem": 1,
+          "x": 1842,
+          "y": 332,
+          "repetir": false,
+          "frente": true,
+          "balanco": 0,
+          "fixo": true,
+          "semSombra": true,
+          "livre": true,
+          "espelhar": true
+        }
+      ]
+    }
+  ],
+  "decalques": {
+    "imagens": [
+      "assets/stages/floresta_konoha_noite/kit/decal_mancha_esc.png",
+      "assets/stages/floresta_konoha_noite/kit/decal_mancha_cla.png",
+      "assets/stages/floresta_konoha_noite/kit/decal_pedrinhas.png",
+      "assets/stages/floresta_konoha_noite/kit/decal_tufo.png",
+      "assets/stages/floresta_konoha_noite/kit/decal_graveto.png",
+      "assets/stages/floresta_konoha_noite/kit/decal_mancha_g1.png",
+      "assets/stages/floresta_konoha_noite/kit/decal_mancha_g2.png"
+    ],
+    "porMil": 30,
+    "semente": 3
+  }
+}

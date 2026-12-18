@@ -1,0 +1,11 @@
+{
+ "personagem": "7a981ad6-ef5d-466c-8397-9e2c8ae35934",
+ "nome": "Gaara clássico",
+ "origem": "efeitos personagens/53. ref_gaara.png -> image_to_pixelart (job 3b593617-67b4-4c43-9a9e-4f2bcd991e9c), marcas MU da cabaça apagadas a mão -> 4 vistas importadas",
+ "animacoes": {
+  "parado": {
+   "grupo": "0cce7d11-67c1-4de8-ab7e-94e53830f6c4",
+   "modo": "skeleton-v3 move guard (east), energy 0.9"
+  }
+ }
+}

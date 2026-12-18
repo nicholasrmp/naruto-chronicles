@@ -1,0 +1,87 @@
+{
+ "_quadro": {
+  "largura": 352,
+  "altura": 160,
+  "chao": 155,
+  "peBruto": 150,
+  "centroBruto": 60,
+  "semVermelho": false,
+  "semAmarelo": false
+ },
+ "rajada_kunai": {
+  "quadros": [
+   [
+    "rajada_kunai",
+    1
+   ],
+   [
+    "rajada_kunai",
+    2
+   ],
+   [
+    "rajada_kunai",
+    3
+   ],
+   [
+    "rajada_kunai",
+    4
+   ],
+   [
+    "rajada_kunai",
+    5
+   ],
+   [
+    "rajada_kunai",
+    6
+   ],
+   [
+    "rajada_kunai",
+    7
+   ],
+   [
+    "rajada_kunai",
+    8
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 352,
+  "altura": 160,
+  "semLimpeza": true
+ },
+ "investida_kunai": {
+  "quadros": [
+   [
+    "investida_kunai",
+    2
+   ],
+   [
+    "investida_kunai",
+    3
+   ],
+   [
+    "investida_kunai",
+    4
+   ],
+   [
+    "investida_kunai",
+    5
+   ],
+   [
+    "investida_kunai",
+    6
+   ],
+   [
+    "investida_kunai",
+    8
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 352,
+  "altura": 160,
+  "semLimpeza": true
+ }
+}

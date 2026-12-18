@@ -1,0 +1,129 @@
+{
+  "_leia": "Equilíbrio dos inimigos comuns (2026-12-06): a correção do relógio da IA fez todas as ondas atacarem; aqui o ritmo e a pressão voltam ao patamar jogável. Só os campos listados mudam em relação à ficha.",
+  "id": "irmao_demonio",
+  "golpes": {
+    "ataque1": {
+      "recuperacao": 30,
+      "dano": 19
+    },
+    "ataque2": {
+      "recuperacao": 38,
+      "dano": 23
+    },
+    "jutsu": {
+      "nome": "Emboscada da Poça",
+      "anim": "parado",
+      "custoChakra": 20,
+      "cooldown": 9,
+      "inicio": 72,
+      "ativo": 1,
+      "recuperacao": 0,
+      "dano": 0,
+      "caixa": null,
+      "poca": {
+        "afunda": 24,
+        "desliza": 48,
+        "alcance": 280
+      },
+      "ocultoEntre": [
+        24,
+        9999
+      ],
+      "encadeia": "jutsu_salto"
+    },
+    "jutsu_salto": {
+      "nome": "Emboscada da Poça (salto)",
+      "anim": "ataque2",
+      "inicio": 14,
+      "ativo": 6,
+      "recuperacao": 24,
+      "dano": 30,
+      "derruba": true,
+      "empurrao": 22,
+      "pausa": 7,
+      "tremor": 0.01,
+      "alturaGolpe": [
+        [
+          0,
+          0
+        ],
+        [
+          7,
+          30
+        ],
+        [
+          16,
+          0
+        ]
+      ],
+      "caixa": {
+        "x": 0,
+        "largura": 52,
+        "alturaMax": 110
+      }
+    },
+    "especial": {
+      "nome": "Garras Envenenadas",
+      "anim": "ataque1",
+      "custoChakra": 15,
+      "cooldown": 6,
+      "inicio": 10,
+      "ativo": 4,
+      "recuperacao": 20,
+      "dano": 18,
+      "empurrao": 8,
+      "pausa": 5,
+      "status": {
+        "tipo": "veneno"
+      },
+      "caixa": {
+        "x": 8,
+        "largura": 58,
+        "alturaMax": 60
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:garra_veneno",
+          "quando": "acerto",
+          "noAlvo": true,
+          "y": 44
+        }
+      ]
+    }
+  },
+  "ia": {
+    "reacao": 700,
+    "recargaAtaque": 6000,
+    "cerebro": "irmaos",
+    "chanceJutsu": 0,
+    "repertorio": [
+      {
+        "golpe": "jutsu",
+        "dist": [
+          90,
+          280
+        ],
+        "alinhado": 60,
+        "chance": 0.5,
+        "recarga": 9,
+        "condicao": "semIrmao"
+      },
+      {
+        "golpe": "especial",
+        "dist": [
+          0,
+          60
+        ],
+        "alinhado": 12,
+        "chance": 0.5,
+        "recarga": 6,
+        "condicao": "semIrmao"
+      }
+    ]
+  },
+  "_leia2": "Jutsus dos Irmãos Demônio (Frente 4, 2026-12-12): J1 Emboscada da Poça (jutsu -> encadeia jutsu_salto), J2 Garras Envenenadas (especial), e os golpes em dupla D1/D2/D3 pelo ia.cerebro 'irmaos' (src/combat/DuplaDemonio.js). Chakra 100 (era 40) para caber os golpes; individuais só sem o irmão por perto (condicao 'semIrmao').",
+  "atributos": {
+    "chakra": 100,
+    "regenChakra": 3
+  }
+}

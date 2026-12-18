@@ -1,0 +1,37 @@
+{
+ "fluxo": "folha de 4 vistas (ChatGPT) \u2192 image_to_pixelart da folha inteira (contorno escuro, como o Naruto) \u2192 perfil direito recortado em quadro 176 \u2192 animate_image_pixminimax (1 gera\u00e7\u00e3o por anima\u00e7\u00e3o; quadro inicial = guarda, final = guarda quando fecha) \u2192 tools/personagens/montar_soltos.py com tools/personagens/mapa_haku.json",
+ "ref": "efeitos personagens/ref_inimigo_haku_v2.png (a v1 foi recusada pelo usu\u00e1rio)",
+ "folha_px": "833e0caa-b77d-475e-9de0-a606e6094894",
+ "guarda": "51918dc0-0c36-4159-ae7f-92a80953c75d",
+ "retrato": "2a91c359-21ca-46c6-9bbc-fba9f82468de",
+ "anims": {
+  "parado": "6ef9ad2c-1729-42c2-8038-4d0b8486c1c3",
+  "andar": "8c4b5dd9-8713-496d-8a67-c890d0147900",
+  "ataque1": "fb26bd10-0176-4c72-9cbc-8a718c161961",
+  "ataque2": "42750119-b074-4005-b0bb-891f4d83ee38",
+  "ataque3": "0ff3e5bc-b9c1-4c91-810f-33bd0ad8fc9d",
+  "jutsu": "69729755-24af-481a-94cc-4a9715640d0d",
+  "defesa": "21431675-b18f-4505-83ce-2e104781b69a",
+  "dano": "175f845c-a4fc-40b5-98ca-ce068b3f322b",
+  "caido": "a2b88b3d-06cf-4653-b309-c9f6eb0a1686",
+  "levantando": "2f8100fa-0c8d-43a0-83c0-b582bbdde4eb"
+ },
+ "retoque_base": "a convers\u00e3o desenhou um rosto: m\u00e1scara branca com fenda e onda vermelha pintada \u00e0 m\u00e3o; haori azul \u2192 verde-azulado (base_perfil_176_bruto.png = antes)",
+ "descartado": "perfil isolado aecf7a25\u2026 (com rosto)",
+ "quadros_brutos": "_referencia/quadros/<animacao>_<i>.png (\u00edndice 0 = quadro inicial enviado)",
+ "estilo_naruto_2026-12-04": {
+  "edit_base_job": "c97af3ff-ed1e-4e7a-ba61-7529a727b8d3",
+  "animacoes": {
+   "parado": "ea7c3abf-8a95-4dfb-9f14-74e0f755a5fb",
+   "defesa": "1a122a55-7dd6-4922-9608-bf8b7c1d2d27",
+   "dano": "ae5795c0-3b72-4196-a936-9015f0ab2748",
+   "ataque1": "10be343f-2ad2-495f-8a1d-424a21abd3ea",
+   "ataque2": "4371c2ca-e64e-4386-8c69-38269b7e3ffa",
+   "ataque3": "3ef15825-0506-4c48-b2ad-4f87d6aebe64",
+   "jutsu": "4a6a7f20-fd11-4560-8697-23528a0ec44e",
+   "caido": "7e3168ae-836b-457c-9c64-6f214a9a7490",
+   "levantando": "0d15b383-78f3-4b0d-9651-e4237ee613ae",
+   "andar": "2d2c33c0-c267-481a-baab-6d9271481700"
+  }
+ }
+}

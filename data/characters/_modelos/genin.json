@@ -1,0 +1,129 @@
+{
+  "tipo": "jogavel",
+  "atributos": {
+    "vida": 1000,
+    "ataque": 100,
+    "defesa": 20,
+    "velocidade": 95,
+    "chakra": 100,
+    "regenChakra": 3,
+    "pulo": 420
+  },
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.5,
+    "origemY": 1,
+    "olhaEsquerda": false
+  },
+  "golpes": {
+    "ataque1": {
+      "nome": "Soco",
+      "anim": "ataque1",
+      "inicio": 5,
+      "ativo": 4,
+      "recuperacao": 10,
+      "dano": 28,
+      "empurrao": 4,
+      "caixa": {
+        "x": 8,
+        "largura": 30
+      },
+      "proximo": "ataque2"
+    },
+    "ataque2": {
+      "nome": "Soco cruzado",
+      "anim": "ataque2",
+      "inicio": 5,
+      "ativo": 4,
+      "recuperacao": 10,
+      "dano": 30,
+      "empurrao": 4,
+      "caixa": {
+        "x": 8,
+        "largura": 32
+      },
+      "proximo": "ataque3"
+    },
+    "ataque3": {
+      "nome": "Chute",
+      "anim": "ataque3",
+      "inicio": 8,
+      "ativo": 5,
+      "recuperacao": 18,
+      "dano": 45,
+      "empurrao": 20,
+      "derruba": true,
+      "tremor": 0.006,
+      "caixa": {
+        "x": 6,
+        "largura": 38
+      }
+    },
+    "corrida": {
+      "nome": "Investida",
+      "anim": "corrida_ataque",
+      "inicio": 4,
+      "ativo": 8,
+      "recuperacao": 16,
+      "dano": 50,
+      "avanco": 30,
+      "derruba": true,
+      "caixa": {
+        "x": 4,
+        "largura": 34
+      }
+    },
+    "aereo": {
+      "nome": "Chute voador",
+      "anim": "aereo",
+      "inicio": 4,
+      "ativo": 10,
+      "recuperacao": 6,
+      "dano": 40,
+      "derruba": true,
+      "caixa": {
+        "x": 0,
+        "largura": 32,
+        "alturaMax": 80
+      }
+    },
+    "jutsu": {
+      "nome": "Jutsu",
+      "anim": "jutsu",
+      "inicio": 14,
+      "ativo": 10,
+      "recuperacao": 20,
+      "dano": 90,
+      "custoChakra": 30,
+      "quebraDefesa": true,
+      "derruba": true,
+      "tremor": 0.01,
+      "ganhoChakra": 0,
+      "caixa": {
+        "x": 0,
+        "largura": 70,
+        "profundidade": 20
+      }
+    },
+    "especial": {
+      "nome": "Especial",
+      "anim": "especial",
+      "inicio": 24,
+      "ativo": 20,
+      "recuperacao": 24,
+      "dano": 180,
+      "custoChakra": 80,
+      "quebraDefesa": true,
+      "derruba": true,
+      "tremor": 0.02,
+      "ganhoChakra": 0,
+      "caixa": {
+        "x": -30,
+        "largura": 130,
+        "profundidade": 30
+      }
+    }
+  },
+  "folhas": {},
+  "animacoes": {}
+}

@@ -1,0 +1,168 @@
+{
+  "id": "vale_do_fim",
+  "nome": "Vale do Fim",
+  "subtitulo": "A cachoeira ruge. Sasuke espera do outro lado.",
+  "largura": 2500,
+  "chao": {
+    "yMin": 250,
+    "yMax": 345
+  },
+  "ceu": [
+    "#1a2230",
+    "#6a7a8e"
+  ],
+  "camadas": [],
+  "corLonge": "#2a3444",
+  "corPerto": "#1c2430",
+  "corChao": "#4a4e50",
+  "musica": "assets/audio/musica/fases/agua_ponte.mp3",
+  "miniatura": null,
+  "tempoPar": 380,
+  "recompensa": {
+    "ryo": 1000,
+    "bonusPrimeiraVez": 1200
+  },
+  "requisito": {
+    "fase": "tanzaku"
+  },
+  "ondas": [
+    {
+      "gatilhoX": 340,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 4,
+          "lado": "ambos",
+          "multVida": 1.55
+        }
+      ]
+    },
+    {
+      "gatilhoX": 740,
+      "inimigos": [
+        {
+          "id": "irmao_demonio",
+          "qtd": 2,
+          "lado": "ambos",
+          "multVida": 1.39
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1130,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 4,
+          "lado": "ambos",
+          "multVida": 1.83
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1520,
+      "inimigos": [
+        {
+          "id": "irmao_demonio",
+          "qtd": 3,
+          "lado": "ambos",
+          "multVida": 1.27
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1900,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 3,
+          "lado": "ambos",
+          "multVida": 1.77
+        },
+        {
+          "id": "irmao_demonio",
+          "qtd": 1
+        }
+      ]
+    },
+    {
+      "gatilhoX": 2150,
+      "inimigos": [
+        {
+          "id": "sasuke",
+          "qtd": 1,
+          "multVida": 1.9
+        }
+      ],
+      "chefe": true,
+      "_chefePlanejado": "sasuke_selo2",
+      "fala": {
+        "quem": "Sasuke",
+        "texto": "Eu vou te superar, Naruto... custe o que custar!"
+      }
+    }
+  ],
+  "clima": {
+    "chuva": {
+      "intensidade": 1,
+      "angulo": 14,
+      "relampago": true,
+      "cor": "#a8c4ff"
+    },
+    "nevoa": {
+      "cor": "#9aa8bc",
+      "alfa": 0.3,
+      "frente": 0.12,
+      "velocidade": 9,
+      "altura": 150
+    },
+    "tom": {
+      "cor": "#0a1226",
+      "alfa": 0.2
+    }
+  },
+  "objetos": [
+    {
+      "tipo": "jarro",
+      "x": 560,
+      "y": 274,
+      "conteudo": "ryo"
+    },
+    {
+      "tipo": "caixote",
+      "x": 900,
+      "y": 322,
+      "conteudo": "aleatorio"
+    },
+    {
+      "tipo": "barril",
+      "x": 1250,
+      "y": 300,
+      "conteudo": "pilula"
+    },
+    {
+      "tipo": "caixote",
+      "x": 1650,
+      "y": 268,
+      "conteudo": "ryo"
+    },
+    {
+      "tipo": "barril",
+      "x": 2020,
+      "y": 318,
+      "conteudo": "ramen"
+    },
+    {
+      "tipo": "jarro",
+      "x": 1780,
+      "y": 326,
+      "conteudo": "ramen"
+    },
+    {
+      "tipo": "barril",
+      "x": 1250,
+      "y": 312,
+      "conteudo": "ramen"
+    }
+  ]
+}

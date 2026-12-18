@@ -1,0 +1,609 @@
+{
+ "_sobre": "Kankurō jogável (2026-12-13): guarda única do ChatGPT (folha 285b, dedos erguidos puxando os fios) + básicos do PixelLab (pixminimax a partir do quadro 0 da guarda, 160x128, pé y=120, centro x=72). Brutos em assets/characters/kankuro/_referencia/quadros; jobs em efeitos personagens/kankuro/pl/jobs.txt. Os golpes J/U/L/F/C/B são do Karasu (entidade à parte, mapa_karasu.json); o Kankurō toca controlar/puxar. ataque1-3 = trechos de puxar (para quem ainda chama ataqueN).",
+ "_quadro": {
+  "largura": 160,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 72,
+  "peBruto": 120
+ },
+ "parado": {
+  "quadros": [
+   [
+    "guarda",
+    0
+   ],
+   [
+    "guarda",
+    1
+   ],
+   [
+    "guarda",
+    2
+   ],
+   [
+    "guarda",
+    3
+   ]
+  ],
+  "fps": 5,
+  "repetir": true
+ },
+ "andar": {
+  "quadros": [
+   [
+    "andar",
+    1
+   ],
+   [
+    "andar",
+    2
+   ],
+   [
+    "andar",
+    5
+   ],
+   [
+    "andar",
+    6
+   ],
+   [
+    "andar",
+    7
+   ]
+  ],
+  "fps": 8,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "correr": {
+  "quadros": [
+   [
+    "correr",
+    1
+   ],
+   [
+    "correr",
+    2
+   ],
+   [
+    "correr",
+    3
+   ],
+   [
+    "correr",
+    4
+   ],
+   [
+    "correr",
+    5
+   ],
+   [
+    "correr",
+    6
+   ]
+  ],
+  "fps": 12,
+  "repetir": true
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "pulo",
+    2
+   ],
+   [
+    "pulo",
+    3
+   ],
+   [
+    "pulo",
+    4
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "pouso": {
+  "quadros": [
+   [
+    "pulo",
+    1
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "aereo": {
+  "quadros": [
+   [
+    "aereo",
+    3
+   ],
+   [
+    "aereo",
+    4
+   ],
+   [
+    "aereo",
+    5
+   ],
+   [
+    "aereo",
+    6
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "corrida_ataque": {
+  "quadros": [
+   [
+    "corrida_ataque",
+    1
+   ],
+   [
+    "corrida_ataque",
+    2
+   ],
+   [
+    "corrida_ataque",
+    3
+   ],
+   [
+    "corrida_ataque",
+    4
+   ],
+   [
+    "corrida_ataque",
+    5
+   ],
+   [
+    "corrida_ataque",
+    6
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "segurar": {
+   "3": 83
+  }
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "defesa",
+    4
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "dano": {
+  "quadros": [
+   [
+    "dano",
+    2
+   ],
+   [
+    "dano",
+    3
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "semCor": [
+   [
+    100,
+    0,
+    0,
+    200,
+    45,
+    45
+   ]
+  ]
+ },
+ "caido": {
+  "quadros": [
+   [
+    "caido",
+    1
+   ],
+   [
+    "caido",
+    2
+   ],
+   [
+    "caido",
+    3
+   ],
+   [
+    "caido",
+    4
+   ],
+   [
+    "caido",
+    5
+   ],
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "levantando",
+    1
+   ],
+   [
+    "levantando",
+    2
+   ],
+   [
+    "levantando",
+    3
+   ],
+   [
+    "levantando",
+    4
+   ],
+   [
+    "levantando",
+    5
+   ],
+   [
+    "levantando",
+    6
+   ],
+   [
+    "levantando",
+    7
+   ],
+   [
+    "levantando",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "ko": {
+  "quadros": [
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 1,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "carregar": {
+  "quadros": [
+   [
+    "carregar",
+    2
+   ],
+   [
+    "carregar",
+    3
+   ],
+   [
+    "carregar",
+    4
+   ],
+   [
+    "carregar",
+    3
+   ]
+  ],
+  "fps": 8,
+  "repetir": true
+ },
+ "vitoria": {
+  "quadros": [
+   [
+    "vitoria",
+    2
+   ],
+   [
+    "vitoria",
+    3
+   ],
+   [
+    "vitoria",
+    4
+   ],
+   [
+    "vitoria",
+    5
+   ],
+   [
+    "vitoria",
+    6
+   ],
+   [
+    "vitoria",
+    7
+   ],
+   [
+    "vitoria",
+    8
+   ]
+  ],
+  "fps": 8,
+  "repetir": false
+ },
+ "jutsu": {
+  "quadros": [
+   [
+    "jutsu",
+    2
+   ],
+   [
+    "jutsu",
+    3
+   ],
+   [
+    "jutsu",
+    4
+   ],
+   [
+    "jutsu",
+    5
+   ],
+   [
+    "jutsu",
+    6
+   ],
+   [
+    "jutsu",
+    7
+   ],
+   [
+    "jutsu",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "segurar": {
+   "5": 200
+  }
+ },
+ "especial": {
+  "quadros": [
+   [
+    "jutsu",
+    2
+   ],
+   [
+    "jutsu",
+    3
+   ],
+   [
+    "jutsu",
+    4
+   ],
+   [
+    "jutsu",
+    5
+   ],
+   [
+    "jutsu",
+    6
+   ],
+   [
+    "jutsu",
+    7
+   ],
+   [
+    "jutsu",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "segurar": {
+   "5": 200
+  }
+ },
+ "controlar": {
+  "quadros": [
+   [
+    "controlar",
+    1
+   ],
+   [
+    "controlar",
+    2
+   ],
+   [
+    "controlar",
+    3
+   ],
+   [
+    "controlar",
+    4
+   ],
+   [
+    "controlar",
+    5
+   ],
+   [
+    "controlar",
+    6
+   ],
+   [
+    "controlar",
+    7
+   ],
+   [
+    "controlar",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": true
+ },
+ "puxar": {
+  "quadros": [
+   [
+    "puxar",
+    1
+   ],
+   [
+    "puxar",
+    2
+   ],
+   [
+    "puxar",
+    3
+   ],
+   [
+    "puxar",
+    4
+   ],
+   [
+    "puxar",
+    5
+   ],
+   [
+    "puxar",
+    6
+   ],
+   [
+    "puxar",
+    7
+   ],
+   [
+    "puxar",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "segurar": {
+   "4": 100
+  }
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "puxar",
+    1
+   ],
+   [
+    "puxar",
+    2
+   ],
+   [
+    "puxar",
+    3
+   ],
+   [
+    "puxar",
+    4
+   ]
+  ],
+  "fps": 18,
+  "repetir": false
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "puxar",
+    4
+   ],
+   [
+    "puxar",
+    5
+   ],
+   [
+    "puxar",
+    6
+   ],
+   [
+    "puxar",
+    7
+   ]
+  ],
+  "fps": 18,
+  "repetir": false
+ },
+ "ataque3": {
+  "quadros": [
+   [
+    "puxar",
+    2
+   ],
+   [
+    "puxar",
+    3
+   ],
+   [
+    "puxar",
+    4
+   ],
+   [
+    "puxar",
+    5
+   ],
+   [
+    "puxar",
+    6
+   ],
+   [
+    "puxar",
+    7
+   ],
+   [
+    "puxar",
+    8
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "segurar": {
+   "3": 100
+  }
+ },
+ "correr_controlando": {
+  "quadros": [
+   [
+    "correr_ctl",
+    3
+   ],
+   [
+    "correr_ctl",
+    4
+   ],
+   [
+    "correr_ctl",
+    5
+   ],
+   [
+    "correr_ctl",
+    6
+   ],
+   [
+    "correr_ctl",
+    7
+   ],
+   [
+    "correr_ctl",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": true
+ }
+}

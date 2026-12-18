@@ -1,0 +1,620 @@
+{
+  "id": "haku",
+  "golpes": {
+    "ataque1": {
+      "nome": "Estocada de senbon",
+      "anim": "ataque1",
+      "inicio": 3,
+      "ativo": 2,
+      "recuperacao": 6,
+      "dano": 22,
+      "empurrao": 3,
+      "pausa": 3,
+      "caixa": {
+        "x": 8,
+        "largura": 60,
+        "alturaMax": 60
+      },
+      "proximo": "ataque2"
+    },
+    "ataque2": {
+      "nome": "Palma",
+      "anim": "ataque2",
+      "inicio": 3,
+      "ativo": 3,
+      "recuperacao": 6,
+      "dano": 24,
+      "empurrao": 4,
+      "pausa": 3,
+      "caixa": {
+        "x": 8,
+        "largura": 52,
+        "alturaMax": 60
+      },
+      "proximo": "ataque3"
+    },
+    "ataque3": {
+      "nome": "Chute alto",
+      "anim": "ataque3",
+      "inicio": 4,
+      "ativo": 3,
+      "recuperacao": 8,
+      "dano": 28,
+      "empurrao": 6,
+      "pausa": 4,
+      "caixa": {
+        "x": 6,
+        "largura": 40,
+        "alturaMax": 90
+      },
+      "proximo": "ataque4"
+    },
+    "ataque4": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "nome": "Giro na Neve",
+      "anim": "giro_neve",
+      "inicio": 6,
+      "ativo": 8,
+      "recuperacao": 10,
+      "dano": 40,
+      "derruba": true,
+      "empurrao": 30,
+      "pausa": 6,
+      "tremor": 0.008,
+      "avanco": 30,
+      "caixa": {
+        "x": -10,
+        "largura": 60,
+        "profundidade": 20,
+        "alturaMax": 70
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:gelo_chao",
+          "quadro": 6,
+          "chao": true,
+          "x": 40
+        }
+      ]
+    },
+    "especial": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "cooldown": 6,
+      "nome": "Pontos Vitais",
+      "anim": "pontos_vitais",
+      "inicio": 6,
+      "ativo": 24,
+      "recuperacao": 10,
+      "dano": 30,
+      "custoChakra": 35,
+      "acertos": 6,
+      "intervaloAcerto": 4,
+      "quebraDefesa": true,
+      "empurrao": 12,
+      "empurraoParcial": 1,
+      "pausa": 4,
+      "tremor": 0.006,
+      "status": [
+        {
+          "tipo": "paralisia",
+          "duracao": 2
+        }
+      ],
+      "parcial": [
+        {
+          "dano": 8,
+          "status": []
+        },
+        {
+          "dano": 8,
+          "status": []
+        },
+        {
+          "dano": 8,
+          "status": []
+        },
+        {
+          "dano": 8,
+          "status": []
+        },
+        {
+          "dano": 8,
+          "status": []
+        }
+      ],
+      "caixa": {
+        "x": 6,
+        "largura": 50,
+        "profundidade": 18,
+        "alturaMax": 80
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:senbon_cravadas",
+          "quando": "acerto",
+          "cadaAcerto": true,
+          "x": -6,
+          "y": 52
+        }
+      ]
+    },
+    "jutsu": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "cooldown": 2,
+      "nome": "Senbon em Linha",
+      "anim": "jutsu",
+      "inicio": 8,
+      "ativo": 4,
+      "recuperacao": 14,
+      "dano": 14,
+      "custoChakra": 15,
+      "empurrao": 2,
+      "pausa": 2,
+      "projetil": {
+        "forma": "senbon",
+        "cor": "#d8e2ec",
+        "velocidade": 520,
+        "alcance": 300,
+        "raio": 6,
+        "altura": 46,
+        "profundidade": 12,
+        "alturaMax": 50,
+        "saidaX": 26,
+        "atravessa": true,
+        "rajada": {
+          "quantidade": 5,
+          "intervalo": 4
+        }
+      }
+    },
+    "sequencia": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "cooldown": 4,
+      "nome": "Rastro de Gelo",
+      "anim": "rastro_gelo",
+      "inicio": 4,
+      "ativo": 34,
+      "recuperacao": 8,
+      "dano": 30,
+      "custoChakra": 15,
+      "acertos": 6,
+      "intervaloAcerto": 6,
+      "derruba": true,
+      "empurrao": 26,
+      "empurraoParcial": 0,
+      "avanco": 90,
+      "pausa": 4,
+      "tremor": 0.008,
+      "parcial": [
+        {
+          "dano": 12
+        },
+        {
+          "dano": 12
+        },
+        {
+          "dano": 12
+        },
+        {
+          "dano": 12
+        },
+        {
+          "dano": 12
+        }
+      ],
+      "caixa": {
+        "x": 4,
+        "largura": 46,
+        "profundidade": 20,
+        "alturaMax": 70
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:gelo_chao",
+          "quadro": 4,
+          "x": 40,
+          "chao": true
+        },
+        {
+          "chave": "fx:impacto_gelo",
+          "quando": "acerto",
+          "cadaAcerto": true,
+          "x": -4,
+          "y": 44
+        }
+      ],
+      "investida": {
+        "recuperacaoErro": 10,
+        "desliza": 0
+      }
+    },
+    "sequencia_cima": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "cooldown": 5,
+      "nome": "Hyōton: Tsubame Fubuki",
+      "anim": "andorinhas_gelo",
+      "inicio": 12,
+      "ativo": 4,
+      "recuperacao": 16,
+      "dano": 22,
+      "custoChakra": 25,
+      "empurrao": 6,
+      "pausa": 4,
+      "status": [
+        {
+          "tipo": "lentidao",
+          "duracao": 2
+        }
+      ],
+      "projetil": {
+        "forma": "bola",
+        "sprite": "fx:andorinha_gelo",
+        "cor": "#bfe8ff",
+        "quantidade": 5,
+        "eventoProprio": true,
+        "velocidade": 180,
+        "vz": 90,
+        "gravidade": 260,
+        "altura": 40,
+        "alcance": 400,
+        "raio": 10,
+        "profundidade": 24,
+        "alturaMax": 60,
+        "saidaX": 10,
+        "variantes": [
+          {
+            "indice": 0,
+            "velocidade": 110
+          },
+          {
+            "indice": 1,
+            "velocidade": 150
+          },
+          {
+            "indice": 2,
+            "velocidade": 190
+          },
+          {
+            "indice": 3,
+            "velocidade": 230
+          },
+          {
+            "indice": 4,
+            "velocidade": 270
+          }
+        ],
+        "mira": {
+          "max": 320,
+          "espalha": 36
+        },
+        "atravessa": true
+      }
+    },
+    "sequencia_baixo": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "cooldown": 6,
+      "nome": "Chão Congelado",
+      "anim": "chao_congelado",
+      "inicio": 18,
+      "ativo": 4,
+      "recuperacao": 16,
+      "dano": 0,
+      "custoChakra": 20,
+      "empurrao": 0,
+      "pausa": 0,
+      "caixa": null,
+      "armadilha": {
+        "gatilho": 0,
+        "duracao": 8,
+        "max": 1,
+        "frente": 6,
+        "faixa": {
+          "largura": 335,
+          "profundidade": 24,
+          "origemX": 0.09
+        },
+        "sprite": "fx:chao_congelado",
+        "acerto": {
+          "dano": 20,
+          "derruba": false,
+          "empurrao": 0,
+          "status": [
+            {
+              "tipo": "congelamento",
+              "duracao": 3
+            }
+          ]
+        }
+      }
+    },
+    "sequencia_pulo": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "cooldown": 4,
+      "nome": "Salto pelo Espelho",
+      "anim": "salto_espelho",
+      "inicio": 8,
+      "ativo": 6,
+      "recuperacao": 12,
+      "dano": 40,
+      "custoChakra": 20,
+      "derruba": true,
+      "empurrao": 24,
+      "pausa": 6,
+      "tremor": 0.008,
+      "invencivelAte": 10,
+      "teleporte": {
+        "alcance": 280,
+        "distancia": 30,
+        "fx": "fx:espelho_gelo"
+      },
+      "caixa": {
+        "x": -4,
+        "largura": 52,
+        "profundidade": 20,
+        "alturaMax": 80
+      }
+    },
+    "sequencia_cima_pulo": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "cooldown": 7,
+      "nome": "Sensatsu Suishō",
+      "anim": "sensatsu",
+      "inicio": 16,
+      "ativo": 20,
+      "recuperacao": 10,
+      "dano": 45,
+      "custoChakra": 35,
+      "acertos": 3,
+      "intervaloAcerto": 8,
+      "derruba": true,
+      "empurrao": 10,
+      "empurraoParcial": 0,
+      "pausa": 5,
+      "tremor": 0.01,
+      "parcial": [
+        {
+          "dano": 15
+        },
+        {
+          "dano": 15
+        }
+      ],
+      "aviso": {
+        "quadros": 14,
+        "cor": "#8fd0ff"
+      },
+      "naAlvo": true,
+      "caixa": {
+        "x": -30,
+        "largura": 60,
+        "profundidade": 20,
+        "alturaMax": 120
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:sensatsu",
+          "quadro": 14,
+          "noAlvo": true,
+          "chao": true,
+          "reserva": "fx:agulha_agua"
+        }
+      ]
+    },
+    "sequencia_baixo_pulo": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "cooldown": 8,
+      "nome": "Lanças de Gelo",
+      "anim": "lancas_gelo",
+      "inicio": 12,
+      "ativo": 22,
+      "recuperacao": 11,
+      "dano": 50,
+      "custoChakra": 40,
+      "acertos": 3,
+      "intervaloAcerto": 10,
+      "derruba": true,
+      "lanca": 420,
+      "empurrao": 10,
+      "empurraoParcial": 4,
+      "pausa": 6,
+      "tremor": 0.014,
+      "parcial": [
+        {
+          "dano": 22
+        },
+        {
+          "dano": 22
+        }
+      ],
+      "aviso": {
+        "quadros": 10,
+        "cor": "#8fd0ff"
+      },
+      "caixa": {
+        "x": 10,
+        "largura": 200,
+        "profundidade": 40,
+        "alturaMax": 60
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:lanca_gelo",
+          "quadro": 10,
+          "x": 50,
+          "y": 0,
+          "chao": true
+        },
+        {
+          "chave": "fx:lanca_gelo",
+          "quadro": 16,
+          "x": 110,
+          "y": 0,
+          "chao": true
+        },
+        {
+          "chave": "fx:lanca_gelo",
+          "quadro": 22,
+          "x": 170,
+          "y": 0,
+          "chao": true
+        }
+      ]
+    }
+  },
+  "secretos": {
+    "makyo": {
+      "nome": "Makyō Hyōshō",
+      "passos": [
+        "cima",
+        "baixo",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {cima}, {baixo}, {jutsu}",
+      "secreto": true,
+      "tipo": "golpe",
+      "custoChakra": 60,
+      "cooldown": 60,
+      "golpe": "makyo",
+      "golpes": {
+        "makyo": {
+          "provisorio": true,
+          "naoCopiavel": true,
+          "ganhoChakra": 0,
+          "nome": "Makyō Hyōshō",
+          "anim": "makyo",
+          "inicio": 30,
+          "ativo": 46,
+          "recuperacao": 16,
+          "dano": 70,
+          "acertos": 8,
+          "intervaloAcerto": 6,
+          "derruba": true,
+          "empurrao": 30,
+          "empurraoParcial": 0,
+          "superarmadura": true,
+          "pausa": 12,
+          "tremor": 0.025,
+          "parcial": [
+            {
+              "dano": 16,
+              "pausa": 4,
+              "tremor": 0.006
+            },
+            {
+              "dano": 16,
+              "pausa": 4,
+              "tremor": 0.006
+            },
+            {
+              "dano": 16,
+              "pausa": 4,
+              "tremor": 0.006
+            },
+            {
+              "dano": 16,
+              "pausa": 4,
+              "tremor": 0.006
+            },
+            {
+              "dano": 16,
+              "pausa": 4,
+              "tremor": 0.006
+            },
+            {
+              "dano": 16,
+              "pausa": 4,
+              "tremor": 0.006
+            },
+            {
+              "dano": 16,
+              "pausa": 4,
+              "tremor": 0.006
+            }
+          ],
+          "aviso": {
+            "quadros": 18,
+            "cor": "#8fd0ff"
+          },
+          "naAlvo": true,
+          "caixa": {
+            "x": -60,
+            "largura": 120,
+            "profundidade": 30,
+            "alturaMax": 120
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:makyo_cupula",
+              "quadro": 14,
+              "noAlvo": true,
+              "chao": true,
+              "reserva": "fx:espelho_gelo"
+            },
+            {
+              "chave": "fx:makyo_laco",
+              "quadro": 28,
+              "noAlvo": true,
+              "chao": true,
+              "segura": "tudo",
+              "soltaEm": 72,
+              "fecha": false
+            },
+            {
+              "chave": "fx:makyo_quebra",
+              "quadro": 72,
+              "noAlvo": true,
+              "chao": true
+            },
+            {
+              "chave": "fx:senbon_cravadas",
+              "quando": "acerto",
+              "cadaAcerto": true,
+              "x": -6,
+              "y": 52
+            }
+          ],
+          "ocultoEntre": [
+            26,
+            76
+          ],
+          "escurece": {
+            "alpha": 0.35,
+            "cor": "#0a1a2a"
+          },
+          "espelhos": {
+            "quantidade": 6,
+            "raio": 112,
+            "anim": "ataque1",
+            "de": 30,
+            "intervalo": 6
+          },
+          "corteTela": {
+            "quadro": 72,
+            "cor": 16777215,
+            "alpha": 0.6,
+            "duracao": 80,
+            "fade": 200
+          }
+        }
+      }
+    }
+  }
+}

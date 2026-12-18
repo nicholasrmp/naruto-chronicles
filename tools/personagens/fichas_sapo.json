@@ -1,0 +1,6 @@
+{
+ "parado": "laço de espera do sapo gigante: respira devagar alternando DUAS poses de 30 tiques (de propósito: os quadros se repetem na folha) e pisca curto (6 tiques, na pose alta) uma vez por laço de 3 s",
+ "preparo": "antes do salto: agachado de antecipação segurado 6 tiques e subida em 3 passos (o jogo começa o salto no tique 12)",
+ "pulo": "voo do salto em 5 poses (estica, encolhe, desce); a altura vem do jogo; nas poses encolhidas os pés sobem de propósito",
+ "pouso": "amortece a queda: agachado de pouso e semi-agachado segurado 12 tiques; depois emenda no parado"
+}

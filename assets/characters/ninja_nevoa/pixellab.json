@@ -1,0 +1,18 @@
+{
+ "fluxo": "folha de 4 vistas (ChatGPT) → image_to_pixelart da folha inteira (contorno escuro, como o Naruto) → perfil direito recortado em quadro 176 → animate_image_pixminimax (1 geração por animação; quadro inicial = guarda, final = guarda quando fecha) → tools/personagens/montar_soltos.py com tools/personagens/mapa_ninja_nevoa.json",
+ "ref": "efeitos personagens/ref_inimigo_ninja_nevoa.png",
+ "folha_px": "74c3c3a0-f17d-4a5c-b00a-7961b29e5783",
+ "guarda": "331dff88-c94a-4f72-8c40-535fca7dae8a",
+ "anims": {
+  "parado": "91c496d0-fc39-4f38-9f1f-a4bea8b6d84a",
+  "andar": "0b42a6fe-9107-4645-8c67-c4a941eeb574",
+  "ataque1": "d5014e60-bea5-4699-b8d6-0d2914743fad",
+  "ataque2": "76fde3ab-74c0-410f-b2d3-221ad340bb64",
+  "defesa": "fa5e06fb-2d2a-4fb2-86cd-9653c047bd2c",
+  "dano": "63b86690-00ba-41de-a363-896d8fa64f5b",
+  "caido": "241864d1-38ac-4e03-aabc-972cdf33da75",
+  "pulo": "ed7189f5-3c49-4cab-9ce0-a5a0fa75e6f0",
+  "levantando": "2581a99b-a1b7-452e-aefb-7762529fbdc5"
+ },
+ "quadros_brutos": "_referencia/quadros/<animacao>_<i>.png (índice 0 = quadro inicial enviado)"
+}

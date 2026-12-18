@@ -1,0 +1,28 @@
+{
+ "nome": "Renegado Veterano",
+ "nomeCurto": "Veterano",
+ "cor": "#4a2a5a",
+ "descricao": "Renegado experiente de túnica roxo-escura: aguenta mais e bate mais forte.",
+ "trocas": [
+  {
+   "matiz": [
+    195,
+    265
+   ],
+   "satMin": 0.08,
+   "paraMatiz": 285,
+   "sat": 1.6,
+   "luz": 1.7,
+   "luzMax": 0.55
+  }
+ ],
+ "atributos": {
+  "vida": 210,
+  "ataque": 80,
+  "velocidade": 74
+ },
+ "ia": {
+  "reacao": 560,
+  "chanceDefesa": 0.14
+ }
+}

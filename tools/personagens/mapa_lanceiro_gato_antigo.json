@@ -1,0 +1,402 @@
+{
+ "_sobre": "Lanceiro do Gatō (inimigo comum). Quadros soltos do PixelLab em assets/characters/lanceiro_gato/_referencia/quadros/. Montar: python tools/personagens/montar_soltos.py lanceiro_gato --json",
+ "_quadro": {
+  "largura": 180,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 86,
+  "peBruto": 151,
+  "semAmarelo": false
+ },
+ "parado": {
+  "quadros": [
+   [
+    "parado",
+    0
+   ],
+   [
+    "parado",
+    1
+   ],
+   [
+    "parado",
+    2
+   ],
+   [
+    "parado",
+    3
+   ]
+  ],
+  "fps": 6,
+  "repetir": true
+ },
+ "andar": {
+  "quadros": [
+   [
+    "andar",
+    1
+   ],
+   [
+    "andar",
+    2
+   ],
+   [
+    "andar",
+    3
+   ],
+   [
+    "andar",
+    4
+   ],
+   [
+    "andar",
+    5
+   ],
+   [
+    "andar",
+    6
+   ],
+   [
+    "andar",
+    7
+   ],
+   [
+    "andar",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "ataque1",
+    1
+   ],
+   [
+    "ataque1",
+    2
+   ],
+   [
+    "ataque1",
+    4
+   ],
+   [
+    "ataque1",
+    5
+   ],
+   [
+    "ataque1",
+    6
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 33,
+   "1": 50,
+   "2": 83,
+   "3": 33
+  },
+  "largura": 220,
+  "trocarCor": {
+   "2": [
+    {
+     "ret": [
+      118,
+      40,
+      176,
+      150
+     ],
+     "de": [
+      200,
+      100,
+      0,
+      255,
+      215,
+      130
+     ],
+     "para": null
+    }
+   ],
+   "3": [
+    {
+     "ret": [
+      118,
+      40,
+      176,
+      150
+     ],
+     "de": [
+      200,
+      100,
+      0,
+      255,
+      215,
+      130
+     ],
+     "para": null
+    }
+   ]
+  }
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "ataque2",
+    1
+   ],
+   [
+    "ataque2",
+    5
+   ],
+   [
+    "ataque2",
+    6
+   ],
+   [
+    "ataque2",
+    7
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "1": 100,
+   "2": 50,
+   "3": 67
+  },
+  "altura": 136
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "defesa",
+    4
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "dano": {
+  "quadros": [
+   [
+    "dano",
+    3
+   ],
+   [
+    "dano",
+    5
+   ],
+   [
+    "dano",
+    6
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "altura": 136
+ },
+ "caido": {
+  "quadros": [
+   [
+    "caido2",
+    2
+   ],
+   [
+    "caido2",
+    3
+   ],
+   [
+    "caido2",
+    4
+   ],
+   [
+    "caido2",
+    5
+   ],
+   [
+    "caido2",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro",
+  "apagar": {
+   "0": [
+    [
+     43,
+     51,
+     53,
+     56
+    ],
+    [
+     48,
+     56,
+     49,
+     57
+    ]
+   ]
+  }
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "pulo",
+    2
+   ],
+   [
+    "pulo",
+    3
+   ],
+   [
+    "pulo",
+    4
+   ]
+  ],
+  "fps": 8,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "pouso": {
+  "quadros": [
+   [
+    "pulo",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "jutsu": {
+  "quadros": [
+   [
+    "especial",
+    3
+   ],
+   [
+    "especial",
+    5
+   ],
+   [
+    "especial",
+    6
+   ],
+   [
+    "especial",
+    7
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 100,
+   "1": 117,
+   "2": 50
+  },
+  "semBrancoChao": 141,
+  "largura": 230,
+  "altura": 136
+ },
+ "ko": {
+  "quadros": [
+   [
+    "caido2",
+    8
+   ]
+  ],
+  "fps": 1,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "levantando",
+    1
+   ],
+   [
+    "levantando",
+    2
+   ],
+   [
+    "levantando",
+    3
+   ],
+   [
+    "levantando",
+    4
+   ],
+   [
+    "levantando",
+    6
+   ],
+   [
+    "levantando",
+    7
+   ],
+   [
+    "levantando",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro",
+  "altura": 136
+ },
+ "_antigo_caido": {
+  "quadros": [
+   [
+    "caido",
+    2
+   ],
+   [
+    "caido",
+    3
+   ],
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 8,
+  "repetir": false,
+  "chao": "por_quadro",
+  "trocarCor": {
+   "0": [
+    {
+     "ret": [
+      0,
+      0,
+      176,
+      176
+     ],
+     "de": [
+      200,
+      90,
+      0,
+      255,
+      235,
+      150
+     ],
+     "para": null
+    }
+   ]
+  }
+ },
+ "_antigo_ko": {
+  "quadros": [
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 1,
+  "repetir": false,
+  "chao": "por_quadro"
+ }
+}

@@ -1,0 +1,2232 @@
+{
+  "id": "sasuke",
+  "atributos": {
+    "vida": 950,
+    "ataque": 112,
+    "velocidade": 108,
+    "chakra": 100
+  },
+  "bocas": {
+    "katon": [
+      [
+        20,
+        60
+      ],
+      [
+        18,
+        62
+      ],
+      [
+        14,
+        62
+      ],
+      [
+        35,
+        56
+      ],
+      [
+        22,
+        58
+      ]
+    ],
+    "hosenka": [
+      [
+        10,
+        59
+      ],
+      [
+        16,
+        57
+      ],
+      [
+        27,
+        55
+      ],
+      [
+        27,
+        55
+      ],
+      [
+        27,
+        55
+      ],
+      [
+        27,
+        55
+      ],
+      [
+        22,
+        56
+      ],
+      [
+        22,
+        57
+      ]
+    ],
+    "ryuka": [
+      [
+        20,
+        57
+      ],
+      [
+        31,
+        52
+      ],
+      [
+        31,
+        51
+      ],
+      [
+        31,
+        51
+      ],
+      [
+        29,
+        54
+      ],
+      [
+        24,
+        58
+      ]
+    ],
+    "s2_chama": [
+      [
+        8,
+        68
+      ],
+      [
+        8,
+        68
+      ],
+      [
+        8,
+        68
+      ],
+      [
+        8,
+        68
+      ],
+      [
+        8,
+        68
+      ],
+      [
+        8,
+        68
+      ],
+      [
+        8,
+        68
+      ],
+      [
+        8,
+        68
+      ],
+      [
+        8,
+        68
+      ],
+      [
+        8,
+        68
+      ],
+      [
+        8,
+        68
+      ],
+      [
+        8,
+        68
+      ]
+    ],
+    "s2_voo_fogo": [
+      [
+        24,
+        62
+      ],
+      [
+        24,
+        62
+      ],
+      [
+        24,
+        62
+      ],
+      [
+        24,
+        62
+      ],
+      [
+        24,
+        62
+      ],
+      [
+        24,
+        62
+      ],
+      [
+        24,
+        62
+      ],
+      [
+        24,
+        62
+      ]
+    ]
+  },
+  "maos": {
+    "fios": [
+      [
+        10,
+        52
+      ],
+      [
+        21,
+        56
+      ],
+      [
+        21,
+        58
+      ]
+    ],
+    "shuriken_salto": [
+      [
+        25,
+        49
+      ],
+      [
+        7,
+        70
+      ],
+      [
+        -19,
+        115
+      ],
+      [
+        -38,
+        107
+      ],
+      [
+        10,
+        118
+      ],
+      [
+        11,
+        114
+      ],
+      [
+        11,
+        99
+      ],
+      [
+        22,
+        56
+      ]
+    ],
+    "chidori": [
+      [
+        16,
+        52
+      ],
+      [
+        -29,
+        30
+      ],
+      [
+        -29,
+        30
+      ],
+      [
+        -29,
+        30
+      ],
+      [
+        38,
+        46
+      ]
+    ],
+    "chidori_correr": [
+      [
+        -34,
+        37
+      ],
+      [
+        -34,
+        43
+      ],
+      [
+        -34,
+        43
+      ],
+      [
+        -34,
+        42
+      ],
+      [
+        -32,
+        33
+      ]
+    ],
+    "s2_chidori_carga": [
+      [
+        2,
+        20
+      ],
+      [
+        2,
+        20
+      ],
+      [
+        2,
+        20
+      ],
+      [
+        2,
+        20
+      ],
+      [
+        2,
+        20
+      ],
+      [
+        2,
+        20
+      ]
+    ],
+    "s2_chidori_correr": [
+      [
+        36,
+        18
+      ],
+      [
+        36,
+        18
+      ],
+      [
+        36,
+        18
+      ],
+      [
+        36,
+        18
+      ],
+      [
+        36,
+        18
+      ],
+      [
+        36,
+        18
+      ],
+      [
+        36,
+        18
+      ],
+      [
+        36,
+        18
+      ]
+    ],
+    "s2_chidori": [
+      [
+        10,
+        58
+      ],
+      [
+        72,
+        56
+      ],
+      [
+        72,
+        56
+      ],
+      [
+        72,
+        56
+      ],
+      [
+        20,
+        52
+      ],
+      [
+        10,
+        56
+      ]
+    ]
+  },
+  "sharingan": {
+    "recargaContra": 40,
+    "invencivel": 12,
+    "atordoamento": 20
+  },
+  "golpes": {
+    "ataque1": {
+      "nome": "Jab",
+      "anim": "ataque1",
+      "inicio": 4,
+      "ativo": 3,
+      "recuperacao": 8,
+      "dano": 18,
+      "empurrao": 3,
+      "caixa": {
+        "x": 8,
+        "largura": 30
+      },
+      "proximo": "ataque2"
+    },
+    "ataque2": {
+      "nome": "Rasteira giratória",
+      "anim": "ataque2",
+      "inicio": 5,
+      "ativo": 7,
+      "recuperacao": 5,
+      "dano": 20,
+      "empurrao": 4,
+      "caixa": {
+        "x": 4,
+        "largura": 40,
+        "alturaMax": 30
+      },
+      "proximo": "ataque3"
+    },
+    "ataque3": {
+      "nome": "Chute giratório alto",
+      "anim": "ataque3",
+      "inicio": 5,
+      "ativo": 9,
+      "recuperacao": 3,
+      "dano": 24,
+      "empurrao": 5,
+      "caixa": {
+        "x": 6,
+        "largura": 40
+      },
+      "proximo": "ataque4"
+    },
+    "ataque4": {
+      "nome": "Chute ascendente",
+      "anim": "ataque4",
+      "inicio": 7,
+      "ativo": 11,
+      "recuperacao": 16,
+      "dano": 38,
+      "empurrao": 8,
+      "derruba": true,
+      "lanca": 420,
+      "tremor": 0.006,
+      "caixa": {
+        "x": 6,
+        "largura": 36,
+        "alturaMax": 90
+      }
+    },
+    "especial": {
+      "cooldown": 5,
+      "nome": "Shishi Rendan",
+      "anim": "shishi_rendan",
+      "inicio": 10,
+      "ativo": 62,
+      "recuperacao": 20,
+      "dano": 60,
+      "custoChakra": 80,
+      "acertos": 5,
+      "quebraDefesa": false,
+      "derruba": true,
+      "esmaga": 520,
+      "avanco": 28,
+      "empurrao": 8,
+      "pausa": 8,
+      "tremor": 0.018,
+      "ganhoChakra": 0,
+      "parcial": [
+        {
+          "derruba": true,
+          "lanca": 330,
+          "empurrao": 4,
+          "dano": 30,
+          "tremor": 0.006,
+          "fxChao": null
+        },
+        {
+          "noAr": true,
+          "esmaga": null,
+          "empurrao": 2,
+          "dano": 30,
+          "tremor": 0.006,
+          "fxChao": null
+        },
+        {
+          "noAr": true,
+          "esmaga": null,
+          "empurrao": 2,
+          "dano": 30,
+          "tremor": 0.006,
+          "fxChao": null
+        },
+        {
+          "noAr": true,
+          "esmaga": null,
+          "empurrao": 2,
+          "dano": 30,
+          "tremor": 0.006,
+          "fxChao": null
+        }
+      ],
+      "contraChefe": {
+        "derruba": false,
+        "empurrao": 14,
+        "parcial": [
+          {
+            "dano": 30,
+            "empurrao": 3,
+            "fxChao": null
+          },
+          {
+            "dano": 30,
+            "empurrao": 3,
+            "fxChao": null
+          },
+          {
+            "dano": 30,
+            "empurrao": 3,
+            "fxChao": null
+          },
+          {
+            "dano": 30,
+            "empurrao": 3,
+            "esmaga": null,
+            "fxChao": null
+          }
+        ]
+      },
+      "caixa": {
+        "x": 0,
+        "largura": 40,
+        "profundidade": 22,
+        "alturaMax": 85
+      },
+      "temposAcerto": [
+        10,
+        24,
+        37,
+        50,
+        70
+      ],
+      "alturaGolpe": [
+        [
+          10,
+          0
+        ],
+        [
+          16,
+          62
+        ],
+        [
+          62,
+          68
+        ],
+        [
+          70,
+          0
+        ]
+      ],
+      "avancoAte": 6,
+      "carrega": {
+        "x": 18,
+        "dz": 4
+      },
+      "surge": {
+        "quadro": 16,
+        "lado": "costas",
+        "distancia": 20,
+        "alcance": 90,
+        "profundidade": 30,
+        "fxSaida": "fx:nenhum",
+        "reservaSaida": null,
+        "fxChegada": "fx:nenhum",
+        "reservaChegada": null,
+        "cores": [
+          "#1d2a6b",
+          "#e8ecff"
+        ]
+      },
+      "fxChao": "poeira"
+    },
+    "jutsu": {
+      "cooldown": 4,
+      "nome": "Katon Gōkakyū",
+      "anim": "katon",
+      "custoChakra": 30,
+      "caixa": {
+        "x": 20,
+        "largura": 90,
+        "profundidade": 18
+      },
+      "pausa": 7,
+      "tremor": 0.01,
+      "projetil": {
+        "forma": "bola",
+        "velocidade": 300,
+        "alcance": 260,
+        "quantidade": 1,
+        "raio": 18,
+        "altura": 30,
+        "cor": "#ff7a1a",
+        "profundidade": 18,
+        "sprite": "fx:bola_fogo",
+        "visual": {
+          "x": 70,
+          "y": 0,
+          "alcance": 60,
+          "crescer": {
+            "de": 0.25,
+            "px": 150
+          }
+        }
+      },
+      "efeito": "fogo",
+      "status": [
+        {
+          "tipo": "queimadura",
+          "valor": 4,
+          "duracao": 3
+        }
+      ],
+      "fxTira": [
+        {
+          "chave": "fx:sopro_fogo",
+          "de": 3,
+          "x": 33,
+          "y": 63,
+          "origemX": 0.02
+        }
+      ]
+    },
+    "sequencia": {
+      "cooldown": 3,
+      "nome": "Hōsenka",
+      "anim": "hosenka",
+      "inicio": 10,
+      "ativo": 4,
+      "recuperacao": 16,
+      "dano": 14,
+      "custoChakra": 10,
+      "empurrao": 4,
+      "ganhoChakra": 1,
+      "pausa": 3,
+      "status": [
+        {
+          "tipo": "queimadura",
+          "valor": 3,
+          "duracao": 1.5
+        }
+      ],
+      "projetil": {
+        "forma": "bola",
+        "velocidade": 360,
+        "alcance": 280,
+        "quantidade": 5,
+        "espalhamento": 14,
+        "raio": 9,
+        "altura": 32,
+        "profundidade": 14,
+        "cor": "#ff7a1a",
+        "sprite": "fx:hosenka",
+        "eventoProprio": true,
+        "variantes": [
+          {
+            "indice": 1,
+            "forma": "shuriken",
+            "raio": 6,
+            "dano": 18,
+            "status": [],
+            "cor": "#c9cdd6",
+            "sprite": "fx:shuriken"
+          },
+          {
+            "indice": 3,
+            "forma": "shuriken",
+            "raio": 6,
+            "dano": 18,
+            "status": [],
+            "cor": "#c9cdd6",
+            "sprite": "fx:shuriken"
+          }
+        ]
+      }
+    },
+    "sequencia_cima": {
+      "cooldown": 3,
+      "nome": "Shuriken no salto",
+      "anim": "shuriken_salto",
+      "inicio": 16,
+      "ativo": 4,
+      "recuperacao": 24,
+      "dano": 20,
+      "custoChakra": 20,
+      "empurrao": 6,
+      "ganhoChakra": 0,
+      "pausa": 3,
+      "gravidade": 1100,
+      "salto": {
+        "vz": 360,
+        "vx": -110,
+        "vxFrente": 150
+      },
+      "projetil": {
+        "forma": "shuriken",
+        "velocidade": 320,
+        "alcance": 260,
+        "quantidade": 3,
+        "espalhamento": 16,
+        "raio": 6,
+        "altura": 32,
+        "profundidade": 16,
+        "alturaMax": 70,
+        "vz": -190,
+        "eventoProprio": true,
+        "sprite": "fx:shuriken",
+        "variantes": [
+          {
+            "indice": 0,
+            "vz": -150
+          },
+          {
+            "indice": 1,
+            "vz": -190
+          },
+          {
+            "indice": 2,
+            "vz": -230
+          }
+        ]
+      }
+    },
+    "sequencia_baixo": {
+      "cooldown": 6,
+      "nome": "Fios de aço",
+      "anim": "fios",
+      "inicio": 12,
+      "ativo": 4,
+      "recuperacao": 16,
+      "dano": 10,
+      "custoChakra": 20,
+      "empurrao": 0,
+      "ganhoChakra": 0,
+      "pausa": 4,
+      "status": [
+        {
+          "tipo": "amarrado",
+          "duracao": 2.5
+        }
+      ],
+      "marca": {
+        "id": "fios",
+        "duracao": 4
+      },
+      "projetil": {
+        "forma": "fio",
+        "sprite": "fx:fio",
+        "velocidade": 520,
+        "alcance": 200,
+        "atravessa": true,
+        "raio": 8,
+        "altura": 34,
+        "profundidade": 16,
+        "alturaMax": 60
+      }
+    },
+    "sequencia_pulo": {
+      "cooldown": 3,
+      "nome": "Investida Relâmpago",
+      "anim": "investida_relampago",
+      "inicio": 6,
+      "ativo": 34,
+      "recuperacao": 14,
+      "dano": 40,
+      "acertos": 3,
+      "intervaloAcerto": 8,
+      "custoChakra": 20,
+      "derruba": true,
+      "empurrao": 24,
+      "avanco": 120,
+      "pausa": 5,
+      "tremor": 0.012,
+      "ganhoChakra": 0,
+      "empurraoParcial": 0,
+      "parcial": {
+        "dano": 25
+      },
+      "caixa": {
+        "x": 0,
+        "largura": 40,
+        "profundidade": 20,
+        "alturaMax": 60
+      },
+      "investida": {
+        "recuperacaoErro": 14,
+        "desliza": 0
+      }
+    },
+    "sequencia_cima_pulo": {
+      "cooldown": 7,
+      "nome": "Katon Ryūka",
+      "anim": "ryuka",
+      "inicio": 14,
+      "ativo": 4,
+      "recuperacao": 18,
+      "dano": 30,
+      "custoChakra": 40,
+      "empurrao": 6,
+      "ganhoChakra": 0,
+      "pausa": 5,
+      "tremor": 0.008,
+      "status": [
+        {
+          "tipo": "queimadura",
+          "valor": 4,
+          "duracao": 3
+        }
+      ],
+      "projetil": {
+        "forma": "chama",
+        "sprite": "fx:ryuka",
+        "velocidade": 260,
+        "alcance": 240,
+        "atravessa": true,
+        "raio": 12,
+        "altura": 6,
+        "profundidade": 18,
+        "alturaMax": 50,
+        "cor": "#ff7a1a"
+      },
+      "percorreFios": {
+        "dano": 45,
+        "status": [
+          {
+            "tipo": "queimadura",
+            "valor": 4,
+            "duracao": 3
+          }
+        ]
+      },
+      "fxTira": [
+        {
+          "chave": "fx:ryuka_sopro",
+          "de": 2,
+          "boca": true,
+          "origemX": 0.0156,
+          "origemY": 0.1607
+        }
+      ]
+    },
+    "sequencia_baixo_pulo": {
+      "cooldown": 7,
+      "nome": "Chidori",
+      "anim": "chidori",
+      "inicio": 20,
+      "ativo": 14,
+      "recuperacao": 12,
+      "dano": 45,
+      "acertos": 2,
+      "intervaloAcerto": 7,
+      "custoChakra": 25,
+      "quebraDefesa": true,
+      "derruba": false,
+      "elemento": "raio",
+      "empurrao": 22,
+      "avanco": 40,
+      "pausa": 8,
+      "tremor": 0.012,
+      "ganhoChakra": 0,
+      "status": [
+        {
+          "tipo": "paralisia",
+          "duracao": 1.5
+        }
+      ],
+      "parcial": {
+        "status": []
+      },
+      "caixa": {
+        "x": 20,
+        "largura": 42,
+        "profundidade": 16
+      },
+      "brilho": {
+        "tipo": "chidori",
+        "raio": 6,
+        "x": 26,
+        "y": 38,
+        "sprite": "fx:chidori"
+      },
+      "corrida": {
+        "anim": "chidori_correr",
+        "maxQuadros": 75,
+        "alcanceGatilho": 60,
+        "ponto": [
+          22,
+          36
+        ],
+        "estocadaDe": 4
+      },
+      "carga": {
+        "de": 12,
+        "max": 90,
+        "limite": 240,
+        "danoMax": 1.6,
+        "empurraoMax": 1.5,
+        "raioMax": 1.5
+      }
+    },
+    "contraSharingan": {
+      "nome": "Contra do Sharingan",
+      "anim": "contra_sharingan",
+      "inicio": 3,
+      "ativo": 4,
+      "recuperacao": 10,
+      "dano": 40,
+      "derruba": false,
+      "empurrao": 10,
+      "atordoamento": 24,
+      "pausa": 5,
+      "tremor": 0.008,
+      "ganhoChakra": 0,
+      "caixa": {
+        "x": 0,
+        "largura": 64,
+        "profundidade": 24,
+        "alturaMax": 80
+      }
+    },
+    "corrida": {
+      "caixa": {
+        "x": 16,
+        "largura": 56
+      }
+    }
+  },
+  "amplificacoes": {
+    "sharingan": {
+      "nome": "Sharingan",
+      "passos": [],
+      "comando": "{defesa}+{chakra}",
+      "custoChakra": 10,
+      "cooldown": 45,
+      "duracao": 20,
+      "marcas": [
+        "sharingan"
+      ],
+      "cor": "#d01030",
+      "fx": null,
+      "labaredas": false,
+      "golpes": {
+        "ataque1": {
+          "nome": "Soco reto do Sharingan",
+          "anim": "sharingan_c1",
+          "inicio": 13,
+          "ativo": 11,
+          "recuperacao": 3,
+          "dano": 22,
+          "empurrao": 4,
+          "caixa": {
+            "x": 8,
+            "largura": 40,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "proximo": "ataque2"
+        },
+        "ataque2": {
+          "nome": "Rasteira baixa do Sharingan",
+          "anim": "sharingan_c2",
+          "inicio": 4,
+          "ativo": 18,
+          "recuperacao": 9,
+          "dano": 24,
+          "empurrao": 4,
+          "caixa": {
+            "x": 4,
+            "largura": 48,
+            "profundidade": 18,
+            "alturaMax": 34
+          },
+          "proximo": "ataque3"
+        },
+        "ataque3": {
+          "nome": "Chute alto girando",
+          "anim": "sharingan_c3",
+          "inicio": 8,
+          "ativo": 15,
+          "recuperacao": 7,
+          "dano": 26,
+          "empurrao": 5,
+          "avanco": 6,
+          "caixa": {
+            "x": 4,
+            "largura": 48,
+            "profundidade": 16,
+            "alturaMax": 96
+          },
+          "proximo": "ataque4"
+        },
+        "ataque4": {
+          "nome": "Corte de kunai",
+          "anim": "sharingan_c4",
+          "inicio": 13,
+          "ativo": 13,
+          "recuperacao": 3,
+          "dano": 28,
+          "empurrao": 5,
+          "avanco": 6,
+          "rastro": false,
+          "caixa": {
+            "x": 8,
+            "largura": 48,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:corte",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 44
+            }
+          ],
+          "proximo": "ataque5"
+        },
+        "ataque5": {
+          "nome": "Chute voador do Sharingan",
+          "anim": "sharingan_c5",
+          "inicio": 9,
+          "ativo": 16,
+          "recuperacao": 9,
+          "dano": 46,
+          "derruba": true,
+          "lanca": 300,
+          "empurrao": 40,
+          "avanco": 26,
+          "pausa": 8,
+          "tremor": 0.012,
+          "caixa": {
+            "x": 6,
+            "largura": 56,
+            "profundidade": 18,
+            "alturaMax": 110
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:impacto_forte",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50
+            }
+          ]
+        }
+      }
+    },
+    "selo1": {
+      "nome": "Selo Amaldiçoado 1",
+      "passos": [
+        "baixo"
+      ],
+      "comando": "{defesa}+{chakra}, {baixo}",
+      "vidaMaxima": 0.6,
+      "custoChakra": 20,
+      "cooldown": 45,
+      "duracao": 45,
+      "marcas": [
+        "sharingan",
+        "selo"
+      ],
+      "buffs": {
+        "danoFisico": 1.2,
+        "danoJutsu": 1.25,
+        "movimento": 1.15,
+        "velAtaque": 1.15,
+        "resistencia": 1.1
+      },
+      "cor": "#7a2bd6",
+      "prefixo": "selo1_",
+      "animEntrada": "selo1_transformar",
+      "quadrosEntrada": 46,
+      "animSaida": "selo1_fim",
+      "quadrosSaida": 46,
+      "_notaPrefixo": "2026-12-16: tiras com as marcas de chama; enquanto ligado, cada anim usa selo1_<nome> se existir (igual à forma). Entrada/saída de 46 tiques (5 quadros a 13 fps + seguras).",
+      "fx": null,
+      "fxAura": {
+        "chave": "fx:selo_aura",
+        "escala": 0.8,
+        "alpha": 0.6
+      },
+      "golpes": {
+        "ataque1": {
+          "nome": "Soco pesado do Selo",
+          "anim": "selo1_c1",
+          "inicio": 8,
+          "ativo": 15,
+          "recuperacao": 7,
+          "dano": 28,
+          "empurrao": 5,
+          "caixa": {
+            "x": 8,
+            "largura": 44,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "proximo": "ataque2"
+        },
+        "ataque2": {
+          "nome": "Backfist girando",
+          "anim": "selo1_c2",
+          "inicio": 3,
+          "ativo": 14,
+          "recuperacao": 10,
+          "dano": 15,
+          "acertos": 2,
+          "empurrao": 4,
+          "caixa": {
+            "x": -6,
+            "largura": 58,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "proximo": "ataque3",
+          "intervaloAcerto": 10
+        },
+        "ataque3": {
+          "nome": "Joelhada do Selo",
+          "anim": "selo1_c3",
+          "inicio": 8,
+          "ativo": 11,
+          "recuperacao": 11,
+          "dano": 28,
+          "empurrao": 4,
+          "avanco": 8,
+          "caixa": {
+            "x": 6,
+            "largura": 40,
+            "profundidade": 16,
+            "alturaMax": 90
+          },
+          "proximo": "ataque4"
+        },
+        "ataque4": {
+          "nome": "Chute frontal alto",
+          "anim": "selo1_c4",
+          "inicio": 4,
+          "ativo": 15,
+          "recuperacao": 11,
+          "dano": 30,
+          "empurrao": 6,
+          "caixa": {
+            "x": 6,
+            "largura": 52,
+            "profundidade": 16,
+            "alturaMax": 100
+          },
+          "proximo": "ataque5"
+        },
+        "ataque5": {
+          "nome": "Machado do Selo",
+          "anim": "selo1_c5",
+          "inicio": 12,
+          "ativo": 12,
+          "recuperacao": 15,
+          "dano": 34,
+          "empurrao": 4,
+          "pausa": 5,
+          "tremor": 0.008,
+          "caixa": {
+            "x": 6,
+            "largura": 50,
+            "profundidade": 16,
+            "alturaMax": 100
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:rachadura",
+              "quando": "acerto",
+              "x": 36,
+              "chao": true,
+              "escala": 0.55
+            }
+          ],
+          "proximo": "ataque6"
+        },
+        "ataque6": {
+          "nome": "Cotovelada avançando",
+          "anim": "selo1_c6",
+          "inicio": 4,
+          "ativo": 8,
+          "recuperacao": 15,
+          "dano": 32,
+          "empurrao": 6,
+          "avanco": 24,
+          "caixa": {
+            "x": 6,
+            "largura": 46,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "proximo": "ataque7"
+        },
+        "ataque7": {
+          "nome": "Martelo amaldiçoado",
+          "anim": "selo1_c7",
+          "inicio": 22,
+          "ativo": 18,
+          "recuperacao": 10,
+          "dano": 56,
+          "derruba": true,
+          "lanca": 300,
+          "empurrao": 30,
+          "pausa": 10,
+          "tremor": 0.02,
+          "caixa": {
+            "x": 0,
+            "largura": 70,
+            "profundidade": 20,
+            "alturaMax": 100
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:onda_choque",
+              "quando": "acerto",
+              "x": 34,
+              "chao": true
+            }
+          ]
+        }
+      },
+      "corFx": {
+        "cinza": true,
+        "brilho": 1.5,
+        "tint": "#b46bff"
+      }
+    }
+  },
+  "transformacoes": {
+    "selo2": {
+      "nome": "Selo Amaldiçoado 2",
+      "passos": [
+        "baixo",
+        "baixo"
+      ],
+      "comando": "{defesa}+{chakra}, {baixo}, {baixo}",
+      "vidaMaxima": 0.3,
+      "custoChakra": 40,
+      "duracao": 60,
+      "marcas": [
+        "sharingan",
+        "selo"
+      ],
+      "buffs": {
+        "danoFisico": 1.3,
+        "danoJutsu": 1.45,
+        "movimento": 1.4,
+        "velAtaque": 1.25,
+        "resistencia": 1.15,
+        "salto": 1.8
+      },
+      "prefixo": "s2_",
+      "animEntrada": "transformar",
+      "quadrosEntrada": 61,
+      "invencivelEntrada": 61,
+      "animSaida": "s2_destransformar",
+      "quadrosSaida": 43,
+      "cor": "#7a2bd6",
+      "fx": null,
+      "bolhas": false,
+      "chakraCheio": false,
+      "dicaFim": "O selo se acalmou",
+      "golpes": {
+        "especial": {
+          "cooldown": 5,
+          "nome": "Esmagamento das Asas",
+          "anim": "esmagamento_asas",
+          "inicio": 6,
+          "ativo": 40,
+          "recuperacao": 10,
+          "dano": 150,
+          "custoChakra": 80,
+          "derruba": true,
+          "quebraDefesa": true,
+          "noPouso": true,
+          "sobe": 380,
+          "gravidade": 1800,
+          "empurrao": 22,
+          "pausa": 9,
+          "tremor": 0.02,
+          "ganhoChakra": 0,
+          "caixa": {
+            "x": -80,
+            "largura": 160,
+            "profundidade": 40,
+            "alturaMax": 60
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:onda_choque",
+              "quando": "pouso",
+              "x": 0,
+              "y": 0,
+              "chao": true
+            }
+          ]
+        },
+        "jutsu": {
+          "cooldown": 4,
+          "nome": "Grande Chama Amaldiçoada",
+          "anim": "chama",
+          "inicio": 14,
+          "ativo": 6,
+          "recuperacao": 20,
+          "dano": 110,
+          "custoChakra": 30,
+          "derruba": true,
+          "quebraDefesa": true,
+          "empurrao": 14,
+          "pausa": 7,
+          "tremor": 0.014,
+          "ganhoChakra": 0,
+          "caixa": {
+            "x": 20,
+            "largura": 90,
+            "profundidade": 22
+          },
+          "status": [
+            {
+              "tipo": "queimadura",
+              "valor": 6,
+              "duracao": 3
+            }
+          ],
+          "projetil": {
+            "forma": "bola",
+            "velocidade": 280,
+            "alcance": 320,
+            "quantidade": 1,
+            "raio": 22,
+            "altura": 30,
+            "profundidade": 24,
+            "cor": "#8a3cff",
+            "atravessa": true,
+            "sprite": "fx:chama_maldita"
+          }
+        },
+        "sequencia": {
+          "cooldown": 3,
+          "nome": "Combo da Maldição",
+          "anim": "combo_maldicao",
+          "inicio": 6,
+          "ativo": 32,
+          "recuperacao": 12,
+          "dano": 50,
+          "custoChakra": 10,
+          "acertos": 5,
+          "intervaloAcerto": 7,
+          "derruba": true,
+          "esmaga": 520,
+          "empurrao": 22,
+          "empurraoParcial": 0,
+          "avanco": 50,
+          "investida": {
+            "recuperacaoErro": 12,
+            "desliza": 0
+          },
+          "pausa": 4,
+          "tremor": 0.012,
+          "ganhoChakra": 1,
+          "parcial": [
+            {
+              "dano": 20
+            },
+            {
+              "dano": 22
+            },
+            {
+              "dano": 22
+            },
+            {
+              "dano": 22
+            }
+          ],
+          "caixa": {
+            "x": 4,
+            "largura": 46,
+            "profundidade": 20,
+            "alturaMax": 70
+          },
+          "caixas": [
+            {
+              "de": 6,
+              "ate": 12,
+              "caixa": {
+                "x": 4,
+                "largura": 46,
+                "profundidade": 20,
+                "alturaMax": 70
+              }
+            },
+            {
+              "de": 12,
+              "ate": 19,
+              "caixa": {
+                "x": 4,
+                "largura": 76,
+                "profundidade": 22,
+                "alturaMax": 70
+              }
+            },
+            {
+              "de": 19,
+              "ate": 26,
+              "caixa": {
+                "x": 4,
+                "largura": 46,
+                "profundidade": 20,
+                "alturaMax": 70
+              }
+            },
+            {
+              "de": 26,
+              "ate": 33,
+              "caixa": {
+                "x": 4,
+                "largura": 76,
+                "profundidade": 22,
+                "alturaMax": 70
+              }
+            },
+            {
+              "de": 33,
+              "ate": 52,
+              "caixa": {
+                "x": 4,
+                "largura": 56,
+                "profundidade": 22,
+                "alturaMax": 70
+              }
+            }
+          ]
+        },
+        "sequencia_cima": {
+          "cooldown": 3,
+          "nome": "Chuva de Kunais Explosivas",
+          "anim": "chuva_kunais",
+          "inicio": 22,
+          "ativo": 4,
+          "recuperacao": 24,
+          "dano": 10,
+          "custoChakra": 20,
+          "empurrao": 4,
+          "ganhoChakra": 0,
+          "pausa": 3,
+          "gravidade": 1100,
+          "salto": {
+            "vz": 480,
+            "vx": -150,
+            "vxFrente": 150
+          },
+          "explode": {
+            "raio": 40,
+            "dano": 30,
+            "empurrao": 12
+          },
+          "projetil": {
+            "forma": "kunai",
+            "velocidade": 300,
+            "alcance": 260,
+            "quantidade": 8,
+            "espalhamento": 22,
+            "raio": 5,
+            "altura": 10,
+            "profundidade": 16,
+            "alturaMax": 70,
+            "vz": -280,
+            "eventoProprio": true,
+            "cor": "#9aa3b2",
+            "sprite": "fx:kunai_explosiva",
+            "variantes": [
+              {
+                "indice": 0,
+                "velocidade": 150
+              },
+              {
+                "indice": 1,
+                "velocidade": 190
+              },
+              {
+                "indice": 2,
+                "velocidade": 230
+              },
+              {
+                "indice": 3,
+                "velocidade": 270
+              },
+              {
+                "indice": 4,
+                "velocidade": 310
+              },
+              {
+                "indice": 5,
+                "velocidade": 350
+              },
+              {
+                "indice": 6,
+                "velocidade": 390
+              },
+              {
+                "indice": 7,
+                "velocidade": 430
+              }
+            ]
+          }
+        },
+        "sequencia_baixo": {
+          "cooldown": 6,
+          "nome": "Prisão das Asas",
+          "anim": "prisao_asas",
+          "inicio": 10,
+          "ativo": 20,
+          "recuperacao": 16,
+          "dano": 60,
+          "custoChakra": 20,
+          "acertos": 3,
+          "intervaloAcerto": 8,
+          "derruba": true,
+          "lanca": 360,
+          "empurrao": 20,
+          "empurraoParcial": 0,
+          "pausa": 6,
+          "tremor": 0.014,
+          "ganhoChakra": 0,
+          "parcial": [
+            {
+              "dano": 30,
+              "atordoamento": 40,
+              "empurrao": 0
+            },
+            {
+              "dano": 40,
+              "atordoamento": 30,
+              "empurrao": 0
+            }
+          ],
+          "contraChefe": {
+            "acertos": 2,
+            "derruba": false,
+            "lanca": null,
+            "empurrao": 6,
+            "dano": 70
+          },
+          "caixa": {
+            "x": 0,
+            "largura": 85,
+            "profundidade": 20,
+            "alturaMax": 70
+          }
+        },
+        "sequencia_pulo": {
+          "cooldown": 3,
+          "nome": "Investida Alada",
+          "anim": "investida_alada",
+          "inicio": 6,
+          "ativo": 22,
+          "recuperacao": 8,
+          "dano": 70,
+          "custoChakra": 20,
+          "derruba": true,
+          "empurrao": 10,
+          "avanco": 240,
+          "pausa": 4,
+          "tremor": 0.012,
+          "ganhoChakra": 0,
+          "caixa": {
+            "x": 0,
+            "largura": 50,
+            "profundidade": 22,
+            "alturaMax": 70
+          }
+        },
+        "sequencia_cima_pulo": {
+          "cooldown": 7,
+          "nome": "Ascensão Amaldiçoada",
+          "anim": "ascensao",
+          "inicio": 9,
+          "ativo": 30,
+          "recuperacao": 12,
+          "dano": 90,
+          "custoChakra": 40,
+          "acertos": 2,
+          "intervaloAcerto": 22,
+          "derruba": true,
+          "esmaga": 700,
+          "sobe": 600,
+          "avanco": 28,
+          "gravidade": 2800,
+          "empurrao": 8,
+          "pausa": 8,
+          "tremor": 0.02,
+          "ganhoChakra": 0,
+          "parcial": [
+            {
+              "derruba": true,
+              "lanca": 360,
+              "empurrao": 4,
+              "dano": 60
+            }
+          ],
+          "caixa": {
+            "x": 0,
+            "largura": 30,
+            "profundidade": 22,
+            "alturaMax": 85
+          },
+          "caixas": [
+            {
+              "de": 9,
+              "ate": 15,
+              "caixa": {
+                "x": 0,
+                "largura": 30,
+                "profundidade": 22,
+                "alturaMax": 85
+              }
+            },
+            {
+              "de": 27,
+              "ate": 50,
+              "caixa": {
+                "x": -20,
+                "largura": 70,
+                "profundidade": 26,
+                "alturaMax": 90
+              }
+            }
+          ]
+        },
+        "sequencia_baixo_pulo": {
+          "base": "sequencia_baixo_pulo",
+          "cooldown": 7,
+          "nome": "Chidori Negro",
+          "anim": "chidori",
+          "dano": 70,
+          "custoChakra": 25,
+          "elemento": "raio",
+          "parcial": {
+            "dano": 35,
+            "status": []
+          },
+          "brilho": {
+            "tipo": "chidori",
+            "raio": 6,
+            "x": 26,
+            "y": 38,
+            "sprite": "fx:chidori_negro"
+          },
+          "descarga": {
+            "raio": 70,
+            "dano": 35,
+            "status": [
+              {
+                "tipo": "paralisia",
+                "duracao": 1
+              }
+            ],
+            "fx": "fx:descarga"
+          },
+          "corrida": {
+            "anim": "chidori_correr",
+            "velocidade": 200,
+            "maxQuadros": 110,
+            "alcanceGatilho": 60,
+            "ponto": [
+              22,
+              36
+            ],
+            "estocadaDe": 1
+          },
+          "preparo": {
+            "anim": "chidori_carga",
+            "quadros": 54
+          }
+        },
+        "ataque1": {
+          "nome": "Soco duplo da asa-mão",
+          "anim": "s2_combo1",
+          "inicio": 3,
+          "ativo": 11,
+          "recuperacao": 13,
+          "dano": 18,
+          "acertos": 2,
+          "intervaloAcerto": 5,
+          "empurrao": 4,
+          "caixa": {
+            "x": 10,
+            "largura": 60,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "proximo": "ataque2",
+          "fxGolpe": [
+            {
+              "chave": "fx:s2_impacto_maldito",
+              "quando": "acerto",
+              "cadaAcerto": true,
+              "noAlvo": true,
+              "y": 40,
+              "corPropria": true
+            }
+          ]
+        },
+        "ataque2": {
+          "nome": "Garra varrendo",
+          "anim": "s2_combo2",
+          "inicio": 4,
+          "ativo": 22,
+          "recuperacao": 9,
+          "dano": 34,
+          "empurrao": 6,
+          "caixa": {
+            "x": 10,
+            "largura": 110,
+            "profundidade": 20,
+            "alturaMax": 90
+          },
+          "proximo": "ataque3",
+          "fxGolpe": [
+            {
+              "chave": "fx:s2_garra_corte",
+              "quadro": 4,
+              "x": 44,
+              "y": 52,
+              "corPropria": true
+            },
+            {
+              "chave": "fx:s2_impacto_maldito",
+              "quando": "acerto",
+              "cadaAcerto": true,
+              "noAlvo": true,
+              "y": 50,
+              "corPropria": true
+            }
+          ]
+        },
+        "ataque3": {
+          "nome": "Asas em garra",
+          "anim": "s2_combo3",
+          "inicio": 17,
+          "ativo": 18,
+          "recuperacao": 3,
+          "dano": 36,
+          "empurrao": 6,
+          "caixa": {
+            "x": 10,
+            "largura": 80,
+            "profundidade": 20,
+            "alturaMax": 110
+          },
+          "proximo": "ataque4",
+          "fxGolpe": [
+            {
+              "chave": "fx:s2_palma_impacto",
+              "quadro": 17,
+              "x": 56,
+              "y": 50,
+              "corPropria": true
+            },
+            {
+              "chave": "fx:s2_impacto_maldito",
+              "quando": "acerto",
+              "cadaAcerto": true,
+              "noAlvo": true,
+              "y": 50,
+              "corPropria": true
+            }
+          ]
+        },
+        "ataque4": {
+          "nome": "Giro das asas",
+          "anim": "s2_combo4",
+          "inicio": 4,
+          "ativo": 18,
+          "recuperacao": 4,
+          "dano": 20,
+          "acertos": 2,
+          "empurrao": 6,
+          "caixa": {
+            "x": -70,
+            "largura": 150,
+            "profundidade": 22,
+            "alturaMax": 100
+          },
+          "proximo": "ataque5",
+          "intervaloAcerto": 9,
+          "fxGolpe": [
+            {
+              "chave": "fx:s2_giro_garras",
+              "quadro": 4,
+              "x": 0,
+              "y": 46,
+              "segue": true,
+              "corPropria": true
+            },
+            {
+              "chave": "fx:s2_impacto_maldito",
+              "quando": "acerto",
+              "cadaAcerto": true,
+              "noAlvo": true,
+              "y": 46,
+              "corPropria": true
+            }
+          ]
+        },
+        "ataque5": {
+          "nome": "Joelhada com as asas abertas",
+          "anim": "s2_combo5",
+          "inicio": 9,
+          "ativo": 21,
+          "recuperacao": 4,
+          "dano": 36,
+          "empurrao": 6,
+          "avanco": 14,
+          "caixa": {
+            "x": 6,
+            "largura": 56,
+            "profundidade": 18,
+            "alturaMax": 130
+          },
+          "proximo": "ataque6",
+          "fxGolpe": [
+            {
+              "chave": "fx:s2_impacto_maldito",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 1.3,
+              "corPropria": true
+            }
+          ]
+        },
+        "ataque6": {
+          "nome": "Chute de subida",
+          "anim": "s2_combo6",
+          "inicio": 9,
+          "ativo": 17,
+          "recuperacao": 5,
+          "dano": 40,
+          "derruba": true,
+          "lanca": 340,
+          "quedaReta": true,
+          "empurrao": 2,
+          "caixa": {
+            "x": 6,
+            "largura": 56,
+            "profundidade": 18,
+            "alturaMax": 130
+          },
+          "proximo": "ataque7",
+          "fxGolpe": [
+            {
+              "chave": "fx:s2_garra_subida",
+              "quadro": 9,
+              "x": 40,
+              "y": 64,
+              "corPropria": true
+            },
+            {
+              "chave": "fx:s2_impacto_maldito",
+              "quando": "acerto",
+              "cadaAcerto": true,
+              "noAlvo": true,
+              "y": 60,
+              "corPropria": true
+            }
+          ]
+        },
+        "ataque7": {
+          "nome": "Esmagamento das asas",
+          "anim": "s2_combo7",
+          "inicio": 10,
+          "ativo": 35,
+          "recuperacao": 3,
+          "dano": 70,
+          "derruba": true,
+          "esmaga": 420,
+          "lanca": 260,
+          "empurrao": 30,
+          "pausa": 12,
+          "tremor": 0.024,
+          "rastro": false,
+          "caixa": {
+            "x": 0,
+            "largura": 100,
+            "profundidade": 24,
+            "alturaMax": 220
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:s2_esmagamento",
+              "quadro": 12,
+              "x": 48,
+              "chao": true,
+              "corPropria": true
+            },
+            {
+              "chave": "fx:rachadura",
+              "quando": "acerto",
+              "x": 48,
+              "chao": true
+            }
+          ]
+        }
+      },
+      "corFx": {
+        "cinza": true,
+        "brilho": 1.5,
+        "tint": "#b46bff"
+      }
+    }
+  },
+  "secretos": {
+    "predicao": {
+      "nome": "Katon: Gōkakyū Supremo",
+      "passos": [
+        "frente",
+        "cima",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {frente}, {cima}, {jutsu}",
+      "secreto": true,
+      "tipo": "golpe",
+      "custoChakra": 50,
+      "cooldown": 90,
+      "proibe": [
+        "selo2"
+      ],
+      "golpe": "gokakyu_supremo",
+      "escurece": {
+        "alpha": 0.45,
+        "cor": "#3a0000"
+      },
+      "corteTela": {
+        "chave": "fx:predicao_olhos",
+        "cor": 11534336,
+        "alpha": 0.55,
+        "duracao": 900,
+        "fade": 300,
+        "escala": 1.5
+      },
+      "golpes": {
+        "gokakyu_supremo": {
+          "nome": "Katon: Gōkakyū Supremo",
+          "anim": "katon",
+          "inicio": 14,
+          "ativo": 4,
+          "recuperacao": 40,
+          "segura": {
+            "de": 10,
+            "quadros": 30,
+            "tremor": 0.005
+          },
+          "dano": 40,
+          "tipoDano": "jutsu",
+          "custoChakra": 0,
+          "empurrao": 8,
+          "pausa": 4,
+          "tremor": 0.012,
+          "ganhoChakra": 0,
+          "caixa": {
+            "x": 20,
+            "largura": 90,
+            "profundidade": 30
+          },
+          "efeito": "fogo",
+          "status": [
+            {
+              "tipo": "queimadura",
+              "valor": 6,
+              "duracao": 4
+            }
+          ],
+          "projetil": {
+            "forma": "bola",
+            "velocidade": 200,
+            "alcance": 220,
+            "quantidade": 1,
+            "raio": 55,
+            "altura": 90,
+            "profundidade": 40,
+            "atravessa": true,
+            "acertosPorAlvo": 4,
+            "intervaloAcertos": 10,
+            "cor": "#ff7a1a",
+            "sprite": "fx:gokakyu_supremo",
+            "escala": 1.3,
+            "tremor": 0.006,
+            "visual": {
+              "x": 70,
+              "y": 0,
+              "alcance": 60,
+              "crescer": {
+                "de": 0.2,
+                "px": 120
+              }
+            }
+          },
+          "explode": {
+            "raio": 120,
+            "dano": 150,
+            "empurrao": 24,
+            "pausa": 10,
+            "tremor": 0.03,
+            "status": [
+              {
+                "tipo": "queimadura",
+                "valor": 10,
+                "duracao": 5
+              }
+            ],
+            "fx": "fx:gokakyu_supremo_explosao",
+            "fxEscala": 1.2,
+            "fxAncora": "base",
+            "corteTela": [
+              {
+                "chave": null,
+                "cor": 16777215,
+                "alpha": 0.75,
+                "duracao": 80,
+                "fade": 200
+              },
+              {
+                "chave": null,
+                "cor": 16742912,
+                "alpha": 0.35,
+                "duracao": 350,
+                "fade": 250
+              }
+            ]
+          },
+          "fxTira": [
+            {
+              "chave": "fx:sopro_fogo",
+              "de": 3,
+              "x": 33,
+              "y": 63,
+              "origemX": 0.02,
+              "escala": 1.6
+            }
+          ]
+        }
+      }
+    },
+    "eclipse": {
+      "nome": "Eclipse da Maldição",
+      "passos": [
+        "cima",
+        "cima",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {cima}, {cima}, {jutsu}",
+      "secreto": true,
+      "tipo": "estado",
+      "duracao": 10,
+      "requer": [
+        "selo2"
+      ],
+      "bloqueia": [
+        "chakra"
+      ],
+      "encerraForma": true,
+      "custoChakra": 50,
+      "cooldown": 90,
+      "final": {
+        "golpe": "chidori_eclipse",
+        "noBotao": "especial"
+      },
+      "voo": {
+        "altura": 70,
+        "velocidade": 1.2,
+        "dash": {
+          "distancia": 110,
+          "quadros": 10,
+          "invencivel": 8
+        }
+      },
+      "golpes": {
+        "ataque1": {
+          "nome": "Lâminas de vento",
+          "anim": "voo_laminas",
+          "inicio": 6,
+          "ativo": 4,
+          "recuperacao": 6,
+          "dano": 25,
+          "empurrao": 4,
+          "pausa": 3,
+          "ganhoChakra": 0,
+          "projetil": {
+            "forma": "kunai",
+            "velocidade": 300,
+            "alcance": 340,
+            "quantidade": 2,
+            "espalhamento": 12,
+            "raio": 8,
+            "altura": 8,
+            "profundidade": 16,
+            "alturaMax": 60,
+            "vz": -170,
+            "atravessa": true,
+            "eventoProprio": true,
+            "cor": "#bfe8ff",
+            "sprite": "fx:lamina_vento",
+            "variantes": [
+              {
+                "indice": 0,
+                "vz": -150
+              },
+              {
+                "indice": 1,
+                "vz": -200
+              }
+            ]
+          }
+        },
+        "jutsu": {
+          "cooldown": 2,
+          "nome": "Grande Chama Amaldiçoada",
+          "anim": "voo_fogo",
+          "inicio": 10,
+          "ativo": 4,
+          "recuperacao": 14,
+          "dano": 40,
+          "custoChakra": 0,
+          "tipoDano": "jutsu",
+          "empurrao": 10,
+          "pausa": 6,
+          "tremor": 0.012,
+          "ganhoChakra": 0,
+          "status": [
+            {
+              "tipo": "queimadura",
+              "valor": 6,
+              "duracao": 3
+            }
+          ],
+          "explode": {
+            "raio": 50,
+            "dano": 60,
+            "empurrao": 14
+          },
+          "projetil": {
+            "forma": "bola",
+            "velocidade": 240,
+            "alcance": 320,
+            "quantidade": 1,
+            "raio": 20,
+            "altura": 20,
+            "profundidade": 24,
+            "alturaMax": 60,
+            "vz": -210,
+            "cor": "#8a3cff",
+            "sprite": "fx:chama_maldita"
+          }
+        },
+        "chidori_eclipse": {
+          "nome": "Chidori Eclipse",
+          "anim": "chidori_eclipse",
+          "inicio": 24,
+          "ativo": 70,
+          "recuperacao": 48,
+          "dano": 220,
+          "tipoDano": "jutsu",
+          "elemento": "raio",
+          "derruba": true,
+          "quebraDefesa": true,
+          "empurrao": 26,
+          "pausa": 12,
+          "tremor": 0.03,
+          "ganhoChakra": 0,
+          "noPouso": true,
+          "mergulho": {
+            "alcance": 300,
+            "velocidade": 480,
+            "pousoEm": 42
+          },
+          "caixa": {
+            "x": -90,
+            "largura": 180,
+            "profundidade": 60,
+            "alturaMax": 80
+          },
+          "brilho": {
+            "tipo": "chidori",
+            "raio": 9,
+            "x": 22,
+            "y": 40,
+            "pontos": {
+              "s2_chidori_eclipse": [
+                null,
+                null,
+                [
+                  101,
+                  56
+                ],
+                [
+                  65,
+                  41
+                ],
+                [
+                  115,
+                  63
+                ],
+                [
+                  123,
+                  99
+                ],
+                [
+                  110,
+                  126
+                ],
+                [
+                  111,
+                  126
+                ],
+                null
+              ]
+            }
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:eclipse_impacto",
+              "quando": "pouso",
+              "x": 0,
+              "y": 0,
+              "chao": true
+            }
+          ],
+          "corteTela": {
+            "chave": null,
+            "cor": 16777215,
+            "alpha": 0.6,
+            "duracao": 50,
+            "fade": 160,
+            "quadro": 44
+          }
+        }
+      },
+      "escurece": {
+        "alpha": 0.45
+      },
+      "corteTela": {
+        "chave": null,
+        "cor": 3803754,
+        "alpha": 0.6,
+        "duracao": 120,
+        "fade": 200
+      }
+    }
+  }
+}

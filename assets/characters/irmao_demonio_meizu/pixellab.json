@@ -1,0 +1,44 @@
+{
+  "fluxo": "folha de 4 vistas (ChatGPT) → image_to_pixelart da folha inteira (contorno escuro, como o Naruto) → perfil direito recortado em quadro 176 → animate_image_pixminimax (1 geração por animação; quadro inicial = guarda, final = guarda quando fecha) → tools/personagens/montar_soltos.py com tools/personagens/mapa_irmao_demonio_meizu.json",
+  "ref": "efeitos personagens/ref_inimigo_irmao_demonio_meizu.png (vista esquerda espelhada)",
+  "folha_px": "e9e7ad82-b9c5-4d98-8aab-b97200862517",
+  "guarda": "ade02cac-eb58-4eda-bd98-30d2bd780994",
+  "anims": {
+    "parado": "1b16b15a-a564-458e-afb6-becff064bf3c",
+    "andar": "c02ed203-afc9-400f-aa77-8483c63295c0",
+    "ataque1": "2af6d656-07f5-48c6-b913-b73a47a27547",
+    "ataque2": "e5cfc96d-619c-41cd-abb1-461ccf345af9",
+    "defesa": "32e1f9e0-1f32-40d2-9006-c8acc9d9c0a7",
+    "dano": "bb257d88-c541-4986-ba48-8bfae1ad54b9",
+    "caido": "8a98d260-9a6d-426b-80a0-df106f90ca34",
+    "pulo": "21f5ebfe-9f5c-433b-9b2c-383f2921ea3d",
+    "levantando": "daf71289-4262-4efc-80f1-acc308d67142"
+  },
+  "retoque_base": "capa azul → cinza-carvão e franja roxa tirada à mão",
+  "quadros_brutos": "_referencia/quadros/<animacao>_<i>.png (índice 0 = quadro inicial enviado)",
+  "estilo_naruto_2026-12-04": {
+    "fluxo": "RECEITA_moveset_estilo_naruto: edit_image(adulto_q0 em tela 160x144, pad 16,16, ref perfil) -> base; esqueletos estimados dos quadros antigos (incl. parado) e retargetados; animate_with_skeleton_v3 em tela 192x192 (pe 182)",
+    "edit_image_jobs": {
+      "A_usada": "ecfba8bb-7df1-4e13-ae34-e856b239c70a",
+      "B_descartada": "dc59aeaa-bbc9-4324-8e8f-a489a1578e84"
+    },
+    "anims": {
+      "defesa": "49075db8-99c0-4e45-be32-db0a585bd8cb",
+      "pouso": "1cdc1ef6-88cf-4d5f-811b-467db93f0e67",
+      "dano": "58972982-1fdf-4a17-b707-6921ca9bd634",
+      "pulo": "3d8307e9-33f1-4559-b1c3-621402cc10a2",
+      "parado": "5da935ae-3788-40e4-aae5-277bc92941b8",
+      "ataque1": "03d3d056-8e9e-46db-b723-93bb10241f64",
+      "ataque1_v1_descartada": "8218fca6-b9fc-4523-91a4-4b52f59bec62",
+      "ataque2": "8d94077d-6698-4893-9dff-40ac59028090",
+      "caido": "cf6b4396-5937-4843-b38d-5e7c47034cca",
+      "andar": "1290e364-f2de-4a86-bf47-1b4d40885901",
+      "levantando": "1a801ccc-3724-4b68-9c99-e91972c964e6"
+    }
+  },
+  "correr_2026-12-12": {
+    "fluxo": "parado q0 em tela 192x160 (pé 150) -> estimate_skeleton -> animate_with_skeleton_v3 write_motion_frames=6 (seed 31) -> polir() com a paleta do parado -> tira 160x128",
+    "job": "b394a728-28a0-41ca-8537-f09319b0b764",
+    "retoque": "quadros 3-4: braço estendido repintado como manopla com garras (antes: braço enfaixado); original em _antigo/corrida_1212/"
+  }
+}

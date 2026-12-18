@@ -1,0 +1,317 @@
+{
+ "_sobre": "Haku de máscara (chefe da Grande Ponte; também jogável). Brutos em assets/characters/haku/_referencia/quadros/. Montar: python tools/personagens/montar_soltos.py haku --json",
+ "_quadro": {
+  "largura": 160,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 88,
+  "peBruto": 151
+ },
+ "parado": {
+  "quadros": [
+   [
+    "parado",
+    0
+   ],
+   [
+    "parado",
+    1
+   ],
+   [
+    "parado",
+    2
+   ],
+   [
+    "parado",
+    3
+   ]
+  ],
+  "fps": 6,
+  "repetir": true
+ },
+ "andar": {
+  "quadros": [
+   [
+    "andar",
+    1
+   ],
+   [
+    "andar",
+    2
+   ],
+   [
+    "andar",
+    3
+   ],
+   [
+    "andar",
+    4
+   ],
+   [
+    "andar",
+    5
+   ],
+   [
+    "andar",
+    6
+   ],
+   [
+    "andar",
+    7
+   ],
+   [
+    "andar",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": true,
+  "chao": "por_quadro"
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "ataque1b",
+    1
+   ],
+   [
+    "acerto1",
+    1
+   ],
+   [
+    "acerto1",
+    0
+   ],
+   [
+    "acerto1",
+    1
+   ],
+   [
+    "ataque1b",
+    8
+   ]
+  ],
+  "fps": 30,
+  "repetir": false,
+  "segurar": {
+   "0": 17,
+   "2": 67,
+   "3": 17,
+   "4": 33
+  }
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "ataque2",
+    1
+   ],
+   [
+    "ataque2",
+    2
+   ],
+   [
+    "ataque2",
+    5
+   ],
+   [
+    "ataque2",
+    6
+   ],
+   [
+    "ataque2",
+    7
+   ],
+   [
+    "ataque2",
+    8
+   ]
+  ],
+  "fps": 30,
+  "repetir": false,
+  "segurar": {
+   "2": 50,
+   "3": 17,
+   "4": 17,
+   "5": 33
+  }
+ },
+ "ataque3": {
+  "quadros": [
+   [
+    "ataque3",
+    1
+   ],
+   [
+    "ataque3",
+    4
+   ],
+   [
+    "ataque3",
+    5
+   ],
+   [
+    "ataque3",
+    6
+   ],
+   [
+    "ataque3",
+    7
+   ],
+   [
+    "ataque3",
+    8
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 67,
+   "1": 50,
+   "2": 33,
+   "3": 17,
+   "4": 17,
+   "5": 33
+  }
+ },
+ "jutsu": {
+  "quadros": [
+   [
+    "jutsu2",
+    1
+   ],
+   [
+    "jutsu2",
+    2
+   ],
+   [
+    "lanca",
+    0
+   ],
+   [
+    "lanca",
+    1
+   ],
+   [
+    "jutsu2",
+    8
+   ]
+  ],
+  "fps": 20,
+  "repetir": false,
+  "segurar": {
+   "0": 50,
+   "1": 83,
+   "2": 133,
+   "3": 100,
+   "4": 50
+  }
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "defesa",
+    1
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "semCor": [
+   [
+    0,
+    150,
+    190,
+    170,
+    255,
+    255
+   ]
+  ]
+ },
+ "dano": {
+  "quadros": [
+   [
+    "dano",
+    4
+   ],
+   [
+    "dano",
+    6
+   ],
+   [
+    "dano",
+    7
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "caido": {
+  "quadros": [
+   [
+    "caido2",
+    2
+   ],
+   [
+    "caido2",
+    3
+   ],
+   [
+    "caido2",
+    4
+   ],
+   [
+    "caido2",
+    5
+   ],
+   [
+    "caido2",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "ko": {
+  "quadros": [
+   [
+    "caido2",
+    8
+   ]
+  ],
+  "fps": 1,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "levantando",
+    1
+   ],
+   [
+    "levantando",
+    2
+   ],
+   [
+    "levantando",
+    3
+   ],
+   [
+    "levantando",
+    4
+   ],
+   [
+    "levantando",
+    5
+   ],
+   [
+    "levantando",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ }
+}

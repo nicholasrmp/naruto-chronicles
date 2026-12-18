@@ -1,0 +1,915 @@
+{
+ "id": "jirobo",
+ "escalaFx": 1,
+ "_nota": "Frente 4, 2026-12-15 (docs/quarteto_som_kimimaro_golpes.md §1). Slots: U especial (Domo), L jutsu (Absorção), FJ sequencia (Rakan Ken), CJ sequencia_cima (Lança de Terra), BJ sequencia_baixo (Pisão), FK sequencia_pulo (Investida do Ombro). Efeitos de terra provisórios em código (TecnicasJirobo.js) até as folhas do ChatGPT.",
+ "atributos": {
+  "vida": 1200,
+  "ataque": 120,
+  "defesa": 28,
+  "velocidade": 86,
+  "chakra": 140,
+  "regenChakra": 4
+ },
+ "golpes": {
+  "ataque1": {
+   "nome": "Palmada",
+   "anim": "ataque1",
+   "inicio": 7,
+   "ativo": 8,
+   "recuperacao": 15,
+   "dano": 24,
+   "empurrao": 5,
+   "caixa": {
+    "x": 10,
+    "largura": 50,
+    "profundidade": 22
+   },
+   "proximo": "ataque2",
+   "rastro": "soco",
+   "fxAcerto": "jiro_impacto"
+  },
+  "ataque2": {
+   "nome": "Ombrada",
+   "anim": "ataque2",
+   "inicio": 8,
+   "ativo": 9,
+   "recuperacao": 17,
+   "dano": 28,
+   "empurrao": 8,
+   "avanco": 10,
+   "caixa": {
+    "x": 6,
+    "largura": 50,
+    "profundidade": 22
+   },
+   "proximo": "ataque3",
+   "pausa": 5,
+   "fxAcerto": "jiro_impacto"
+  },
+  "ataque3": {
+   "nome": "Joelhada",
+   "anim": "ataque3",
+   "inicio": 13,
+   "ativo": 7,
+   "recuperacao": 15,
+   "dano": 40,
+   "derruba": true,
+   "empurrao": 28,
+   "lanca": 180,
+   "caixa": {
+    "x": 4,
+    "largura": 46,
+    "profundidade": 22,
+    "alturaMax": 70
+   },
+   "pausa": 7,
+   "tremor": 0.01,
+   "fxAcerto": "jiro_impacto"
+  },
+  "corrida": {
+   "nome": "Ombrada correndo",
+   "anim": "corrida_ataque",
+   "inicio": 6,
+   "ativo": 14,
+   "recuperacao": 14,
+   "dano": 36,
+   "derruba": true,
+   "empurrao": 40,
+   "avanco": 24,
+   "caixa": {
+    "x": 6,
+    "largura": 52,
+    "profundidade": 22
+   },
+   "pausa": 6,
+   "superarmadura": true
+  },
+  "especial": {
+   "nome": "Doton: Domo",
+   "anim": "domo",
+   "inicio": 18,
+   "ativo": 4,
+   "recuperacao": 25,
+   "dano": 0,
+   "tipoDano": "jutsu",
+   "custoChakra": 20,
+   "cooldown": 6,
+   "caixa": null,
+   "ganhoChakra": 0,
+   "tremor": 0.006,
+   "domo": {
+    "alcance": 200,
+    "faixa": 60,
+    "duracao": 150,
+    "intervalo": 20,
+    "drena": 5,
+    "danoFim": 26,
+    "raio": 180,
+    "altura": 130,
+    "escalaFolha": 1.1,
+    "_nota": "Rodada 6: folha 340x210, escala 1.1 (~374 px); raio 170 prende todos dentro.",
+    "minDist": 170,
+    "_nota7": "Rodada 7: prende todo inimigo a |dx| <= 180 e |dy| <= 60 (arte ~363 px); a folha fica na frente dos presos."
+   },
+   "fxGolpe": [
+    {
+     "chave": "fx:rachadura",
+     "quadro": 18,
+     "x": 22,
+     "y": 0,
+     "chao": true,
+     "escala": 0.7
+    }
+   ],
+   "_nota": "Rodada 2: cúpula enorme (raio 90) prende todo inimigo dentro e suga o chakra de cada um."
+  },
+  "jutsu": {
+   "nome": "Absorção de Chakra",
+   "anim": "absorver",
+   "inicio": 20,
+   "ativo": 40,
+   "recuperacao": 25,
+   "dano": 28,
+   "tipoDano": "jutsu",
+   "custoChakra": 12,
+   "cooldown": 5,
+   "acertos": 4,
+   "intervaloAcerto": 12,
+   "parcial": {
+    "dano": 6
+   },
+   "drenaChakra": 6,
+   "drenaVida": 0.5,
+   "derruba": true,
+   "empurrao": 12,
+   "pausa": 5,
+   "caixa": {
+    "x": 6,
+    "largura": 70,
+    "profundidade": 22,
+    "alturaMax": 100
+   },
+   "paraNoAcerto": true,
+   "ganhoChakra": 0,
+   "fioDreno": {
+    "alcance": 90,
+    "faixa": 26
+   },
+   "fxAcerto": "jiro_impacto"
+  },
+  "sequencia": {
+   "nome": "Rakan Ken",
+   "anim": "rakan",
+   "inicio": 26,
+   "ativo": 8,
+   "recuperacao": 33,
+   "dano": 44,
+   "custoChakra": 14,
+   "cooldown": 4,
+   "derruba": true,
+   "empurrao": 60,
+   "lanca": 220,
+   "caixa": {
+    "x": 10,
+    "largura": 84,
+    "profundidade": 26,
+    "alturaMax": 90
+   },
+   "pausa": 8,
+   "tremor": 0.012,
+   "superarmadura": true,
+   "fxGolpe": [
+    {
+     "chave": "fx:onda_choque",
+     "quando": "acerto",
+     "noAlvo": true,
+     "y": 44,
+     "escala": 0.9
+    }
+   ],
+   "fxAcerto": "jiro_impacto"
+  },
+  "sequencia_cima": {
+   "nome": "Lança de Terra",
+   "anim": "bloco",
+   "inicio": 57,
+   "ativo": 4,
+   "recuperacao": 11,
+   "dano": 36,
+   "tipoDano": "jutsu",
+   "custoChakra": 16,
+   "cooldown": 4,
+   "derruba": true,
+   "empurrao": 24,
+   "pausa": 6,
+   "tremor": 0.008,
+   "ganhoChakra": 0,
+   "fxGolpe": [],
+   "lancaTerra": {
+    "dasMaos": true,
+    "x": -16,
+    "alturaMao": 145,
+    "alcance": 320,
+    "padrao": 180,
+    "voo": 20,
+    "arco": 50,
+    "raio": 50,
+    "faixa": 28,
+    "dano": 40,
+    "lanca": 240,
+    "escala": 0.885,
+    "escalaQuebra": 0.8,
+    "giro": 2.5,
+    "_nota7": "Rodada 7: laje = quadro 0 da folha com a largura da tira (122 px), nasce no centro da laje da tira (-16, 145) no tique 57 (fim da laje na tira, q9)."
+   },
+   "_nota": "Rodada 6 (2026-12-16): a laje está desenhada na tira (sobe q3, erguida q5-6); o projétil fx:jiro_bloco nasce nas mãos no tique 57 (q9) e cai com fx:jiro_laje_quebra.",
+   "_lancaTerra_antiga": {
+    "x": 30,
+    "sobe": 16,
+    "segura": 8,
+    "alcance": 320,
+    "padrao": 180,
+    "voo": 22,
+    "arco": 70,
+    "raio": 44,
+    "faixa": 28,
+    "dano": 40,
+    "lanca": 240,
+    "escala": 1.7
+   }
+  },
+  "sequencia_baixo": {
+   "nome": "Pisão",
+   "anim": "pisao",
+   "inicio": 20,
+   "ativo": 4,
+   "recuperacao": 14,
+   "dano": 28,
+   "tipoDano": "jutsu",
+   "custoChakra": 12,
+   "cooldown": 4,
+   "derruba": true,
+   "empurrao": 16,
+   "pausa": 5,
+   "tremor": 0.014,
+   "ganhoChakra": 0,
+   "projetil": {
+    "forma": "onda_solo",
+    "cor": "#8a6a48",
+    "velocidade": 250,
+    "alcance": 230,
+    "atravessa": true,
+    "raio": 14,
+    "altura": 4,
+    "profundidade": 20,
+    "alturaMax": 18,
+    "saidaX": 18
+   },
+   "fxGolpe": [
+    {
+     "chave": "fx:rachadura",
+     "quadro": 20,
+     "x": 26,
+     "y": 0,
+     "chao": true,
+     "escala": 1.1
+    },
+    {
+     "chave": "fx:poeira",
+     "quadro": 20,
+     "x": 16,
+     "y": 0,
+     "chao": true
+    },
+    {
+     "chave": "fx:jiro_pisao",
+     "quadro": 20,
+     "x": 110,
+     "y": 0,
+     "chao": true,
+     "fps": 11
+    }
+   ]
+  },
+  "sequencia_pulo": {
+   "nome": "Investida do Ombro",
+   "anim": "corrida_ataque",
+   "inicio": 6,
+   "ativo": 16,
+   "recuperacao": 14,
+   "dano": 46,
+   "custoChakra": 10,
+   "cooldown": 3,
+   "derruba": true,
+   "empurrao": 50,
+   "lanca": 160,
+   "deslizeInicial": {
+    "ate": 10,
+    "distancia": 110,
+    "parar": 22
+   },
+   "caixa": {
+    "x": 6,
+    "largura": 54,
+    "profundidade": 22
+   },
+   "pausa": 7,
+   "tremor": 0.01,
+   "superarmadura": true
+  },
+  "aereo": {
+   "nome": "Punhos na terra",
+   "anim": "aereo",
+   "inicio": 17,
+   "ativo": 8,
+   "recuperacao": 26,
+   "dano": 42,
+   "derruba": true,
+   "empurrao": 20,
+   "caixa": {
+    "x": 4,
+    "largura": 70,
+    "profundidade": 24,
+    "alturaMax": 110
+   },
+   "pausa": 6,
+   "tremor": 0.014,
+   "fxAcerto": "jiro_impacto",
+   "fxGolpe": [
+    {
+     "chave": "fx:jiro_tremor",
+     "quadro": 17,
+     "x": 30,
+     "y": 0,
+     "chao": true,
+     "escala": 0.7
+    }
+   ]
+  }
+ },
+ "transformacoes": {
+  "selo1": {
+   "nome": "Selo Amaldiçoado nível 1",
+   "passos": [
+    "baixo"
+   ],
+   "comando": "{defesa}+{chakra}, {baixo}",
+   "vidaMaxima": 0.6,
+   "custoChakra": 20,
+   "duracao": 45,
+   "cooldown": 45,
+   "buffs": {
+    "danoFisico": 1.12,
+    "danoJutsu": 1.15,
+    "resistencia": 1.08,
+    "movimento": 1.05,
+    "velAtaque": 1.08
+   },
+   "prefixo": "selo1_",
+   "animEntrada": "selo1_transformar",
+   "quadrosEntrada": 48,
+   "invencivelEntrada": 48,
+   "animSaida": "selo1_fim",
+   "quadrosSaida": 30,
+   "cor": "#7a3a9a",
+   "fx": null,
+   "chakraCheio": false,
+   "dicaFim": "As marcas do selo recuaram",
+   "golpes": {
+    "ataque1": {
+     "base": "ataque1",
+     "nome": "Palmada pesada",
+     "anim": "selo1_c1",
+     "dano": 28,
+     "proximo": "ataque2",
+     "derruba": false,
+     "lanca": null
+    },
+    "ataque2": {
+     "base": "ataque2",
+     "nome": "Ombrada",
+     "anim": "selo1_c2",
+     "dano": 32,
+     "proximo": "ataque3",
+     "derruba": false,
+     "lanca": null
+    },
+    "ataque3": {
+     "base": "ataque1",
+     "nome": "Cabeçada",
+     "anim": "selo1_c3",
+     "dano": 28,
+     "proximo": "ataque4",
+     "derruba": false,
+     "lanca": null
+    },
+    "ataque4": {
+     "base": "ataque3",
+     "nome": "Joelhada esmagadora",
+     "anim": "selo1_c4",
+     "dano": 46,
+     "proximo": null,
+     "derruba": true,
+     "lanca": 200,
+     "empurrao": 40,
+     "pausa": 9,
+     "tremor": 0.01
+    }
+   },
+   "_nota": "Rodada 2 (2026-12-15, pedido do usuário): forma entre o normal e o Selo 2: as marcas do selo se espalham pela pele, corpo igual. Ativa com Defesa+Chakra, ↓ (o Selo 2 é ↓↓ e pode ser ligado direto do Selo 1). Tiras esperadas: selo1_transformar (48 q), selo1_fim (30 q), selo1_c1..c4 e, se quiser, selo1_parado/andar/correr/... com as marcas; sem elas valem as normais (FALLBACK_ANIM em Lutador.js).",
+   "semDesgaste": true
+  },
+  "selo2": {
+   "nome": "Selo Amaldiçoado 2",
+   "passos": [
+    "baixo",
+    "baixo"
+   ],
+   "comando": "{defesa}+{chakra}, {baixo}, {baixo}",
+   "vidaMaxima": 0.3,
+   "custoChakra": 40,
+   "duracao": 60,
+   "buffs": {
+    "danoFisico": 1.35,
+    "danoJutsu": 1.2,
+    "resistencia": 1.25,
+    "movimento": 1.12,
+    "velAtaque": 1.1
+   },
+   "prefixo": "selo2_",
+   "animEntrada": "transformar",
+   "quadrosEntrada": 60,
+   "invencivelEntrada": 60,
+   "cor": "#d0402a",
+   "fx": null,
+   "chakraCheio": false,
+   "dicaFim": "O selo se acalmou",
+   "golpes": {
+    "ataque1": {
+     "nome": "Palmada dupla",
+     "anim": "selo2_c1",
+     "inicio": 4,
+     "ativo": 8,
+     "recuperacao": 11,
+     "dano": 24,
+     "acertos": 2,
+     "intervaloAcerto": 4,
+     "empurrao": 5,
+     "caixa": {
+      "x": 10,
+      "largura": 52,
+      "profundidade": 22
+     },
+     "proximo": "ataque2",
+     "rastro": "soco",
+     "fxAcerto": "jiro_impacto"
+    },
+    "ataque2": {
+     "nome": "Cabeçada",
+     "anim": "selo2_c2",
+     "inicio": 9,
+     "ativo": 8,
+     "recuperacao": 13,
+     "dano": 30,
+     "empurrao": 8,
+     "atordoamento": 24,
+     "caixa": {
+      "x": 6,
+      "largura": 46,
+      "profundidade": 22,
+      "alturaMax": 90
+     },
+     "proximo": "ataque3",
+     "pausa": 6,
+     "fxAcerto": "jiro_impacto"
+    },
+    "ataque3": {
+     "nome": "Gancho",
+     "anim": "selo2_c3",
+     "inicio": 4,
+     "ativo": 8,
+     "recuperacao": 14,
+     "dano": 32,
+     "empurrao": 6,
+     "atordoamento": 26,
+     "caixa": {
+      "x": 8,
+      "largura": 46,
+      "profundidade": 22,
+      "alturaMax": 100
+     },
+     "proximo": "ataque4",
+     "pausa": 6,
+     "fxAcerto": "jiro_impacto"
+    },
+    "ataque4": {
+     "nome": "Martelo de duas mãos",
+     "anim": "selo2_c4",
+     "inicio": 17,
+     "ativo": 5,
+     "recuperacao": 9,
+     "dano": 38,
+     "empurrao": 10,
+     "atordoamento": 28,
+     "caixa": {
+      "x": 4,
+      "largura": 56,
+      "profundidade": 24
+     },
+     "proximo": "ataque5",
+     "pausa": 8,
+     "tremor": 0.012,
+     "fxGolpe": [
+      {
+       "chave": "fx:rachadura",
+       "quadro": 17,
+       "x": 34,
+       "y": 0,
+       "chao": true,
+       "escala": 0.9
+      }
+     ],
+     "fxAcerto": "jiro_impacto"
+    },
+    "ataque5": {
+     "nome": "Rakan Ken quebra-guarda",
+     "anim": "selo2_c5",
+     "inicio": 13,
+     "ativo": 10,
+     "recuperacao": 43,
+     "dano": 52,
+     "quebraDefesa": true,
+     "derruba": true,
+     "empurrao": 60,
+     "lanca": 260,
+     "caixa": {
+      "x": 10,
+      "largura": 90,
+      "profundidade": 26,
+      "alturaMax": 90
+     },
+     "pausa": 9,
+     "tremor": 0.014,
+     "fxGolpe": [
+      {
+       "chave": "fx:jiro_rakan",
+       "quadro": 13,
+       "x": 114,
+       "y": 70,
+       "escala": 1
+      }
+     ],
+     "fxAcerto": "jiro_impacto",
+     "_fxGolpe_antigo": [
+      {
+       "chave": "fx:onda_choque",
+       "quando": "acerto",
+       "noAlvo": true,
+       "y": 44,
+       "escala": 1.1
+      }
+     ]
+    },
+    "corrida": {
+     "nome": "Investida do Colosso",
+     "anim": "selo2_corrida_ataque",
+     "inicio": 6,
+     "ativo": 14,
+     "recuperacao": 14,
+     "dano": 46,
+     "derruba": true,
+     "empurrao": 50,
+     "avanco": 26,
+     "caixa": {
+      "x": 6,
+      "largura": 56,
+      "profundidade": 22
+     },
+     "pausa": 7,
+     "superarmadura": true,
+     "fxAcerto": "jiro_impacto"
+    },
+    "sequencia_pulo": {
+     "nome": "Investida do Colosso",
+     "anim": "selo2_corrida_ataque",
+     "inicio": 6,
+     "ativo": 16,
+     "recuperacao": 14,
+     "dano": 58,
+     "custoChakra": 10,
+     "cooldown": 3,
+     "derruba": true,
+     "empurrao": 50,
+     "lanca": 160,
+     "deslizeInicial": {
+      "ate": 10,
+      "distancia": 110,
+      "parar": 22
+     },
+     "caixa": {
+      "x": 6,
+      "largura": 54,
+      "profundidade": 22
+     },
+     "pausa": 7,
+     "tremor": 0.01,
+     "superarmadura": true
+    },
+    "especial": {
+     "nome": "Rakan Ken nível 2",
+     "anim": "selo2_rakan",
+     "inicio": 30,
+     "ativo": 8,
+     "recuperacao": 24,
+     "dano": 90,
+     "custoChakra": 25,
+     "cooldown": 6,
+     "quebraDefesa": true,
+     "derruba": true,
+     "empurrao": 70,
+     "lanca": 320,
+     "caixa": {
+      "x": 10,
+      "largura": 80,
+      "profundidade": 28,
+      "alturaMax": 100
+     },
+     "pausa": 12,
+     "tremor": 0.02,
+     "superarmadura": true,
+     "fxGolpe": [
+      {
+       "chave": "fx:rachadura",
+       "quadro": 30,
+       "x": 50,
+       "y": 0,
+       "chao": true,
+       "escala": 1.6
+      },
+      {
+       "chave": "fx:cratera",
+       "quadro": 30,
+       "x": 56,
+       "y": 0,
+       "chao": true,
+       "escala": 0.8
+      },
+      {
+       "chave": "fx:onda_choque",
+       "quando": "acerto",
+       "noAlvo": true,
+       "y": 44,
+       "escala": 1.4
+      },
+      {
+       "chave": "fx:jiro_rakan",
+       "quadro": 30,
+       "x": 134,
+       "y": 58,
+       "escala": 1.2
+      }
+     ]
+    }
+   },
+   "animSaida": "selo2_fim",
+   "quadrosSaida": 80,
+   "semDesgaste": true
+  }
+ },
+ "secretos": {
+  "muralha": {
+   "nome": "Muralha que Engole",
+   "passos": [
+    "cima",
+    "baixo",
+    "jutsu"
+   ],
+   "comando": "{defesa}+{chakra}, {cima}, {baixo}, {jutsu}",
+   "secreto": true,
+   "tipo": "golpe",
+   "proibe": [
+    "selo2"
+   ],
+   "custoChakra": 60,
+   "cooldown": 90,
+   "golpe": "muralha",
+   "golpes": {
+    "muralha": {
+     "nome": "Muralha que Engole",
+     "anim": "secreto",
+     "inicio": 22,
+     "ativo": 54,
+     "recuperacao": 15,
+     "dano": 0,
+     "tipoDano": "jutsu",
+     "ganhoChakra": 0,
+     "naoCopiavel": true,
+     "superarmadura": true,
+     "caixa": null,
+     "muralha": {
+      "alcance": 360,
+      "faixa": 70,
+      "sobe": 12,
+      "fecha": 30,
+      "abre": 230,
+      "dano": 120,
+      "drena": 30,
+      "cura": 0.08,
+      "lanca": 140,
+      "altura": 170,
+      "largura": 54,
+      "escalaFolha": 1.4,
+      "antecipa": 10,
+      "tremores": 6
+     },
+     "tremor": 0.03,
+     "_nota": "Rodada 6 (pedido do usuário: enorme e grandioso): tapa no tique 22, tela escura 65%, tremor forte, muralha 420x250 a 1.4 (~590 px) prende o grupo, 6 tremores pelo chão no tapa e no esmagamento."
+    }
+   },
+   "escurece": {
+    "alpha": 0.65
+   }
+  },
+  "golem": {
+   "nome": "Pedra do Tamanho do Mapa",
+   "passos": [
+    "cima",
+    "cima",
+    "jutsu"
+   ],
+   "comando": "{defesa}+{chakra}, {cima}, {cima}, {jutsu} (no Selo 2)",
+   "secreto": true,
+   "tipo": "golpe",
+   "requer": [
+    "selo2"
+   ],
+   "custoChakra": 60,
+   "cooldown": 90,
+   "golpe": "golem",
+   "golpes": {
+    "golem": {
+     "nome": "Pedra do Tamanho do Mapa",
+     "anim": "selo2_secreto",
+     "inicio": 93,
+     "ativo": 2,
+     "recuperacao": 10,
+     "dano": 0,
+     "tipoDano": "jutsu",
+     "ganhoChakra": 0,
+     "naoCopiavel": true,
+     "superarmadura": true,
+     "caixa": null,
+     "pedraGigante": {
+      "sobe": 40,
+      "ergue": 20,
+      "voo": 26,
+      "largura": 560,
+      "altura": 300,
+      "dano": 150,
+      "lanca": 360,
+      "depois": 40,
+      "dasMaos": {
+       "x": -26,
+       "alt": 160,
+       "larg": 227
+      },
+      "tremores": 7,
+      "_nota7": "Rodada 7: rocha da tira tem 120 px (296 de 560 na folha) -> larg 227; centro -26, 160 acima; nasce no tique 93 (fim da rocha na tira)."
+     },
+     "_nota": "Rodada 6 (2026-12-16): a rocha está desenhada na tira até o tique 93; ali a fx:jiro_pedra_gigante sai das mãos, cresce até o tamanho do mapa e cai com tremores e crateras pelo chão inteiro.",
+     "fxGolpe": [
+      {
+       "chave": "fx:rachadura",
+       "quadro": 18,
+       "x": 0,
+       "y": 0,
+       "chao": true,
+       "escala": 1.6
+      },
+      {
+       "chave": "fx:jiro_tremor",
+       "quadro": 18,
+       "x": 0,
+       "y": 0,
+       "chao": true,
+       "escala": 1
+      },
+      {
+       "chave": "fx:poeira",
+       "quadro": 18,
+       "x": 10,
+       "y": 0,
+       "chao": true,
+       "escala": 1.6
+      }
+     ]
+    }
+   },
+   "escurece": {
+    "alpha": 0.7
+   }
+  }
+ },
+ "ia": {
+  "_nota": "Repertório como inimigo (o jogável ignora `ia`). Lento e pesado: chega perto, prende com o Domo e esmaga.",
+  "tipo": "agressivo",
+  "reacao": 520,
+  "distancia": 44,
+  "chanceJutsu": 0.15,
+  "chanceDefesa": 0.15,
+  "comboMax": 3,
+  "custoChakra": 0.5,
+  "repertorio": [
+   {
+    "golpe": "especial",
+    "dist": [
+     50,
+     170
+    ],
+    "alinhado": 24,
+    "chance": 0.35,
+    "recarga": 6,
+    "maior": true
+   },
+   {
+    "golpe": "jutsu",
+    "dist": [
+     0,
+     40
+    ],
+    "alinhado": 14,
+    "chance": 0.35,
+    "recarga": 6
+   },
+   {
+    "golpe": "sequencia",
+    "dist": [
+     0,
+     95
+    ],
+    "alinhado": 18,
+    "chance": 0.35,
+    "recarga": 5
+   },
+   {
+    "golpe": "sequencia_cima",
+    "dist": [
+     130,
+     300
+    ],
+    "alinhado": 22,
+    "chance": 0.3,
+    "recarga": 5
+   },
+   {
+    "golpe": "sequencia_baixo",
+    "dist": [
+     40,
+     210
+    ],
+    "alinhado": 18,
+    "chance": 0.3,
+    "recarga": 5
+   },
+   {
+    "golpe": "sequencia_pulo",
+    "dist": [
+     90,
+     220
+    ],
+    "alinhado": 16,
+    "chance": 0.3,
+    "recarga": 5
+   }
+  ]
+ },
+ "comoChefe": {
+  "_nota": "Chefe da mata_barreira (fase 15). Aos 30% vira o Selo 2 e volta com a vida cheia (`ia.segundaForma`, IAInimigo.js).",
+  "atributos": {
+   "vida": 1400,
+   "chakra": 160,
+   "regenChakra": 10
+  },
+  "ia": {
+   "segundaForma": {
+    "vida": 0.3,
+    "forma": "selo2",
+    "curaTotal": true
+   },
+   "reacao": 460
+  },
+  "golpes": {
+   "especial": {
+    "aviso": {
+     "quadros": 20,
+     "caixa": {
+      "x": 100,
+      "largura": 150,
+      "profundidade": 34
+     }
+    }
+   }
+  }
+ },
+ "_nota_rodada6": "Frente 4, 2026-12-16: tiras e folhas da rodada 6 (aéreo, absorção com fio, Rakan, laje das mãos, Muralha grandiosa, Domo 340 px, c5 do Selo 2 com jiro_rakan, Pedra Gigante pela folha, selo2_fim)."
+}

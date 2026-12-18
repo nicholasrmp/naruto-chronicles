@@ -1,0 +1,17 @@
+{
+ "personagem": "c010804b-592c-4935-9aaf-04985f84990f",
+ "nome": "Iruka clássico",
+ "origem": "efeitos personagens/43. ref_iruka.png -> image_to_pixelart (sheet) -> create_character v3 importado (4 direções)",
+ "animacoes": {
+  "parado": {
+   "grupo": "051476b0-a00e-4fb2-b20b-d4ddffd85e96",
+   "pixellab": "parado_guard",
+   "modo": "skeleton-v3 move guard energy 1.1 (direção east)",
+   "quadros": "todos",
+   "quadro_tamanho": [
+    160,
+    160
+   ]
+  }
+ }
+}

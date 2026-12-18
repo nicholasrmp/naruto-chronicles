@@ -1,0 +1,220 @@
+{
+  "id": "aranha_gigante",
+  "nome": "Aranha Gigante",
+  "nomeCurto": "Aranha",
+  "herda": "inimigo_comum",
+  "fauna": true,
+  "descricao": "Fauna da Floresta da Morte (vida 120 do design). Arte: referência em pixel art aprovada pelo usuário, animada no PixelLab.",
+  "atributos": {
+    "vida": 120,
+    "velocidade": 80,
+    "defesa": 4,
+    "chakra": 0
+  },
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.4091,
+    "origemY": 0.96429,
+    "olhaEsquerda": false
+  },
+  "ia": {
+    "tipo": "agressivo",
+    "reacao": 700,
+    "distancia": 32,
+    "chanceJutsu": 0,
+    "chanceDefesa": 0
+  },
+  "golpes": {
+    "ataque1": {
+      "nome": "Mordida",
+      "anim": "ataque1",
+      "inicio": 18,
+      "ativo": 6,
+      "recuperacao": 14,
+      "dano": 22,
+      "empurrao": 10,
+      "caixa": {
+        "x": 6,
+        "largura": 42
+      },
+      "proximo": null
+    },
+    "ataque2": {
+      "nome": "Mordida forte",
+      "anim": "ataque1",
+      "inicio": 18,
+      "ativo": 6,
+      "recuperacao": 14,
+      "dano": 28,
+      "empurrao": 18,
+      "caixa": {
+        "x": 6,
+        "largura": 42
+      },
+      "proximo": null,
+      "derruba": true
+    }
+  },
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/aranha_gigante/parado.png",
+      "larguraQuadro": 176,
+      "alturaQuadro": 112
+    },
+    "ataque1": {
+      "imagem": "assets/characters/aranha_gigante/ataque1.png",
+      "larguraQuadro": 176,
+      "alturaQuadro": 112
+    },
+    "dano": {
+      "imagem": "assets/characters/aranha_gigante/dano.png",
+      "larguraQuadro": 176,
+      "alturaQuadro": 112
+    },
+    "ko": {
+      "imagem": "assets/characters/aranha_gigante/ko.png",
+      "larguraQuadro": 176,
+      "alturaQuadro": 112
+    },
+    "andar": {
+      "imagem": "assets/characters/aranha_gigante/andar.png",
+      "larguraQuadro": 176,
+      "alturaQuadro": 112
+    },
+    "teia": {
+      "imagem": "assets/characters/aranha_gigante/teia.png",
+      "larguraQuadro": 176,
+      "alturaQuadro": 112
+    },
+    "ataque2": {
+      "imagem": "assets/characters/aranha_gigante/ataque2.png",
+      "larguraQuadro": 176,
+      "alturaQuadro": 112
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 6,
+      "repetir": true
+    },
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "caido": {
+      "folha": "ko",
+      "quadros": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "levantando": {
+      "folha": "ko",
+      "quadros": [
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "ko": {
+      "folha": "ko",
+      "quadros": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "teia": {
+      "folha": "teia",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12
+      ],
+      "fps": 15,
+      "repetir": false
+    },
+    "ataque2": {
+      "folha": "ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 16,
+      "repetir": false
+    }
+  }
+}

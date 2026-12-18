@@ -1,0 +1,97 @@
+{
+  "id": "tobirama",
+  "nome": "Tobirama Senju",
+  "nomeCurto": "Tobirama",
+  "herda": "inimigo_comum",
+  "cor": "#2a4a8a",
+  "descricao": "Segundo Hokage revivido pelo Edo Tensei do Orochimaru (secreto). Não luta sozinho: só a arte é usada pela invocação autônoma (src/combat/TecnicasOrochimaru.js, FigurasEdo). Adulto ~101 px em quadro 160x128, pés em y=124. Referência: efeitos personagens/259. ref_tobirama_edo.png. jutsu = selo de mão e palma estendida à frente (Suiton: fx:tobirama_onda).",
+  "invocacao": true,
+  "desenho": {
+    "origemX": 0.5,
+    "origemY": 0.96875
+  },
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/tobirama/parado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "jutsu": {
+      "imagem": "assets/characters/tobirama/jutsu.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "andar": {
+      "imagem": "assets/characters/tobirama/andar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque1": {
+      "imagem": "assets/characters/tobirama/ataque1.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": true
+    },
+    "jutsu": {
+      "folha": "jutsu",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 12,
+      "repetir": false
+    }
+  }
+}

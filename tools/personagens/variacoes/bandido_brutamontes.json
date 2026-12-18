@@ -1,0 +1,27 @@
+{
+ "nome": "Bandido Brutamontes",
+ "nomeCurto": "Brutamontes",
+ "cor": "#2c3550",
+ "descricao": "Bandido grandalhão de camisa azul: o mais resistente das estradas.",
+ "trocas": [
+  {
+   "matiz": [
+    16,
+    34
+   ],
+   "satMin": 0.6,
+   "luzMax": 0.56,
+   "paraMatiz": 205,
+   "sat": 0.75,
+   "luz": 0.85
+  }
+ ],
+ "atributos": {
+  "vida": 330,
+  "ataque": 92,
+  "defesa": 20
+ },
+ "ia": {
+  "reacao": 760
+ }
+}

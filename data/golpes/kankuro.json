@@ -1,0 +1,1054 @@
+{
+ "id": "kankuro",
+ "_nota": "Frente 4 (2026-12-13): Kankurō jogável. O Karasu é a entidade `marionete` de src/combat/TecnicasKankuro.js; o golpe é do Kankurō e `karasu` diz qual tira do Karasu toca junto (inicio = quadro de contato da tira do Karasu; inicio+ativo+recuperacao = duração dela). Caixas com deMarionete saem do x do Karasu. Pontos dos fios e bocas: nota kankuro_arte_para_frente4.md.",
+ "atributos": {
+  "vida": 1000,
+  "ataque": 102,
+  "defesa": 22,
+  "velocidade": 100,
+  "chakra": 120,
+  "regenChakra": 5
+ },
+ "marionete": {
+  "dx": 60,
+  "z": 10,
+  "oscila": 3,
+  "fios": {
+   "kankuro": {
+    "controlar": [
+     [
+      23,
+      57
+     ],
+     [
+      23,
+      60
+     ],
+     [
+      24,
+      58
+     ],
+     [
+      23,
+      56
+     ],
+     [
+      22,
+      57
+     ],
+     [
+      22,
+      57
+     ],
+     [
+      23,
+      57
+     ],
+     [
+      24,
+      55
+     ]
+    ],
+    "puxar": [
+     [
+      22,
+      57
+     ],
+     [
+      31,
+      53
+     ],
+     [
+      51,
+      48
+     ],
+     [
+      49,
+      48
+     ],
+     [
+      48,
+      49
+     ],
+     [
+      40,
+      51
+     ],
+     [
+      10,
+      66
+     ],
+     [
+      5,
+      68
+     ]
+    ],
+    "parado": [
+     [
+      22,
+      57
+     ],
+     [
+      21,
+      57
+     ],
+     [
+      21,
+      55
+     ],
+     [
+      21,
+      59
+     ]
+    ],
+    "jutsu": [
+     [
+      14,
+      50
+     ],
+     [
+      14,
+      50
+     ],
+     [
+      14,
+      50
+     ],
+     [
+      14,
+      50
+     ],
+     [
+      14,
+      50
+     ],
+     [
+      14,
+      50
+     ],
+     [
+      22,
+      57
+     ]
+    ],
+    "especial": [
+     [
+      14,
+      50
+     ],
+     [
+      14,
+      50
+     ],
+     [
+      14,
+      50
+     ],
+     [
+      14,
+      50
+     ],
+     [
+      14,
+      50
+     ],
+     [
+      14,
+      50
+     ],
+     [
+      22,
+      57
+     ]
+    ],
+    "padrao": [
+     22,
+     57
+    ]
+   },
+   "karasu": {
+    "flutuar": [
+     [
+      6,
+      94
+     ],
+     [
+      6,
+      95
+     ],
+     [
+      6,
+      95
+     ],
+     [
+      6,
+      93
+     ],
+     [
+      6,
+      93
+     ],
+     [
+      6,
+      94
+     ],
+     [
+      6,
+      95
+     ],
+     [
+      6,
+      93
+     ]
+    ],
+    "andar": [
+     [
+      6,
+      94
+     ],
+     [
+      6,
+      95
+     ],
+     [
+      6,
+      95
+     ],
+     [
+      6,
+      93
+     ],
+     [
+      6,
+      93
+     ],
+     [
+      6,
+      94
+     ],
+     [
+      6,
+      95
+     ],
+     [
+      6,
+      93
+     ]
+    ],
+    "ataque1": [
+     [
+      3,
+      94
+     ],
+     [
+      -1,
+      96
+     ],
+     [
+      18,
+      92
+     ],
+     [
+      18,
+      92
+     ],
+     [
+      18,
+      92
+     ],
+     [
+      12,
+      92
+     ],
+     [
+      6,
+      93
+     ]
+    ],
+    "ataque2": [
+     [
+      5,
+      94
+     ],
+     [
+      2,
+      96
+     ],
+     [
+      0,
+      97
+     ],
+     [
+      22,
+      98
+     ],
+     [
+      10,
+      88
+     ],
+     [
+      8,
+      90
+     ],
+     [
+      6,
+      93
+     ]
+    ],
+    "ataque3": [
+     [
+      6,
+      93
+     ],
+     [
+      43,
+      84
+     ],
+     [
+      34,
+      83
+     ],
+     [
+      31,
+      85
+     ],
+     [
+      22,
+      87
+     ],
+     [
+      13,
+      91
+     ],
+     [
+      6,
+      93
+     ]
+    ],
+    "ataque4": [
+     [
+      6,
+      92
+     ],
+     [
+      8,
+      91
+     ],
+     [
+      3,
+      91
+     ],
+     [
+      8,
+      91
+     ],
+     [
+      3,
+      91
+     ],
+     [
+      8,
+      93
+     ],
+     [
+      6,
+      93
+     ]
+    ],
+    "cruzado": [
+     [
+      5,
+      94
+     ],
+     [
+      -16,
+      139
+     ],
+     [
+      -43,
+      145
+     ],
+     [
+      26,
+      146
+     ],
+     [
+      6,
+      94
+     ],
+     [
+      6,
+      93
+     ]
+    ],
+    "agulhas": [
+     [
+      8,
+      92
+     ],
+     [
+      8,
+      92
+     ],
+     [
+      4,
+      95
+     ],
+     [
+      8,
+      97
+     ],
+     [
+      4,
+      95
+     ],
+     [
+      8,
+      97
+     ],
+     [
+      6,
+      96
+     ]
+    ],
+    "laminas_sobe": [
+     [
+      12,
+      87
+     ],
+     [
+      13,
+      89
+     ],
+     [
+      18,
+      148
+     ],
+     [
+      -32,
+      146
+     ],
+     [
+      4,
+      99
+     ]
+    ],
+    "nuvem": [
+     [
+      18,
+      91
+     ],
+     [
+      16,
+      91
+     ],
+     [
+      18,
+      91
+     ],
+     [
+      18,
+      91
+     ],
+     [
+      14,
+      91
+     ],
+     [
+      18,
+      91
+     ],
+     [
+      8,
+      92
+     ]
+    ],
+    "investida": [
+     [
+      6,
+      93
+     ],
+     [
+      18,
+      94
+     ],
+     [
+      18,
+      93
+     ],
+     [
+      14,
+      93
+     ],
+     [
+      18,
+      91
+     ],
+     [
+      18,
+      94
+     ],
+     [
+      19,
+      93
+     ]
+    ],
+    "caido": [
+     [
+      10,
+      89
+     ],
+     [
+      18,
+      66
+     ],
+     [
+      3,
+      44
+     ],
+     [
+      22,
+      35
+     ],
+     [
+      32,
+      36
+     ],
+     [
+      32,
+      33
+     ],
+     [
+      32,
+      33
+     ],
+     [
+      32,
+      33
+     ]
+    ],
+    "recompor": [
+     [
+      32,
+      33
+     ],
+     [
+      32,
+      33
+     ],
+     [
+      32,
+      36
+     ],
+     [
+      22,
+      35
+     ],
+     [
+      3,
+      44
+     ],
+     [
+      18,
+      66
+     ],
+     [
+      10,
+      89
+     ],
+     [
+      6,
+      93
+     ]
+    ],
+    "padrao": [
+     6,
+     94
+    ]
+   }
+  },
+  "bocas": {
+   "agulhas": [
+    [
+     24,
+     76
+    ],
+    [
+     24,
+     76
+    ],
+    [
+     19,
+     81
+    ],
+    [
+     17,
+     83
+    ],
+    [
+     19,
+     81
+    ],
+    [
+     17,
+     83
+    ],
+    [
+     17,
+     80
+    ]
+   ],
+   "nuvem": [
+    [
+     29,
+     75
+    ],
+    [
+     29,
+     75
+    ],
+    [
+     29,
+     75
+    ],
+    [
+     29,
+     75
+    ],
+    [
+     29,
+     75
+    ],
+    [
+     29,
+     75
+    ],
+    [
+     25,
+     76
+    ]
+   ],
+   "ataque3": [
+    [
+     23,
+     77
+    ],
+    [
+     51,
+     70
+    ],
+    [
+     50,
+     69
+    ],
+    [
+     45,
+     70
+    ],
+    [
+     40,
+     72
+    ],
+    [
+     30,
+     75
+    ],
+    [
+     23,
+     77
+    ]
+   ]
+  }
+ },
+ "golpes": {
+  "ataque1": {
+   "nome": "Lâmina do antebraço",
+   "anim": "controlar",
+   "karasu": "ataque1",
+   "inicio": 7,
+   "ativo": 6,
+   "recuperacao": 15,
+   "dano": 22,
+   "empurrao": 4,
+   "fxAcerto": "corte",
+   "caixa": {
+    "x": -52,
+    "largura": 130,
+    "profundidade": 18,
+    "alturaMax": 70,
+    "deMarionete": true
+   },
+   "proximo": "ataque2",
+   "rastro": false
+  },
+  "ataque2": {
+   "nome": "Garra",
+   "anim": "controlar",
+   "karasu": "ataque2",
+   "inicio": 14,
+   "ativo": 5,
+   "recuperacao": 9,
+   "dano": 24,
+   "empurrao": 4,
+   "fxAcerto": "corte",
+   "caixa": {
+    "x": -52,
+    "largura": 128,
+    "profundidade": 18,
+    "alturaMax": 70,
+    "deMarionete": true
+   },
+   "proximo": "ataque3",
+   "rastro": false
+  },
+  "ataque3": {
+   "nome": "Mordida",
+   "anim": "controlar",
+   "karasu": "ataque3",
+   "inicio": 4,
+   "ativo": 6,
+   "recuperacao": 22,
+   "dano": 26,
+   "empurrao": 8,
+   "caixa": {
+    "x": -52,
+    "largura": 122,
+    "profundidade": 16,
+    "alturaMax": 80,
+    "deMarionete": true
+   },
+   "proximo": "ataque4",
+   "rastro": false
+  },
+  "ataque4": {
+   "nome": "Giro dos braços",
+   "anim": "controlar",
+   "karasu": "ataque4",
+   "inicio": 8,
+   "ativo": 9,
+   "recuperacao": 13,
+   "dano": 30,
+   "acertos": 2,
+   "temposAcerto": [
+    8,
+    16
+   ],
+   "parcial": {
+    "dano": 16
+   },
+   "derruba": true,
+   "empurrao": 60,
+   "fxAcerto": "corte",
+   "caixa": {
+    "x": -92,
+    "largura": 184,
+    "profundidade": 22,
+    "alturaMax": 80,
+    "deMarionete": true
+   },
+   "rastro": false
+  },
+  "corrida": {
+   "nome": "Investida correndo",
+   "anim": "correr_controlando",
+   "karasu": {
+    "anim": "investida",
+    "avanco": 120,
+    "de": 3,
+    "ate": 24
+   },
+   "inicio": 4,
+   "ativo": 20,
+   "recuperacao": 6,
+   "dano": 36,
+   "avanco": 40,
+   "derruba": true,
+   "empurrao": 60,
+   "fxAcerto": "corte",
+   "rastro": false,
+   "caixa": {
+    "x": -10,
+    "largura": 84,
+    "profundidade": 20,
+    "alturaMax": 80,
+    "deMarionete": true
+   }
+  },
+  "aereo": {
+   "nome": "Corte aéreo da marionete",
+   "anim": "pulo",
+   "karasu": "aereo",
+   "inicio": 18,
+   "ativo": 4,
+   "recuperacao": 4,
+   "dano": 34,
+   "derruba": true,
+   "empurrao": 40,
+   "fxAcerto": "corte",
+   "rastro": false,
+   "caixa": {
+    "x": -20,
+    "largura": 112,
+    "profundidade": 20,
+    "alturaMax": 100,
+    "deMarionete": true
+   }
+  },
+  "especial": {
+   "nome": "Ataque Cruzado",
+   "anim": "puxar",
+   "karasu": "cruzado",
+   "inicio": 22,
+   "ativo": 6,
+   "recuperacao": 8,
+   "tipoDano": "jutsu",
+   "custoChakra": 25,
+   "cooldown": 5,
+   "dano": 70,
+   "derruba": true,
+   "empurrao": 70,
+   "pausa": 8,
+   "fxAcerto": "corte",
+   "caixa": {
+    "x": -52,
+    "largura": 144,
+    "profundidade": 22,
+    "alturaMax": 90,
+    "deMarionete": true
+   },
+   "fxGolpe": [
+    {
+     "chave": "fx:garra_cruzada",
+     "x": 104,
+     "y": 58,
+     "escala": 1.1
+    }
+   ],
+   "rastro": false
+  },
+  "jutsu": {
+   "nome": "Agulhas da Boca",
+   "anim": "controlar",
+   "karasu": "agulhas",
+   "inicio": 13,
+   "ativo": 4,
+   "recuperacao": 13,
+   "tipoDano": "jutsu",
+   "custoChakra": 20,
+   "cooldown": 4,
+   "dano": 0,
+   "caixa": null,
+   "agulhasKarasu": {
+    "tempos": [
+     0,
+     8
+    ],
+    "velocidade": 320,
+    "alcance": 300,
+    "dano": 22,
+    "veneno": 4,
+    "maxVeneno": 2
+   },
+   "rastro": false
+  },
+  "sequencia": {
+   "nome": "Combo das Lâminas",
+   "anim": "controlar",
+   "karasu": "combo_laminas",
+   "inicio": 5,
+   "ativo": 18,
+   "recuperacao": 3,
+   "tipoDano": "jutsu",
+   "custoChakra": 10,
+   "dano": 30,
+   "acertos": 4,
+   "temposAcerto": [
+    5,
+    13,
+    18,
+    22
+   ],
+   "parcial": {
+    "dano": 16
+   },
+   "derruba": true,
+   "empurrao": 70,
+   "fxAcerto": "corte",
+   "caixa": {
+    "x": -52,
+    "largura": 150,
+    "profundidade": 20,
+    "alturaMax": 80,
+    "deMarionete": true
+   },
+   "rastro": false
+  },
+  "sequencia_cima": {
+   "nome": "Lâminas Ascendentes",
+   "anim": "puxar",
+   "karasu": "laminas_sobe",
+   "inicio": 8,
+   "ativo": 5,
+   "recuperacao": 13,
+   "tipoDano": "jutsu",
+   "custoChakra": 20,
+   "dano": 50,
+   "derruba": true,
+   "lanca": 380,
+   "fxAcerto": "corte",
+   "caixa": {
+    "x": -52,
+    "largura": 132,
+    "profundidade": 18,
+    "alturaMax": 100,
+    "deMarionete": true
+   },
+   "rastro": false
+  },
+  "sequencia_baixo": {
+   "nome": "Nuvem Venenosa",
+   "anim": "controlar",
+   "karasu": "nuvem",
+   "inicio": 10,
+   "ativo": 4,
+   "recuperacao": 39,
+   "tipoDano": "jutsu",
+   "custoChakra": 25,
+   "cooldown": 8,
+   "dano": 0,
+   "caixa": null,
+   "nuvemVeneno": {
+    "dx": 64,
+    "duracao": 240,
+    "rx": 72,
+    "ry": 24,
+    "intervalo": 30,
+    "veneno": 2,
+    "maxVeneno": 3,
+    "cadaVeneno": 2
+   },
+   "rastro": false
+  },
+  "sequencia_pulo": {
+   "nome": "Investida da Marionete",
+   "anim": "puxar",
+   "karasu": {
+    "anim": "investida",
+    "avanco": 170,
+    "de": 3,
+    "ate": 24
+   },
+   "inicio": 4,
+   "ativo": 20,
+   "recuperacao": 6,
+   "tipoDano": "jutsu",
+   "custoChakra": 20,
+   "cooldown": 5,
+   "dano": 55,
+   "derruba": true,
+   "empurrao": 80,
+   "fxAcerto": "corte",
+   "caixa": {
+    "x": -10,
+    "largura": 84,
+    "profundidade": 20,
+    "alturaMax": 80,
+    "deMarionete": true
+   },
+   "rastro": false
+  },
+  "sequencia_cima_pulo": {
+   "nome": "Captura Kuroari",
+   "anim": "jutsu",
+   "inicio": 25,
+   "ativo": 4,
+   "recuperacao": 18,
+   "tipoDano": "jutsu",
+   "custoChakra": 30,
+   "cooldown": 10,
+   "dano": 0,
+   "caixa": null,
+   "kuroari": {
+    "alcance": 230,
+    "prende": 180,
+    "dano": 30
+   }
+  },
+  "sequencia_baixo_pulo": {
+   "nome": "Desmembramento do Karasu",
+   "anim": "puxar",
+   "karasu": "desmembrar",
+   "inicio": 19,
+   "ativo": 17,
+   "recuperacao": 33,
+   "tipoDano": "jutsu",
+   "custoChakra": 30,
+   "cooldown": 6,
+   "dano": 44,
+   "acertos": 2,
+   "temposAcerto": [
+    19,
+    35
+   ],
+   "parcial": {
+    "dano": 30
+   },
+   "derruba": true,
+   "empurrao": 70,
+   "fxAcerto": "corte",
+   "caixa": {
+    "x": 40,
+    "largura": 130,
+    "profundidade": 26,
+    "alturaMax": 100,
+    "deMarionete": true
+   },
+   "rastro": false
+  }
+ },
+ "secretos": {
+  "kiki_ippatsu": {
+   "nome": "Kurohigi: Kiki Ippatsu",
+   "passos": [
+    "baixo",
+    "frente",
+    "jutsu"
+   ],
+   "comando": "{defesa}+{chakra}, {baixo}, {frente}, {jutsu}",
+   "secreto": true,
+   "tipo": "golpe",
+   "custoChakra": 60,
+   "cooldown": 90,
+   "golpe": "kiki",
+   "escurece": {
+    "alpha": 0.72,
+    "cor": "#0d0812"
+   },
+   "golpes": {
+    "kiki": {
+     "nome": "Kurohigi: Kiki Ippatsu",
+     "anim": "especial",
+     "inicio": 25,
+     "ativo": 4,
+     "recuperacao": 190,
+     "tipoDano": "jutsu",
+     "dano": 0,
+     "caixa": null,
+     "superarmadura": true,
+     "kikiIppatsu": {
+      "alcance": 320,
+      "dano": 200,
+      "veneno": 5,
+      "stacks": 2,
+      "area": {
+       "rx": 95,
+       "ry": 30,
+       "dano": 70
+      },
+      "maxVeneno": 3
+     }
+    }
+   }
+  }
+ }
+}

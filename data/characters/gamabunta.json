@@ -1,0 +1,134 @@
+{
+  "id": "gamabunta",
+  "nome": "Gamabunta",
+  "nomeCurto": "Gamabunta",
+  "herda": "inimigo_comum",
+  "cor": "#8a3a22",
+  "descricao": "Sapo-chefe gigante do secreto Kuchiyose: Gamabunta do Naruto (cachimbo, colete escuro, faca dosu). Não luta sozinho: só a arte é usada pela invocação autônoma (src/combat/Invocacao.js). Quadro 416x256 (2026-12-12: arte refeita no ChatGPT num desenho só; tiras parado, chegada, corte, preparo, pulo, pouso), corpo ~170 px; no jogo deve aparecer com ~2x a altura do Gamakichi (sapo do jutsu).",
+  "invocacao": true,
+  "desenho": {
+    "origemX": 0.5,
+    "origemY": 0.9727
+  },
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/gamabunta/parado.png",
+      "larguraQuadro": 416,
+      "alturaQuadro": 256
+    },
+    "chegada": {
+      "imagem": "assets/characters/gamabunta/chegada.png",
+      "larguraQuadro": 416,
+      "alturaQuadro": 256
+    },
+    "corte": {
+      "imagem": "assets/characters/gamabunta/corte.png",
+      "larguraQuadro": 416,
+      "alturaQuadro": 256
+    },
+    "preparo": {
+      "imagem": "assets/characters/gamabunta/preparo.png",
+      "larguraQuadro": 416,
+      "alturaQuadro": 256
+    },
+    "pulo": {
+      "imagem": "assets/characters/gamabunta/pulo.png",
+      "larguraQuadro": 416,
+      "alturaQuadro": 256
+    },
+    "pouso": {
+      "imagem": "assets/characters/gamabunta/pouso.png",
+      "larguraQuadro": 416,
+      "alturaQuadro": 256
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "fps": 4,
+      "repetir": true
+    },
+    "chegada": {
+      "folha": "chegada",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 8,
+      "repetir": false,
+      "segurar": {
+        "2": 300
+      }
+    },
+    "corte": {
+      "folha": "corte",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 67,
+        "1": 100,
+        "2": 67,
+        "3": 200,
+        "4": 50,
+        "5": 250,
+        "6": 100,
+        "7": 67
+      }
+    },
+    "preparo": {
+      "folha": "preparo",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 10,
+      "repetir": false,
+      "segurar": {
+        "1": 120
+      }
+    },
+    "pulo": {
+      "folha": "pulo",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 4,
+      "repetir": false,
+      "segurar": {
+        "1": 400
+      }
+    },
+    "pouso": {
+      "folha": "pouso",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 10,
+      "repetir": false,
+      "segurar": {
+        "0": 150
+      }
+    }
+  }
+}

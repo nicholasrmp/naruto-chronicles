@@ -1,0 +1,15 @@
+{
+ "parado": "postura leve: mão direita erguida com três senbon entre os dedos, mão esquerda em selo, máscara no rosto (laço)",
+ "andar": "anda para a direita mantendo a guarda (laço)",
+ "defesa": "bloqueio (pose segurada enquanto defende)",
+ "dano": "leva um golpe: recua, cambaleia e começa a se recompor",
+ "caido": "é derrubado: voa para trás e cai de costas, cabeça à esquerda (a altura do voo vem do jogo; cada quadro fica apoiado na base)",
+ "ko": "nocauteado: deitado de costas, parado",
+ "levantando": "levanta do chão e volta à guarda",
+ "pulo": "no ar: sobe esticado, encolhe os joelhos no alto e estica as pernas para pousar (a altura vem do jogo)",
+ "pouso": "toca o chão agachado (1 quadro) antes de voltar à guarda",
+ "ataque1": "estocada de senbon: arma ao lado da cabeça e estoca à frente na altura do ombro com a mão da frente, segura, recolhe e volta; a outra mão segue com agulhas erguidas, como na guarda",
+ "ataque2": "golpe de palma: recolhe a mão esquerda e estende a palma à frente na altura do peito, segura, volta",
+ "ataque3": "chute alto: joelho sobe, perna estica à frente na altura da cabeça, segura, recolhe (derruba)",
+ "jutsu": "arremesso de senbon: arma o braço atrás da cabeça e lança à frente, terminando com a mão aberta e vazia (as agulhas são projéteis do jogo)"
+}

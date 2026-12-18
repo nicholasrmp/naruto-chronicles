@@ -1,0 +1,412 @@
+{
+ "_quadro": {
+  "largura": 160,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 96,
+  "peBruto": 152,
+  "semAmarelo": false,
+  "semVermelho": false
+ },
+ "verde_c1": {
+  "quadros": [
+   [
+    "cfcv1",
+    1
+   ],
+   [
+    "cfcv1",
+    2
+   ],
+   [
+    "cfcv1",
+    3
+   ],
+   [
+    "cfcv1",
+    4
+   ],
+   [
+    "cfcv1",
+    5
+   ],
+   [
+    "cfcv1",
+    6
+   ],
+   [
+    "cfcv1",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "4": 70
+  }
+ },
+ "verde_c2": {
+  "quadros": [
+   [
+    "cfcv2",
+    1
+   ],
+   [
+    "cfcv2",
+    2
+   ],
+   [
+    "cfcv2",
+    3
+   ],
+   [
+    "cfcv2",
+    4
+   ],
+   [
+    "cfcv2",
+    5
+   ],
+   [
+    "cfcv2",
+    6
+   ],
+   [
+    "cfcv2",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "4": 70
+  }
+ },
+ "verde_c3": {
+  "quadros": [
+   [
+    "cfcv3",
+    1
+   ],
+   [
+    "cfcv3",
+    3
+   ],
+   [
+    "cfcv3",
+    4
+   ],
+   [
+    "cfcv3",
+    5
+   ],
+   [
+    "cfcv3",
+    6
+   ],
+   [
+    "cfcv3",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "2": 70
+  }
+ },
+ "verde_c4": {
+  "quadros": [
+   [
+    "cfcv4",
+    1
+   ],
+   [
+    "cfcv4",
+    2
+   ],
+   [
+    "cfcv4",
+    3
+   ],
+   [
+    "cfcv4",
+    4
+   ],
+   [
+    "cfcv4",
+    6
+   ],
+   [
+    "cfcv4",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "3": 70
+  }
+ },
+ "verde_c5": {
+  "quadros": [
+   [
+    "cfcv5",
+    1
+   ],
+   [
+    "cfcv5",
+    2
+   ],
+   [
+    "cfcv5",
+    3
+   ],
+   [
+    "cfcv5",
+    5
+   ],
+   [
+    "cfcv5",
+    6
+   ],
+   [
+    "cfcv5",
+    7
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "3": 120
+  },
+  "altura": 160
+ },
+ "amarela_c1": {
+  "quadros": [
+   [
+    "cfca1",
+    1
+   ],
+   [
+    "cfca1",
+    2
+   ],
+   [
+    "cfca1",
+    3
+   ],
+   [
+    "cfca1",
+    4
+   ],
+   [
+    "cfca1",
+    5
+   ],
+   [
+    "cfca1",
+    6
+   ],
+   [
+    "cfca1",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "5": 60
+  }
+ },
+ "amarela_c2": {
+  "quadros": [
+   [
+    "cfca2",
+    1
+   ],
+   [
+    "cfca2",
+    2
+   ],
+   [
+    "cfca2",
+    3
+   ],
+   [
+    "cfca2",
+    4
+   ],
+   [
+    "cfca2",
+    5
+   ],
+   [
+    "cfca2",
+    6
+   ],
+   [
+    "cfca2",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "4": 70
+  }
+ },
+ "amarela_c3": {
+  "quadros": [
+   [
+    "cfca3",
+    1
+   ],
+   [
+    "cfca3",
+    2
+   ],
+   [
+    "cfca3",
+    5
+   ],
+   [
+    "cfca3",
+    6
+   ],
+   [
+    "cfca3",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "2": 80
+  },
+  "altura": 160
+ },
+ "amarela_c5": {
+  "quadros": [
+   [
+    "cfca5",
+    1
+   ],
+   [
+    "cfca5",
+    2
+   ],
+   [
+    "cfca5",
+    3
+   ],
+   [
+    "cfca5",
+    4
+   ],
+   [
+    "cfca5L",
+    5
+   ],
+   [
+    "cfca5L",
+    6
+   ],
+   [
+    "cfca5",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "4": 80
+  },
+  "altura": 160
+ },
+ "amarela_c6": {
+  "quadros": [
+   [
+    "cfca6",
+    1
+   ],
+   [
+    "cfca6",
+    2
+   ],
+   [
+    "cfca6",
+    3
+   ],
+   [
+    "cfca6",
+    4
+   ],
+   [
+    "cfca6",
+    5
+   ],
+   [
+    "cfca6",
+    6
+   ],
+   [
+    "cfca6",
+    7
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "4": 150
+  }
+ },
+ "amarela_c4": {
+  "quadros": [
+   [
+    "cfca7",
+    1
+   ],
+   [
+    "cfca7",
+    2
+   ],
+   [
+    "cfca7",
+    3
+   ],
+   [
+    "cfca7",
+    4
+   ],
+   [
+    "cfca7",
+    5
+   ],
+   [
+    "cfca7",
+    6
+   ],
+   [
+    "cfca7",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "4": 70
+  }
+ }
+}

@@ -1,0 +1,318 @@
+{
+ "id": "shino",
+ "_nota": "Frente 4 (2026-12-13): Shino jogável. inicio = início do quadro de contato da tira (nota shino_arte_para_frente4.md); inicio+ativo+recuperacao = duração da tira (segurar incluído). As técnicas de insetos são entidades de src/combat/TecnicasShino.js (disparam no tique inicio); sem as folhas fx:* elas se desenham em código.",
+ "atributos": {
+  "vida": 1000,
+  "ataque": 104,
+  "defesa": 24,
+  "velocidade": 100,
+  "chakra": 120,
+  "regenChakra": 5
+ },
+ "golpes": {
+  "ataque1": {
+   "nome": "Soco seco",
+   "anim": "ataque1",
+   "inicio": 6,
+   "ativo": 5,
+   "recuperacao": 11,
+   "dano": 20,
+   "empurrao": 3,
+   "caixa": {
+    "x": 8,
+    "largura": 36
+   },
+   "proximo": "ataque2"
+  },
+  "ataque2": {
+   "nome": "Cotovelada",
+   "anim": "ataque2",
+   "inicio": 10,
+   "ativo": 5,
+   "recuperacao": 12,
+   "dano": 24,
+   "empurrao": 4,
+   "caixa": {
+    "x": 8,
+    "largura": 42
+   },
+   "proximo": "ataque3"
+  },
+  "ataque3": {
+   "nome": "Enxame da manga",
+   "anim": "ataque3",
+   "inicio": 8,
+   "ativo": 6,
+   "recuperacao": 16,
+   "dano": 30,
+   "empurrao": 40,
+   "drenaChakra": 4,
+   "tipoDano": "jutsu",
+   "caixa": {
+    "x": 6,
+    "largura": 60,
+    "alturaMax": 90
+   },
+   "fxGolpe": [
+    {
+     "chave": "fx:enxame",
+     "x": 44,
+     "y": 54,
+     "escala": 0.6
+    }
+   ]
+  },
+  "corrida": {
+   "nome": "Investida Aburame",
+   "anim": "corrida_ataque",
+   "inicio": 15,
+   "ativo": 5,
+   "recuperacao": 8,
+   "dano": 40,
+   "avanco": 20,
+   "derruba": true,
+   "caixa": {
+    "x": 6,
+    "largura": 46
+   }
+  },
+  "aereo": {
+   "nome": "Golpe aéreo",
+   "anim": "aereo",
+   "inicio": 4,
+   "ativo": 8,
+   "recuperacao": 5,
+   "dano": 32,
+   "derruba": true,
+   "caixa": {
+    "x": 4,
+    "largura": 46,
+    "alturaMax": 80
+   }
+  },
+  "jutsu": {
+   "nome": "Enxame Kikaichū",
+   "anim": "enxame",
+   "inicio": 13,
+   "ativo": 4,
+   "recuperacao": 26,
+   "custoChakra": 20,
+   "cooldown": 4,
+   "tipoDano": "jutsu",
+   "dano": 0,
+   "caixa": null,
+   "enxameShino": {
+    "mao": [
+     38,
+     59
+    ],
+    "prende": 150,
+    "intervalo": 20,
+    "danoTique": 4,
+    "drenaTique": 5,
+    "dano": 8
+   }
+  },
+  "especial": {
+   "nome": "Explosão de Insetos",
+   "anim": "explosao_insetos",
+   "inicio": 17,
+   "ativo": 18,
+   "recuperacao": 17,
+   "custoChakra": 25,
+   "cooldown": 5,
+   "tipoDano": "jutsu",
+   "dano": 0,
+   "caixa": null,
+   "invencivelAte": 20,
+   "explosaoInsetos": {
+    "rx": 72,
+    "ry": 26,
+    "tempos": [
+     0,
+     6,
+     12
+    ],
+    "dano": 16,
+    "danoFinal": 30,
+    "empurrao": 60,
+    "drena": 4
+   }
+  },
+  "sequencia": {
+   "nome": "Combo Aburame",
+   "anim": "combo_aburame",
+   "inicio": 4,
+   "ativo": 53,
+   "recuperacao": 8,
+   "custoChakra": 10,
+   "cooldown": 3,
+   "dano": 20,
+   "acertos": 4,
+   "temposAcerto": [4, 19, 34, 51],
+   "parcial": {
+    "dano": 14
+   },
+   "derruba": true,
+   "empurrao": 50,
+   "caixa": {
+    "x": 6,
+    "largura": 60,
+    "alturaMax": 90
+   }
+  },
+  "sequencia_cima": {
+   "nome": "Coluna de Insetos",
+   "anim": "coluna",
+   "inicio": 9,
+   "ativo": 4,
+   "recuperacao": 37,
+   "custoChakra": 20,
+   "cooldown": 4,
+   "tipoDano": "jutsu",
+   "dano": 0,
+   "caixa": null,
+   "colunaInsetos": {
+    "alcance": 240,
+    "atraso": 10,
+    "dano": 50,
+    "lanca": 380,
+    "drena": 10
+   }
+  },
+  "sequencia_baixo": {
+   "nome": "Armadilha de Insetos",
+   "anim": "armadilha",
+   "inicio": 13,
+   "ativo": 4,
+   "recuperacao": 33,
+   "custoChakra": 25,
+   "cooldown": 8,
+   "tipoDano": "jutsu",
+   "dano": 0,
+   "caixa": null,
+   "armadilhaInsetos": {
+    "dx": 60,
+    "duracao": 600,
+    "rx": 54,
+    "ry": 18,
+    "intervalo": 30,
+    "danoTique": 4,
+    "drena": 3,
+    "lentidao": 0.5
+   }
+  },
+  "sequencia_pulo": {
+   "nome": "Mushi Bunshin",
+   "anim": "mushi_bunshin",
+   "inicio": 21,
+   "ativo": 4,
+   "recuperacao": 15,
+   "custoChakra": 25,
+   "cooldown": 8,
+   "tipoDano": "jutsu",
+   "dano": 0,
+   "caixa": null,
+   "mushiBunshin": {
+    "dx": 46,
+    "duracao": 480,
+    "enxame": {
+     "prende": 180,
+     "dano": 14
+    }
+   }
+  },
+  "sequencia_cima_pulo": {
+   "nome": "Nuvem de Insetos",
+   "anim": "nuvem",
+   "inicio": 9,
+   "ativo": 4,
+   "recuperacao": 31,
+   "custoChakra": 25,
+   "cooldown": 6,
+   "tipoDano": "jutsu",
+   "dano": 0,
+   "caixa": null,
+   "nuvemInsetos": {
+    "velocidade": 70,
+    "duracao": 300,
+    "rx": 52,
+    "ry": 18,
+    "intervalo": 24,
+    "dano": 7,
+    "drena": 4,
+    "mao": [
+     39,
+     52
+    ]
+   }
+  },
+  "sequencia_baixo_pulo": {
+   "nome": "Mushi Dama",
+   "anim": "mushi_dama",
+   "inicio": 17,
+   "ativo": 4,
+   "recuperacao": 30,
+   "custoChakra": 30,
+   "cooldown": 6,
+   "tipoDano": "jutsu",
+   "dano": 0,
+   "caixa": null,
+   "mushiDama": {
+    "velocidade": 160,
+    "alcance": 220,
+    "acertos": 8,
+    "intervalo": 8,
+    "dano": 7,
+    "danoFinal": 40,
+    "lanca": 360,
+    "mao": [
+     22,
+     54
+    ]
+   }
+  }
+ },
+ "secretos": {
+  "infestacao_total": {
+   "nome": "Infestação Total",
+   "passos": [
+    "tras",
+    "baixo",
+    "jutsu"
+   ],
+   "comando": "{defesa}+{chakra}, {tras}, {baixo}, {jutsu}",
+   "secreto": true,
+   "tipo": "golpe",
+   "custoChakra": 60,
+   "cooldown": 90,
+   "golpe": "infestacao",
+   "escurece": {
+    "alpha": 0.5,
+    "cor": "#0b0d08"
+   },
+   "golpes": {
+    "infestacao": {
+     "nome": "Infestação Total",
+     "anim": "infestacao",
+     "inicio": 42,
+     "ativo": 4,
+     "recuperacao": 52,
+     "tipoDano": "jutsu",
+     "dano": 0,
+     "caixa": null,
+     "superarmadura": true,
+     "infestacao": {
+      "duracao": 480,
+      "intervalo": 45,
+      "alcance": 420,
+      "tornado": 100,
+      "rx": 90,
+      "dano": 30,
+      "retorno": 2
+     }
+    }
+   }
+  }
+ }
+}

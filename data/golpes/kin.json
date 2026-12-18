@@ -1,0 +1,592 @@
+{
+  "id": "kin",
+  "atributos": {
+    "vida": 850,
+    "ataque": 92,
+    "defesa": 18,
+    "velocidade": 112,
+    "chakra": 120,
+    "regenChakra": 4
+  },
+  "golpes": {
+    "ataque1": {
+      "nome": "Senbon Rápido",
+      "anim": "ataque1",
+      "velAnim": 2,
+      "inicio": 4,
+      "ativo": 3,
+      "recuperacao": 6,
+      "dano": 14,
+      "empurrao": 2,
+      "pausa": 2,
+      "caixa": {
+        "x": 8,
+        "largura": 50
+      },
+      "proximo": "ataque2"
+    },
+    "ataque2": {
+      "nome": "Agulhada Dupla",
+      "anim": "ataque2",
+      "velAnim": 2,
+      "inicio": 6,
+      "ativo": 5,
+      "recuperacao": 7,
+      "dano": 10,
+      "acertos": 2,
+      "intervaloAcerto": 3,
+      "parcial": [
+        {
+          "dano": 8
+        }
+      ],
+      "empurrao": 3,
+      "pausa": 2,
+      "caixa": {
+        "x": 8,
+        "largura": 50
+      },
+      "proximo": "ataque3"
+    },
+    "ataque3": {
+      "nome": "Senbon do Sino",
+      "anim": "ataque3",
+      "velAnim": 1.5,
+      "inicio": 5,
+      "ativo": 4,
+      "recuperacao": 10,
+      "dano": 18,
+      "empurrao": 6,
+      "derruba": false,
+      "pausa": 4,
+      "status": [
+        {
+          "tipo": "desorientacao",
+          "duracao": 1
+        }
+      ],
+      "caixa": {
+        "x": 8,
+        "largura": 50
+      }
+    },
+    "especial": {
+      "cooldown": 5,
+      "nome": "Ilusão dos Sinos",
+      "anim": "ilusao_sinos",
+      "maior": true,
+      "inicio": 12,
+      "ativo": 8,
+      "recuperacao": 20,
+      "dano": 20,
+      "custoChakra": 50,
+      "derruba": false,
+      "empurrao": 4,
+      "pausa": 4,
+      "tremor": 0.004,
+      "ganhoChakra": 0,
+      "status": [
+        {
+          "tipo": "desorientacao",
+          "duracao": 3
+        }
+      ],
+      "anel": {
+        "raio": 90,
+        "quadros": 24,
+        "ondas": 2,
+        "invisivel": true
+      },
+      "imagens": {
+        "quantidade": 2,
+        "quadros": 50,
+        "distancia": 40,
+        "alfa": 0.45,
+        "quadro": 0
+      },
+      "caixa": {
+        "x": -45,
+        "largura": 140,
+        "profundidade": 40,
+        "alturaMax": 90
+      }
+    },
+    "jutsu": {
+      "cooldown": 4,
+      "nome": "Senbons em Leque",
+      "anim": "senbons_leque",
+      "inicio": 4,
+      "ativo": 4,
+      "recuperacao": 22,
+      "dano": 18,
+      "custoChakra": 20,
+      "derruba": false,
+      "caixa": null,
+      "empurrao": 2,
+      "pausa": 3,
+      "tremor": 0.002,
+      "ganhoChakra": 0,
+      "projetil": {
+        "forma": "senbon",
+        "velocidade": 640,
+        "alcance": 160,
+        "raio": 3,
+        "altura": 30,
+        "profundidade": 7,
+        "alturaMax": 50,
+        "saidaX": 18,
+        "quantidade": 3,
+        "espalhamento": 14,
+        "eventoProprio": true,
+        "invisivel": true
+      }
+    },
+    "sequencia": {
+      "cooldown": 3,
+      "nome": "Dança das Agulhas",
+      "anim": "danca_agulhas",
+      "inicio": 3,
+      "ativo": 42,
+      "recuperacao": 8,
+      "dano": 34,
+      "custoChakra": 6,
+      "acertos": 5,
+      "intervaloAcerto": 7,
+      "derruba": true,
+      "lanca": 340,
+      "empurrao": 40,
+      "empurraoParcial": 0,
+      "avanco": 28,
+      "investida": {
+        "recuperacaoErro": 12,
+        "desliza": 0
+      },
+      "pausa": 4,
+      "tremor": 0.008,
+      "ganhoChakra": 1,
+      "parcial": [
+        {
+          "dano": 12
+        },
+        {
+          "dano": 12
+        },
+        {
+          "dano": 14
+        },
+        {
+          "dano": 14
+        }
+      ],
+      "caixa": {
+        "x": -70,
+        "largura": 175,
+        "profundidade": 22,
+        "alturaMax": 70
+      },
+      "temposAcerto": [
+        3,
+        8,
+        15,
+        33,
+        42
+      ]
+    },
+    "sequencia_cima": {
+      "cooldown": 3,
+      "nome": "Chuva de Senbons",
+      "anim": "chuva_senbons",
+      "inicio": 17,
+      "ativo": 4,
+      "recuperacao": 30,
+      "dano": 16,
+      "custoChakra": 20,
+      "derruba": false,
+      "caixa": null,
+      "empurrao": 3,
+      "pausa": 3,
+      "tremor": 0.003,
+      "ganhoChakra": 0,
+      "salto": {
+        "vz": 450,
+        "vx": 0,
+        "vxFrente": 30
+      },
+      "projetil": {
+        "forma": "senbon",
+        "velocidade": 600,
+        "alcance": 190,
+        "raio": 3,
+        "altura": 20,
+        "profundidade": 12,
+        "alturaMax": 60,
+        "saidaX": 18,
+        "quantidade": 5,
+        "espalhamento": 10,
+        "vz": -340,
+        "eventoProprio": true,
+        "invisivel": true
+      }
+    },
+    "sequencia_baixo": {
+      "cooldown": 6,
+      "nome": "Armadilha de Fios",
+      "anim": "armadilha_fios",
+      "inicio": 34,
+      "ativo": 2,
+      "recuperacao": 4,
+      "dano": 0,
+      "custoChakra": 20,
+      "ganhoChakra": 0,
+      "pausa": 0,
+      "armadilha": {
+        "forma": "fio",
+        "gatilho": 26,
+        "duracao": 12,
+        "max": 3,
+        "frente": 60,
+        "acerto": {
+          "dano": 40,
+          "derruba": true,
+          "empurrao": 14
+        }
+      }
+    },
+    "sequencia_pulo": {
+      "cooldown": 3,
+      "nome": "Deslocamento Silencioso",
+      "anim": "deslocamento_silencioso",
+      "inicio": 2,
+      "ativo": 26,
+      "recuperacao": 2,
+      "dano": 0,
+      "custoChakra": 20,
+      "ganhoChakra": 0,
+      "pausa": 0,
+      "avanco": 110,
+      "avancoDir": -1,
+      "avancoExato": true,
+      "invencivelAte": 14,
+      "imagens": {
+        "quantidade": 1,
+        "quadros": 40,
+        "distancia": 0,
+        "alfa": 0.45
+      },
+      "encadeia": "ds_senbons"
+    },
+    "ds_senbons": {
+      "nome": "Senbons do Deslocamento",
+      "anim": "ds_senbons",
+      "inicio": 17,
+      "ativo": 2,
+      "recuperacao": 5,
+      "dano": 20,
+      "derruba": false,
+      "caixa": null,
+      "empurrao": 2,
+      "pausa": 3,
+      "tremor": 0.002,
+      "ganhoChakra": 0,
+      "projetil": {
+        "forma": "senbon",
+        "velocidade": 900,
+        "alcance": 150,
+        "raio": 3,
+        "altura": 30,
+        "profundidade": 7,
+        "alturaMax": 50,
+        "saidaX": 18,
+        "quantidade": 2,
+        "espalhamento": 8,
+        "eventoProprio": true,
+        "invisivel": true
+      }
+    },
+    "sequencia_cima_pulo": {
+      "cooldown": 7,
+      "nome": "Senbons Sonoros",
+      "anim": "senbons_sonoros",
+      "maior": true,
+      "inicio": 28,
+      "ativo": 4,
+      "recuperacao": 20,
+      "dano": 0,
+      "custoChakra": 30,
+      "ganhoChakra": 0,
+      "pausa": 0,
+      "sinos": {
+        "pontos": [
+          60,
+          120,
+          180
+        ],
+        "duracao": 5,
+        "intervalo": 60,
+        "raio": 45,
+        "dano": 6,
+        "atordoamento": 16,
+        "atrasos": [
+          2,
+          6,
+          10
+        ]
+      }
+    },
+    "sequencia_baixo_pulo": {
+      "cooldown": 7,
+      "nome": "Prisão Sonora",
+      "anim": "prisao_sonora",
+      "maior": true,
+      "inicio": 9,
+      "ativo": 6,
+      "recuperacao": 19,
+      "dano": 25,
+      "custoChakra": 45,
+      "derruba": false,
+      "empurrao": 4,
+      "pausa": 4,
+      "tremor": 0.004,
+      "ganhoChakra": 0,
+      "status": [
+        {
+          "tipo": "desorientacao",
+          "duracao": 3
+        }
+      ],
+      "prisao": {
+        "alcance": 105,
+        "max": 3,
+        "raio": 40,
+        "segundaEm": 22,
+        "segundo": {
+          "dano": 45,
+          "derruba": true,
+          "lanca": 260,
+          "empurrao": 20,
+          "pausa": 6,
+          "tremor": 0.01
+        }
+      }
+    }
+  },
+  "ia": {
+    "_nota": "Lote 23 (docs/SPEC_equipe_som.md §1): repertório como INIMIGO (o jogável ignora `ia`). Kin flanqueia (lado oposto ao do aliado colado no alvo) e arma fios. Valores provisórios.",
+    "reacao": 360,
+    "distancia": 36,
+    "chanceDefesa": 0.1,
+    "chanceKawarimi": 0.2,
+    "chanceJutsu": 0,
+    "custoChakra": 0.5,
+    "flanco": true,
+    "repertorio": [
+      {
+        "golpe": "sequencia_pulo",
+        "dist": [
+          0,
+          45
+        ],
+        "alinhado": 18,
+        "chance": 0.8,
+        "recarga": 4,
+        "recuar": true,
+        "reposiciona": 0
+      },
+      {
+        "golpe": "sequencia_baixo",
+        "dist": [
+          60,
+          180
+        ],
+        "alinhado": 14,
+        "chance": 0.6,
+        "recarga": 6,
+        "condicao": "armadilhas<2",
+        "recuaApos": 30,
+        "reposiciona": 0
+      },
+      {
+        "golpe": "jutsu",
+        "dist": [
+          80,
+          170
+        ],
+        "alinhado": 12,
+        "chance": 0.7,
+        "recarga": 4
+      },
+      {
+        "golpe": "sequencia_cima",
+        "dist": [
+          70,
+          190
+        ],
+        "alinhado": 14,
+        "chance": 0.6,
+        "recarga": 5,
+        "reposiciona": 0
+      },
+      {
+        "golpe": "sequencia_cima_pulo",
+        "dist": [
+          60,
+          180
+        ],
+        "alinhado": 14,
+        "chance": 0.5,
+        "recarga": 7,
+        "reposiciona": 0
+      },
+      {
+        "golpe": "sequencia_baixo_pulo",
+        "dist": [
+          40,
+          105
+        ],
+        "alinhado": 14,
+        "chance": 0.5,
+        "recarga": 6,
+        "condicao": "alvoLivre",
+        "reposiciona": 0
+      },
+      {
+        "golpe": "especial",
+        "dist": [
+          0,
+          95
+        ],
+        "chance": 0.5,
+        "recarga": 6
+      },
+      {
+        "golpe": "sequencia",
+        "dist": [
+          0,
+          60
+        ],
+        "chance": 0.8,
+        "recarga": 3
+      }
+    ]
+  },
+  "comoChefe": {
+    "_nota": "Lote 23: mesclado por cima do jogável só quando opts.chefe (Equipe do Som). Vida 550 (design); os ataques de área ganham aviso no chão.",
+    "atributos": {
+      "vida": 550,
+      "chakra": 150,
+      "regenChakra": 10
+    },
+    "ia": {
+      "cerebro": "equipe",
+      "equipe": "som"
+    },
+    "golpes": {
+      "especial": {
+        "inicio": 30,
+        "aviso": {
+          "quadros": 24
+        },
+        "animAtraso": 18
+      },
+      "sequencia_baixo_pulo": {
+        "inicio": 28,
+        "aviso": {
+          "quadros": 22,
+          "caixa": {
+            "x": 0,
+            "largura": 105,
+            "profundidade": 40
+          }
+        },
+        "animAtraso": 19
+      },
+      "sequencia_cima_pulo": {
+        "aviso": {
+          "quadros": 28,
+          "caixa": {
+            "x": 40,
+            "largura": 160,
+            "profundidade": 40
+          }
+        }
+      }
+    }
+  },
+  "secretos": {
+    "sinfonia_ilusao": {
+      "nome": "Sinfonia da Ilusão",
+      "passos": [
+        "tras",
+        "cima",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {tras}, {cima}, {jutsu}",
+      "secreto": true,
+      "provisorio": true,
+      "tipo": "estado",
+      "duracao": 8,
+      "custoChakra": 40,
+      "cooldown": 90,
+      "imagens": {
+        "quantidade": 3,
+        "distancia": 50,
+        "alfa": 0.5,
+        "disparo": {
+          "intervalo": 45,
+          "golpe": "si_senbon"
+        },
+        "final": "si_pulso"
+      },
+      "golpes": {
+        "si_senbon": {
+          "nome": "Senbon da Ilusão",
+          "anim": "si_invocar",
+          "provisorio": true,
+          "dano": 10,
+          "empurrao": 2,
+          "pausa": 2,
+          "ganhoChakra": 0,
+          "projetil": {
+            "forma": "senbon",
+            "velocidade": 420,
+            "alcance": 300,
+            "raio": 3,
+            "altura": 30,
+            "profundidade": 10,
+            "alturaMax": 50,
+            "saidaX": 18
+          }
+        },
+        "si_pulso": {
+          "nome": "Pulso da Sinfonia",
+          "anim": "si_pulso",
+          "provisorio": true,
+          "dano": 40,
+          "derruba": true,
+          "lanca": 220,
+          "empurrao": 40,
+          "pausa": 6,
+          "tremor": 0.01,
+          "ganhoChakra": 0,
+          "status": [
+            {
+              "tipo": "desorientacao",
+              "duracao": 2
+            }
+          ],
+          "anel": {
+            "raio": 75,
+            "quadros": 22,
+            "chao": true
+          },
+          "caixa": {
+            "x": -70,
+            "largura": 140,
+            "profundidade": 40,
+            "alturaMax": 90
+          }
+        }
+      }
+    }
+  }
+}

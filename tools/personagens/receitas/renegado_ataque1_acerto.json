@@ -1,0 +1,39 @@
+{
+ "base": "assets/characters/ninja_renegado/_referencia/quadros/parado_0.png",
+ "saida": "assets/characters/ninja_renegado/_referencia/quadros/acerto1_0.png",
+ "apagar": [
+  [
+   101,
+   66,
+   116,
+   96
+  ]
+ ],
+ "colar": [
+  {
+   "de": "assets/characters/ninja_renegado/_referencia/quadros/ataque1b_4.png",
+   "ret": [
+    103,
+    76,
+    160,
+    88
+   ],
+   "dx": -3,
+   "dy": 0
+  }
+ ],
+ "bordear": [
+  [
+   99,
+   86,
+   103,
+   98
+  ],
+  [
+   99,
+   74,
+   112,
+   77
+  ]
+ ]
+}

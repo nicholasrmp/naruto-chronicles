@@ -1,0 +1,1203 @@
+{
+  "id": "estrada_ondas",
+  "nome": "Estrada para as Ondas",
+  "subtitulo": "Escoltando o Tazuna: da saída de Konoha até a poça suspeita na estrada seca.",
+  "largura": 12400,
+  "chao": {
+    "yMin": 232,
+    "yMax": 347
+  },
+  "ceu": [
+    "#8fbde6",
+    "#e6f2ff"
+  ],
+  "corLonge": "#6f9a5a",
+  "corPerto": "#4f7a3a",
+  "corChao": "#9a8458",
+  "tempoPar": 840,
+  "recompensa": {
+    "ryo": 260,
+    "bonusPrimeiraVez": 300
+  },
+  "requisito": {
+    "fase": "floresta_konoha_noite"
+  },
+  "ondas": [
+    {
+      "gatilhoX": 380,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 3
+        }
+      ],
+      "fala": {
+        "quem": "Kakashi",
+        "texto": "Missão rank C: escoltar o Tazuna até o País das Ondas."
+      }
+    },
+    {
+      "gatilhoX": 950,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 3,
+          "lado": "ambos"
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1550,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 2,
+          "lado": "ambos"
+        },
+        {
+          "id": "ninja_nevoa",
+          "qtd": 1
+        }
+      ],
+      "fala": {
+        "quem": "Tazuna",
+        "texto": "Ei, vocês são mesmo ninjas? Parecem crianças!"
+      }
+    },
+    {
+      "gatilhoX": 400,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 3,
+          "entrada": "arbusto",
+          "x": 400
+        }
+      ]
+    },
+    {
+      "gatilhoX": 950,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 2,
+          "lado": "ambos"
+        },
+        {
+          "id": "ninja_renegado",
+          "qtd": 1
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1500,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 3,
+          "lado": "ambos"
+        }
+      ],
+      "itens": [
+        {
+          "tipo": "ramen",
+          "x": 400
+        }
+      ]
+    },
+    {
+      "gatilhoX": 2050,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 4,
+          "lado": "ambos",
+          "entrada": "arbusto",
+          "x": 2090
+        }
+      ],
+      "fala": {
+        "quem": "Kakashi",
+        "texto": "Emboscada no capim! Fiquem perto do Tazuna!"
+      }
+    },
+    {
+      "gatilhoX": 400,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 3
+        }
+      ]
+    },
+    {
+      "gatilhoX": 900,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 2,
+          "lado": "ambos"
+        },
+        {
+          "id": "ninja_renegado",
+          "qtd": 2
+        }
+      ],
+      "itens": [
+        {
+          "tipo": "ramen",
+          "x": 320
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1250,
+      "chefe": true,
+      "inimigos": [
+        {
+          "id": "irmao_demonio",
+          "entrada": "poca",
+          "x": 1250,
+          "y": 300,
+          "qtd": 1
+        },
+        {
+          "id": "irmao_demonio_meizu",
+          "entrada": "poca",
+          "x": 1250,
+          "y": 300,
+          "qtd": 1
+        }
+      ],
+      "fala": {
+        "quem": "Irmãos Demônio",
+        "texto": "Primeiro o velho... depois vocês!"
+      }
+    }
+  ],
+  "camadas": [
+    {
+      "imagem": "assets/stages/estrada_ondas/ntsd/p1/ceu.png",
+      "rolagem": 0.0143,
+      "y": -8,
+      "longe": true
+    },
+    {
+      "imagem": "assets/stages/estrada_ondas/ntsd/p1/longe0.png",
+      "rolagem": 0.3,
+      "x": 220,
+      "y": 49,
+      "longe": true,
+      "repetir": false,
+      "fixo": true,
+      "semSombra": true,
+      "balanco": 0
+    },
+    {
+      "imagem": "assets/stages/estrada_ondas/ntsd/p1/copas.png",
+      "rolagem": 0.45,
+      "y": -8,
+      "longe": true
+    },
+    {
+      "imagem": "assets/stages/estrada_ondas/ntsd/p1/meio0.png",
+      "rolagem": 1,
+      "x": 0,
+      "y": 0,
+      "repetir": false,
+      "fixo": true,
+      "semSombra": true,
+      "balanco": 0
+    },
+    {
+      "imagem": "assets/stages/estrada_ondas/ntsd/p1/meio1.png",
+      "rolagem": 1,
+      "x": 2000,
+      "y": 0,
+      "repetir": false,
+      "fixo": true,
+      "semSombra": true,
+      "balanco": 0
+    }
+  ],
+  "musica": "assets/audio/musica/fases/agua_ponte.mp3",
+  "miniatura": null,
+  "objetos": [
+    {
+      "tipo": "barril",
+      "x": 620,
+      "y": 300,
+      "conteudo": "ryo"
+    },
+    {
+      "tipo": "caixote",
+      "x": 1000,
+      "y": 268,
+      "conteudo": "aleatorio"
+    },
+    {
+      "tipo": "caixote",
+      "x": 1400,
+      "y": 330,
+      "conteudo": "pilula"
+    },
+    {
+      "tipo": "barril",
+      "x": 1520,
+      "y": 296,
+      "conteudo": "ramen"
+    }
+  ],
+  "partes": [
+    {
+      "nome": "Saída de Konoha",
+      "largura": 4000,
+      "chao": {
+        "yMin": 232,
+        "yMax": 347
+      },
+      "ceu": [
+        "#8fbde6",
+        "#e6f2ff"
+      ],
+      "clima": {
+        "folhas": {
+          "qtd": 3,
+          "cores": [
+            "#8fbf4a",
+            "#d9b04a"
+          ]
+        }
+      },
+      "ondas": [
+        {
+          "gatilhoX": 420,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 3
+            }
+          ],
+          "fala": {
+            "quem": "Kakashi",
+            "texto": "Missão rank C: escoltar o Tazuna até o País das Ondas."
+          }
+        },
+        {
+          "gatilhoX": 1185,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "ambos"
+            },
+            {
+              "id": "ninja_renegado",
+              "qtd": 1,
+              "lado": "ambos"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1950,
+          "inimigos": [
+            {
+              "id": "capanga_gato",
+              "qtd": 2,
+              "lado": "ambos"
+            },
+            {
+              "id": "ninja_renegado",
+              "qtd": 1,
+              "lado": "ambos"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 2715,
+          "inimigos": [
+            {
+              "id": "capanga_gato",
+              "qtd": 1,
+              "lado": "ambos"
+            },
+            {
+              "id": "bandido_porrete",
+              "qtd": 1,
+              "lado": "ambos"
+            },
+            {
+              "id": "ninja_nevoa",
+              "qtd": 1
+            }
+          ],
+          "fala": {
+            "quem": "Tazuna",
+            "texto": "Ei, vocês são mesmo ninjas? Parecem crianças!"
+          }
+        },
+        {
+          "gatilhoX": 3480,
+          "inimigos": [
+            {
+              "id": "capanga_gato",
+              "qtd": 1,
+              "lado": "ambos"
+            },
+            {
+              "id": "ninja_nevoa",
+              "qtd": 1,
+              "lado": "ambos"
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "sacos",
+          "x": 130,
+          "y": 240,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "caixote",
+          "x": 1657,
+          "y": 240,
+          "conteudo": "aleatorio"
+        },
+        {
+          "tipo": "arbusto",
+          "x": 1617,
+          "y": 253,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "sacos",
+          "x": 2467,
+          "y": 240,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "caixote",
+          "x": 2507,
+          "y": 253,
+          "conteudo": "aleatorio"
+        },
+        {
+          "tipo": "arbusto",
+          "x": 3870,
+          "y": 240,
+          "conteudo": "ryo"
+        }
+      ],
+      "itensChao": [
+        {
+          "tipo": "leve",
+          "id": "pedra",
+          "x": 1000,
+          "y": 300
+        },
+        {
+          "tipo": "leve",
+          "id": "pedra",
+          "x": 3011,
+          "y": 300
+        }
+      ],
+      "eventos": [
+        {
+          "tipo": "acompanhante",
+          "folha": "assets/stages/estrada_ondas/kit/tazuna.png",
+          "larguraQuadro": 58,
+          "alturaQuadro": 96,
+          "andar": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "escondido": 4,
+          "x": 120,
+          "y": 238,
+          "distancia": 70,
+          "falasEsconde": [
+            "Tazuna: Ei! Me protejam, eu paguei por isso!",
+            "Tazuna: Eu fico aqui atrás, hein!",
+            "Tazuna: Ninjas de verdade... que azar!"
+          ]
+        }
+      ],
+      "ambiente": {
+        "bichos": [],
+        "vento": {
+          "intervalo": [
+            7,
+            13
+          ],
+          "folhas": 10
+        },
+        "interativos": []
+      },
+      "figurantes": [
+        {
+          "tipo": "gaivotas",
+          "qtd": 3,
+          "yMin": 40,
+          "yMax": 110,
+          "fx": "fx:cen_passaros"
+        }
+      ],
+      "decalques": {
+        "imagens": []
+      },
+      "camadas": [
+        {
+          "imagem": "assets/stages/estrada_ondas/ntsd/p1/ceu.png",
+          "rolagem": 0.0143,
+          "y": -8,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/estrada_ondas/ntsd/p1/longe0.png",
+          "rolagem": 0.3,
+          "x": 220,
+          "y": 49,
+          "longe": true,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/estrada_ondas/ntsd/p1/copas.png",
+          "rolagem": 0.45,
+          "y": -8,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/estrada_ondas/ntsd/p1/meio0.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/estrada_ondas/ntsd/p1/meio1.png",
+          "rolagem": 1,
+          "x": 2000,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        }
+      ]
+    },
+    {
+      "nome": "Estrada entre os Campos",
+      "largura": 4800,
+      "chao": {
+        "yMin": 232,
+        "yMax": 347
+      },
+      "ceu": [
+        "#8fbde6",
+        "#e6f2ff"
+      ],
+      "clima": {
+        "folhas": {
+          "qtd": 4,
+          "cores": [
+            "#8fbf4a",
+            "#d9b04a"
+          ]
+        }
+      },
+      "ondas": [
+        {
+          "gatilhoX": 420,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 3,
+              "entrada": "arbusto",
+              "x": 420
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1192,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 2,
+              "lado": "ambos"
+            },
+            {
+              "id": "lanceiro_gato",
+              "qtd": 1,
+              "lado": "ambos"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1964,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 2,
+              "lado": "ambos"
+            },
+            {
+              "id": "lanceiro_gato",
+              "qtd": 1
+            }
+          ]
+        },
+        {
+          "gatilhoX": 2736,
+          "inimigos": [
+            {
+              "id": "bandido_porrete",
+              "qtd": 1,
+              "lado": "ambos"
+            },
+            {
+              "id": "capanga_gato",
+              "qtd": 1,
+              "lado": "ambos"
+            },
+            {
+              "id": "arqueiro_gato",
+              "qtd": 1,
+              "lado": "ambos"
+            }
+          ],
+          "itens": [
+            {
+              "tipo": "ramen",
+              "x": 400
+            }
+          ]
+        },
+        {
+          "gatilhoX": 3508,
+          "inimigos": [
+            {
+              "id": "bandido_porrete",
+              "qtd": 1,
+              "lado": "ambos"
+            },
+            {
+              "id": "ninja_nevoa",
+              "qtd": 2,
+              "lado": "ambos"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 4280,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 4,
+              "lado": "ambos",
+              "entrada": "arbusto",
+              "x": 4320
+            }
+          ],
+          "fala": {
+            "quem": "Kakashi",
+            "texto": "Emboscada no capim! Fiquem perto do Tazuna!"
+          }
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "balde",
+          "x": 1154,
+          "y": 240,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "caixa_pano",
+          "x": 1114,
+          "y": 253,
+          "conteudo": "pilula"
+        },
+        {
+          "tipo": "caixote",
+          "x": 2250,
+          "y": 300,
+          "conteudo": "ryo",
+          "valor": 100,
+          "secreto": true
+        },
+        {
+          "tipo": "arbusto",
+          "x": 1192,
+          "y": 244,
+          "conteudo": "ramen"
+        },
+        {
+          "tipo": "balde",
+          "x": 3219,
+          "y": 240,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "caixa_pano",
+          "x": 3259,
+          "y": 253,
+          "conteudo": "pilula"
+        },
+        {
+          "tipo": "caixote",
+          "x": 4463,
+          "y": 240,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "arbusto",
+          "x": 4341,
+          "y": 240,
+          "conteudo": "ramen"
+        }
+      ],
+      "itensChao": [
+        {
+          "tipo": "arma",
+          "id": "kunai",
+          "x": 1150,
+          "y": 300
+        },
+        {
+          "tipo": "arma",
+          "id": "kunai",
+          "x": 3579,
+          "y": 300
+        }
+      ],
+      "eventos": [
+        {
+          "tipo": "acompanhante",
+          "folha": "assets/stages/estrada_ondas/kit/tazuna.png",
+          "larguraQuadro": 58,
+          "alturaQuadro": 96,
+          "andar": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "escondido": 4,
+          "x": 60,
+          "y": 238,
+          "distancia": 70,
+          "falasEsconde": [
+            "Tazuna: Ei! Me protejam, eu paguei por isso!",
+            "Tazuna: Eu fico aqui atrás, hein!",
+            "Tazuna: Ninjas de verdade... que azar!"
+          ]
+        },
+        {
+          "tipo": "passantes",
+          "folha": "assets/stages/estrada_ondas/kit/viajante.png",
+          "larguraQuadro": 84,
+          "alturaQuadro": 75,
+          "quadros": 4,
+          "y": 229,
+          "intervalo": [
+            15,
+            23
+          ],
+          "velocidade": 36,
+          "x": 0
+        },
+        {
+          "tipo": "chuvaKunai",
+          "x": 1700,
+          "ate": 4800,
+          "intervalo": [
+            4.5,
+            6.5
+          ],
+          "aviso": 0.9,
+          "raio": 34,
+          "dano": 25,
+          "qtd": 5
+        }
+      ],
+      "perigos": [
+        {
+          "tipo": "corda",
+          "x": 1050,
+          "y": 300,
+          "largura": 44,
+          "dano": 15
+        },
+        {
+          "tipo": "corda",
+          "x": 1820,
+          "y": 268,
+          "largura": 44,
+          "dano": 15
+        },
+        {
+          "tipo": "corda",
+          "x": 3436,
+          "y": 300,
+          "largura": 44,
+          "dano": 15
+        },
+        {
+          "tipo": "corda",
+          "x": 4197,
+          "y": 268,
+          "largura": 44,
+          "dano": 15
+        }
+      ],
+      "ambiente": {
+        "bichos": [
+          {
+            "tipo": "passaro",
+            "x": 420,
+            "y": 229
+          },
+          {
+            "tipo": "coelho",
+            "x": 2200,
+            "y": 229
+          },
+          {
+            "tipo": "passaro",
+            "x": 1960,
+            "y": 229,
+            "espelhar": true
+          },
+          {
+            "tipo": "passaro",
+            "x": 2740,
+            "y": 229
+          },
+          {
+            "tipo": "coelho",
+            "x": 4588,
+            "y": 229
+          },
+          {
+            "tipo": "passaro",
+            "x": 4277,
+            "y": 229,
+            "espelhar": true
+          }
+        ],
+        "vento": {
+          "intervalo": [
+            6,
+            11
+          ],
+          "folhas": 12
+        },
+        "interativos": []
+      },
+      "decalques": {
+        "imagens": []
+      },
+      "camadas": [
+        {
+          "imagem": "assets/stages/estrada_ondas/ntsd/p2/ceu.png",
+          "rolagem": 0.0115,
+          "y": -8,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/estrada_ondas/ntsd/p2/longe0.png",
+          "rolagem": 0.3,
+          "x": 1508,
+          "y": 49,
+          "longe": true,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/estrada_ondas/ntsd/p2/copas.png",
+          "rolagem": 0.45,
+          "y": -8,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/estrada_ondas/ntsd/p2/meio0.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/estrada_ondas/ntsd/p2/meio1.png",
+          "rolagem": 1,
+          "x": 2000,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/estrada_ondas/ntsd/p2/meio2.png",
+          "rolagem": 1,
+          "x": 4000,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/estrada_ondas/ntsd/p2/piso_dentro.png",
+          "rolagem": 1,
+          "x": 1881,
+          "y": 196,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/estrada_ondas/ntsd/p2/parede_vista.png",
+          "rolagem": 1,
+          "x": 1981,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/estrada_ondas/kit/tunel_morro_e.png",
+          "rolagem": 1,
+          "x": 1587,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/estrada_ondas/kit/tunel_morro_s.png",
+          "rolagem": 1,
+          "x": 2901,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/estrada_ondas/kit/tunel_entrada.png",
+          "rolagem": 1,
+          "x": 1787,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true
+        },
+        {
+          "imagem": "assets/stages/estrada_ondas/kit/tunel_saida.png",
+          "rolagem": 1,
+          "x": 2651,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true
+        }
+      ]
+    },
+    {
+      "nome": "A Poça",
+      "largura": 3600,
+      "chao": {
+        "yMin": 232,
+        "yMax": 347
+      },
+      "ceu": [
+        "#8fbde6",
+        "#e6f2ff"
+      ],
+      "clima": {
+        "nevoa": {
+          "cor": "#e6eef4",
+          "alfa": 0.22,
+          "velocidade": 5,
+          "altura": 140
+        }
+      },
+      "ondas": [
+        {
+          "gatilhoX": 420,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 3
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1306,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 2,
+              "lado": "ambos"
+            },
+            {
+              "id": "arqueiro_gato",
+              "qtd": 1,
+              "lado": "ambos"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 2193,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 2,
+              "lado": "ambos"
+            },
+            {
+              "id": "capanga_veterano",
+              "qtd": 1
+            },
+            {
+              "id": "arqueiro_gato",
+              "qtd": 1
+            }
+          ],
+          "itens": [
+            {
+              "tipo": "ramen",
+              "x": 320
+            }
+          ]
+        },
+        {
+          "gatilhoX": 3080,
+          "chefe": true,
+          "inimigos": [
+            {
+              "id": "irmao_demonio",
+              "entrada": "poca",
+              "x": 3080,
+              "y": 300,
+              "qtd": 1
+            },
+            {
+              "id": "irmao_demonio_meizu",
+              "entrada": "poca",
+              "x": 3080,
+              "y": 300,
+              "qtd": 1
+            }
+          ],
+          "fala": {
+            "quem": "Irmãos Demônio",
+            "texto": "Primeiro o velho... depois vocês!"
+          }
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "barril",
+          "x": 130,
+          "y": 240,
+          "conteudo": "pilula"
+        },
+        {
+          "tipo": "lenha",
+          "x": 130,
+          "y": 253,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "barril",
+          "x": 2423,
+          "y": 240,
+          "conteudo": "pilula"
+        },
+        {
+          "tipo": "lenha",
+          "x": 3071,
+          "y": 240,
+          "conteudo": "ryo"
+        }
+      ],
+      "itensChao": [
+        {
+          "tipo": "pesado",
+          "id": "pedra_grande",
+          "x": 1000,
+          "y": 318
+        },
+        {
+          "tipo": "pesado",
+          "id": "pedra_grande",
+          "x": 2726,
+          "y": 318
+        }
+      ],
+      "efeitos": [
+        {
+          "fx": "cen_ondulacao",
+          "y": 300,
+          "de": 3004,
+          "ate": 3156,
+          "intervalo": [
+            1.4,
+            3.0
+          ],
+          "alfa": 0.85
+        }
+      ],
+      "eventos": [
+        {
+          "tipo": "acompanhante",
+          "folha": "assets/stages/estrada_ondas/kit/tazuna.png",
+          "larguraQuadro": 58,
+          "alturaQuadro": 96,
+          "andar": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "escondido": 4,
+          "x": 60,
+          "y": 238,
+          "distancia": 70,
+          "falasEsconde": [
+            "Tazuna: Ei! Me protejam, eu paguei por isso!",
+            "Tazuna: Eu fico aqui atrás, hein!",
+            "Tazuna: Ninjas de verdade... que azar!"
+          ]
+        },
+        {
+          "tipo": "fala",
+          "x": 980,
+          "texto": "Kakashi: (Uma poça... e não chove há dias.)",
+          "segundos": 2.6
+        },
+        {
+          "tipo": "corrente",
+          "imagem": "assets/stages/estrada_ondas/kit/corrente.png",
+          "intervalo": [
+            5,
+            8
+          ],
+          "aviso": 1.0,
+          "dano": 30,
+          "velocidade": 620,
+          "fala": "Irmãos Demônio: Vamos te picar com a corrente!",
+          "x": 1800
+        }
+      ],
+      "ambiente": {
+        "bichos": [
+          {
+            "tipo": "sapo",
+            "x": 1300,
+            "y": 229
+          },
+          {
+            "tipo": "sapo",
+            "x": 3139,
+            "y": 229
+          }
+        ],
+        "vento": {
+          "intervalo": [
+            9,
+            15
+          ],
+          "folhas": 8
+        },
+        "interativos": []
+      },
+      "figurantes": [
+        {
+          "tipo": "gaivotas",
+          "qtd": 4,
+          "yMin": 40,
+          "yMax": 110,
+          "fx": "fx:cen_passaros"
+        }
+      ],
+      "decalques": {
+        "imagens": []
+      },
+      "camadas": [
+        {
+          "imagem": "assets/stages/estrada_ondas/ntsd/p3/ceu.png",
+          "rolagem": 0.0162,
+          "y": -8,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/estrada_ondas/ntsd/p3/longe0.png",
+          "rolagem": 0.3,
+          "x": 1148,
+          "y": 46,
+          "longe": true,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/estrada_ondas/ntsd/p3/copas.png",
+          "rolagem": 0.45,
+          "y": -8,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/estrada_ondas/ntsd/p3/meio0.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        },
+        {
+          "imagem": "assets/stages/estrada_ondas/ntsd/p3/meio1.png",
+          "rolagem": 1,
+          "x": 2000,
+          "y": 0,
+          "repetir": false,
+          "fixo": true,
+          "semSombra": true,
+          "balanco": 0
+        }
+      ]
+    }
+  ],
+  "decalques": {
+    "imagens": [
+      "assets/stages/estrada_ondas/kit/decal_mancha_esc.png",
+      "assets/stages/estrada_ondas/kit/decal_mancha_cla.png",
+      "assets/stages/estrada_ondas/kit/decal_pedrinhas.png",
+      "assets/stages/estrada_ondas/kit/decal_tufo.png",
+      "assets/stages/estrada_ondas/kit/decal_graveto.png",
+      "assets/stages/estrada_ondas/kit/decal_mancha_g1.png",
+      "assets/stages/estrada_ondas/kit/decal_mancha_g2.png"
+    ],
+    "porMil": 34,
+    "semente": 3
+  }
+}

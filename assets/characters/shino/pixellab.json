@@ -1,0 +1,17 @@
+{
+ "personagem": "5f6cdabd-2e6d-455f-be6c-2308b31c1fd6",
+ "nome": "Shino clássico",
+ "origem": "efeitos personagens/47. ref_shino.png -> image_to_pixelart (sheet) -> create_character v3 importado (4 direções)",
+ "animacoes": {
+  "parado": {
+   "grupo": "7c6a3447-6c5e-4580-8bac-7d8b67fb8e3c",
+   "pixellab": "parado_guard",
+   "modo": "skeleton-v3 move guard energy 1.1 (direção east)",
+   "quadros": "todos",
+   "quadro_tamanho": [
+    160,
+    160
+   ]
+  }
+ }
+}

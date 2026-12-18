@@ -1,0 +1,481 @@
+{
+  "id": "mizuki",
+  "golpes": {
+    "ataque1": {
+      "nome": "Soco sujo",
+      "anim": "ataque1",
+      "inicio": 5,
+      "ativo": 3,
+      "recuperacao": 8,
+      "dano": 26,
+      "empurrao": 4,
+      "pausa": 4,
+      "caixa": {
+        "x": 8,
+        "largura": 48,
+        "alturaMax": 60
+      },
+      "proximo": "ataque2"
+    },
+    "ataque2": {
+      "nome": "Chute no estômago",
+      "anim": "ataque2",
+      "inicio": 6,
+      "ativo": 3,
+      "recuperacao": 9,
+      "dano": 30,
+      "empurrao": 6,
+      "pausa": 4,
+      "caixa": {
+        "x": 6,
+        "largura": 48,
+        "alturaMax": 60
+      },
+      "proximo": "ataque3"
+    },
+    "ataque3": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "nome": "Pancada de Fūma",
+      "anim": "pancada_fuma",
+      "inicio": 12,
+      "ativo": 5,
+      "recuperacao": 16,
+      "dano": 50,
+      "derruba": true,
+      "empurrao": 36,
+      "pausa": 7,
+      "tremor": 0.01,
+      "caixa": {
+        "x": 6,
+        "largura": 70,
+        "alturaMax": 80
+      }
+    },
+    "especial": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "cooldown": 6,
+      "nome": "Corte Brutal",
+      "anim": "corte_brutal",
+      "inicio": 10,
+      "ativo": 18,
+      "recuperacao": 14,
+      "dano": 55,
+      "custoChakra": 40,
+      "acertos": 3,
+      "intervaloAcerto": 7,
+      "derruba": true,
+      "superarmadura": true,
+      "empurrao": 36,
+      "empurraoParcial": 2,
+      "empurraRadial": true,
+      "pausa": 6,
+      "tremor": 0.012,
+      "parcial": [
+        {
+          "dano": 20
+        },
+        {
+          "dano": 20
+        }
+      ],
+      "caixa": {
+        "x": -56,
+        "largura": 132,
+        "profundidade": 26,
+        "alturaMax": 80
+      }
+    },
+    "jutsu": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "cooldown": 4,
+      "nome": "Fūma Bumerangue",
+      "anim": "jutsu",
+      "inicio": 18,
+      "ativo": 6,
+      "recuperacao": 20,
+      "dano": 40,
+      "custoChakra": 25,
+      "derruba": false,
+      "empurrao": 4,
+      "pausa": 5,
+      "tremor": 0.008,
+      "projetil": {
+        "forma": "fuuma",
+        "sprite": "fx:fuuma",
+        "raio": 16,
+        "altura": 40,
+        "profundidade": 16,
+        "alturaMax": 50,
+        "saidaX": 30,
+        "atravessa": true,
+        "velocidade": 320,
+        "alcance": 220,
+        "volta": {
+          "derruba": true,
+          "empurrao": 20
+        }
+      }
+    },
+    "sequencia": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "cooldown": 3,
+      "nome": "Combo Impiedoso",
+      "anim": "combo_impiedoso",
+      "inicio": 5,
+      "ativo": 36,
+      "recuperacao": 10,
+      "dano": 40,
+      "custoChakra": 10,
+      "acertos": 5,
+      "intervaloAcerto": 7,
+      "derruba": true,
+      "empurrao": 28,
+      "empurraoParcial": 0,
+      "avanco": 50,
+      "pausa": 4,
+      "tremor": 0.008,
+      "parcial": [
+        {
+          "dano": 14
+        },
+        {
+          "dano": 14
+        },
+        {
+          "dano": 14
+        },
+        {
+          "dano": 14
+        }
+      ],
+      "caixa": {
+        "x": 4,
+        "largura": 46,
+        "profundidade": 20,
+        "alturaMax": 70
+      }
+    },
+    "sequencia_cima": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "cooldown": 5,
+      "nome": "Fūma em Arco",
+      "anim": "fuma_arco",
+      "inicio": 18,
+      "ativo": 4,
+      "recuperacao": 16,
+      "dano": 55,
+      "custoChakra": 25,
+      "derruba": true,
+      "empurrao": 16,
+      "pausa": 6,
+      "tremor": 0.01,
+      "projetil": {
+        "forma": "fuuma",
+        "sprite": "fx:fuuma",
+        "raio": 18,
+        "altura": 50,
+        "profundidade": 20,
+        "alturaMax": 50,
+        "saidaX": 30,
+        "atravessa": false,
+        "velocidade": 200,
+        "vz": 300,
+        "gravidade": 1000,
+        "alcance": 400,
+        "mira": {
+          "max": 280
+        }
+      }
+    },
+    "sequencia_baixo": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "cooldown": 6,
+      "nome": "Makibishi",
+      "anim": "makibishi",
+      "inicio": 18,
+      "ativo": 4,
+      "recuperacao": 14,
+      "dano": 0,
+      "custoChakra": 15,
+      "empurrao": 0,
+      "pausa": 0,
+      "caixa": null,
+      "armadilha": {
+        "gatilho": 30,
+        "duracao": 12,
+        "max": 6,
+        "frente": 40,
+        "acerto": {
+          "dano": 18,
+          "derruba": false,
+          "empurrao": 0,
+          "status": [
+            {
+              "tipo": "lentidao",
+              "duracao": 8
+            }
+          ]
+        },
+        "sprite": "fx:makibishi",
+        "quantidade": 3,
+        "espalha": {
+          "x": 48,
+          "y": 18
+        }
+      }
+    },
+    "sequencia_pulo": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "cooldown": 4,
+      "nome": "Investida Selvagem",
+      "anim": "investida_selvagem",
+      "inicio": 6,
+      "ativo": 14,
+      "recuperacao": 12,
+      "dano": 50,
+      "custoChakra": 15,
+      "derruba": true,
+      "empurrao": 30,
+      "avanco": 150,
+      "avancoExato": true,
+      "investida": {
+        "recuperacaoErro": 14,
+        "desliza": 0
+      },
+      "pausa": 7,
+      "tremor": 0.012,
+      "caixa": {
+        "x": 4,
+        "largura": 50,
+        "profundidade": 18,
+        "alturaMax": 80
+      }
+    },
+    "sequencia_cima_pulo": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "cooldown": 6,
+      "nome": "Fūma Dupla",
+      "anim": "fuma_dupla",
+      "inicio": 25,
+      "ativo": 4,
+      "recuperacao": 14,
+      "dano": 45,
+      "custoChakra": 30,
+      "derruba": true,
+      "empurrao": 20,
+      "pausa": 6,
+      "tremor": 0.01,
+      "projetil": {
+        "forma": "fuuma",
+        "sprite": "fx:fuuma",
+        "raio": 16,
+        "altura": 40,
+        "profundidade": 16,
+        "alturaMax": 50,
+        "saidaX": 30,
+        "atravessa": true,
+        "velocidade": 320,
+        "alcance": 300,
+        "quantidade": 2,
+        "espalhamento": 40,
+        "eventoProprio": true
+      }
+    },
+    "sequencia_baixo_pulo": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "cooldown": 10,
+      "nome": "Henge Traiçoeiro",
+      "anim": "henge",
+      "inicio": 18,
+      "ativo": 4,
+      "recuperacao": 30,
+      "dano": 0,
+      "custoChakra": 20,
+      "empurrao": 0,
+      "pausa": 0,
+      "caixa": null,
+      "henge": {
+        "duracao": 2.5,
+        "mult": 2
+      },
+      "encadeia": "henge_facada"
+    },
+    "aereo": {
+      "nome": "Chute Voador Traiçoeiro",
+      "anim": "aereo",
+      "inicio": 4,
+      "ativo": 10,
+      "recuperacao": 6,
+      "dano": 42,
+      "derruba": true,
+      "empurrao": 18,
+      "pausa": 5,
+      "caixa": {
+        "x": 0,
+        "largura": 46,
+        "alturaMax": 80
+      }
+    },
+    "henge_facada": {
+      "provisorio": true,
+      "naoCopiavel": true,
+      "ganhoChakra": 0,
+      "nome": "Facada Traiçoeira",
+      "anim": "investida_selvagem",
+      "inicio": 6,
+      "ativo": 12,
+      "recuperacao": 14,
+      "dano": 35,
+      "derruba": true,
+      "empurrao": 28,
+      "avanco": 90,
+      "investida": {
+        "recuperacaoErro": 14,
+        "desliza": 0
+      },
+      "pausa": 7,
+      "tremor": 0.01,
+      "caixa": {
+        "x": 4,
+        "largura": 50,
+        "profundidade": 18,
+        "alturaMax": 80
+      }
+    }
+  },
+  "secretos": {
+    "fuuma_gigante": {
+      "nome": "Fūma Shuriken Gigante",
+      "passos": [
+        "frente",
+        "frente",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {frente}, {frente}, {jutsu}",
+      "secreto": true,
+      "tipo": "golpe",
+      "custoChakra": 50,
+      "cooldown": 60,
+      "golpe": "fuuma_gigante",
+      "golpes": {
+        "fuuma_gigante": {
+          "provisorio": true,
+          "naoCopiavel": true,
+          "ganhoChakra": 0,
+          "nome": "Fūma Shuriken Gigante",
+          "anim": "fuma_dupla",
+          "inicio": 26,
+          "ativo": 4,
+          "recuperacao": 96,
+          "dano": 70,
+          "tipoDano": "jutsu",
+          "derruba": false,
+          "empurrao": 8,
+          "superarmadura": true,
+          "pausa": 6,
+          "tremor": 0.012,
+          "alturaGolpe": [
+            [
+              2,
+              0
+            ],
+            [
+              10,
+              40
+            ],
+            [
+              22,
+              40
+            ],
+            [
+              28,
+              0
+            ]
+          ],
+          "escurece": {
+            "alpha": 0.4
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:fuuma_gigante",
+              "quadro": 6,
+              "x": 6,
+              "y": 92,
+              "segue": true,
+              "segura": "tudo",
+              "soltaEm": 21,
+              "fecha": false,
+              "escala": 0.55
+            }
+          ],
+          "corteTela": {
+            "quadro": 26,
+            "cor": 16777215,
+            "alpha": 0.3,
+            "duracao": 60,
+            "fade": 160
+          },
+          "projetil": {
+            "forma": "fuuma",
+            "sprite": "fx:fuuma_gigante",
+            "escala": 0.75,
+            "raio": 44,
+            "altura": 50,
+            "profundidade": 34,
+            "alturaMax": 90,
+            "saidaX": 40,
+            "atravessa": true,
+            "velocidade": 460,
+            "alcance": 320,
+            "velGiro": 900,
+            "tremor": 0.004,
+            "rastroFx": "fx:fuuma_rastro",
+            "rastroX": 150,
+            "volta": {
+              "derruba": true,
+              "empurrao": 24,
+              "dano": 70,
+              "pegar": {
+                "x": 80,
+                "raio": 80,
+                "dano": 120,
+                "empurrao": 40,
+                "pausa": 12,
+                "tremor": 0.03,
+                "fx": "fx:corte_cruzado_fuuma",
+                "fxY": 50,
+                "fimEm": 16,
+                "corteTela": [
+                  {
+                    "cor": 16777215,
+                    "alpha": 0.7,
+                    "duracao": 80,
+                    "fade": 200
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

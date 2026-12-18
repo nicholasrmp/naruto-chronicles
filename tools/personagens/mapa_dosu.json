@@ -1,0 +1,746 @@
+{
+ "base": {
+  "parado": {
+   "quadros": [
+    [
+     "parado",
+     1
+    ],
+    [
+     "parado",
+     2
+    ],
+    [
+     "parado",
+     3
+    ],
+    [
+     "parado",
+     4
+    ],
+    [
+     "parado",
+     5
+    ],
+    [
+     "parado",
+     6
+    ],
+    [
+     "parado",
+     7
+    ],
+    [
+     "parado",
+     8
+    ]
+   ],
+   "fps": 8,
+   "repetir": true,
+   "chao": "por_quadro"
+  },
+  "andar": {
+   "quadros": [
+    [
+     "andar",
+     1
+    ],
+    [
+     "andar",
+     2
+    ],
+    [
+     "andar",
+     3
+    ],
+    [
+     "andar",
+     4
+    ],
+    [
+     "andar",
+     5
+    ],
+    [
+     "andar",
+     6
+    ],
+    [
+     "andar",
+     7
+    ],
+    [
+     "andar",
+     8
+    ]
+   ],
+   "fps": 10,
+   "repetir": true,
+   "chao": "por_quadro"
+  },
+  "correr": {
+   "quadros": [
+    [
+     "correr",
+     1
+    ],
+    [
+     "correr",
+     2
+    ],
+    [
+     "correr",
+     3
+    ],
+    [
+     "correr",
+     4
+    ],
+    [
+     "correr",
+     5
+    ],
+    [
+     "correr",
+     6
+    ],
+    [
+     "correr",
+     7
+    ],
+    [
+     "correr",
+     8
+    ]
+   ],
+   "fps": 14,
+   "repetir": true,
+   "chao": "por_quadro"
+  },
+  "ataque1": {
+   "quadros": [
+    [
+     "gancho_gpt",
+     1
+    ],
+    [
+     "gancho_gpt",
+     2
+    ],
+    [
+     "gancho_gpt",
+     3
+    ],
+    [
+     "gancho_gpt",
+     4
+    ]
+   ],
+   "fps": 12,
+   "repetir": false,
+   "chao": "fixo",
+   "segurar": {
+    "1": 133
+   },
+   "_nota": "2026-12-07 combo próprio (ChatGPT folha_276_dosu_gancho_gpt.png); importado com centroBruto 77 e montado com 88",
+   "ajusteX": 6
+  },
+  "ataque2": {
+   "quadros": [
+    [
+     "ataque12_gpt",
+     4
+    ],
+    [
+     "ataque12_gpt",
+     5
+    ],
+    [
+     "ataque12_gpt",
+     6
+    ],
+    [
+     "ataque12_gpt",
+     7
+    ]
+   ],
+   "fps": 9,
+   "repetir": false,
+   "chao": "fixo",
+   "segurar": {
+    "2": 89
+   },
+   "_nota": "2026-12-07 combo próprio (ChatGPT folha_273_dosu_ataque12_gpt.png); importado com centroBruto 77 e montado com 88",
+   "ajusteX": 6
+  },
+  "ataque3": {
+   "quadros": [
+    [
+     "ataque3_cotovelo_gpt",
+     1
+    ],
+    [
+     "ataque3_cotovelo_gpt",
+     2
+    ],
+    [
+     "ataque3_cotovelo_gpt",
+     3
+    ],
+    [
+     "ataque3_cotovelo_gpt",
+     4
+    ],
+    [
+     "ataque3_cotovelo_gpt",
+     5
+    ]
+   ],
+   "fps": 15,
+   "repetir": false,
+   "chao": "fixo",
+   "segurar": {
+    "2": 33
+   },
+   "_nota": "2026-12-07 combo próprio (ChatGPT folha_290_dosu_cotovelada_gpt.png); importado com centroBruto 77 e montado com 88",
+   "ajusteX": 6
+  },
+  "defesa": {
+   "quadros": [
+    [
+     "defesa",
+     1
+    ],
+    [
+     "defesa",
+     3
+    ]
+   ],
+   "fps": 10,
+   "repetir": false,
+   "chao": "por_quadro"
+  },
+  "dano": {
+   "quadros": [
+    [
+     "dano",
+     1
+    ],
+    [
+     "dano",
+     2
+    ],
+    [
+     "dano",
+     3
+    ],
+    [
+     "dano",
+     4
+    ]
+   ],
+   "fps": 10,
+   "repetir": false,
+   "chao": "por_quadro",
+   "semVermelho": true
+  },
+  "caido": {
+   "quadros": [
+    [
+     "caido",
+     1
+    ],
+    [
+     "caido",
+     2
+    ],
+    [
+     "caido",
+     3
+    ],
+    [
+     "caido",
+     4
+    ],
+    [
+     "caido",
+     5
+    ]
+   ],
+   "fps": 10,
+   "repetir": false,
+   "chao": "por_quadro"
+  },
+  "levantando": {
+   "quadros": [
+    [
+     "levantando",
+     1
+    ],
+    [
+     "levantando",
+     2
+    ],
+    [
+     "levantando",
+     3
+    ],
+    [
+     "levantando",
+     4
+    ],
+    [
+     "levantando",
+     5
+    ],
+    [
+     "levantando",
+     6
+    ]
+   ],
+   "fps": 12,
+   "repetir": false,
+   "chao": "por_quadro"
+  },
+  "pulo": {
+   "quadros": [
+    [
+     "pulo",
+     2
+    ],
+    [
+     "pulo",
+     4
+    ],
+    [
+     "pulo",
+     6
+    ]
+   ],
+   "fps": 8,
+   "repetir": false,
+   "chao": "por_quadro",
+   "segurar": {
+    "0": 63
+   }
+  },
+  "pouso": {
+   "quadros": [
+    [
+     "pouso",
+     2
+    ]
+   ],
+   "fps": 10,
+   "repetir": false,
+   "chao": "por_quadro"
+  },
+  "_antigo_ataque3_giro_soco": {
+   "quadros": [
+    [
+     "ataque3",
+     1
+    ],
+    [
+     "ataque3",
+     2
+    ],
+    [
+     "ataque3",
+     6
+    ],
+    [
+     "ataque3",
+     7
+    ],
+    [
+     "ataque3",
+     8
+    ]
+   ],
+   "fps": 18,
+   "repetir": false,
+   "chao": "por_quadro"
+  }
+ },
+ "largos": {
+  "kyomeisen": {
+   "quadros": [
+    [
+     "kyomeisen",
+     1
+    ],
+    [
+     "kyomeisen",
+     2
+    ],
+    [
+     "kyomeisen",
+     3
+    ],
+    [
+     "kyomeisen",
+     4
+    ],
+    [
+     "kyomeisen",
+     5
+    ],
+    [
+     "kyomeisen",
+     6
+    ],
+    [
+     "kyomeisen",
+     7
+    ],
+    [
+     "kyomeisen",
+     8
+    ]
+   ],
+   "fps": 16,
+   "repetir": false,
+   "chao": "fixo",
+   "largura": 320,
+   "altura": 160
+  },
+  "ressonancia": {
+   "quadros": [
+    [
+     "ressonancia",
+     1
+    ],
+    [
+     "ressonancia",
+     2
+    ],
+    [
+     "ressonancia",
+     3
+    ],
+    [
+     "ressonancia",
+     4
+    ],
+    [
+     "ressonancia",
+     5
+    ],
+    [
+     "ressonancia",
+     6
+    ],
+    [
+     "ressonancia",
+     7
+    ],
+    [
+     "ressonancia",
+     8
+    ]
+   ],
+   "fps": 12,
+   "repetir": false,
+   "chao": "fixo",
+   "largura": 320,
+   "altura": 160
+  },
+  "vibracao_subterranea": {
+   "quadros": [
+    [
+     "vibracao_subterranea",
+     1
+    ],
+    [
+     "vibracao_subterranea",
+     2
+    ],
+    [
+     "vibracao_subterranea",
+     3
+    ],
+    [
+     "vibracao_subterranea",
+     4
+    ],
+    [
+     "vibracao_subterranea",
+     5
+    ],
+    [
+     "vibracao_subterranea",
+     6
+    ],
+    [
+     "vibracao_subterranea",
+     7
+    ],
+    [
+     "vibracao_subterranea",
+     8
+    ]
+   ],
+   "fps": 12,
+   "repetir": false,
+   "chao": "fixo",
+   "largura": 320,
+   "altura": 160
+  },
+  "investida_sonora": {
+   "quadros": [
+    [
+     "investida_sonora",
+     1
+    ],
+    [
+     "investida_sonora",
+     2
+    ],
+    [
+     "investida_sonora",
+     3
+    ],
+    [
+     "investida_sonora",
+     4
+    ],
+    [
+     "investida_sonora",
+     5
+    ],
+    [
+     "investida_sonora",
+     6
+    ],
+    [
+     "investida_sonora",
+     7
+    ],
+    [
+     "investida_sonora",
+     8
+    ]
+   ],
+   "fps": 14,
+   "repetir": false,
+   "chao": "fixo",
+   "largura": 320,
+   "altura": 160
+  },
+  "onda_frequencia": {
+   "quadros": [
+    [
+     "onda_frequencia",
+     1
+    ],
+    [
+     "onda_frequencia",
+     2
+    ],
+    [
+     "onda_frequencia",
+     3
+    ],
+    [
+     "onda_frequencia",
+     4
+    ],
+    [
+     "onda_frequencia",
+     5
+    ],
+    [
+     "onda_frequencia",
+     6
+    ],
+    [
+     "onda_frequencia",
+     7
+    ],
+    [
+     "onda_frequencia",
+     8
+    ],
+    [
+     "onda_frequencia",
+     9
+    ],
+    [
+     "onda_frequencia",
+     10
+    ],
+    [
+     "onda_frequencia",
+     11
+    ],
+    [
+     "onda_frequencia",
+     12
+    ]
+   ],
+   "fps": 14,
+   "repetir": false,
+   "chao": "fixo",
+   "largura": 320,
+   "altura": 160
+  }
+ },
+ "medios": {
+  "combo_ressonancia": {
+   "quadros": [
+    [
+     "combo_ressonancia",
+     1
+    ],
+    [
+     "combo_ressonancia",
+     2
+    ],
+    [
+     "combo_ressonancia",
+     3
+    ],
+    [
+     "combo_ressonancia",
+     4
+    ],
+    [
+     "combo_ressonancia",
+     5
+    ],
+    [
+     "combo_ressonancia",
+     6
+    ],
+    [
+     "combo_ressonancia",
+     7
+    ],
+    [
+     "combo_ressonancia",
+     8
+    ],
+    [
+     "combo_ressonancia",
+     9
+    ],
+    [
+     "combo_ressonancia",
+     10
+    ],
+    [
+     "combo_ressonancia",
+     11
+    ],
+    [
+     "combo_ressonancia",
+     12
+    ],
+    [
+     "combo_ressonancia",
+     13
+    ],
+    [
+     "combo_ressonancia",
+     14
+    ],
+    [
+     "combo_ressonancia",
+     15
+    ],
+    [
+     "combo_ressonancia",
+     16
+    ]
+   ],
+   "fps": 18,
+   "repetir": false,
+   "chao": "fixo",
+   "largura": 256,
+   "altura": 160
+  },
+  "impacto_ascendente": {
+   "quadros": [
+    [
+     "impacto_ascendente",
+     1
+    ],
+    [
+     "impacto_ascendente",
+     2
+    ],
+    [
+     "impacto_ascendente",
+     3
+    ],
+    [
+     "impacto_ascendente",
+     4
+    ],
+    [
+     "impacto_ascendente",
+     5
+    ],
+    [
+     "impacto_ascendente",
+     6
+    ],
+    [
+     "impacto_ascendente",
+     7
+    ],
+    [
+     "impacto_ascendente",
+     8
+    ]
+   ],
+   "fps": 14,
+   "repetir": false,
+   "chao": "fixo",
+   "largura": 192,
+   "altura": 160
+  },
+  "ruptura_auditiva": {
+   "quadros": [
+    [
+     "ruptura_auditiva",
+     1
+    ],
+    [
+     "ruptura_auditiva",
+     2
+    ],
+    [
+     "ruptura_auditiva",
+     3
+    ],
+    [
+     "ruptura_auditiva",
+     4
+    ],
+    [
+     "ruptura_auditiva",
+     5
+    ],
+    [
+     "ruptura_auditiva",
+     6
+    ],
+    [
+     "ruptura_auditiva",
+     7
+    ],
+    [
+     "ruptura_auditiva",
+     8
+    ]
+   ],
+   "fps": 14,
+   "repetir": false,
+   "chao": "fixo",
+   "largura": 224,
+   "altura": 160
+  }
+ }
+}

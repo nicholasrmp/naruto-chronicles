@@ -1,0 +1,268 @@
+{
+ "_quadro": {
+  "largura": 256,
+  "altura": 192,
+  "chao": 186,
+  "centroBruto": 128,
+  "peBruto": 168,
+  "semAmarelo": false,
+  "semVermelho": false
+ },
+ "s2_combo1": {
+  "quadros": [
+   [
+    "cfs23",
+    1
+   ],
+   [
+    "cfs23",
+    2
+   ],
+   [
+    "cfs23",
+    3
+   ],
+   [
+    "cfs23",
+    4
+   ],
+   [
+    "cfs23",
+    5
+   ],
+   [
+    "cfs23",
+    6
+   ],
+   [
+    "cfs23",
+    7
+   ]
+  ],
+  "fps": 18,
+  "repetir": false,
+  "segurar": {
+   "2": 60
+  }
+ },
+ "s2_combo2": {
+  "quadros": [
+   [
+    "cfs31",
+    1
+   ],
+   [
+    "cfs31",
+    3
+   ],
+   [
+    "cfs31",
+    4
+   ],
+   [
+    "cfs31",
+    5
+   ],
+   [
+    "cfs31",
+    6
+   ],
+   [
+    "cfs31",
+    7
+   ],
+   [
+    "cfs31",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "segurar": {
+   "3": 80
+  }
+ },
+ "s2_combo3": {
+  "quadros": [
+   [
+    "cfs32",
+    1
+   ],
+   [
+    "cfs32",
+    2
+   ],
+   [
+    "cfs32",
+    3
+   ],
+   [
+    "cfs32",
+    4
+   ],
+   [
+    "cfs32",
+    5
+   ],
+   [
+    "cfs32",
+    6
+   ],
+   [
+    "cfs32",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "segurar": {
+   "5": 80
+  }
+ },
+ "s2_combo4": {
+  "quadros": [
+   [
+    "cfs33",
+    1
+   ],
+   [
+    "cfs33",
+    2
+   ],
+   [
+    "cfs33",
+    3
+   ],
+   [
+    "cfs33",
+    4
+   ],
+   [
+    "cfs33",
+    7
+   ],
+   [
+    "cfs33",
+    8
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "segurar": {
+   "3": 60
+  }
+ },
+ "s2_combo5": {
+  "quadros": [
+   [
+    "cfs34",
+    1
+   ],
+   [
+    "cfs34",
+    2
+   ],
+   [
+    "cfs34",
+    3
+   ],
+   [
+    "cfs34",
+    4
+   ],
+   [
+    "cfs34",
+    5
+   ],
+   [
+    "cfs34",
+    6
+   ],
+   [
+    "cfs34",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "segurar": {
+   "4": 70
+  }
+ },
+ "s2_combo6": {
+  "quadros": [
+   [
+    "cfs35",
+    1
+   ],
+   [
+    "cfs35",
+    2
+   ],
+   [
+    "cfs35",
+    3
+   ],
+   [
+    "cfs35",
+    4
+   ],
+   [
+    "cfs35",
+    5
+   ],
+   [
+    "cfs35",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "segurar": {
+   "3": 80
+  },
+  "apagar": {
+   "3": [
+    [
+     174,
+     60,
+     191,
+     101
+    ]
+   ]
+  }
+ },
+ "s2_combo7": {
+  "quadros": [
+   [
+    "cfs27",
+    1
+   ],
+   [
+    "cfs27",
+    2
+   ],
+   [
+    "cfs27",
+    3
+   ],
+   [
+    "cfs27",
+    6
+   ],
+   [
+    "cfs27",
+    7
+   ],
+   [
+    "cfs27",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "segurar": {
+   "2": 250
+  }
+ }
+}

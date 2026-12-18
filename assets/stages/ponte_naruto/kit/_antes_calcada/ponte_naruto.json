@@ -1,0 +1,1561 @@
+{
+  "id": "ponte_naruto",
+  "nome": "A Grande Ponte",
+  "subtitulo": "Os espelhos de gelo na ponte inacabada.",
+  "largura": 11900,
+  "chao": {
+    "yMin": 260,
+    "yMax": 340
+  },
+  "ceu": [
+    "#b0bcc8",
+    "#e8eef2"
+  ],
+  "corLonge": "#8898a8",
+  "corPerto": "#6a5a4a",
+  "corChao": "#7a6a5a",
+  "tempoPar": 780,
+  "recompensa": {
+    "ryo": 900,
+    "bonusPrimeiraVez": 900
+  },
+  "requisito": {
+    "fase": "lago_nevoa"
+  },
+  "ondas": [
+    {
+      "gatilhoX": 400,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 3
+        }
+      ],
+      "fala": {
+        "quem": "Tazuna",
+        "texto": "Os capangas do Gatō tomaram a vila dos pescadores!"
+      }
+    },
+    {
+      "gatilhoX": 950,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 4,
+          "lado": "ambos"
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1350,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 3,
+          "entrada": "porta",
+          "x": 1411
+        },
+        {
+          "id": "ninja_renegado",
+          "qtd": 2,
+          "lado": "esquerda",
+          "entrada": "porta",
+          "x": 1451
+        }
+      ],
+      "fala": {
+        "quem": "Sakura",
+        "texto": "Eles estão vindo do armazém!"
+      }
+    },
+    {
+      "gatilhoX": 2150,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 5,
+          "lado": "ambos",
+          "multVida": 1.2
+        }
+      ]
+    },
+    {
+      "gatilhoX": 380,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 3
+        }
+      ]
+    },
+    {
+      "gatilhoX": 900,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 3,
+          "lado": "esquerda",
+          "entrada": "cima",
+          "x": 1080
+        },
+        {
+          "id": "ninja_nevoa",
+          "qtd": 2
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1450,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 4,
+          "lado": "ambos"
+        }
+      ],
+      "fala": {
+        "quem": "Kakashi",
+        "texto": "Ninjas da Névoa... Zabuza não está longe."
+      }
+    },
+    {
+      "gatilhoX": 2000,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 4,
+          "entrada": "cima",
+          "x": 2200
+        },
+        {
+          "id": "ninja_nevoa",
+          "qtd": 2,
+          "lado": "esquerda"
+        }
+      ]
+    },
+    {
+      "gatilhoX": 2500,
+      "inimigos": [
+        {
+          "id": "irmao_demonio",
+          "qtd": 2,
+          "lado": "ambos"
+        }
+      ],
+      "fala": {
+        "quem": "Irmãos Demônio",
+        "texto": "Desta vez não vai ter poça para nos enganar!"
+      }
+    },
+    {
+      "gatilhoX": 300,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 4,
+          "lado": "ambos",
+          "entrada": "nevoa"
+        }
+      ],
+      "fala": {
+        "quem": "Kakashi",
+        "texto": "Fiquem juntos. Essa névoa não é natural."
+      }
+    },
+    {
+      "gatilhoX": 950,
+      "inimigos": [
+        {
+          "id": "ninja_renegado",
+          "qtd": 4
+        },
+        {
+          "id": "ninja_nevoa",
+          "qtd": 2,
+          "lado": "esquerda"
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1500,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 5,
+          "lado": "ambos",
+          "entrada": "nevoa"
+        }
+      ]
+    },
+    {
+      "gatilhoX": 2050,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 3,
+          "multVida": 1.3
+        },
+        {
+          "id": "ninja_renegado",
+          "qtd": 2,
+          "lado": "esquerda"
+        }
+      ]
+    },
+    {
+      "gatilhoX": 2550,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 4,
+          "lado": "ambos",
+          "multVida": 1.4,
+          "entrada": "nevoa"
+        }
+      ]
+    },
+    {
+      "gatilhoX": 420,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 5,
+          "lado": "ambos",
+          "entrada": "agua"
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1000,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 3
+        },
+        {
+          "id": "ninja_renegado",
+          "qtd": 3,
+          "lado": "esquerda"
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1600,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 4,
+          "lado": "ambos",
+          "multVida": 1.3,
+          "entrada": "agua"
+        }
+      ],
+      "fala": {
+        "quem": "Naruto",
+        "texto": "A ponte acaba logo ali... aguenta, Tazuna!"
+      }
+    },
+    {
+      "gatilhoX": 2020,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 4,
+          "multVida": 1.4
+        },
+        {
+          "id": "ninja_renegado",
+          "qtd": 2,
+          "lado": "esquerda"
+        }
+      ]
+    },
+    {
+      "gatilhoX": 320,
+      "inimigos": [
+        {
+          "id": "ninja_nevoa",
+          "qtd": 4,
+          "lado": "ambos",
+          "multVida": 1.3,
+          "entrada": "agua"
+        }
+      ]
+    },
+    {
+      "gatilhoX": 880,
+      "chefe": true,
+      "inimigos": [
+        {
+          "id": "haku",
+          "qtd": 1,
+          "multVida": 1.3,
+          "entrada": "nevoa"
+        }
+      ],
+      "fala": {
+        "quem": "Haku",
+        "texto": "Você é capaz de me acompanhar?"
+      }
+    }
+  ],
+  "camadas": [
+    {
+      "imagem": "assets/stages/ponte_naruto/fundo.png",
+      "rolagem": 0.15,
+      "y": 0
+    },
+    {
+      "imagem": "assets/stages/ponte_naruto/meio.png",
+      "rolagem": 0.5,
+      "y": 52
+    },
+    {
+      "imagem": "assets/stages/ponte_naruto/chao.png",
+      "rolagem": 1,
+      "y": 242
+    },
+    {
+      "imagem": "assets/stages/ponte_naruto/frente.png",
+      "rolagem": 1.3,
+      "y": 14,
+      "frente": true
+    }
+  ],
+  "musica": null,
+  "miniatura": null,
+  "clima": {
+    "nevoa": {
+      "cor": "#e8eef2",
+      "alfa": 0.3,
+      "frente": 0.1,
+      "velocidade": 10,
+      "altura": 150
+    }
+  },
+  "partes": [
+    {
+      "nome": "Vila dos Pescadores",
+      "largura": 2600,
+      "camadas": [
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/longe.png",
+          "rolagem": 0.25,
+          "y": 78,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/farol_longe.png",
+          "rolagem": 0.25,
+          "x": 450,
+          "y": 122,
+          "repetir": false,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/chao_terra.png",
+          "rolagem": 1,
+          "y": 214
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/casa_a.png",
+          "rolagem": 1,
+          "x": 40,
+          "y": 50,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/redes.png",
+          "rolagem": 1,
+          "x": 350,
+          "y": 164,
+          "repetir": false,
+          "sombra": {
+            "x": 0,
+            "l": 76
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/barco.png",
+          "rolagem": 1,
+          "x": 440,
+          "y": 189,
+          "repetir": false,
+          "sombra": {
+            "x": 15,
+            "l": 138
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/casa_b.png",
+          "rolagem": 1,
+          "x": 630,
+          "y": 37,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/banca_peixe.png",
+          "rolagem": 1,
+          "x": 850,
+          "y": 149,
+          "repetir": false,
+          "sombra": {
+            "x": 4,
+            "l": 71
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/barris_cestos.png",
+          "rolagem": 1,
+          "x": 935,
+          "y": 185,
+          "repetir": false,
+          "sombra": {
+            "x": 5,
+            "l": 60
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/casa_a.png",
+          "rolagem": 1,
+          "x": 990,
+          "y": 50,
+          "repetir": false,
+          "espelhar": true
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/armazem.png",
+          "rolagem": 1,
+          "x": 1300,
+          "y": 42,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/casa_a.png",
+          "rolagem": 1,
+          "x": 1590,
+          "y": 50,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/barco.png",
+          "rolagem": 1,
+          "x": 1890,
+          "y": 189,
+          "repetir": false,
+          "espelhar": true,
+          "sombra": {
+            "x": 15,
+            "l": 138
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/barris_cestos.png",
+          "rolagem": 1,
+          "x": 2060,
+          "y": 185,
+          "repetir": false,
+          "espelhar": true,
+          "sombra": {
+            "x": 5,
+            "l": 60
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/casa_b.png",
+          "rolagem": 1,
+          "x": 2120,
+          "y": 37,
+          "repetir": false,
+          "espelhar": true
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/portal.png",
+          "rolagem": 1,
+          "x": 2380,
+          "y": 23,
+          "repetir": false
+        }
+      ],
+      "ondas": [
+        {
+          "gatilhoX": 400,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 3
+            }
+          ],
+          "fala": {
+            "quem": "Tazuna",
+            "texto": "Os capangas do Gatō tomaram a vila dos pescadores!"
+          }
+        },
+        {
+          "gatilhoX": 950,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 4,
+              "lado": "ambos"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1350,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 3,
+              "entrada": "porta",
+              "x": 1411
+            },
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "esquerda",
+              "entrada": "porta",
+              "x": 1451
+            }
+          ],
+          "fala": {
+            "quem": "Sakura",
+            "texto": "Eles estão vindo do armazém!"
+          }
+        },
+        {
+          "gatilhoX": 2150,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 5,
+              "lado": "ambos",
+              "multVida": 1.2
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "barril",
+          "x": 620,
+          "y": 300,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "caixote",
+          "x": 1200,
+          "y": 280,
+          "conteudo": "aleatorio"
+        },
+        {
+          "tipo": "barril",
+          "x": 1350,
+          "y": 330,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "jarro",
+          "x": 1850,
+          "y": 270,
+          "conteudo": "pilula"
+        },
+        {
+          "tipo": "caixote",
+          "x": 2400,
+          "y": 310,
+          "conteudo": "ramen"
+        },
+        {
+          "tipo": "barril",
+          "x": 2000,
+          "y": 236,
+          "conteudo": "ryo",
+          "valor": 150,
+          "secreto": true
+        }
+      ],
+      "figurantes": [
+        {
+          "tipo": "gaivotas",
+          "qtd": 5,
+          "yMin": 70,
+          "yMax": 140
+        }
+      ],
+      "chao": {
+        "yMin": 232,
+        "yMax": 347
+      },
+      "ceu": [
+        "#7a959d",
+        "#8fa9ae"
+      ]
+    },
+    {
+      "nome": "Canteiro de Obras",
+      "largura": 2800,
+      "camadas": [
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/longe.png",
+          "rolagem": 0.25,
+          "y": 78,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/chao.png",
+          "rolagem": 1,
+          "y": 214
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/mureta.png",
+          "rolagem": 1,
+          "x": 0,
+          "loop": 177,
+          "xFim": 2800,
+          "y": 182,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/portal.png",
+          "rolagem": 1,
+          "x": 0,
+          "y": 23,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/barraca.png",
+          "rolagem": 1,
+          "x": 300,
+          "y": 141,
+          "repetir": false,
+          "sombra": {
+            "x": 13,
+            "l": 87
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/madeira.png",
+          "rolagem": 1,
+          "x": 520,
+          "y": 171,
+          "repetir": false,
+          "sombra": {
+            "x": 35,
+            "l": 81
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/poste.png",
+          "rolagem": 1,
+          "x": 680,
+          "y": 79,
+          "repetir": false,
+          "sombra": {
+            "x": 19,
+            "l": 21
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/caixas.png",
+          "rolagem": 1,
+          "x": 780,
+          "y": 153,
+          "repetir": false,
+          "sombra": {
+            "x": 9,
+            "l": 67
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/andaime.png",
+          "rolagem": 1,
+          "x": 1040,
+          "y": 73,
+          "repetir": false,
+          "sombra": {
+            "x": 8,
+            "l": 82
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/ferros.png",
+          "rolagem": 1,
+          "x": 1250,
+          "y": 197,
+          "repetir": false,
+          "sombra": {
+            "x": 32,
+            "l": 80
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/ferros.png",
+          "rolagem": 1,
+          "x": 1330,
+          "y": 197,
+          "repetir": false,
+          "espelhar": true,
+          "sombra": {
+            "x": 32,
+            "l": 80
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/caixas.png",
+          "rolagem": 1,
+          "x": 1420,
+          "y": 153,
+          "repetir": false,
+          "espelhar": true,
+          "sombra": {
+            "x": 9,
+            "l": 67
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/poste.png",
+          "rolagem": 1,
+          "x": 1560,
+          "y": 79,
+          "repetir": false,
+          "sombra": {
+            "x": 19,
+            "l": 21
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/barraca.png",
+          "rolagem": 1,
+          "x": 1700,
+          "y": 141,
+          "repetir": false,
+          "espelhar": true,
+          "sombra": {
+            "x": 13,
+            "l": 87
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/madeira.png",
+          "rolagem": 1,
+          "x": 1960,
+          "y": 171,
+          "repetir": false,
+          "sombra": {
+            "x": 35,
+            "l": 81
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/andaime.png",
+          "rolagem": 1,
+          "x": 2150,
+          "y": 73,
+          "repetir": false,
+          "espelhar": true,
+          "sombra": {
+            "x": 8,
+            "l": 82
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/ferros.png",
+          "rolagem": 1,
+          "x": 2380,
+          "y": 197,
+          "repetir": false,
+          "espelhar": true,
+          "sombra": {
+            "x": 32,
+            "l": 80
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/poste.png",
+          "rolagem": 1,
+          "x": 2600,
+          "y": 79,
+          "repetir": false,
+          "espelhar": true,
+          "sombra": {
+            "x": 19,
+            "l": 21
+          }
+        }
+      ],
+      "ondas": [
+        {
+          "gatilhoX": 380,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 3
+            }
+          ]
+        },
+        {
+          "gatilhoX": 900,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 3,
+              "lado": "esquerda",
+              "entrada": "cima",
+              "x": 1080
+            },
+            {
+              "id": "ninja_nevoa",
+              "qtd": 2
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1450,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 4,
+              "lado": "ambos"
+            }
+          ],
+          "fala": {
+            "quem": "Kakashi",
+            "texto": "Ninjas da Névoa... Zabuza não está longe."
+          }
+        },
+        {
+          "gatilhoX": 2000,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 4,
+              "entrada": "cima",
+              "x": 2200
+            },
+            {
+              "id": "ninja_nevoa",
+              "qtd": 2,
+              "lado": "esquerda"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 2500,
+          "inimigos": [
+            {
+              "id": "irmao_demonio",
+              "qtd": 2,
+              "lado": "ambos"
+            }
+          ],
+          "fala": {
+            "quem": "Irmãos Demônio",
+            "texto": "Desta vez não vai ter poça para nos enganar!"
+          }
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "caixote",
+          "x": 600,
+          "y": 290,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "barril",
+          "x": 1150,
+          "y": 320,
+          "conteudo": "pilula"
+        },
+        {
+          "tipo": "caixote",
+          "x": 1700,
+          "y": 270,
+          "conteudo": "aleatorio"
+        },
+        {
+          "tipo": "barril",
+          "x": 2250,
+          "y": 300,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "caixote",
+          "x": 2420,
+          "y": 330,
+          "conteudo": "ramen"
+        }
+      ],
+      "figurantes": [
+        {
+          "tipo": "gaivotas",
+          "qtd": 3,
+          "yMin": 70,
+          "yMax": 130
+        }
+      ],
+      "chao": {
+        "yMin": 232,
+        "yMax": 347
+      },
+      "ceu": [
+        "#7a959d",
+        "#8fa9ae"
+      ]
+    },
+    {
+      "nome": "Névoa Densa",
+      "largura": 2800,
+      "camadas": [
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/longe.png",
+          "rolagem": 0.25,
+          "y": 78,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/chao.png",
+          "rolagem": 1,
+          "y": 214
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/mureta.png",
+          "rolagem": 1,
+          "x": 0,
+          "loop": 177,
+          "xFim": 2800,
+          "y": 182,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/portico.png",
+          "rolagem": 1,
+          "x": 369,
+          "y": 74,
+          "repetir": false,
+          "sombra": {
+            "x": 0,
+            "l": 142
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/portico.png",
+          "rolagem": 1,
+          "x": 1109,
+          "y": 74,
+          "repetir": false,
+          "sombra": {
+            "x": 0,
+            "l": 142
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/portico.png",
+          "rolagem": 1,
+          "x": 2089,
+          "y": 74,
+          "repetir": false,
+          "sombra": {
+            "x": 0,
+            "l": 142
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/madeira.png",
+          "rolagem": 1,
+          "x": 640,
+          "y": 171,
+          "repetir": false,
+          "sombra": {
+            "x": 35,
+            "l": 81
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/poste.png",
+          "rolagem": 1,
+          "x": 900,
+          "y": 79,
+          "repetir": false,
+          "espelhar": true,
+          "sombra": {
+            "x": 19,
+            "l": 21
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/abrigo.png",
+          "rolagem": 1,
+          "x": 1400,
+          "y": 103,
+          "repetir": false,
+          "sombra": {
+            "x": 1,
+            "l": 175
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/caixas.png",
+          "rolagem": 1,
+          "x": 1700,
+          "y": 153,
+          "repetir": false,
+          "espelhar": true,
+          "sombra": {
+            "x": 9,
+            "l": 67
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/andaime.png",
+          "rolagem": 1,
+          "x": 1840,
+          "y": 73,
+          "repetir": false,
+          "sombra": {
+            "x": 8,
+            "l": 82
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/madeira.png",
+          "rolagem": 1,
+          "x": 2400,
+          "y": 171,
+          "repetir": false,
+          "espelhar": true,
+          "sombra": {
+            "x": 35,
+            "l": 81
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/ferros.png",
+          "rolagem": 1,
+          "x": 2600,
+          "y": 197,
+          "repetir": false,
+          "sombra": {
+            "x": 32,
+            "l": 80
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/caixas.png",
+          "rolagem": 1,
+          "x": 2290,
+          "y": 153,
+          "repetir": false,
+          "espelhar": true,
+          "sombra": {
+            "x": 9,
+            "l": 67
+          }
+        }
+      ],
+      "clima": {
+        "nevoa": {
+          "cor": "#e8eef2",
+          "alfa": 0.42,
+          "frente": 0.12,
+          "velocidade": 12,
+          "altura": 150,
+          "esconde": true
+        }
+      },
+      "ondas": [
+        {
+          "gatilhoX": 300,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 4,
+              "lado": "ambos",
+              "entrada": "nevoa"
+            }
+          ],
+          "fala": {
+            "quem": "Kakashi",
+            "texto": "Fiquem juntos. Essa névoa não é natural."
+          }
+        },
+        {
+          "gatilhoX": 950,
+          "inimigos": [
+            {
+              "id": "ninja_renegado",
+              "qtd": 4
+            },
+            {
+              "id": "ninja_nevoa",
+              "qtd": 2,
+              "lado": "esquerda"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1500,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 5,
+              "lado": "ambos",
+              "entrada": "nevoa"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 2050,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 3,
+              "multVida": 1.3
+            },
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "esquerda"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 2550,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 4,
+              "lado": "ambos",
+              "multVida": 1.4,
+              "entrada": "nevoa"
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "caixote",
+          "x": 650,
+          "y": 270,
+          "conteudo": "aleatorio"
+        },
+        {
+          "tipo": "barril",
+          "x": 1200,
+          "y": 330,
+          "conteudo": "ramen"
+        },
+        {
+          "tipo": "caixote",
+          "x": 1750,
+          "y": 300,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "barril",
+          "x": 2300,
+          "y": 280,
+          "conteudo": "pilula"
+        }
+      ],
+      "perigos": [
+        {
+          "tipo": "carga",
+          "x": 440,
+          "y": 292,
+          "altura": 120,
+          "dano": 90,
+          "conteudo": "ryo",
+          "cordaY": 125
+        },
+        {
+          "tipo": "carga",
+          "x": 1180,
+          "y": 300,
+          "altura": 120,
+          "dano": 90,
+          "cordaY": 125
+        },
+        {
+          "tipo": "fogo",
+          "x": 1530,
+          "y": 238,
+          "raio": 18,
+          "dano": 22
+        },
+        {
+          "tipo": "carga",
+          "x": 2160,
+          "y": 284,
+          "altura": 120,
+          "dano": 90,
+          "cordaY": 125
+        }
+      ],
+      "chao": {
+        "yMin": 232,
+        "yMax": 347
+      },
+      "ceu": [
+        "#7a959d",
+        "#8fa9ae"
+      ]
+    },
+    {
+      "nome": "Trecho Inacabado",
+      "largura": 2400,
+      "camadas": [
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/longe.png",
+          "rolagem": 0.25,
+          "y": 78,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/pilares_longe.png",
+          "rolagem": 0.25,
+          "x": 300,
+          "y": 128,
+          "repetir": false,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/pilares_longe.png",
+          "rolagem": 0.25,
+          "x": 760,
+          "y": 126,
+          "repetir": false,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/chao.png",
+          "rolagem": 1,
+          "y": 214
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/andaime_mar.png",
+          "rolagem": 1,
+          "x": 860,
+          "y": 35,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/andaime_mar.png",
+          "rolagem": 1,
+          "x": 1560,
+          "y": 35,
+          "repetir": false,
+          "espelhar": true
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/andaime_mar.png",
+          "rolagem": 1,
+          "x": 2220,
+          "y": 35,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/mureta.png",
+          "rolagem": 1,
+          "x": 0,
+          "loop": 177,
+          "xFim": 700,
+          "y": 182,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/mureta_inacabada.png",
+          "rolagem": 1,
+          "x": 700,
+          "loop": 186,
+          "xFim": 2400,
+          "y": 157,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/ferros.png",
+          "rolagem": 1,
+          "x": 420,
+          "y": 197,
+          "repetir": false,
+          "sombra": {
+            "x": 32,
+            "l": 80
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/caixas.png",
+          "rolagem": 1,
+          "x": 1250,
+          "y": 153,
+          "repetir": false,
+          "sombra": {
+            "x": 9,
+            "l": 67
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/caixas.png",
+          "rolagem": 1,
+          "x": 1650,
+          "y": 153,
+          "repetir": false,
+          "espelhar": true,
+          "sombra": {
+            "x": 9,
+            "l": 67
+          }
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/ferros.png",
+          "rolagem": 1,
+          "x": 1820,
+          "y": 197,
+          "repetir": false,
+          "espelhar": true,
+          "sombra": {
+            "x": 32,
+            "l": 80
+          }
+        }
+      ],
+      "clima": {
+        "nevoa": {
+          "cor": "#e8eef2",
+          "alfa": 0.5,
+          "frente": 0.14,
+          "velocidade": 14,
+          "altura": 160
+        }
+      },
+      "ondas": [
+        {
+          "gatilhoX": 420,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 5,
+              "lado": "ambos",
+              "entrada": "agua"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1000,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 3
+            },
+            {
+              "id": "ninja_renegado",
+              "qtd": 3,
+              "lado": "esquerda"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 1600,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 4,
+              "lado": "ambos",
+              "multVida": 1.3,
+              "entrada": "agua"
+            }
+          ],
+          "fala": {
+            "quem": "Naruto",
+            "texto": "A ponte acaba logo ali... aguenta, Tazuna!"
+          }
+        },
+        {
+          "gatilhoX": 2020,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 4,
+              "multVida": 1.4
+            },
+            {
+              "id": "ninja_renegado",
+              "qtd": 2,
+              "lado": "esquerda"
+            }
+          ]
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "caixote",
+          "x": 700,
+          "y": 300,
+          "conteudo": "ryo"
+        },
+        {
+          "tipo": "jarro",
+          "x": 1300,
+          "y": 270,
+          "conteudo": "pilula"
+        },
+        {
+          "tipo": "caixote",
+          "x": 1850,
+          "y": 320,
+          "conteudo": "aleatorio"
+        },
+        {
+          "tipo": "jarro",
+          "x": 2280,
+          "y": 280,
+          "conteudo": "ramen"
+        }
+      ],
+      "perigos": [
+        {
+          "tipo": "vao",
+          "x": 1150,
+          "largura": 90,
+          "yMin": 296,
+          "yMax": 347
+        },
+        {
+          "tipo": "vao",
+          "x": 1720,
+          "largura": 110,
+          "yMin": 232,
+          "yMax": 282
+        }
+      ],
+      "figurantes": [
+        {
+          "tipo": "gaivotas",
+          "qtd": 3,
+          "yMin": 80,
+          "yMax": 140
+        }
+      ],
+      "chao": {
+        "yMin": 232,
+        "yMax": 347
+      },
+      "ceu": [
+        "#7a959d",
+        "#8fa9ae"
+      ]
+    },
+    {
+      "nome": "A Ponta",
+      "largura": 1300,
+      "camadas": [
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/longe.png",
+          "rolagem": 0.25,
+          "y": 78,
+          "longe": true
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/chao.png",
+          "rolagem": 1,
+          "y": 214
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/andaime_mar.png",
+          "rolagem": 1,
+          "x": 380,
+          "y": 29,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/andaime_mar.png",
+          "rolagem": 1,
+          "x": 1050,
+          "y": 29,
+          "repetir": false,
+          "espelhar": true
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/kit/mureta_inacabada.png",
+          "rolagem": 1,
+          "x": 0,
+          "loop": 186,
+          "xFim": 1190,
+          "y": 157,
+          "repetir": false
+        },
+        {
+          "imagem": "assets/stages/ponte_naruto/marco_fim_mar.png",
+          "rolagem": 1,
+          "y": 182,
+          "x": 1185,
+          "repetir": false
+        }
+      ],
+      "chao": {
+        "yMin": 232,
+        "yMax": 347,
+        "xMax": 1175
+      },
+      "clima": {
+        "nevoa": {
+          "cor": "#eef3f6",
+          "alfa": 0.45,
+          "frente": 0.12,
+          "velocidade": 10,
+          "altura": 160
+        }
+      },
+      "ondas": [
+        {
+          "gatilhoX": 320,
+          "inimigos": [
+            {
+              "id": "ninja_nevoa",
+              "qtd": 4,
+              "lado": "ambos",
+              "multVida": 1.3,
+              "entrada": "agua"
+            }
+          ]
+        },
+        {
+          "gatilhoX": 880,
+          "chefe": true,
+          "inimigos": [
+            {
+              "id": "haku",
+              "qtd": 1,
+              "multVida": 1.3,
+              "entrada": "nevoa"
+            }
+          ],
+          "fala": {
+            "quem": "Haku",
+            "texto": "Você é capaz de me acompanhar?"
+          }
+        }
+      ],
+      "objetos": [
+        {
+          "tipo": "jarro",
+          "x": 560,
+          "y": 300,
+          "conteudo": "pilula"
+        },
+        {
+          "tipo": "barril",
+          "x": 640,
+          "y": 270,
+          "conteudo": "ramen"
+        }
+      ],
+      "ceu": [
+        "#7a959d",
+        "#8fa9ae"
+      ]
+    }
+  ]
+}

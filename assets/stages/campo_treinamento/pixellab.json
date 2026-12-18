@@ -1,0 +1,65 @@
+{
+ "fase": "campo_treinamento",
+ "projeto_pixellab": "4433ad6a-3d2a-4f1a-9da4-a1f5e1be7228",
+ "ferramenta": "create_image_pixen + inpaint_image",
+ "camadas": {
+  "fundo": {
+   "arquivo": "fundo.png",
+   "tamanho": [
+    640,
+    260
+   ],
+   "y": 0,
+   "rolagem": 0.15,
+   "origem": "fundoB",
+   "job_id": "9ba0106f-6e88-4ff6-b45f-c753214b7cc0",
+   "asset_id": "1c66a4d8-c19d-551a-87d7-5391fd5bcd11",
+   "seed": 22,
+   "pos": "metade [220..540) espelhada (emenda perfeita) + 28% de neblina; inpaints de emenda (900004c4..., 21c41c30...) descartados"
+  },
+  "meio": {
+   "arquivo": "meio.png",
+   "tamanho": [
+    640,
+    200
+   ],
+   "y": 40,
+   "rolagem": 0.5,
+   "origem": "meioB",
+   "job_id": "09b5734f-f6a6-4eed-ab72-6f5b6ad6028a",
+   "asset_id": "df69e11b-7213-5b5d-ac4d-3a5e2f156f13",
+   "seed": 66,
+   "inpaint_emenda": "fb3a612d-435a-4f8d-aa57-b35365e2bf59 (seed 9)",
+   "pos": "fundo magenta recortado por cor"
+  },
+  "chao": {
+   "arquivo": "chao.png",
+   "tamanho": [
+    640,
+    128
+   ],
+   "y": 232,
+   "rolagem": 1,
+   "origem": "chaoA",
+   "job_id": "7599b841-4aae-452e-9c48-fdbc9e044692",
+   "asset_id": "bdf48a5b-f6df-5113-9334-dce536143daa",
+   "seed": 33,
+   "inpaint_emenda": "c18ac81a-738a-4231-9899-7209eaa40bee (seed 7)"
+  },
+  "frente": {
+   "arquivo": "frente.png",
+   "tamanho": [
+    640,
+    360
+   ],
+   "y": 0,
+   "rolagem": 1.3,
+   "origem": "frenteA",
+   "job_id": "77ac597c-5e97-43e3-a20d-0d666d756387",
+   "asset_id": "db31383c-3881-5ebe-afcf-bcc271e0f7d8",
+   "seed": 77,
+   "pos": "folhas/grama recortadas por matiz verde (o fundo saiu muro de pedra, nao magenta); sem emenda"
+  }
+ },
+ "prompts": "ver _antigo e historico; descartadas: fundoA(seed11), chaoB(44), meioA(55) em _antigo/"
+}

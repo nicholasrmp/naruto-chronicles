@@ -1,0 +1,77 @@
+Tempo (pose do golpe fora da janela ativa):
+  sakura ataque2: pose máxima no quadro 2, mas a janela ativa mostra [0, 1]
+  rock_lee ataque2: pose máxima no quadro 0, mas a janela ativa mostra [1, 2, 3]
+  rock_lee ataque3: pose máxima no quadro 1, mas a janela ativa mostra [2, 3, 4]
+  dosu ataque1: pose máxima no quadro 0, mas a janela ativa mostra [1]
+  zaku ataque2: pose máxima no quadro 0, mas a janela ativa mostra [1, 2]
+  zaku ataque3: pose máxima no quadro 1, mas a janela ativa mostra [2, 3]
+  kin ataque2: pose máxima no quadro 0, mas a janela ativa mostra [1, 2]
+  gaara ataque1: pose máxima no quadro 3, mas a janela ativa mostra [1, 2]
+  gaara ataque2: pose máxima no quadro 3, mas a janela ativa mostra [1, 2]
+  zabuza ataque2: pose máxima no quadro 0, mas a janela ativa mostra [1, 2, 3]
+  mizuki ataque1: pose máxima no quadro 2, mas a janela ativa mostra [0, 1]
+  mizuki ataque2: pose máxima no quadro 0, mas a janela ativa mostra [1, 2]
+42 golpes, 861 pares. Mais parecidos (IoU da pose do golpe, sem a guarda):
+  0.48  dosu ataque3 (Onda do Amplificador)  x  haku ataque2 (Palma)
+  0.41  naruto ataque1 (Soco direto)  x  dosu ataque3 (Onda do Amplificador)
+  0.39  kakashi ataque1 (Corte de kunai)  x  kakashi ataque2 (Corte de volta)
+  0.37  naruto ataque3 (Chute alto)  x  sasuke ataque3 (Chute giratório alto)
+  0.36  naruto ataque1 (Soco direto)  x  haku ataque2 (Palma)
+  0.31  sasuke ataque3 (Chute giratório alto)  x  kakashi ataque3 (Chute giratório de costas)
+  0.30  naruto ataque1 (Soco direto)  x  dosu ataque1 (Soco do Amplificador)
+  0.30  haku ataque2 (Palma)  x  itachi ataque3 (Shuriken à queima-roupa)
+  0.28  rock_lee ataque2 (Chute baixo)  x  zabuza ataque3 (Golpe do carrasco)
+  0.28  naruto ataque1 (Soco direto)  x  kakashi ataque2 (Corte de volta)
+  0.28  kakashi ataque1 (Corte de kunai)  x  itachi ataque3 (Shuriken à queima-roupa)
+  0.28  naruto ataque3 (Chute alto)  x  rock_lee ataque3 (Chute médio giratório)
+  0.27  mizuki ataque1 (Soco sujo)  x  mizuki ataque2 (Chute no estômago)
+  0.27  naruto ataque2 (Soco de esquerda)  x  dosu ataque3 (Onda do Amplificador)
+  0.27  kakashi ataque1 (Corte de kunai)  x  rock_lee ataque1 (Jab rápido)
+Dentro do mesmo personagem:
+  0.39  kakashi: ataque1 (Corte de kunai) x ataque2 (Corte de volta)
+  0.27  mizuki: ataque1 (Soco sujo) x ataque2 (Chute no estômago)
+maior semelhança dentro de um personagem: 0.39; entre personagens: 0.48
+Por golpe (mais parecido no mesmo personagem | mais parecido em outro personagem):
+  naruto   ataque1 (Soco direto): 0.15 ataque2 | 0.41 dosu ataque3
+  naruto   ataque2 (Soco de esquerda): 0.15 ataque1 | 0.27 dosu ataque3
+  naruto   ataque3 (Chute alto): 0.06 ataque2 | 0.37 sasuke ataque3
+  sasuke   ataque1 (Jab): 0.09 ataque2 | 0.20 naruto ataque1
+  sasuke   ataque2 (Rasteira giratória): 0.09 ataque1 | 0.22 naruto ataque2
+  sasuke   ataque3 (Chute giratório alto): 0.04 ataque2 | 0.37 naruto ataque3
+  sakura   ataque1 (Soco rápido): 0.01 ataque2 | 0.26 gaara ataque3
+  sakura   ataque2 (Soco rápido): 0.11 ataque3 | 0.17 dosu ataque2
+  sakura   ataque3 (Chute frontal): 0.11 ataque2 | 0.27 rock_lee ataque3
+  iruka    ataque1 (Palma): 0.16 ataque3 | 0.10 haku ataque3
+  iruka    ataque2 (Corte de kunai): 0.19 ataque3 | 0.21 naruto ataque2
+  iruka    ataque3 (Rasteira): 0.19 ataque2 | 0.17 haku ataque3
+  kakashi  ataque1 (Corte de kunai): 0.39 ataque2 | 0.28 itachi ataque3
+  kakashi  ataque2 (Corte de volta): 0.39 ataque1 | 0.28 naruto ataque1
+  kakashi  ataque3 (Chute giratório de costas): 0.08 ataque2 | 0.31 sasuke ataque3
+  rock_lee ataque1 (Jab rápido): 0.07 ataque3 | 0.27 kakashi ataque1
+  rock_lee ataque2 (Chute baixo): 0.07 ataque3 | 0.28 zabuza ataque3
+  rock_lee ataque3 (Chute médio giratório): 0.07 ataque2 | 0.28 naruto ataque3
+  dosu     ataque1 (Soco do Amplificador): 0.23 ataque3 | 0.30 naruto ataque1
+  dosu     ataque2 (Gancho Sônico): 0.07 ataque3 | 0.17 sakura ataque2
+  dosu     ataque3 (Onda do Amplificador): 0.23 ataque1 | 0.48 haku ataque2
+  zaku     ataque1 (Palma de Ar): 0.19 ataque3 | 0.23 dosu ataque1
+  zaku     ataque2 (Palma Dupla): 0.14 ataque1 | 0.23 kin ataque2
+  zaku     ataque3 (Rajada de Palma): 0.19 ataque1 | 0.21 itachi ataque2
+  kin      ataque1 (Senbon Rápido): 0.12 ataque2 | 0.10 gaara ataque3
+  kin      ataque2 (Agulhada Dupla): 0.12 ataque1 | 0.23 zaku ataque2
+  kin      ataque3 (Senbon do Sino): 0.06 ataque2 | 0.24 dosu ataque3
+  gaara    ataque1 (Chicote de areia): 0.18 ataque2 | 0.10 rock_lee ataque2
+  gaara    ataque2 (Chicote de volta): 0.18 ataque1 | 0.08 rock_lee ataque2
+  gaara    ataque3 (Punho de areia): 0.03 ataque2 | 0.26 sakura ataque1
+  haku     ataque1 (Estocada de senbon): 0.18 ataque2 | 0.26 itachi ataque3
+  haku     ataque2 (Palma): 0.18 ataque1 | 0.48 dosu ataque3
+  haku     ataque3 (Chute alto): 0.15 ataque2 | 0.20 naruto ataque2
+  zabuza   ataque1 (Espada Decapitadora): 0.08 ataque2 | 0.13 naruto ataque3
+  zabuza   ataque2 (Corte ascendente): 0.08 ataque1 | 0.23 dosu ataque3
+  zabuza   ataque3 (Golpe do carrasco): 0.08 ataque2 | 0.28 rock_lee ataque2
+  mizuki   ataque1 (Soco sujo): 0.27 ataque2 | 0.13 sasuke ataque3
+  mizuki   ataque2 (Chute no estômago): 0.27 ataque1 | 0.14 iruka ataque2
+  mizuki   ataque3 (Pancada de Fūma): 0.01 ataque1 | 0.12 dosu ataque2
+  itachi   ataque1 (Golpe de kunai): 0.16 ataque2 | 0.13 zaku ataque3
+  itachi   ataque2 (Costas da mão): 0.16 ataque1 | 0.21 zaku ataque3
+  itachi   ataque3 (Shuriken à queima-roupa): 0.13 ataque2 | 0.30 haku ataque2
+png docs/revisao_jogaveis_2026-12-07/semelhanca_top8.png

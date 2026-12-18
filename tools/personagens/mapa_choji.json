@@ -1,0 +1,2128 @@
+{
+ "_quadro": {
+  "largura": 160,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 80,
+  "peBruto": 124,
+  "semCor": [
+   [
+    248,
+    248,
+    248,
+    255,
+    255,
+    255
+   ],
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ],
+   [
+    235,
+    205,
+    225,
+    255,
+    245,
+    255
+   ]
+  ]
+ },
+ "parado": {
+  "quadros": [
+   [
+    "guarda",
+    0
+   ],
+   [
+    "guarda",
+    1
+   ],
+   [
+    "guarda",
+    2
+   ],
+   [
+    "guarda",
+    3
+   ]
+  ],
+  "fps": 5,
+  "repetir": true
+ },
+ "andar": {
+  "quadros": [
+   [
+    "andar",
+    1
+   ],
+   [
+    "andar",
+    2
+   ],
+   [
+    "andar",
+    3
+   ],
+   [
+    "andar",
+    4
+   ],
+   [
+    "andar",
+    5
+   ],
+   [
+    "andar",
+    6
+   ],
+   [
+    "andar",
+    7
+   ],
+   [
+    "andar",
+    8
+   ]
+  ],
+  "fps": 9,
+  "repetir": true
+ },
+ "correr": {
+  "quadros": [
+   [
+    "correr",
+    2
+   ],
+   [
+    "correr",
+    3
+   ],
+   [
+    "correr",
+    4
+   ],
+   [
+    "correr",
+    5
+   ],
+   [
+    "correr",
+    6
+   ],
+   [
+    "correr",
+    7
+   ],
+   [
+    "correr",
+    8
+   ]
+  ],
+  "fps": 13,
+  "repetir": true
+ },
+ "pulo": {
+  "quadros": [
+   [
+    "pulo",
+    2
+   ],
+   [
+    "pulo",
+    3
+   ],
+   [
+    "pulo",
+    4
+   ],
+   [
+    "pulo",
+    5
+   ],
+   [
+    "pulo",
+    6
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "pouso": {
+  "quadros": [
+   [
+    "pulo",
+    1
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "aereo": {
+  "quadros": [
+   [
+    "aereo2",
+    2
+   ],
+   [
+    "aereo2",
+    3
+   ],
+   [
+    "aereo2",
+    4
+   ],
+   [
+    "aereo",
+    5
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "2": 90,
+   "3": 120
+  },
+  "apagar": {
+   "3": [
+    [
+     70,
+     108,
+     91,
+     127
+    ],
+    [
+     104,
+     108,
+     125,
+     127
+    ]
+   ]
+  }
+ },
+ "ataque1": {
+  "quadros": [
+   [
+    "ataque1",
+    1
+   ],
+   [
+    "ataque1",
+    2
+   ],
+   [
+    "ataque1",
+    4
+   ],
+   [
+    "ataque1",
+    6
+   ],
+   [
+    "ataque1",
+    8
+   ]
+  ],
+  "fps": 18,
+  "repetir": false,
+  "segurar": {
+   "1": 67
+  }
+ },
+ "ataque2": {
+  "quadros": [
+   [
+    "ataque2",
+    1
+   ],
+   [
+    "ataque2",
+    2
+   ],
+   [
+    "ataque2",
+    3
+   ],
+   [
+    "ataque2",
+    4
+   ],
+   [
+    "ataque2",
+    6
+   ],
+   [
+    "ataque2",
+    8
+   ]
+  ],
+  "fps": 18,
+  "repetir": false,
+  "segurar": {
+   "3": 67
+  }
+ },
+ "ataque3": {
+  "quadros": [
+   [
+    "ataque3",
+    1
+   ],
+   [
+    "ataque3",
+    3
+   ],
+   [
+    "ataque3",
+    4
+   ],
+   [
+    "ataque3",
+    5
+   ],
+   [
+    "ataque3",
+    7
+   ],
+   [
+    "ataque3",
+    8
+   ]
+  ],
+  "fps": 15,
+  "repetir": false,
+  "segurar": {
+   "1": 100
+  }
+ },
+ "corrida_ataque": {
+  "quadros": [
+   [
+    "corrida_ataque",
+    1
+   ],
+   [
+    "corrida_ataque",
+    3
+   ],
+   [
+    "corrida_ataque",
+    4
+   ],
+   [
+    "corrida_ataque",
+    6
+   ],
+   [
+    "corrida_ataque",
+    8
+   ]
+  ],
+  "fps": 15,
+  "repetir": false,
+  "segurar": {
+   "1": 100
+  }
+ },
+ "jutsu": {
+  "quadros": [
+   [
+    "jutsu",
+    1
+   ],
+   [
+    "jutsu",
+    2
+   ],
+   [
+    "jutsu",
+    3
+   ],
+   [
+    "jutsu",
+    4
+   ],
+   [
+    "jutsu",
+    5
+   ],
+   [
+    "jutsu",
+    6
+   ],
+   [
+    "jutsu",
+    7
+   ],
+   [
+    "jutsu",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "segurar": {
+   "3": 200
+  }
+ },
+ "defesa": {
+  "quadros": [
+   [
+    "defesa",
+    4
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "dano": {
+  "quadros": [
+   [
+    "dano",
+    4
+   ]
+  ],
+  "fps": 10,
+  "repetir": false
+ },
+ "caido": {
+  "quadros": [
+   [
+    "caido",
+    1
+   ],
+   [
+    "caido",
+    2
+   ],
+   [
+    "caido",
+    3
+   ],
+   [
+    "caido",
+    4
+   ],
+   [
+    "caido",
+    5
+   ],
+   [
+    "caido",
+    7
+   ],
+   [
+    "caido",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro",
+  "apagar": {
+   "5": [
+    [
+     0,
+     85,
+     25,
+     127
+    ],
+    [
+     133,
+     85,
+     159,
+     127
+    ]
+   ]
+  }
+ },
+ "levantando": {
+  "quadros": [
+   [
+    "levantando",
+    1
+   ],
+   [
+    "levantando",
+    2
+   ],
+   [
+    "levantando",
+    3
+   ],
+   [
+    "levantando",
+    4
+   ],
+   [
+    "levantando",
+    5
+   ],
+   [
+    "levantando",
+    6
+   ],
+   [
+    "levantando",
+    7
+   ],
+   [
+    "levantando",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "ko": {
+  "quadros": [
+   [
+    "ko",
+    8
+   ]
+  ],
+  "fps": 1,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "carregar": {
+  "quadros": [
+   [
+    "carregar",
+    1
+   ],
+   [
+    "carregar",
+    2
+   ],
+   [
+    "carregar",
+    3
+   ],
+   [
+    "carregar",
+    4
+   ],
+   [
+    "carregar",
+    3
+   ],
+   [
+    "carregar",
+    2
+   ]
+  ],
+  "fps": 8,
+  "repetir": true
+ },
+ "vitoria": {
+  "quadros": [
+   [
+    "vitoria",
+    2
+   ],
+   [
+    "vitoria",
+    3
+   ],
+   [
+    "vitoria",
+    4
+   ],
+   [
+    "vitoria",
+    5
+   ],
+   [
+    "vitoria",
+    6
+   ],
+   [
+    "vitoria",
+    7
+   ],
+   [
+    "vitoria",
+    8
+   ]
+  ],
+  "fps": 8,
+  "repetir": false,
+  "semVermelho": false
+ },
+ "esmagamento": {
+  "quadros": [
+   [
+    "esmagamento",
+    1
+   ],
+   [
+    "esmagamento",
+    2
+   ],
+   [
+    "esmagamento",
+    3
+   ],
+   [
+    "esmagamento",
+    5
+   ],
+   [
+    "esmagamento",
+    6
+   ],
+   [
+    "esmagamento",
+    7
+   ],
+   [
+    "esmagamento",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "segurar": {
+   "2": 120,
+   "3": 150
+  },
+  "apagar": {
+   "3": [
+    [
+     0,
+     119,
+     46,
+     127
+    ],
+    [
+     120,
+     119,
+     159,
+     127
+    ],
+    [
+     0,
+     125,
+     159,
+     127
+    ]
+   ],
+   "4": [
+    [
+     0,
+     119,
+     46,
+     127
+    ],
+    [
+     120,
+     119,
+     159,
+     127
+    ],
+    [
+     0,
+     125,
+     159,
+     127
+    ]
+   ],
+   "5": [
+    [
+     0,
+     119,
+     46,
+     127
+    ],
+    [
+     120,
+     119,
+     159,
+     127
+    ],
+    [
+     0,
+     125,
+     159,
+     127
+    ]
+   ]
+  }
+ },
+ "combo_akimichi": {
+  "quadros": [
+   [
+    "combo_akimichi",
+    1
+   ],
+   [
+    "combo_akimichi",
+    2
+   ],
+   [
+    "combo_akimichi",
+    3
+   ],
+   [
+    "combo_akimichi",
+    4
+   ],
+   [
+    "combo_akimichi",
+    5
+   ],
+   [
+    "combo_akimichi",
+    6
+   ],
+   [
+    "combo_akimichi",
+    7
+   ],
+   [
+    "combo_akimichi",
+    8
+   ],
+   [
+    "combo_akimichi",
+    10
+   ],
+   [
+    "combo_akimichi",
+    11
+   ],
+   [
+    "combo_akimichi",
+    12
+   ]
+  ],
+  "fps": 14,
+  "repetir": false
+ },
+ "salto_esmagamento": {
+  "quadros": [
+   [
+    "salto_esmagamento",
+    1
+   ],
+   [
+    "salto_esmagamento",
+    2
+   ],
+   [
+    "salto_esmagamento",
+    3
+   ],
+   [
+    "salto_esmagamento",
+    4
+   ],
+   [
+    "salto_esmagamento",
+    6
+   ],
+   [
+    "salto_esmagamento",
+    7
+   ],
+   [
+    "salto_esmagamento",
+    8
+   ]
+  ],
+  "fps": 12,
+  "repetir": false,
+  "chao": "por_quadro",
+  "segurar": {
+   "4": 150
+  },
+  "apagar": {
+   "4": [
+    [
+     0,
+     106,
+     40,
+     127
+    ],
+    [
+     116,
+     106,
+     159,
+     127
+    ],
+    [
+     40,
+     125,
+     116,
+     127
+    ]
+   ]
+  }
+ },
+ "comer_pilula": {
+  "quadros": [
+   [
+    "comer_pilula",
+    1
+   ],
+   [
+    "comer_pilula",
+    2
+   ],
+   [
+    "comer_pilula",
+    3
+   ],
+   [
+    "comer_pilula",
+    4
+   ],
+   [
+    "comer_pilula",
+    5
+   ],
+   [
+    "comer_pilula",
+    6
+   ],
+   [
+    "comer_pilula",
+    7
+   ],
+   [
+    "comer_pilula",
+    8
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "segurar": {
+   "4": 150
+  }
+ },
+ "punho_estendido": {
+  "quadros": [
+   [
+    "punho_estendido",
+    1
+   ],
+   [
+    "punho_estendido",
+    2
+   ],
+   [
+    "punho_estendido",
+    3
+   ],
+   [
+    "punho_estendido",
+    4
+   ],
+   [
+    "punho_estendido",
+    5
+   ],
+   [
+    "punho_estendido",
+    6
+   ],
+   [
+    "punho_estendido",
+    7
+   ],
+   [
+    "punho_estendido",
+    8
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "segurar": {
+   "3": 200
+  }
+ },
+ "nikudan_entrada": {
+  "quadros": [
+   [
+    "guarda",
+    0
+   ],
+   [
+    "nikudan_entrada",
+    0
+   ],
+   [
+    "nikudan_entrada",
+    1
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "chao": "por_quadro"
+ },
+ "nikudan_rolar": {
+  "quadros": [
+   [
+    "nikudan_rolar",
+    0
+   ],
+   [
+    "nikudan_rolar",
+    1
+   ],
+   [
+    "nikudan_rolar",
+    2
+   ],
+   [
+    "nikudan_rolar",
+    3
+   ],
+   [
+    "nikudan_rolar",
+    4
+   ],
+   [
+    "nikudan_rolar",
+    5
+   ],
+   [
+    "nikudan_rolar",
+    6
+   ],
+   [
+    "nikudan_rolar",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": true
+ },
+ "nikudan_hari_rolar": {
+  "quadros": [
+   [
+    "nikudan_hari_rolar",
+    0
+   ],
+   [
+    "nikudan_hari_rolar",
+    1
+   ],
+   [
+    "nikudan_hari_rolar",
+    2
+   ],
+   [
+    "nikudan_hari_rolar",
+    3
+   ],
+   [
+    "nikudan_hari_rolar",
+    4
+   ],
+   [
+    "nikudan_hari_rolar",
+    5
+   ],
+   [
+    "nikudan_hari_rolar",
+    6
+   ],
+   [
+    "nikudan_hari_rolar",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": true
+ },
+ "borboleta_parado": {
+  "quadros": [
+   [
+    "bw_guarda",
+    0
+   ],
+   [
+    "bw_guarda",
+    1
+   ],
+   [
+    "bw_guarda",
+    2
+   ],
+   [
+    "bw_guarda",
+    3
+   ]
+  ],
+  "fps": 6,
+  "repetir": true,
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ },
+ "borboleta_andar": {
+  "quadros": [
+   [
+    "bw_andar",
+    0
+   ],
+   [
+    "bw_andar",
+    1
+   ],
+   [
+    "bw_andar",
+    2
+   ],
+   [
+    "bw_andar",
+    3
+   ],
+   [
+    "bw_andar",
+    4
+   ],
+   [
+    "bw_andar",
+    5
+   ],
+   [
+    "bw_andar",
+    6
+   ],
+   [
+    "bw_andar",
+    7
+   ]
+  ],
+  "fps": 13,
+  "repetir": true,
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ },
+ "borboleta_correr": {
+  "quadros": [
+   [
+    "bw_correr",
+    0
+   ],
+   [
+    "bw_correr",
+    1
+   ],
+   [
+    "bw_correr",
+    2
+   ],
+   [
+    "bw_correr",
+    3
+   ],
+   [
+    "bw_correr",
+    4
+   ],
+   [
+    "bw_correr",
+    5
+   ],
+   [
+    "bw_correr",
+    6
+   ]
+  ],
+  "fps": 18,
+  "repetir": true,
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false,
+  "escala": {
+   "0": 1.03,
+   "3": 1.09,
+   "4": 1.02,
+   "5": 1.02,
+   "6": 1.06
+  }
+ },
+ "borboleta_pulo": {
+  "quadros": [
+   [
+    "bw_pulo",
+    0
+   ],
+   [
+    "bw_pulo",
+    1
+   ],
+   [
+    "bw_pulo",
+    2
+   ],
+   [
+    "bw_pulo",
+    3
+   ],
+   [
+    "bw_pulo",
+    4
+   ],
+   [
+    "bw_pulo",
+    5
+   ],
+   [
+    "bw_pulo",
+    6
+   ]
+  ],
+  "fps": 14,
+  "chao": "por_quadro",
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ },
+ "borboleta_aereo": {
+  "quadros": [
+   [
+    "bw_aereo",
+    0
+   ],
+   [
+    "bw_aereo",
+    1
+   ],
+   [
+    "bw_aereo",
+    2
+   ],
+   [
+    "bw_aereo",
+    3
+   ]
+  ],
+  "fps": 15,
+  "chao": "por_quadro",
+  "segurar": {
+   "3": 100
+  },
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ },
+ "borboleta_ataque1": {
+  "quadros": [
+   [
+    "bw_ataque1",
+    1
+   ],
+   [
+    "bw_ataque1",
+    2
+   ],
+   [
+    "bw_ataque1",
+    2
+   ],
+   [
+    "bw_ataque1",
+    3
+   ],
+   [
+    "bw_ataque1",
+    4
+   ]
+  ],
+  "fps": 24,
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ },
+ "borboleta_ataque2": {
+  "quadros": [
+   [
+    "bw_ataque2",
+    2
+   ],
+   [
+    "bw_ataque2",
+    3
+   ],
+   [
+    "bw_ataque2",
+    3
+   ],
+   [
+    "bw_ataque2",
+    4
+   ],
+   [
+    "bw_ataque2",
+    5
+   ]
+  ],
+  "fps": 22,
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ },
+ "borboleta_ataque3": {
+  "quadros": [
+   [
+    "bw_ataque3",
+    1
+   ],
+   [
+    "bw_ataque3",
+    2
+   ],
+   [
+    "bw_ataque3",
+    3
+   ],
+   [
+    "bw_ataque3",
+    4
+   ],
+   [
+    "bw_ataque3",
+    4
+   ],
+   [
+    "bw_ataque3",
+    5
+   ]
+  ],
+  "fps": 19,
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ },
+ "borboleta_corrida_ataque": {
+  "quadros": [
+   [
+    "bw_investida",
+    2
+   ],
+   [
+    "bw_investida",
+    3
+   ],
+   [
+    "bw_investida",
+    4
+   ],
+   [
+    "bw_investida",
+    5
+   ],
+   [
+    "bw_investida",
+    5
+   ],
+   [
+    "bw_investida",
+    5
+   ],
+   [
+    "bw_investida",
+    6
+   ],
+   [
+    "bw_investida",
+    7
+   ]
+  ],
+  "fps": 19,
+  "centro": "pes",
+  "largura": 192,
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ },
+ "borboleta_explosao": {
+  "quadros": [
+   [
+    "bw_explosao",
+    0
+   ],
+   [
+    "bw_explosao",
+    1
+   ],
+   [
+    "bw_explosao",
+    2
+   ],
+   [
+    "bw_explosao",
+    3
+   ],
+   [
+    "bw_explosao",
+    4
+   ],
+   [
+    "bw_explosao",
+    5
+   ]
+  ],
+  "fps": 13,
+  "segurar": {
+   "4": 170
+  },
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ },
+ "borboleta_punho": {
+  "quadros": [
+   [
+    "bw_punho",
+    0
+   ],
+   [
+    "bw_punho",
+    1
+   ],
+   [
+    "bw_punho",
+    2
+   ],
+   [
+    "bw_punho",
+    3
+   ],
+   [
+    "bw_punho",
+    4
+   ],
+   [
+    "bw_punho",
+    5
+   ],
+   [
+    "bw_punho",
+    6
+   ],
+   [
+    "bw_punho",
+    7
+   ]
+  ],
+  "fps": 18,
+  "segurar": {
+   "5": 80
+  },
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ },
+ "borboleta_cinco_socos": {
+  "quadros": [
+   [
+    "bw_cinco_a",
+    0
+   ],
+   [
+    "bw_cinco_a",
+    1
+   ],
+   [
+    "bw_cinco_a",
+    2
+   ],
+   [
+    "bw_cinco_a",
+    3
+   ],
+   [
+    "bw_cinco_a",
+    4
+   ],
+   [
+    "bw_cinco_a",
+    5
+   ],
+   [
+    "bw_cinco_b",
+    0
+   ],
+   [
+    "bw_cinco_b",
+    1
+   ],
+   [
+    "bw_cinco_b",
+    2
+   ],
+   [
+    "bw_cinco_b",
+    3
+   ],
+   [
+    "bw_cinco_b",
+    4
+   ],
+   [
+    "bw_cinco_b",
+    5
+   ]
+  ],
+  "fps": 20,
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ },
+ "borboleta_esmagamento": {
+  "quadros": [
+   [
+    "bw_esmagamento",
+    0
+   ],
+   [
+    "bw_esmagamento",
+    1
+   ],
+   [
+    "bw_esmagamento",
+    2
+   ],
+   [
+    "bw_esmagamento",
+    3
+   ],
+   [
+    "bw_esmagamento",
+    4
+   ],
+   [
+    "bw_esmagamento",
+    5
+   ],
+   [
+    "bw_esmagamento",
+    6
+   ]
+  ],
+  "fps": 18,
+  "segurar": {
+   "2": 80,
+   "3": 100
+  },
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ },
+ "borboleta_varrer": {
+  "quadros": [
+   [
+    "bw_varrer",
+    0
+   ],
+   [
+    "bw_varrer",
+    1
+   ],
+   [
+    "bw_varrer",
+    2
+   ],
+   [
+    "bw_varrer",
+    3
+   ],
+   [
+    "bw_varrer",
+    4
+   ],
+   [
+    "bw_varrer",
+    5
+   ],
+   [
+    "bw_varrer",
+    6
+   ],
+   [
+    "bw_varrer",
+    7
+   ]
+  ],
+  "fps": 19,
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ },
+ "borboleta_chodan": {
+  "quadros": [
+   [
+    "bw_chodan",
+    0
+   ],
+   [
+    "bw_chodan",
+    1
+   ],
+   [
+    "bw_chodan",
+    2
+   ],
+   [
+    "bw_chodan",
+    3
+   ],
+   [
+    "bw_chodan",
+    4
+   ],
+   [
+    "bw_chodan",
+    5
+   ],
+   [
+    "bw_chodan",
+    6
+   ]
+  ],
+  "fps": 15,
+  "chao": "por_quadro",
+  "segurar": {
+   "3": 100,
+   "4": 140
+  },
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ },
+ "borboleta_defesa": {
+  "quadros": [
+   [
+    "bw_defdano",
+    0
+   ]
+  ],
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ },
+ "borboleta_dano": {
+  "quadros": [
+   [
+    "bw_defdano",
+    1
+   ]
+  ],
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ },
+ "borboleta_caido": {
+  "quadros": [
+   [
+    "bw_caido",
+    0
+   ],
+   [
+    "bw_caido",
+    1
+   ],
+   [
+    "bw_caido",
+    2
+   ],
+   [
+    "bw_caido",
+    3
+   ],
+   [
+    "bw_caido",
+    4
+   ]
+  ],
+  "chao": "por_quadro",
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ },
+ "borboleta_exausto": {
+  "quadros": [
+   [
+    "borboleta_exausto",
+    1
+   ],
+   [
+    "borboleta_exausto",
+    2
+   ],
+   [
+    "borboleta_exausto",
+    3
+   ],
+   [
+    "borboleta_exausto",
+    4
+   ],
+   [
+    "borboleta_exausto",
+    5
+   ],
+   [
+    "borboleta_exausto",
+    6
+   ],
+   [
+    "borboleta_exausto",
+    7
+   ],
+   [
+    "borboleta_exausto",
+    8
+   ]
+  ],
+  "fps": 8
+ },
+ "borboleta_pouso": {
+  "quadros": [
+   [
+    "bw_pulo",
+    6
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ },
+ "borboleta_levantando": {
+  "quadros": [
+   [
+    "bw_caido",
+    4
+   ],
+   [
+    "bw_caido",
+    4
+   ],
+   [
+    "bw_caido",
+    4
+   ],
+   [
+    "bw_caido",
+    3
+   ],
+   [
+    "bw_caido",
+    2
+   ],
+   [
+    "bw_caido",
+    1
+   ],
+   [
+    "bw_caido",
+    0
+   ],
+   [
+    "bw_caido",
+    0
+   ]
+  ],
+  "fps": 15,
+  "repetir": false,
+  "chao": "por_quadro",
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ },
+ "borboleta_carregar": {
+  "quadros": [
+   [
+    "bw_explosao",
+    1
+   ],
+   [
+    "bw_explosao",
+    2
+   ]
+  ],
+  "fps": 6,
+  "repetir": true,
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ },
+ "borboleta_ko": {
+  "quadros": [
+   [
+    "bw_caido",
+    4
+   ]
+  ],
+  "fps": 1,
+  "repetir": false,
+  "chao": "por_quadro",
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ },
+ "bubun_varrer": {
+  "quadros": [
+   [
+    "braco_corpo",
+    0
+   ],
+   [
+    "braco_corpo",
+    1
+   ],
+   [
+    "braco_corpo",
+    2
+   ],
+   [
+    "braco_corpo",
+    3
+   ],
+   [
+    "braco_corpo",
+    4
+   ],
+   [
+    "braco_corpo",
+    5
+   ],
+   [
+    "braco_corpo",
+    6
+   ],
+   [
+    "braco_corpo",
+    7
+   ],
+   [
+    "braco_corpo",
+    8
+   ],
+   [
+    "braco_corpo",
+    9
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "largura": 208,
+  "segurar": {
+   "5": 120
+  },
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ },
+ "bubun_punho": {
+  "quadros": [
+   [
+    "punho_corpo",
+    0
+   ],
+   [
+    "punho_corpo",
+    1
+   ],
+   [
+    "punho_corpo",
+    2
+   ],
+   [
+    "punho_corpo",
+    3
+   ],
+   [
+    "punho_corpo",
+    4
+   ],
+   [
+    "punho_corpo",
+    5
+   ],
+   [
+    "punho_corpo",
+    6
+   ],
+   [
+    "punho_corpo",
+    7
+   ],
+   [
+    "punho_corpo",
+    8
+   ],
+   [
+    "punho_corpo",
+    9
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "largura": 208,
+  "segurar": {
+   "5": 200
+  },
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ },
+ "borboleta_transformar": {
+  "quadros": [
+   [
+    "bw_tr2_a",
+    0
+   ],
+   [
+    "bw_tr2_a",
+    1
+   ],
+   [
+    "bw_tr2_a",
+    2
+   ],
+   [
+    "bw_tr2_a",
+    3
+   ],
+   [
+    "bw_tr2_a",
+    4
+   ],
+   [
+    "bw_tr2_a",
+    5
+   ],
+   [
+    "bw_tr2_b",
+    0
+   ],
+   [
+    "bw_tr2_b",
+    1
+   ],
+   [
+    "bw_tr2_b",
+    2
+   ],
+   [
+    "bw_tr2_b",
+    3
+   ],
+   [
+    "bw_tr2_b",
+    4
+   ],
+   [
+    "bw_tr2_b",
+    5
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "centro": "pes",
+  "segurar": {
+   "3": 150,
+   "5": 200,
+   "11": 150
+  },
+  "escala": {
+   "10": 0.976,
+   "11": 0.976
+  },
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ },
+ "borboleta_fim": {
+  "quadros": [
+   [
+    "bw_fim2_a",
+    0
+   ],
+   [
+    "bw_fim2_a",
+    1
+   ],
+   [
+    "bw_fim2_a",
+    2
+   ],
+   [
+    "bw_fim2_a",
+    3
+   ],
+   [
+    "bw_fim2_a",
+    4
+   ],
+   [
+    "bw_fim2_a",
+    5
+   ],
+   [
+    "bw_fim2_b",
+    0
+   ],
+   [
+    "bw_fim2_b",
+    1
+   ],
+   [
+    "bw_fim2_b",
+    2
+   ],
+   [
+    "bw_fim2_b",
+    3
+   ],
+   [
+    "bw_fim2_b",
+    4
+   ],
+   [
+    "bw_fim2_b",
+    5
+   ]
+  ],
+  "fps": 10,
+  "repetir": false,
+  "centro": "pes",
+  "segurar": {
+   "4": 250
+  },
+  "escala": {
+   "8": 1.05,
+   "9": 1.07,
+   "10": 1.08,
+   "11": 1.09
+  },
+  "semCor": [
+   [
+    160,
+    0,
+    100,
+    255,
+    80,
+    200
+   ]
+  ],
+  "semAmarelo": false
+ }
+}

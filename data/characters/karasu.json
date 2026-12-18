@@ -1,0 +1,369 @@
+{
+  "id": "karasu",
+  "nome": "Karasu",
+  "nomeCurto": "Karasu",
+  "herda": "inimigo_comum",
+  "cor": "#6b5a48",
+  "descricao": "Marionete do Kankurō (entidade presa ao dono, não luta sozinha). Quadro 224x160; âncora no chão abaixo do tronco (x=112, y=156). Desenhada sem sombra: a flutuação é por código.",
+  "invocacao": true,
+  "folhas": {
+    "flutuar": {
+      "imagem": "assets/characters/karasu/flutuar.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 160
+    },
+    "andar": {
+      "imagem": "assets/characters/karasu/andar.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 160
+    },
+    "ataque1": {
+      "imagem": "assets/characters/karasu/ataque1.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 160
+    },
+    "ataque2": {
+      "imagem": "assets/characters/karasu/ataque2.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 160
+    },
+    "ataque3": {
+      "imagem": "assets/characters/karasu/ataque3.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 160
+    },
+    "ataque4": {
+      "imagem": "assets/characters/karasu/ataque4.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 160
+    },
+    "cruzado": {
+      "imagem": "assets/characters/karasu/cruzado.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 160
+    },
+    "agulhas": {
+      "imagem": "assets/characters/karasu/agulhas.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 160
+    },
+    "laminas_sobe": {
+      "imagem": "assets/characters/karasu/laminas_sobe.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 160
+    },
+    "nuvem": {
+      "imagem": "assets/characters/karasu/nuvem.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 160
+    },
+    "investida": {
+      "imagem": "assets/characters/karasu/investida.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 160
+    },
+    "caido": {
+      "imagem": "assets/characters/karasu/caido.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 160
+    },
+    "recompor": {
+      "imagem": "assets/characters/karasu/recompor.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 160
+    },
+    "combo_laminas": {
+      "imagem": "assets/characters/karasu/combo_laminas.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 160
+    },
+    "aereo": {
+      "imagem": "assets/characters/karasu/aereo.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 160
+    },
+    "vitoria": {
+      "imagem": "assets/characters/karasu/vitoria.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 160
+    },
+    "desmembrar": {
+      "imagem": "assets/characters/karasu/desmembrar.png",
+      "larguraQuadro": 320,
+      "alturaQuadro": 160,
+      "origemX": 0.35,
+      "origemY": 0.975
+    }
+  },
+  "animacoes": {
+    "flutuar": {
+      "folha": "flutuar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": true
+    },
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": true
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "2": 80
+      }
+    },
+    "ataque2": {
+      "folha": "ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "4": 80
+      }
+    },
+    "ataque3": {
+      "folha": "ataque3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "1": 90
+      }
+    },
+    "ataque4": {
+      "folha": "ataque4",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "cruzado": {
+      "folha": "cruzado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "3": 120,
+        "4": 100
+      }
+    },
+    "agulhas": {
+      "folha": "agulhas",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "laminas_sobe": {
+      "folha": "laminas_sobe",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "2": 120
+      }
+    },
+    "nuvem": {
+      "folha": "nuvem",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "2": 300
+      }
+    },
+    "investida": {
+      "folha": "investida",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "caido": {
+      "folha": "caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "recompor": {
+      "folha": "recompor",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "combo_laminas": {
+      "folha": "combo_laminas",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "aereo": {
+      "folha": "aereo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "vitoria": {
+      "folha": "vitoria",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": false
+    },
+    "desmembrar": {
+      "folha": "desmembrar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": false,
+      "segurar": {
+        "3": 150,
+        "4": 200
+      }
+    }
+  },
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.5,
+    "origemY": 0.975,
+    "olhaEsquerda": false
+  }
+}

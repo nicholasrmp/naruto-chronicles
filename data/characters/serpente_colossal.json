@@ -1,0 +1,271 @@
+{
+  "id": "serpente_colossal",
+  "nome": "Serpente Colossal",
+  "nomeCurto": "Serpente",
+  "herda": "inimigo_comum",
+  "fauna": true,
+  "descricao": "Fauna da Floresta da Morte (vida 500 do design). Arte: referência em pixel art aprovada pelo usuário, animada no PixelLab.",
+  "atributos": {
+    "vida": 500,
+    "velocidade": 35,
+    "defesa": 14,
+    "chakra": 0
+  },
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.4609,
+    "origemY": 1.0,
+    "olhaEsquerda": false
+  },
+  "ia": {
+    "tipo": "agressivo",
+    "reacao": 900,
+    "distancia": 62,
+    "chanceJutsu": 0,
+    "chanceDefesa": 0
+  },
+  "golpes": {
+    "ataque1": {
+      "nome": "Mordida",
+      "anim": "ataque1",
+      "inicio": 18,
+      "ativo": 6,
+      "recuperacao": 14,
+      "dano": 40,
+      "empurrao": 10,
+      "caixa": {
+        "x": 6,
+        "largura": 72
+      },
+      "proximo": null
+    },
+    "ataque2": {
+      "nome": "Mordida forte",
+      "anim": "ataque1",
+      "inicio": 18,
+      "ativo": 6,
+      "recuperacao": 14,
+      "dano": 50,
+      "empurrao": 18,
+      "caixa": {
+        "x": 6,
+        "largura": 72
+      },
+      "proximo": null,
+      "derruba": true
+    }
+  },
+  "folhas": {
+    "parado": {
+      "imagem": "assets/characters/serpente_colossal/parado.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 196
+    },
+    "ataque1": {
+      "imagem": "assets/characters/serpente_colossal/ataque1.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 196
+    },
+    "dano": {
+      "imagem": "assets/characters/serpente_colossal/dano.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 196
+    },
+    "ko": {
+      "imagem": "assets/characters/serpente_colossal/ko.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 196
+    },
+    "varredura": {
+      "imagem": "assets/characters/serpente_colossal/varredura.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 196
+    },
+    "pancada": {
+      "imagem": "assets/characters/serpente_colossal/pancada.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 196
+    },
+    "andar": {
+      "imagem": "assets/characters/serpente_colossal/andar.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 196
+    },
+    "ataque2": {
+      "imagem": "assets/characters/serpente_colossal/ataque2.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 196
+    }
+  },
+  "animacoes": {
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 6,
+      "repetir": true
+    },
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 6,
+      "repetir": true
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "fps": 10,
+      "repetir": false
+    },
+    "caido": {
+      "folha": "ko",
+      "quadros": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "levantando": {
+      "folha": "ko",
+      "quadros": [
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "ko": {
+      "folha": "ko",
+      "quadros": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "varredura": {
+      "folha": "varredura",
+      "quadros": [
+        1,
+        4,
+        4,
+        4,
+        6,
+        8,
+        9,
+        9,
+        9,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        19,
+        20
+      ],
+      "fps": 15,
+      "repetir": false
+    },
+    "pancada": {
+      "folha": "pancada",
+      "quadros": [
+        14,
+        2,
+        3,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        14,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16
+      ],
+      "fps": 15,
+      "repetir": false
+    },
+    "ataque2": {
+      "folha": "ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 16,
+      "repetir": false
+    }
+  }
+}

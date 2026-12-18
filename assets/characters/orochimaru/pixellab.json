@@ -1,0 +1,11 @@
+{
+ "personagem": "7c6f126d-aa62-4890-a6e8-b8bf3b64070d",
+ "nome": "Orochimaru clássico",
+ "origem": "efeitos personagens/54. ref_orochimaru.png -> image_to_pixelart (job 6fe10745-d8df-4e69-92c3-ef90f44a4bab) -> 4 vistas importadas",
+ "animacoes": {
+  "parado": {
+   "grupo": "49ae579a-334e-4c64-ade7-2de5d93af2bc",
+   "modo": "skeleton-v3 move guard (east), energy 0.8"
+  }
+ }
+}

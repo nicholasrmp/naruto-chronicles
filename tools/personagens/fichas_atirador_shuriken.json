@@ -1,0 +1,14 @@
+{
+ "parado": "guarda baixa em 3/4, mãos em garra erguidas perto do rosto (laço de respiração)",
+ "andar": "anda para a direita em guarda baixa (laço)",
+ "ataque1": "golpe de garra: estica o braço da frente num golpe de mão aberta/garra à frente na altura do peito, segura e volta à guarda",
+ "ataque2": "chute alto: ergue o joelho, estica a perna à frente na altura do peito/cabeça, recolhe e volta à guarda (derruba)",
+ "defesa": "bloqueio com os antebraços cruzados à frente do rosto (pose segurada)",
+ "dano": "leva um golpe: cabeça e tronco vão para trás, cambaleia e se recompõe",
+ "caido": "é derrubado: voa para trás e cai de costas no chão",
+ "ko": "deitado de costas no chão, desacordado",
+ "levantando": "senta, fica de joelho, ergue-se e volta à guarda",
+ "pulo": "no ar: sobe, encolhe os joelhos e estica as pernas para pousar (a altura vem do jogo)",
+ "pouso": "toca o chão (1 quadro) antes de voltar à guarda",
+ "jutsu": "arremesso de shuriken: recolhe o braço, lança à frente com o braço esticado (as shuriken são desenhadas pelo jogo, não pela animação), volta à guarda"
+}

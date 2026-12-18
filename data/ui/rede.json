@@ -1,0 +1,5 @@
+{
+  "_sobre": "Multiplayer. servidor vazio = o mesmo endereço que entrega o jogo (rede local, tools/servidor_dev.py). Pela internet: ver servidor/LEIAME.md.",
+  "servidor": "",
+  "ice": []
+}

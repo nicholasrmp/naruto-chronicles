@@ -1,0 +1,222 @@
+{
+  "id": "arena_torre",
+  "nome": "Arena da Torre",
+  "subtitulo": "Salão da Torre: piso de pedra, a estátua das mãos do selo e o placar. As preliminares do Exame Chūnin.",
+  "largura": 1357,
+  "chao": {
+    "yMin": 232,
+    "yMax": 347
+  },
+  "ceu": [
+    "#8fa6c8",
+    "#c9d3e6"
+  ],
+  "camadas": [
+    {
+      "imagem": "assets/stages/arena_torre/fora.png",
+      "rolagem": 0.3,
+      "y": 18,
+      "longe": true
+    },
+    {
+      "imagem": "assets/stages/arena_torre/chao.png",
+      "rolagem": 1,
+      "x": 0,
+      "y": 206,
+      "repetir": false,
+      "fixo": true,
+      "semSombra": true,
+      "balanco": 0
+    },
+    {
+      "imagem": "assets/stages/arena_torre/parede.png",
+      "rolagem": 1,
+      "x": 0,
+      "y": 0,
+      "repetir": false,
+      "fixo": true,
+      "semSombra": true,
+      "balanco": 0
+    },
+    {
+      "imagem": "assets/stages/arena_torre/plateia_esq.png",
+      "x": 0,
+      "animacao": {
+        "quadros": 4,
+        "fps": 2
+      },
+      "rolagem": 1,
+      "y": 0,
+      "repetir": false,
+      "fixo": true,
+      "semSombra": true,
+      "balanco": 0
+    },
+    {
+      "imagem": "assets/stages/arena_torre/plateia_dir.png",
+      "x": 1010,
+      "animacao": {
+        "quadros": 4,
+        "fps": 2
+      },
+      "rolagem": 1,
+      "y": 0,
+      "repetir": false,
+      "fixo": true,
+      "semSombra": true,
+      "balanco": 0
+    }
+  ],
+  "corLonge": "#7d6a4e",
+  "corPerto": "#5a4a36",
+  "corChao": "#9fae98",
+  "musica": "assets/audio/musica/fases/cidade.mp3",
+  "miniatura": null,
+  "tempoPar": 300,
+  "recompensa": {
+    "ryo": 650,
+    "bonusPrimeiraVez": 750
+  },
+  "requisito": {
+    "fase": "floresta_da_morte"
+  },
+  "arenaBorda": {
+    "cores": [
+      "#1a1009",
+      "#2b1b0e",
+      "#4a3018",
+      "#6b4724"
+    ],
+    "raizes": false
+  },
+  "ondas": [
+    {
+      "gatilhoX": 260,
+      "inimigos": [
+        {
+          "id": "grama_elite",
+          "qtd": 2,
+          "lado": "ambos"
+        },
+        {
+          "id": "chuva_combatente",
+          "qtd": 1
+        }
+      ]
+    },
+    {
+      "gatilhoX": 420,
+      "inimigos": [
+        {
+          "id": "chuva_atirador",
+          "qtd": 2,
+          "lado": "ambos"
+        },
+        {
+          "id": "grama_armadilheiro",
+          "qtd": 1
+        }
+      ]
+    },
+    {
+      "gatilhoX": 560,
+      "inimigos": [
+        {
+          "id": "kin",
+          "qtd": 1,
+          "multVida": 0.5
+        },
+        {
+          "id": "grama_elite",
+          "qtd": 1,
+          "lado": "esquerda"
+        }
+      ],
+      "fala": {
+        "quem": "Kin",
+        "texto": "Esses sininhos vão ser a última coisa que você vai ouvir."
+      }
+    },
+    {
+      "gatilhoX": 1040,
+      "inimigos": [
+        {
+          "id": "zaku",
+          "qtd": 1,
+          "multVida": 0.5
+        },
+        {
+          "id": "chuva_combatente",
+          "qtd": 1,
+          "lado": "esquerda"
+        }
+      ],
+      "fala": {
+        "quem": "Zaku",
+        "texto": "Agora é a minha vez. Não vou pegar leve!"
+      }
+    },
+    {
+      "gatilhoX": 1240,
+      "inimigos": [
+        {
+          "id": "dosu",
+          "qtd": 1
+        }
+      ],
+      "chefe": true,
+      "fala": {
+        "quem": "Dosu",
+        "texto": "Vamos ver do que você é feito."
+      }
+    }
+  ],
+  "clima": {
+    "tom": {
+      "cor": "#ffd9a0",
+      "alfa": 0.05
+    }
+  },
+  "objetos": [
+    {
+      "tipo": "caixote",
+      "x": 330,
+      "y": 244,
+      "conteudo": "ryo"
+    },
+    {
+      "tipo": "barril",
+      "x": 600,
+      "y": 330,
+      "conteudo": "ramen"
+    },
+    {
+      "tipo": "caixote",
+      "x": 950,
+      "y": 246,
+      "conteudo": "pilula"
+    },
+    {
+      "tipo": "barril",
+      "x": 1300,
+      "y": 322,
+      "conteudo": "aleatorio"
+    }
+  ],
+  "eventos": [
+    {
+      "tipo": "fala",
+      "x": 40,
+      "texto": "Hayate: Cof... As preliminares vão começar. Lutem até um não poder mais.",
+      "segundos": 3.5
+    },
+    {
+      "tipo": "placar",
+      "x": 1180,
+      "y": 155,
+      "largura": 130,
+      "cor": "#8ff5a8"
+    }
+  ],
+  "_arte": "Frente 5 (2026-12-14): tools/cenarios/montar_arena_torre.py a partir de efeitos cenarios/arena_torre_*.png (ChatGPT). Rodada 2: sacadas erguidas (porta ~100 px), emendas nos pilares, plateia do elenco nas sacadas."
+}

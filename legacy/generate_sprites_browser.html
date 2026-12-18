@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Gerador de Sprites - Naruto Clássico Chronicles</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #1a1a2e; color: #fff; padding: 20px; }
+        h1 { color: #ff9800; }
+        .controls { margin: 20px 0; }
+        button { background: #ff9800; border: none; padding: 10px 20px; color: #000; font-weight: bold; cursor: pointer; margin: 5px; }
+        button:hover { background: #ffb74d; }
+        #output { margin-top: 20px; }
+        canvas { border: 1px solid #333; margin: 5px; display: inline-block; }
+        .char-section { margin: 20px 0; padding: 10px; background: #16213e; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <h1>🎮 Gerador de Sprites Placeholder - Naruto Clássico Chronicles</h1>
+    <p>Gera spritesheets estilo MUGEN para todos os personagens usando Canvas API do navegador.</p>
+
+    <div class="controls">
+        <button onclick="generateAll()">Gerar Todos os Sprites</button>
+        <button onclick="downloadAll()">Baixar Todos (ZIP)</button>
+    </div>
+
+    <div id="output"></div>
+
+<script>
+// Configurações
+const SPRITE_SIZE = 96;
+const CHARACTERS = [
+    { id: 'naruto_base', nome: 'Naruto Uzumaki', cor: '#ff9800', corSec: '#1565c0' },
+    { id: 'sasuke_base', nome: 'Sasuke Uchiha', cor: '#3f51b5', corSec: '#ffffff' },
+    { id: 'sakura', nome: 'Sakura Haruno', cor: '#e91e63', corSec: '#ffcdd2' },
+    { id: 'iruka', nome: 'Iruka Umino', cor: '#795548', corSec: '#d7ccc8' },
+    { id: 'kakashi', nome: 'Kakashi Hatake', cor: '#607d8b', corSec: '#263238' },
+    { id: 'mizuki', nome: 'Mizuki', cor: '#8d6e63', corSec: '#3e2723' },
+    { id: 'zabuza', nome: 'Zabuza Momochi', cor: '#37474f', corSec: '#000000' },
+    { id: 'haku', nome: 'Haku', cor: '#88ccff', corSec: '#e3f2fd' },
+    { id: 'rock_lee', nome: 'Rock Lee', cor: '#00aa00', corSec: '#ffeb3b' },
+    { id: 'gaara', nome: 'Gaara', cor: '#ddaa44', corSec: '#8d6e63' },
+    { id: 'orochimaru', nome: 'Orochimaru', cor: '#8800aa', corSec: '#e1bee7' },
+    { id: 'itachi', nome: 'Itachi Uchiha', cor: '#cc0000', corSec: '#000000' }
+];
+
+const ACTIONS = ['idle', 'walk', 'attack', 'jutsu', 'hit', 'ko'];
+const FRAMES_PER_ACTION = { idle: 4, walk: 4, attack: 3, jutsu: 4, hit: 2, ko: 1 };
+
+function drawNinjaBody(ctx, x, y, size, cor, corSec, action, frame) {
+    const s = size;
+    const cx = x + s/2;
+    const cy = y + s/2;
+
+    // Corpo base
+    ctx.fillStyle = cor;
+    ctx.fillRect(cx - s*0.2, cy - s*0.3, s*0.4, s*0.5);
+
+    // Cabeça
+    ctx.fillStyle = '#ffcc80'; // Pele
+    ctx.beginPath();
+    ctx.arc(cx, cy - s*0.35, s*0.15, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Bandana/cabelo
+    ctx.fillStyle = corSec;
+    ctx.fillRect(cx - s*0.18, cy - s*0.48, s*0.36, s*0.08);
+
+    // Olhos
+    ctx.fillStyle = '#000';
+    ctx.fillRect(cx - s*0.08, cy - s*0.38, s*0.04, s*0.04);
+    ctx.fillRect(cx + s*0.04, cy - s*0.38, s*0.04, s*0.04);
+
+    // Pernas
+    ctx.fillStyle = corSec;
+    if (action === 'walk') {
+        const legOffset = Math.sin(frame * Math.PI / 2) * s * 0.1;
+        ctx.fillRect(cx - s*0.15 + legOffset, cy + s*0.2, s*0.12, s*0.25);
+        ctx.fillRect(cx + s*0.03 - legOffset, cy + s*0.2, s*0.12, s*0.25);
+    } else {
+        ctx.fillRect(cx - s*0.15, cy + s*0.2, s*0.12, s*0.25);
+        ctx.fillRect(cx + s*0.03, cy + s*0.2, s*0.12, s*0.25);
+    }
+
+    // Braços
+    ctx.fillStyle = cor;
+    if (action === 'attack' && frame === 1) {
+        // Braço estendido no ataque
+        ctx.fillRect(cx + s*0.2, cy - s*0.2, s*0.25, s*0.1);
+    } else if (action === 'jutsu') {
+        // Braços em posição de selo
+        ctx.fillRect(cx - s*0.25, cy - s*0.15, s*0.15, s*0.1);
+        ctx.fillRect(cx + s*0.1, cy - s*0.15, s*0.15, s*0.1);
+    } else {
+        ctx.fillRect(cx - s*0.3, cy - s*0.2, s*0.1, s*0.25);
+        ctx.fillRect(cx + s*0.2, cy - s*0.2, s*0.1, s*0.25);
+    }
+
+    // Efeito de ação
+    if (action === 'jutsu' && frame >= 2) {
+        ctx.fillStyle = 'rgba(0, 200, 255, 0.6)';
+        ctx.beginPath();
+        ctx.arc(cx + s*0.3, cy, s*0.15, 0, Math.PI * 2);
+        ctx.fill();
+    }
+
+    if (action === 'hit') {
+        ctx.fillStyle = 'rgba(255, 0, 0, 0.5)';
+        ctx.fillRect(x, y, s, s);
+    }
+
+    if (action === 'ko') {
+        ctx.save();
+        ctx.translate(cx, cy);
+        ctx.rotate(Math.PI / 2);
+        ctx.translate(-cx, -cy);
+        ctx.restore();
+    }
+}
+
+function generateCharacterSpritesheet(char) {
+    const totalFrames = Object.values(FRAMES_PER_ACTION).reduce((a, b) => a + b, 0);
+    const rows = ACTIONS.length;
+    const maxCols = Math.max(...Object.values(FRAMES_PER_ACTION));
+
+    const canvas = document.createElement('canvas');
+    canvas.width = maxCols * SPRITE_SIZE;
+    canvas.height = rows * SPRITE_SIZE;
+    const ctx = canvas.getContext('2d');
+
+    // Fundo transparente
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    let row = 0;
+    for (const action of ACTIONS) {
+        const frames = FRAMES_PER_ACTION[action];
+        for (let f = 0; f < frames; f++) {
+            const col = f;
+            drawNinjaBody(ctx, col * SPRITE_SIZE, row * SPRITE_SIZE, SPRITE_SIZE, char.cor, char.corSec, action, f);
+        }
+        row++;
+    }
+
+    return canvas;
+}
+
+function generateAll() {
+    const output = document.getElementById('output');
+    output.innerHTML = '';
+
+    for (const char of CHARACTERS) {
+        const section = document.createElement('div');
+        section.className = 'char-section';
+
+        const title = document.createElement('h3');
+        title.textContent = `${char.nome} (${char.id})`;
+        section.appendChild(title);
+
+        const canvas = generateCharacterSpritesheet(char);
+        section.appendChild(canvas);
+
+        const downloadBtn = document.createElement('button');
+        downloadBtn.textContent = 'Baixar PNG';
+        downloadBtn.onclick = () => {
+            const link = document.createElement('a');
+            link.download = `${char.id}_spritesheet.png`;
+            link.href = canvas.toDataURL('image/png');
+            link.click();
+        };
+        section.appendChild(downloadBtn);
+
+        output.appendChild(section);
+    }
+}
+
+function downloadAll() {
+    alert('Para baixar todos: clique em "Gerar Todos" primeiro, depois baixe cada spritesheet individualmente.\n\nEm breve: integração com JSZip para download em lote.');
+}
+
+// Auto-gerar ao carregar
+window.onload = generateAll;
+</script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+{
+  "id": "telhados_konoha",
+  "nome": "Invasão de Konoha",
+  "subtitulo": "Fumaça sobre os telhados: o Som e a Areia atacam a vila.",
+  "largura": 2400,
+  "chao": {
+    "yMin": 228,
+    "yMax": 347
+  },
+  "ceu": [
+    "#97829a",
+    "#c8908a"
+  ],
+  "camadas": [
+    {
+      "imagem": "assets/stages/telhados_konoha/longe.png",
+      "rolagem": 0.705,
+      "x": 0,
+      "y": 17,
+      "repetir": false,
+      "fixo": true,
+      "semSombra": true,
+      "balanco": 0
+    },
+    {
+      "imagem": "assets/stages/telhados_konoha/perto.png",
+      "rolagem": 1,
+      "x": 0,
+      "y": 0,
+      "repetir": false,
+      "fixo": true,
+      "semSombra": true,
+      "balanco": 0
+    },
+    {
+      "imagem": "assets/stages/telhados_konoha/chao.png",
+      "rolagem": 1,
+      "x": 0,
+      "y": 190,
+      "repetir": false,
+      "fixo": true,
+      "semSombra": true,
+      "balanco": 0
+    }
+  ],
+  "corLonge": "#8a6a70",
+  "corPerto": "#5a4038",
+  "corChao": "#b8a688",
+  "musica": "assets/audio/musica/fases/cidade.mp3",
+  "miniatura": null,
+  "tempoPar": 320,
+  "recompensa": {
+    "ryo": 700,
+    "bonusPrimeiraVez": 800
+  },
+  "requisito": {
+    "fase": "arena_chunin"
+  },
+  "ondas": [
+    {
+      "gatilhoX": 300,
+      "inimigos": [
+        {
+          "id": "ninja_som",
+          "qtd": 3,
+          "lado": "ambos"
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1000,
+      "inimigos": [
+        {
+          "id": "ninja_areia",
+          "qtd": 2,
+          "lado": "ambos"
+        },
+        {
+          "id": "ninja_som",
+          "qtd": 1,
+          "lado": "direita"
+        }
+      ],
+      "fala": {
+        "quem": "Ninja da Areia",
+        "texto": "Ninguém sai desta passagem. Konoha cai hoje!"
+      }
+    },
+    {
+      "gatilhoX": 1330,
+      "inimigos": [
+        {
+          "id": "ninja_som",
+          "qtd": 2,
+          "lado": "ambos"
+        },
+        {
+          "id": "ninja_areia",
+          "qtd": 1,
+          "lado": "direita"
+        },
+        {
+          "id": "ninja_areia",
+          "qtd": 1,
+          "lado": "esquerda"
+        }
+      ]
+    },
+    {
+      "gatilhoX": 1960,
+      "inimigos": [
+        {
+          "id": "dosu",
+          "qtd": 1,
+          "multVida": 0.6
+        },
+        {
+          "id": "zaku",
+          "qtd": 1,
+          "multVida": 0.6,
+          "lado": "esquerda"
+        },
+        {
+          "id": "kin",
+          "qtd": 1,
+          "multVida": 0.6,
+          "lado": "direita"
+        }
+      ],
+      "fala": {
+        "quem": "Dosu",
+        "texto": "Os três de novo... desta vez não tem árbitro para te salvar."
+      }
+    },
+    {
+      "gatilhoX": 2080,
+      "inimigos": [
+        {
+          "id": "kabuto",
+          "qtd": 1,
+          "multVida": 1.15
+        }
+      ],
+      "chefe": true,
+      "fala": {
+        "quem": "Kabuto",
+        "texto": "Os Ninjas do Som cumprem as ordens... e a vila vai cair."
+      }
+    }
+  ],
+  "clima": {
+    "folhas": {
+      "qtd": 5,
+      "cores": [
+        "#c0783a",
+        "#8a4a2a"
+      ]
+    },
+    "tom": {
+      "cor": "#ff9a50",
+      "alfa": 0.06
+    }
+  },
+  "objetos": [
+    {
+      "tipo": "caixote",
+      "x": 470,
+      "y": 300,
+      "conteudo": "ryo"
+    },
+    {
+      "tipo": "barril",
+      "x": 1040,
+      "y": 256,
+      "conteudo": "aleatorio"
+    },
+    {
+      "tipo": "caixote",
+      "x": 1170,
+      "y": 330,
+      "conteudo": "pilula"
+    },
+    {
+      "tipo": "barril",
+      "x": 1550,
+      "y": 270,
+      "conteudo": "ryo"
+    },
+    {
+      "tipo": "caixote",
+      "x": 1960,
+      "y": 318,
+      "conteudo": "ramen"
+    }
+  ],
+  "eventos": [
+    {
+      "tipo": "fala",
+      "x": 170,
+      "texto": "Konoha está sob ataque! Pelos telhados é o caminho mais rápido até a torre do Hokage.",
+      "segundos": 3.5
+    },
+    {
+      "tipo": "invasao",
+      "x": 1600,
+      "fumaca": [],
+      "penas": 14
+    }
+  ],
+  "_arte": "Frente 5, 14/12/2026: tools/cenarios/montar_telhados_konoha.py (peças do ChatGPT em efeitos cenarios/telhados_konoha_*.png); esboço em efeitos cenarios/telhados_konoha/."
+}

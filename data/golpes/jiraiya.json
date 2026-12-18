@@ -1,0 +1,2248 @@
+{
+  "id": "jiraiya",
+  "_nota": "Frente 4 (2026-12-14): golpes do Jiraiya (DESIGN_v0.2 §4.22) + Modo Sábio (forma secreta). Arte e pontos: nota jiraiya_arte_para_frente4.md da Frente 1. Rodada 2 (2026-12-14): tiras novas com mais quadros (nota jiraiya_ajustes_r2_para_frente4.md), carga do Rasengan/Ōdama, sapo do Gamaken, invocação do Gamayu, Gamarinshō grande, faísca do Sábio e o 2º secreto Ōdama gigante.",
+  "atributos": {
+    "vida": 1100,
+    "ataque": 112,
+    "defesa": 24,
+    "velocidade": 108,
+    "chakra": 150,
+    "regenChakra": 5
+  },
+  "bocas": {
+    "katon": [
+      [
+        35,
+        81
+      ],
+      [
+        35,
+        81
+      ],
+      [
+        35,
+        81
+      ],
+      [
+        35,
+        81
+      ],
+      [
+        35,
+        81
+      ],
+      [
+        35,
+        81
+      ],
+      [
+        35,
+        81
+      ],
+      [
+        35,
+        81
+      ],
+      [
+        35,
+        81
+      ],
+      [
+        35,
+        81
+      ],
+      [
+        35,
+        81
+      ],
+      [
+        35,
+        81
+      ],
+      [
+        35,
+        81
+      ],
+      [
+        35,
+        81
+      ]
+    ],
+    "oleo": [
+      [
+        30,
+        77
+      ],
+      [
+        30,
+        77
+      ],
+      [
+        30,
+        77
+      ],
+      [
+        30,
+        77
+      ],
+      [
+        30,
+        77
+      ],
+      [
+        30,
+        77
+      ],
+      [
+        14,
+        90
+      ],
+      [
+        30,
+        77
+      ],
+      [
+        30,
+        77
+      ],
+      [
+        30,
+        77
+      ],
+      [
+        30,
+        77
+      ],
+      [
+        30,
+        77
+      ],
+      [
+        30,
+        77
+      ],
+      [
+        30,
+        77
+      ],
+      [
+        30,
+        77
+      ],
+      [
+        30,
+        77
+      ]
+    ],
+    "sabio_katon": [
+      [
+        52,
+        80
+      ],
+      [
+        -17,
+        94
+      ],
+      [
+        -17,
+        94
+      ],
+      [
+        52,
+        80
+      ],
+      [
+        52,
+        80
+      ],
+      [
+        52,
+        80
+      ],
+      [
+        52,
+        80
+      ],
+      [
+        52,
+        80
+      ],
+      [
+        52,
+        80
+      ],
+      [
+        52,
+        80
+      ],
+      [
+        52,
+        80
+      ],
+      [
+        52,
+        80
+      ],
+      [
+        52,
+        80
+      ],
+      [
+        52,
+        80
+      ],
+      [
+        52,
+        80
+      ],
+      [
+        52,
+        80
+      ]
+    ]
+  },
+  "maos": {
+    "_ombro": [
+      22,
+      80
+    ],
+    "rasengan": [
+      [
+        15,
+        61
+      ],
+      [
+        15,
+        61
+      ],
+      [
+        15,
+        61
+      ],
+      [
+        15,
+        61
+      ],
+      [
+        15,
+        61
+      ],
+      [
+        15,
+        61
+      ],
+      [
+        15,
+        61
+      ],
+      [
+        15,
+        61
+      ],
+      [
+        15,
+        61
+      ],
+      [
+        15,
+        61
+      ],
+      [
+        15,
+        61
+      ],
+      [
+        15,
+        61
+      ],
+      [
+        15,
+        61
+      ],
+      [
+        15,
+        61
+      ],
+      [
+        15,
+        61
+      ],
+      [
+        15,
+        61
+      ],
+      [
+        62,
+        69
+      ],
+      [
+        62,
+        69
+      ],
+      [
+        62,
+        69
+      ],
+      [
+        62,
+        69
+      ],
+      [
+        62,
+        69
+      ],
+      [
+        62,
+        69
+      ],
+      [
+        45,
+        66
+      ],
+      [
+        45,
+        66
+      ]
+    ],
+    "jutsu": [
+      [
+        57,
+        75
+      ],
+      [
+        57,
+        75
+      ],
+      [
+        57,
+        75
+      ],
+      [
+        57,
+        75
+      ],
+      [
+        57,
+        75
+      ],
+      [
+        57,
+        75
+      ],
+      [
+        57,
+        75
+      ],
+      [
+        57,
+        75
+      ]
+    ],
+    "sabio_jutsu": [
+      [
+        45,
+        72
+      ],
+      [
+        45,
+        72
+      ],
+      [
+        45,
+        72
+      ],
+      [
+        45,
+        72
+      ],
+      [
+        45,
+        72
+      ],
+      [
+        45,
+        72
+      ],
+      [
+        45,
+        72
+      ],
+      [
+        45,
+        72
+      ]
+    ],
+    "sabio_odama": [
+      [
+        25,
+        65
+      ],
+      [
+        25,
+        65
+      ],
+      [
+        25,
+        65
+      ],
+      [
+        25,
+        65
+      ],
+      [
+        25,
+        65
+      ],
+      [
+        25,
+        65
+      ],
+      [
+        25,
+        65
+      ],
+      [
+        25,
+        65
+      ],
+      [
+        25,
+        65
+      ],
+      [
+        25,
+        65
+      ],
+      [
+        25,
+        65
+      ],
+      [
+        25,
+        65
+      ],
+      [
+        25,
+        65
+      ],
+      [
+        25,
+        65
+      ],
+      [
+        25,
+        65
+      ],
+      [
+        25,
+        65
+      ],
+      [
+        25,
+        65
+      ],
+      [
+        25,
+        65
+      ],
+      [
+        25,
+        65
+      ],
+      [
+        70,
+        64
+      ],
+      [
+        70,
+        64
+      ],
+      [
+        70,
+        64
+      ],
+      [
+        60,
+        62
+      ],
+      [
+        60,
+        62
+      ]
+    ],
+    "ataque2": [
+      [
+        70,
+        73
+      ],
+      [
+        70,
+        73
+      ],
+      [
+        70,
+        73
+      ],
+      [
+        70,
+        73
+      ],
+      [
+        70,
+        73
+      ],
+      [
+        70,
+        73
+      ],
+      [
+        70,
+        73
+      ],
+      [
+        70,
+        73
+      ]
+    ],
+    "sabio_ataque2": [
+      [
+        68,
+        70
+      ],
+      [
+        68,
+        70
+      ],
+      [
+        68,
+        70
+      ],
+      [
+        68,
+        70
+      ],
+      [
+        68,
+        70
+      ],
+      [
+        68,
+        70
+      ],
+      [
+        68,
+        70
+      ],
+      [
+        68,
+        70
+      ]
+    ],
+    "kuchiyose": [
+      [
+        57,
+        7
+      ],
+      [
+        57,
+        7
+      ],
+      [
+        57,
+        7
+      ],
+      [
+        57,
+        7
+      ],
+      [
+        57,
+        7
+      ],
+      [
+        57,
+        7
+      ],
+      [
+        57,
+        7
+      ],
+      [
+        57,
+        7
+      ]
+    ],
+    "ranjishigami": [
+      [
+        95,
+        89
+      ],
+      [
+        95,
+        89
+      ],
+      [
+        95,
+        89
+      ],
+      [
+        95,
+        89
+      ],
+      [
+        95,
+        89
+      ],
+      [
+        95,
+        89
+      ],
+      [
+        95,
+        89
+      ],
+      [
+        95,
+        89
+      ],
+      [
+        95,
+        89
+      ],
+      [
+        95,
+        89
+      ],
+      [
+        95,
+        89
+      ],
+      [
+        95,
+        89
+      ],
+      [
+        95,
+        89
+      ],
+      [
+        95,
+        89
+      ],
+      [
+        95,
+        89
+      ],
+      [
+        95,
+        89
+      ],
+      [
+        95,
+        89
+      ],
+      [
+        95,
+        89
+      ],
+      [
+        95,
+        89
+      ],
+      [
+        95,
+        89
+      ]
+    ],
+    "hari_jizo": [
+      [
+        19,
+        59
+      ],
+      [
+        19,
+        59
+      ],
+      [
+        19,
+        59
+      ],
+      [
+        19,
+        59
+      ],
+      [
+        19,
+        59
+      ],
+      [
+        19,
+        59
+      ],
+      [
+        19,
+        59
+      ],
+      [
+        19,
+        59
+      ],
+      [
+        19,
+        59
+      ],
+      [
+        19,
+        59
+      ],
+      [
+        19,
+        59
+      ],
+      [
+        19,
+        59
+      ]
+    ],
+    "sabio_kebari": [
+      [
+        30,
+        62
+      ],
+      [
+        30,
+        62
+      ],
+      [
+        30,
+        62
+      ],
+      [
+        30,
+        62
+      ],
+      [
+        30,
+        62
+      ],
+      [
+        30,
+        62
+      ],
+      [
+        30,
+        62
+      ],
+      [
+        30,
+        62
+      ],
+      [
+        30,
+        62
+      ],
+      [
+        30,
+        62
+      ],
+      [
+        30,
+        62
+      ],
+      [
+        30,
+        62
+      ]
+    ],
+    "invocar": [
+      [
+        50,
+        5
+      ],
+      [
+        50,
+        5
+      ],
+      [
+        50,
+        5
+      ],
+      [
+        50,
+        5
+      ],
+      [
+        50,
+        5
+      ],
+      [
+        50,
+        5
+      ],
+      [
+        50,
+        5
+      ],
+      [
+        50,
+        5
+      ],
+      [
+        50,
+        5
+      ],
+      [
+        50,
+        5
+      ],
+      [
+        50,
+        5
+      ],
+      [
+        50,
+        5
+      ],
+      [
+        50,
+        5
+      ],
+      [
+        50,
+        5
+      ],
+      [
+        50,
+        5
+      ],
+      [
+        50,
+        5
+      ]
+    ],
+    "sabio_odama_gigante": [
+      [
+        -5,
+        118
+      ],
+      [
+        -5,
+        118
+      ],
+      [
+        -5,
+        118
+      ],
+      [
+        -5,
+        118
+      ],
+      [
+        -3,
+        117
+      ],
+      [
+        -5,
+        118
+      ],
+      [
+        -5,
+        118
+      ],
+      [
+        -5,
+        118
+      ],
+      [
+        -5,
+        118
+      ],
+      [
+        -5,
+        118
+      ],
+      [
+        -5,
+        118
+      ],
+      [
+        -5,
+        118
+      ],
+      [
+        -5,
+        118
+      ],
+      [
+        -7,
+        120
+      ],
+      [
+        -5,
+        118
+      ],
+      [
+        43,
+        7
+      ],
+      [
+        43,
+        7
+      ],
+      [
+        30,
+        20
+      ],
+      [
+        30,
+        20
+      ],
+      [
+        30,
+        20
+      ],
+      [
+        30,
+        20
+      ],
+      [
+        30,
+        20
+      ],
+      [
+        30,
+        20
+      ],
+      [
+        30,
+        20
+      ]
+    ]
+  },
+  "golpes": {
+    "ataque1": {
+      "nome": "Jab",
+      "anim": "ataque1",
+      "inicio": 3,
+      "ativo": 6,
+      "recuperacao": 18,
+      "dano": 22,
+      "empurrao": 3,
+      "caixa": {
+        "x": 10,
+        "largura": 44,
+        "profundidade": 20
+      },
+      "proximo": "ataque2",
+      "rastro": "soco"
+    },
+    "ataque2": {
+      "nome": "Direto",
+      "anim": "ataque2",
+      "inicio": 10,
+      "ativo": 6,
+      "recuperacao": 14,
+      "dano": 26,
+      "empurrao": 5,
+      "caixa": {
+        "x": 12,
+        "largura": 48,
+        "profundidade": 20
+      },
+      "proximo": "ataque3",
+      "rastro": "soco"
+    },
+    "ataque3": {
+      "nome": "Chute alto",
+      "anim": "ataque3",
+      "inicio": 8,
+      "ativo": 8,
+      "recuperacao": 14,
+      "dano": 36,
+      "derruba": true,
+      "empurrao": 28,
+      "caixa": {
+        "x": 10,
+        "largura": 54,
+        "profundidade": 20,
+        "alturaMax": 100
+      },
+      "pausa": 6,
+      "rastro": "chute"
+    },
+    "corrida": {
+      "nome": "Investida de ombro",
+      "anim": "corrida_ataque",
+      "inicio": 8,
+      "ativo": 10,
+      "recuperacao": 17,
+      "dano": 38,
+      "derruba": true,
+      "empurrao": 36,
+      "avanco": 26,
+      "caixa": {
+        "x": 8,
+        "largura": 48,
+        "profundidade": 20
+      },
+      "pausa": 6
+    },
+    "aereo": {
+      "nome": "Chute aéreo",
+      "anim": "aereo",
+      "inicio": 9,
+      "ativo": 12,
+      "recuperacao": 4,
+      "dano": 32,
+      "caixa": {
+        "x": 8,
+        "largura": 46,
+        "profundidade": 20,
+        "alturaMax": 90
+      }
+    },
+    "especial": {
+      "nome": "Hari Jizō",
+      "anim": "hari_jizo",
+      "inicio": 22,
+      "ativo": 26,
+      "recuperacao": 21,
+      "dano": 30,
+      "custoChakra": 15,
+      "cooldown": 5,
+      "invencivelAte": 45,
+      "acertos": 2,
+      "temposAcerto": [
+        22,
+        38
+      ],
+      "parcial": {
+        "dano": 18,
+        "empurrao": 8
+      },
+      "empurrao": 30,
+      "derruba": true,
+      "caixa": {
+        "x": -55,
+        "largura": 120,
+        "profundidade": 26,
+        "alturaMax": 110
+      },
+      "pausa": 6,
+      "tremor": 0.008,
+      "fxAcerto": "impacto",
+      "fxGolpe": [
+        {
+          "chave": "fx:jiraiya_agulhas",
+          "quadro": 21,
+          "x": 19,
+          "y": 59,
+          "segue": true,
+          "segura": [
+            2,
+            3
+          ],
+          "soltaEm": 40
+        }
+      ]
+    },
+    "jutsu": {
+      "nome": "Katon: Endan",
+      "anim": "katon",
+      "inicio": 34,
+      "ativo": 6,
+      "recuperacao": 38,
+      "dano": 34,
+      "custoChakra": 15,
+      "cooldown": 2,
+      "efeito": "fogo",
+      "pausa": 6,
+      "tremor": 0.008,
+      "projetil": {
+        "forma": "bola",
+        "sprite": "fx:jiraiya_endan",
+        "velocidade": 340,
+        "alcance": 320,
+        "raio": 14,
+        "altura": 60,
+        "profundidade": 18,
+        "saida": "boca"
+      }
+    },
+    "sequencia": {
+      "nome": "Combo Sannin",
+      "anim": "combo_sannin",
+      "inicio": 11,
+      "ativo": 31,
+      "recuperacao": 33,
+      "dano": 40,
+      "custoChakra": 10,
+      "cooldown": 3,
+      "acertos": 3,
+      "temposAcerto": [
+        11,
+        26,
+        41
+      ],
+      "parcial": {
+        "dano": 16
+      },
+      "empurraoParcial": 3,
+      "derruba": true,
+      "empurrao": 34,
+      "avanco": 12,
+      "caixa": {
+        "x": 10,
+        "largura": 68,
+        "profundidade": 20,
+        "alturaMax": 100
+      },
+      "pausa": 7,
+      "tremor": 0.008,
+      "rastro": "soco"
+    },
+    "sequencia_cima": {
+      "nome": "Ranjishigami no Jutsu",
+      "anim": "ranjishigami",
+      "inicio": 26,
+      "ativo": 26,
+      "recuperacao": 34,
+      "dano": 46,
+      "custoChakra": 15,
+      "cooldown": 4,
+      "acertos": 3,
+      "temposAcerto": [
+        26,
+        39,
+        51
+      ],
+      "parcial": {
+        "dano": 14,
+        "puxar": 30,
+        "atordoamento": 30,
+        "empurrao": 0
+      },
+      "derruba": true,
+      "empurrao": 24,
+      "caixa": {
+        "x": 18,
+        "largura": 86,
+        "profundidade": 22,
+        "alturaMax": 110
+      },
+      "pausa": 8,
+      "tremor": 0.012,
+      "fxAcerto": "impacto_forte"
+    },
+    "sequencia_baixo": {
+      "nome": "Yomi Numa",
+      "anim": "kuchiyose",
+      "inicio": 25,
+      "ativo": 20,
+      "recuperacao": 13,
+      "dano": 10,
+      "custoChakra": 20,
+      "cooldown": 6,
+      "empurrao": 0,
+      "atordoamento": 10,
+      "caixa": {
+        "x": 10,
+        "largura": 150,
+        "profundidade": 40,
+        "alturaMax": 40
+      },
+      "status": [
+        {
+          "tipo": "lentidao",
+          "duracao": 4,
+          "valor": 0.45
+        },
+        {
+          "tipo": "veneno",
+          "duracao": 4,
+          "stacks": 2
+        }
+      ],
+      "fxGolpe": [
+        {
+          "chave": "fx:jiraiya_pantano",
+          "quadro": 25,
+          "x": 85,
+          "y": 0,
+          "chao": true,
+          "segura": [
+            3,
+            5
+          ],
+          "soltaEm": 58,
+          "fecha": false
+        },
+        {
+          "chave": "fx:jiraiya_pantano",
+          "quando": "acerto",
+          "cadaAcerto": true,
+          "noAlvo": true,
+          "chao": true,
+          "x": 0,
+          "y": 0,
+          "segura": [
+            3,
+            5
+          ],
+          "enquantoStatus": "lentidao",
+          "fecha": false,
+          "escala": 0.8
+        }
+      ],
+      "fxAcerto": false
+    },
+    "sequencia_pulo": {
+      "nome": "Teppōdama de Óleo",
+      "anim": "oleo",
+      "inicio": 30,
+      "ativo": 6,
+      "recuperacao": 51,
+      "dano": 14,
+      "custoChakra": 12,
+      "cooldown": 4,
+      "empurrao": 6,
+      "projetil": {
+        "forma": "bola",
+        "sprite": "fx:jiraiya_oleo",
+        "velocidade": 300,
+        "alcance": 280,
+        "raio": 12,
+        "altura": 60,
+        "profundidade": 18,
+        "saida": "boca"
+      },
+      "status": [
+        {
+          "tipo": "oleado"
+        }
+      ]
+    },
+    "sequencia_cima_pulo": {
+      "nome": "Kuchiyose: Gamaken",
+      "anim": "kuchiyose",
+      "inicio": 16,
+      "ativo": 1,
+      "recuperacao": 41,
+      "dano": 0,
+      "custoChakra": 30,
+      "cooldown": 14,
+      "caixa": null,
+      "gamakenLutador": {
+        "duracao": 600,
+        "x": 120,
+        "dano": 34,
+        "danoEstocada": 44,
+        "alcance": 95,
+        "passo": 80,
+        "alcanceBusca": 360,
+        "recarga": 30
+      }
+    },
+    "sequencia_baixo_pulo": {
+      "nome": "Rasengan",
+      "anim": "rasengan",
+      "inicio": 76,
+      "ativo": 10,
+      "recuperacao": 16,
+      "dano": 62,
+      "custoChakra": 25,
+      "cooldown": 6,
+      "derruba": true,
+      "empurrao": 52,
+      "lanca": 240,
+      "deslizeInicial": {
+        "de": 72,
+        "ate": 82,
+        "distancia": 44,
+        "parar": 22
+      },
+      "caixa": {
+        "x": 30,
+        "largura": 46,
+        "profundidade": 20,
+        "alturaMax": 100
+      },
+      "pausa": 10,
+      "tremor": 0.016,
+      "fxAcerto": "rasengan_impacto",
+      "fxGolpe": [
+        {
+          "chave": "fx:jiraiya_rasengan_carga",
+          "quadro": 0,
+          "naMao": true,
+          "segue": true,
+          "segura": [
+            5,
+            7
+          ],
+          "soltaEm": 72
+        },
+        {
+          "chave": "fx:jiraiya_rasengan",
+          "quadro": 72,
+          "naMao": true,
+          "segue": true,
+          "segura": "tudo",
+          "soltaEm": 90,
+          "fecha": false
+        }
+      ]
+    },
+    "gamayu_fogo": {
+      "nome": "Fogo do Gamayu Endan",
+      "anim": "katon",
+      "inicio": 34,
+      "ativo": 6,
+      "recuperacao": 38,
+      "dano": 0,
+      "caixa": null,
+      "ganhoChakra": 0,
+      "naoCopiavel": true,
+      "fxGolpe": [
+        {
+          "chave": "fx:sopro_fogo",
+          "quadro": 34,
+          "x": 35,
+          "y": 81,
+          "origemX": 0.02,
+          "escala": 1.3
+        }
+      ]
+    },
+    "gamayu_invocar": {
+      "nome": "Kuchiyose (Gamabunta)",
+      "anim": "invocar",
+      "inicio": 55,
+      "ativo": 10,
+      "recuperacao": 30,
+      "dano": 0,
+      "caixa": null,
+      "ganhoChakra": 0,
+      "naoCopiavel": true,
+      "superarmadura": true,
+      "fxGolpe": [
+        {
+          "chave": "fx:jiraiya_invocacao",
+          "quadro": 55,
+          "x": 50,
+          "y": 0,
+          "chao": true
+        }
+      ]
+    }
+  },
+  "transformacoes": {
+    "sabio": {
+      "nome": "Modo Sábio",
+      "passos": [
+        "cima",
+        "cima",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {cima}, {cima}, {jutsu}",
+      "secreto": true,
+      "custoChakra": 50,
+      "duracao": 60,
+      "umaVezPorFase": true,
+      "buffs": {
+        "danoFisico": 1.5,
+        "danoJutsu": 1.6,
+        "resistencia": 1.35,
+        "movimento": 1.25,
+        "velAtaque": 1.2,
+        "alcance": 1.25
+      },
+      "prefixo": "sabio_",
+      "animEntrada": "sabio_transformar",
+      "quadrosEntrada": 86,
+      "invencivelEntrada": 86,
+      "cor": "#e8a33a",
+      "fx": null,
+      "chakraCheio": false,
+      "fxEntradaQuadros": [
+        {
+          "chave": "fx:fumaca_grande",
+          "quadro": 72,
+          "escala": 1
+        }
+      ],
+      "dicaFim": "Fukasaku e Shima voltaram ao Monte Myōboku",
+      "golpes": {
+        "ataque1": {
+          "nome": "Jab Sábio",
+          "anim": "ataque1",
+          "inicio": 8,
+          "ativo": 6,
+          "recuperacao": 16,
+          "dano": 24,
+          "empurrao": 4,
+          "caixa": {
+            "x": 10,
+            "largura": 60,
+            "profundidade": 20
+          },
+          "proximo": "ataque2",
+          "rastro": "soco",
+          "fxAcerto": "jiraiya_impacto_sabio"
+        },
+        "ataque2": {
+          "nome": "Direto Sábio",
+          "anim": "ataque2",
+          "inicio": 8,
+          "ativo": 6,
+          "recuperacao": 16,
+          "dano": 28,
+          "empurrao": 6,
+          "caixa": {
+            "x": 12,
+            "largura": 56,
+            "profundidade": 20
+          },
+          "proximo": "ataque3",
+          "rastro": "soco",
+          "fxAcerto": "jiraiya_impacto_sabio"
+        },
+        "ataque3": {
+          "nome": "Chute Sábio",
+          "anim": "ataque3",
+          "inicio": 8,
+          "ativo": 16,
+          "recuperacao": 9,
+          "dano": 38,
+          "derruba": false,
+          "empurrao": 8,
+          "caixa": {
+            "x": 10,
+            "largura": 66,
+            "profundidade": 20,
+            "alturaMax": 100
+          },
+          "pausa": 6,
+          "rastro": "chute",
+          "acertos": 2,
+          "temposAcerto": [
+            8,
+            22
+          ],
+          "parcial": {
+            "dano": 18,
+            "empurrao": 6
+          },
+          "fxAcerto": "jiraiya_impacto_sabio",
+          "proximo": "ataque4"
+        },
+        "corrida": {
+          "nome": "Cotovelada Sábio",
+          "anim": "corrida_ataque",
+          "inicio": 18,
+          "ativo": 12,
+          "recuperacao": 18,
+          "dano": 40,
+          "derruba": true,
+          "empurrao": 40,
+          "avanco": 30,
+          "caixa": {
+            "x": 8,
+            "largura": 52,
+            "profundidade": 20
+          },
+          "pausa": 6,
+          "fxAcerto": "jiraiya_impacto_sabio"
+        },
+        "aereo": {
+          "nome": "Chute aéreo Sábio",
+          "anim": "aereo",
+          "inicio": 6,
+          "ativo": 12,
+          "recuperacao": 18,
+          "dano": 34,
+          "caixa": {
+            "x": 8,
+            "largura": 50,
+            "profundidade": 20,
+            "alturaMax": 90
+          },
+          "acertos": 2,
+          "temposAcerto": [
+            6,
+            15
+          ],
+          "parcial": {
+            "dano": 16
+          },
+          "fxAcerto": "jiraiya_impacto_sabio"
+        },
+        "especial": {
+          "nome": "Kawazu Kumite",
+          "anim": "kawazu",
+          "inicio": 9,
+          "ativo": 22,
+          "recuperacao": 17,
+          "dano": 46,
+          "custoChakra": 10,
+          "cooldown": 2,
+          "empurrao": 30,
+          "caixa": {
+            "x": 10,
+            "largura": 96,
+            "profundidade": 22,
+            "alturaMax": 100
+          },
+          "pausa": 7,
+          "tremor": 0.008,
+          "fxGolpe": [
+            {
+              "chave": "fx:jiraiya_kawazu",
+              "quando": "acerto",
+              "noAlvo": true,
+              "x": 0,
+              "y": 52,
+              "acerto": 4
+            }
+          ],
+          "acertos": 4,
+          "temposAcerto": [
+            9,
+            15,
+            24,
+            30
+          ],
+          "parcial": {
+            "dano": 16,
+            "empurrao": 3
+          },
+          "fxAcerto": "jiraiya_impacto_sabio"
+        },
+        "jutsu": {
+          "nome": "Senpō: Endan",
+          "anim": "katon",
+          "inicio": 36,
+          "ativo": 12,
+          "recuperacao": 36,
+          "dano": 38,
+          "custoChakra": 15,
+          "cooldown": 2,
+          "efeito": "fogo",
+          "pausa": 6,
+          "tremor": 0.01,
+          "projetil": {
+            "forma": "bola",
+            "sprite": "fx:jiraiya_endan",
+            "escala": 1.4,
+            "velocidade": 360,
+            "alcance": 340,
+            "raio": 18,
+            "altura": 60,
+            "profundidade": 22,
+            "saida": "boca",
+            "rajada": {
+              "quantidade": 3,
+              "intervalo": 10
+            }
+          }
+        },
+        "sequencia": {
+          "nome": "Combo Sábio",
+          "anim": "combo",
+          "inicio": 21,
+          "ativo": 31,
+          "recuperacao": 17,
+          "dano": 46,
+          "custoChakra": 10,
+          "cooldown": 3,
+          "acertos": 3,
+          "temposAcerto": [
+            21,
+            36,
+            51
+          ],
+          "parcial": {
+            "dano": 18
+          },
+          "empurraoParcial": 3,
+          "derruba": true,
+          "empurrao": 40,
+          "avanco": 14,
+          "caixa": {
+            "x": 10,
+            "largura": 62,
+            "profundidade": 20,
+            "alturaMax": 100
+          },
+          "pausa": 8,
+          "tremor": 0.01,
+          "rastro": "soco",
+          "fxGolpe": [
+            {
+              "chave": "fx:jiraiya_kawazu",
+              "quando": "acerto",
+              "acerto": 3,
+              "noAlvo": true,
+              "x": 0,
+              "y": 52
+            }
+          ],
+          "fxAcerto": "jiraiya_impacto_sabio"
+        },
+        "sequencia_cima": {
+          "nome": "Kebari Senbon",
+          "anim": "kebari",
+          "inicio": 21,
+          "ativo": 4,
+          "recuperacao": 41,
+          "dano": 10,
+          "custoChakra": 15,
+          "cooldown": 4,
+          "empurrao": 2,
+          "pausa": 2,
+          "projetil": {
+            "forma": "senbon",
+            "sprite": "fx:jiraiya_agulha",
+            "velocidade": 560,
+            "alcance": 320,
+            "raio": 6,
+            "altura": 70,
+            "profundidade": 12,
+            "alturaMax": 60,
+            "saida": "mao",
+            "quantidade": 3,
+            "espalhamento": 18,
+            "eventoProprio": true,
+            "rajada": {
+              "quantidade": 3,
+              "intervalo": 12
+            }
+          }
+        },
+        "sequencia_baixo": {
+          "nome": "Gamakumite",
+          "anim": "gamakumite",
+          "inicio": 17,
+          "ativo": 24,
+          "recuperacao": 12,
+          "dano": 52,
+          "custoChakra": 12,
+          "cooldown": 3,
+          "derruba": true,
+          "lanca": 300,
+          "empurrao": 20,
+          "caixa": {
+            "x": 10,
+            "largura": 92,
+            "profundidade": 22,
+            "alturaMax": 110
+          },
+          "pausa": 8,
+          "tremor": 0.012,
+          "fxGolpe": [
+            {
+              "chave": "fx:jiraiya_kawazu",
+              "quando": "acerto",
+              "noAlvo": true,
+              "x": 0,
+              "y": 60,
+              "escala": 1.3,
+              "acerto": 2
+            }
+          ],
+          "acertos": 2,
+          "temposAcerto": [
+            17,
+            40
+          ],
+          "parcial": {
+            "dano": 20,
+            "empurrao": 4
+          },
+          "fxAcerto": "jiraiya_impacto_sabio"
+        },
+        "sequencia_pulo": {
+          "nome": "Investida Sábio",
+          "anim": "investida",
+          "inicio": 13,
+          "ativo": 28,
+          "recuperacao": 12,
+          "dano": 48,
+          "custoChakra": 10,
+          "cooldown": 3,
+          "derruba": true,
+          "empurrao": 44,
+          "superarmadura": true,
+          "deslizeInicial": {
+            "de": 18,
+            "ate": 40,
+            "distancia": 110,
+            "parar": 20
+          },
+          "caixa": {
+            "x": 6,
+            "largura": 56,
+            "profundidade": 20
+          },
+          "pausa": 8,
+          "tremor": 0.012,
+          "fxGolpe": [
+            {
+              "chave": "fx:poeira",
+              "quadro": 18,
+              "x": -10,
+              "y": 0,
+              "chao": true
+            }
+          ],
+          "acertos": 3,
+          "temposAcerto": [
+            13,
+            22,
+            32
+          ],
+          "parcial": {
+            "dano": 18,
+            "empurrao": 3
+          },
+          "fxAcerto": "jiraiya_impacto_sabio"
+        },
+        "sequencia_cima_pulo": {
+          "nome": "Senpō: Goemon",
+          "anim": "goemon",
+          "inicio": 28,
+          "ativo": 50,
+          "recuperacao": 9,
+          "dano": 40,
+          "custoChakra": 30,
+          "cooldown": 8,
+          "efeito": "fogo",
+          "acertos": 5,
+          "temposAcerto": [
+            28,
+            40,
+            52,
+            64,
+            76
+          ],
+          "parcial": {
+            "dano": 18
+          },
+          "empurraoParcial": 4,
+          "derruba": true,
+          "empurrao": 40,
+          "caixa": {
+            "x": 40,
+            "largura": 180,
+            "profundidade": 30,
+            "alturaMax": 100
+          },
+          "pausa": 6,
+          "tremor": 0.012,
+          "fxGolpe": [
+            {
+              "chave": "fx:jiraiya_goemon",
+              "quadro": 26,
+              "x": 58,
+              "y": 0,
+              "chao": true,
+              "origemX": 0,
+              "escala": 1.15,
+              "segura": [
+                2,
+                4
+              ],
+              "soltaEm": 80
+            }
+          ]
+        },
+        "sequencia_baixo_pulo": {
+          "nome": "Chō Ōdama Rasengan",
+          "anim": "odama",
+          "inicio": 87,
+          "ativo": 6,
+          "recuperacao": 9,
+          "dano": 82,
+          "custoChakra": 35,
+          "cooldown": 10,
+          "derruba": true,
+          "lanca": 360,
+          "empurrao": 40,
+          "quebraDefesa": true,
+          "caixa": {
+            "x": 0,
+            "largura": 140,
+            "profundidade": 32,
+            "alturaMax": 90
+          },
+          "pausa": 12,
+          "tremor": 0.022,
+          "fxAcerto": "rasengan_impacto",
+          "fxGolpe": [
+            {
+              "chave": "fx:jiraiya_odama",
+              "quadro": 0,
+              "naMao": true,
+              "segue": true,
+              "segura": "tudo",
+              "cresce": [
+                0.4,
+                1.0,
+                72
+              ],
+              "soltaEm": 90,
+              "fecha": false
+            },
+            {
+              "chave": "fx:jiraiya_odama_impacto",
+              "quadro": 87,
+              "x": 78,
+              "y": 0,
+              "chao": true
+            }
+          ]
+        },
+        "ataque4": {
+          "nome": "Sábio: palma pesada",
+          "anim": "sabio_c4",
+          "inicio": 13,
+          "ativo": 8,
+          "recuperacao": 13,
+          "dano": 34,
+          "empurrao": 6,
+          "caixa": {
+            "x": 6,
+            "largura": 60,
+            "profundidade": 18,
+            "alturaMax": 100
+          },
+          "proximo": "ataque5"
+        },
+        "ataque5": {
+          "nome": "Sábio: chute de costas girando",
+          "anim": "sabio_c5",
+          "inicio": 9,
+          "ativo": 9,
+          "recuperacao": 9,
+          "dano": 34,
+          "empurrao": 6,
+          "caixa": {
+            "x": -10,
+            "largura": 76,
+            "profundidade": 18,
+            "alturaMax": 100
+          },
+          "proximo": "ataque6"
+        },
+        "ataque6": {
+          "nome": "Sábio: pisão",
+          "anim": "sabio_c6",
+          "inicio": 17,
+          "ativo": 9,
+          "recuperacao": 8,
+          "dano": 36,
+          "empurrao": 6,
+          "pausa": 6,
+          "tremor": 0.012,
+          "caixa": {
+            "x": 4,
+            "largura": 60,
+            "profundidade": 20,
+            "alturaMax": 60
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:rachadura",
+              "quando": "acerto",
+              "x": 40,
+              "chao": true,
+              "escala": 0.6
+            }
+          ],
+          "proximo": "ataque7"
+        },
+        "ataque7": {
+          "nome": "Sábio: punhos caindo do alto",
+          "anim": "sabio_c7",
+          "inicio": 20,
+          "ativo": 13,
+          "recuperacao": 5,
+          "dano": 70,
+          "derruba": true,
+          "empurrao": 50,
+          "pausa": 12,
+          "tremor": 0.026,
+          "caixa": {
+            "x": 0,
+            "largura": 84,
+            "profundidade": 24,
+            "alturaMax": 160
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:onda_choque",
+              "quando": "acerto",
+              "x": 50,
+              "chao": true,
+              "escala": 1.2
+            },
+            {
+              "chave": "fx:impacto_forte",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 50,
+              "escala": 1.0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "secretos": {
+    "gamayu_endan": {
+      "nome": "Gamayu Endan",
+      "passos": [
+        "frente",
+        "cima",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {frente}, {cima}, {jutsu}",
+      "secreto": true,
+      "tipo": "invocacao",
+      "custoChakra": 55,
+      "cooldown": 90,
+      "duracao": 8.5,
+      "proibe": [
+        "sabio"
+      ],
+      "escurece": {
+        "alpha": 0.45,
+        "atras": true
+      },
+      "invocacao": {
+        "tipo": "autonoma",
+        "altura": 320,
+        "alturaPose": 1.37,
+        "folgaHud": 40,
+        "linhaTempo": [
+          {
+            "de": -1,
+            "donoGolpe": "gamayu_invocar"
+          },
+          {
+            "de": 0,
+            "fx": "fx:fumaca_grande"
+          },
+          {
+            "de": 1.6,
+            "visual": "torrente",
+            "donoGolpe": "gamayu_fogo",
+            "torrente": {
+              "chave": "fx:jiraiya_gamayu_endan",
+              "escala": 1.4,
+              "segundos": 5,
+              "segura": [
+                4,
+                5
+              ],
+              "boca": {
+                "chave": "fx:sopro_fogo",
+                "escala": 1.8,
+                "angulo": 22,
+                "segura": [
+                  2,
+                  4
+                ]
+              }
+            },
+            "golpe": {
+              "nome": "Gamayu Endan",
+              "dano": 22,
+              "efeito": "fogo",
+              "empurrao": 8,
+              "atordoamento": 16,
+              "area": {
+                "largura": 340,
+                "dx": 220,
+                "profundidade": 60
+              }
+            }
+          },
+          {
+            "de": 2.3,
+            "semAviso": true,
+            "golpe": {
+              "nome": "Gamayu Endan",
+              "dano": 22,
+              "efeito": "fogo",
+              "empurrao": 8,
+              "atordoamento": 16,
+              "area": {
+                "largura": 340,
+                "dx": 220,
+                "profundidade": 60
+              }
+            }
+          },
+          {
+            "de": 3,
+            "semAviso": true,
+            "golpe": {
+              "nome": "Gamayu Endan",
+              "dano": 22,
+              "efeito": "fogo",
+              "empurrao": 8,
+              "atordoamento": 16,
+              "area": {
+                "largura": 340,
+                "dx": 220,
+                "profundidade": 60
+              }
+            }
+          },
+          {
+            "de": 3.7,
+            "semAviso": true,
+            "golpe": {
+              "nome": "Gamayu Endan",
+              "dano": 22,
+              "efeito": "fogo",
+              "empurrao": 8,
+              "atordoamento": 16,
+              "area": {
+                "largura": 340,
+                "dx": 220,
+                "profundidade": 60
+              }
+            }
+          },
+          {
+            "de": 4.4,
+            "semAviso": true,
+            "golpe": {
+              "nome": "Gamayu Endan",
+              "dano": 22,
+              "efeito": "fogo",
+              "empurrao": 8,
+              "atordoamento": 16,
+              "area": {
+                "largura": 340,
+                "dx": 220,
+                "profundidade": 60
+              }
+            }
+          },
+          {
+            "de": 5.1,
+            "semAviso": true,
+            "golpe": {
+              "nome": "Gamayu Endan",
+              "dano": 22,
+              "efeito": "fogo",
+              "empurrao": 8,
+              "atordoamento": 16,
+              "area": {
+                "largura": 340,
+                "dx": 220,
+                "profundidade": 60
+              }
+            }
+          },
+          {
+            "de": 5.8,
+            "semAviso": true,
+            "golpe": {
+              "nome": "Gamayu Endan",
+              "dano": 22,
+              "efeito": "fogo",
+              "empurrao": 8,
+              "atordoamento": 16,
+              "area": {
+                "largura": 340,
+                "dx": 220,
+                "profundidade": 60
+              }
+            }
+          },
+          {
+            "de": 6.5,
+            "semAviso": true,
+            "golpe": {
+              "nome": "Gamayu Endan (fim)",
+              "dano": 60,
+              "efeito": "fogo",
+              "derruba": true,
+              "lanca": 260,
+              "empurrao": 40,
+              "area": {
+                "largura": 340,
+                "dx": 220,
+                "profundidade": 60
+              }
+            }
+          }
+        ],
+        "atraso": 1.0
+      }
+    },
+    "gamarinsho": {
+      "nome": "Magen: Gamarinshō",
+      "passos": [
+        "baixo",
+        "cima",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {baixo}, {cima}, {jutsu}",
+      "secreto": true,
+      "tipo": "golpe",
+      "requer": [
+        "sabio"
+      ],
+      "custoChakra": 50,
+      "cooldown": 90,
+      "golpe": "gamarinsho",
+      "golpes": {
+        "gamarinsho": {
+          "nome": "Magen: Gamarinshō",
+          "anim": "gamarinsho",
+          "inicio": 24,
+          "ativo": 46,
+          "recuperacao": 10,
+          "dano": 30,
+          "tipoDano": "jutsu",
+          "ganhoChakra": 0,
+          "naoCopiavel": true,
+          "superarmadura": true,
+          "empurrao": 0,
+          "caixa": {
+            "x": 0,
+            "largura": 260,
+            "profundidade": 60,
+            "alturaMax": 150
+          },
+          "status": [
+            {
+              "tipo": "paralisia",
+              "duracao": 4
+            }
+          ],
+          "contraChefe": {
+            "status": [
+              {
+                "tipo": "lentidao",
+                "duracao": 4
+              }
+            ]
+          },
+          "pausa": 10,
+          "tremor": 0.01,
+          "fxGolpe": [
+            {
+              "chave": "fx:jiraiya_gamarinsho_grande",
+              "quando": "acerto",
+              "cadaAcerto": true,
+              "noAlvo": true,
+              "chao": true,
+              "x": 0,
+              "y": 0,
+              "segura": [
+                3,
+                5
+              ],
+              "enquantoStatus": "paralisia",
+              "fecha": true
+            }
+          ],
+          "fxAcerto": false
+        }
+      }
+    },
+    "odama_gigante": {
+      "nome": "Senpō: Chō Ōdama Rasengan Gigante",
+      "passos": [
+        "baixo",
+        "frente",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {baixo}, {frente}, {jutsu}",
+      "secreto": true,
+      "tipo": "golpe",
+      "requer": [
+        "sabio"
+      ],
+      "custoChakra": 60,
+      "cooldown": 90,
+      "golpe": "odama_gigante",
+      "golpes": {
+        "odama_gigante": {
+          "nome": "Ōdama Rasengan Gigante",
+          "anim": "odama_gigante",
+          "inicio": 90,
+          "ativo": 8,
+          "recuperacao": 29,
+          "dano": 170,
+          "tipoDano": "jutsu",
+          "ganhoChakra": 0,
+          "naoCopiavel": true,
+          "superarmadura": true,
+          "invencivelAte": 92,
+          "derruba": true,
+          "lanca": 400,
+          "empurrao": 60,
+          "quebraDefesa": true,
+          "caixa": {
+            "x": -80,
+            "largura": 340,
+            "profundidade": 64,
+            "alturaMax": 160
+          },
+          "contraChefe": {
+            "dano": 130
+          },
+          "pausa": 14,
+          "tremor": 0.032,
+          "fxAcerto": "rasengan_impacto",
+          "fxGolpe": [
+            {
+              "chave": "fx:jiraiya_odama_gigante",
+              "quadro": 4,
+              "x": -5,
+              "y": 180,
+              "segue": true,
+              "segura": [
+                4,
+                7
+              ],
+              "soltaEm": 84,
+              "fecha": false
+            },
+            {
+              "chave": "fx:jiraiya_odama_gigante",
+              "quadro": 84,
+              "voa": 6,
+              "voaDe": [
+                -5,
+                180
+              ],
+              "x": 90,
+              "y": 55,
+              "segura": [
+                4,
+                7
+              ],
+              "soltaEm": 91,
+              "fecha": false
+            },
+            {
+              "chave": "fx:jiraiya_odama_gigante_impacto",
+              "quadro": 90,
+              "x": 90,
+              "y": 0,
+              "chao": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

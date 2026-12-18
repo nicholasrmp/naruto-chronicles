@@ -1,0 +1,775 @@
+{
+ "saturacao_ancora": 30.859748746141975,
+ "itens": [
+  {
+   "arquivo": "assets/stages/ponte_naruto/kit/abrigo.png",
+   "tipo": "objeto",
+   "imagem": [
+    108,
+    78
+   ],
+   "util_px": [
+    108,
+    78
+   ],
+   "altura_lutadores": 0.85,
+   "corte_reto": {
+    "esq": 0.04,
+    "dir": 0.03,
+    "topo": 0.2
+   },
+   "halo": {
+    "semitransparentes": 0,
+    "franja_clara_%": 0.0
+   },
+   "riscos_1px": 0,
+   "componentes": 1,
+   "sujeira": 0,
+   "fundo_grudado_%": 0.0,
+   "nevoa_clara_%": 0.0,
+   "fora_paleta_%": 1.4,
+   "dist_media_paleta": 16.9,
+   "contorno_escuro_%": 100.0,
+   "contorno_preto_%": 2.1,
+   "saturacao_media": 31.8,
+   "base_%": 30.6,
+   "alertas": []
+  },
+  {
+   "arquivo": "assets/stages/ponte_naruto/kit/andaime.png",
+   "tipo": "objeto",
+   "imagem": [
+    99,
+    158
+   ],
+   "util_px": [
+    99,
+    158
+   ],
+   "altura_lutadores": 1.72,
+   "corte_reto": {
+    "esq": 0.01,
+    "dir": 0.01,
+    "topo": 0.03
+   },
+   "halo": {
+    "semitransparentes": 0,
+    "franja_clara_%": 0.0
+   },
+   "riscos_1px": 0,
+   "componentes": 1,
+   "sujeira": 0,
+   "fundo_grudado_%": 0.0,
+   "nevoa_clara_%": 0.0,
+   "fora_paleta_%": 0.7,
+   "dist_media_paleta": 14.9,
+   "contorno_escuro_%": 99.1,
+   "contorno_preto_%": 0.0,
+   "saturacao_media": 12.5,
+   "base_%": 27.3,
+   "alertas": []
+  },
+  {
+   "arquivo": "assets/stages/ponte_naruto/kit/andaime_mar.png",
+   "tipo": "objeto",
+   "imagem": [
+    105,
+    185
+   ],
+   "util_px": [
+    105,
+    185
+   ],
+   "altura_lutadores": 2.01,
+   "corte_reto": {
+    "esq": 0.07,
+    "dir": 0.03,
+    "topo": 0.05
+   },
+   "halo": {
+    "semitransparentes": 0,
+    "franja_clara_%": 0.1
+   },
+   "riscos_1px": 0,
+   "componentes": 1,
+   "sujeira": 0,
+   "fundo_grudado_%": 0.0,
+   "nevoa_clara_%": 0.0,
+   "fora_paleta_%": 9.3,
+   "dist_media_paleta": 18.5,
+   "contorno_escuro_%": 95.8,
+   "contorno_preto_%": 1.0,
+   "saturacao_media": 29.8,
+   "base_%": 13.3,
+   "alertas": [
+    "quase sem base (pode parecer flutuando)"
+   ]
+  },
+  {
+   "arquivo": "assets/stages/ponte_naruto/kit/armazem.png",
+   "tipo": "objeto",
+   "imagem": [
+    283,
+    133
+   ],
+   "util_px": [
+    283,
+    133
+   ],
+   "altura_lutadores": 1.45,
+   "corte_reto": {
+    "esq": 0.04,
+    "dir": 0.04,
+    "topo": 0.05
+   },
+   "halo": {
+    "semitransparentes": 0,
+    "franja_clara_%": 0.0
+   },
+   "riscos_1px": 0,
+   "componentes": 1,
+   "sujeira": 0,
+   "fundo_grudado_%": 0.0,
+   "nevoa_clara_%": 0.0,
+   "fora_paleta_%": 10.5,
+   "dist_media_paleta": 19.3,
+   "contorno_escuro_%": 100.0,
+   "contorno_preto_%": 0.6,
+   "saturacao_media": 17.2,
+   "base_%": 41.3,
+   "alertas": []
+  },
+  {
+   "arquivo": "assets/stages/ponte_naruto/kit/banca_peixe.png",
+   "tipo": "objeto",
+   "imagem": [
+    79,
+    82
+   ],
+   "util_px": [
+    79,
+    82
+   ],
+   "altura_lutadores": 0.89,
+   "corte_reto": {
+    "esq": 0.06,
+    "dir": 0.06,
+    "topo": 0.04
+   },
+   "halo": {
+    "semitransparentes": 0,
+    "franja_clara_%": 0.2
+   },
+   "riscos_1px": 0,
+   "componentes": 1,
+   "sujeira": 0,
+   "fundo_grudado_%": 0.0,
+   "nevoa_clara_%": 0.0,
+   "fora_paleta_%": 23.0,
+   "dist_media_paleta": 18.8,
+   "contorno_escuro_%": 86.5,
+   "contorno_preto_%": 5.6,
+   "saturacao_media": 29.4,
+   "base_%": 19.0,
+   "alertas": []
+  },
+  {
+   "arquivo": "assets/stages/ponte_naruto/kit/barco.png",
+   "tipo": "objeto",
+   "imagem": [
+    87,
+    41
+   ],
+   "util_px": [
+    87,
+    41
+   ],
+   "altura_lutadores": 0.45,
+   "corte_reto": {
+    "esq": 0.61,
+    "dir": 0.17,
+    "topo": 0.03
+   },
+   "halo": {
+    "semitransparentes": 0,
+    "franja_clara_%": 0.0
+   },
+   "riscos_1px": 0,
+   "componentes": 1,
+   "sujeira": 0,
+   "fundo_grudado_%": 0.0,
+   "nevoa_clara_%": 0.0,
+   "fora_paleta_%": 0.9,
+   "dist_media_paleta": 14.2,
+   "contorno_escuro_%": 91.1,
+   "contorno_preto_%": 8.0,
+   "saturacao_media": 38.7,
+   "base_%": 51.7,
+   "alertas": [
+    "corte reto na borda (objeto pode estar fatiado)"
+   ]
+  },
+  {
+   "arquivo": "assets/stages/ponte_naruto/kit/barraca.png",
+   "tipo": "objeto",
+   "imagem": [
+    103,
+    90
+   ],
+   "util_px": [
+    103,
+    90
+   ],
+   "altura_lutadores": 0.98,
+   "corte_reto": {
+    "esq": 0.31,
+    "dir": 0.07,
+    "topo": 0.04
+   },
+   "halo": {
+    "semitransparentes": 0,
+    "franja_clara_%": 2.1
+   },
+   "riscos_1px": 0,
+   "componentes": 1,
+   "sujeira": 0,
+   "fundo_grudado_%": 16.2,
+   "nevoa_clara_%": 0.0,
+   "fora_paleta_%": 0.0,
+   "dist_media_paleta": 10.5,
+   "contorno_escuro_%": 53.4,
+   "contorno_preto_%": 0.0,
+   "saturacao_media": 25.1,
+   "base_%": 22.3,
+   "alertas": [
+    "pixels com cor de mar/céu dentro do objeto (fundo grudado?)"
+   ]
+  },
+  {
+   "arquivo": "assets/stages/ponte_naruto/kit/barris_cestos.png",
+   "tipo": "objeto",
+   "imagem": [
+    68,
+    46
+   ],
+   "util_px": [
+    68,
+    46
+   ],
+   "altura_lutadores": 0.5,
+   "corte_reto": {
+    "esq": 0.33,
+    "dir": 0.7,
+    "topo": 0.15
+   },
+   "halo": {
+    "semitransparentes": 0,
+    "franja_clara_%": 1.0
+   },
+   "riscos_1px": 0,
+   "componentes": 1,
+   "sujeira": 0,
+   "fundo_grudado_%": 0.0,
+   "nevoa_clara_%": 0.0,
+   "fora_paleta_%": 10.0,
+   "dist_media_paleta": 17.8,
+   "contorno_escuro_%": 87.7,
+   "contorno_preto_%": 44.3,
+   "saturacao_media": 31.6,
+   "base_%": 39.7,
+   "alertas": [
+    "corte reto na borda (objeto pode estar fatiado)",
+    "contorno preto neutro (cenário deve usar contorno da cor da sombra)"
+   ]
+  },
+  {
+   "arquivo": "assets/stages/ponte_naruto/kit/caixas.png",
+   "tipo": "objeto",
+   "imagem": [
+    102,
+    78
+   ],
+   "util_px": [
+    102,
+    78
+   ],
+   "altura_lutadores": 0.85,
+   "corte_reto": {
+    "esq": 0.01,
+    "dir": 0.19,
+    "topo": 0.06
+   },
+   "halo": {
+    "semitransparentes": 0,
+    "franja_clara_%": 0.3
+   },
+   "riscos_1px": 0,
+   "componentes": 1,
+   "sujeira": 0,
+   "fundo_grudado_%": 0.0,
+   "nevoa_clara_%": 0.0,
+   "fora_paleta_%": 6.2,
+   "dist_media_paleta": 17.9,
+   "contorno_escuro_%": 71.0,
+   "contorno_preto_%": 0.0,
+   "saturacao_media": 30.5,
+   "base_%": 16.7,
+   "alertas": []
+  },
+  {
+   "arquivo": "assets/stages/ponte_naruto/kit/casa_a.png",
+   "tipo": "objeto",
+   "imagem": [
+    208,
+    130
+   ],
+   "util_px": [
+    208,
+    130
+   ],
+   "altura_lutadores": 1.41,
+   "corte_reto": {
+    "esq": 0.05,
+    "dir": 0.05,
+    "topo": 0.12
+   },
+   "halo": {
+    "semitransparentes": 0,
+    "franja_clara_%": 0.2
+   },
+   "riscos_1px": 0,
+   "componentes": 1,
+   "sujeira": 0,
+   "fundo_grudado_%": 0.0,
+   "nevoa_clara_%": 0.0,
+   "fora_paleta_%": 11.8,
+   "dist_media_paleta": 21.0,
+   "contorno_escuro_%": 98.6,
+   "contorno_preto_%": 60.7,
+   "saturacao_media": 31.3,
+   "base_%": 59.1,
+   "alertas": [
+    "contorno preto neutro (cenário deve usar contorno da cor da sombra)"
+   ]
+  },
+  {
+   "arquivo": "assets/stages/ponte_naruto/kit/casa_b.png",
+   "tipo": "objeto",
+   "imagem": [
+    208,
+    189
+   ],
+   "util_px": [
+    208,
+    189
+   ],
+   "altura_lutadores": 2.05,
+   "corte_reto": {
+    "esq": 0.01,
+    "dir": 0.02,
+    "topo": 0.03
+   },
+   "halo": {
+    "semitransparentes": 0,
+    "franja_clara_%": 0.1
+   },
+   "riscos_1px": 0,
+   "componentes": 1,
+   "sujeira": 0,
+   "fundo_grudado_%": 0.0,
+   "nevoa_clara_%": 0.0,
+   "fora_paleta_%": 25.6,
+   "dist_media_paleta": 24.2,
+   "contorno_escuro_%": 93.6,
+   "contorno_preto_%": 0.0,
+   "saturacao_media": 26.3,
+   "base_%": 50.0,
+   "alertas": []
+  },
+  {
+   "arquivo": "assets/stages/ponte_naruto/kit/chao.png",
+   "tipo": "camada",
+   "imagem": [
+    640,
+    146
+   ],
+   "util_px": [
+    640,
+    146
+   ],
+   "altura_lutadores": 1.59,
+   "corte_reto": {
+    "esq": 1.0,
+    "dir": 1.0,
+    "topo": 1.0
+   },
+   "halo": {
+    "semitransparentes": 0,
+    "franja_clara_%": 0.0
+   },
+   "riscos_1px": 0,
+   "componentes": 1,
+   "sujeira": 0,
+   "fundo_grudado_%": 0.0,
+   "nevoa_clara_%": 0.0,
+   "fora_paleta_%": 0.0,
+   "dist_media_paleta": 9.8,
+   "contorno_escuro_%": 0.0,
+   "contorno_preto_%": 0.0,
+   "saturacao_media": 13.2,
+   "base_%": 100.0,
+   "alertas": []
+  },
+  {
+   "arquivo": "assets/stages/ponte_naruto/kit/ferros.png",
+   "tipo": "objeto",
+   "imagem": [
+    135,
+    34
+   ],
+   "util_px": [
+    135,
+    34
+   ],
+   "altura_lutadores": 0.37,
+   "corte_reto": {
+    "esq": 0.06,
+    "dir": 0.06,
+    "topo": 0.04
+   },
+   "halo": {
+    "semitransparentes": 0,
+    "franja_clara_%": 0.6
+   },
+   "riscos_1px": 0,
+   "componentes": 1,
+   "sujeira": 0,
+   "fundo_grudado_%": 0.0,
+   "nevoa_clara_%": 0.0,
+   "fora_paleta_%": 17.4,
+   "dist_media_paleta": 18.0,
+   "contorno_escuro_%": 96.5,
+   "contorno_preto_%": 0.0,
+   "saturacao_media": 36.3,
+   "base_%": 14.8,
+   "alertas": [
+    "quase sem base (pode parecer flutuando)"
+   ]
+  },
+  {
+   "arquivo": "assets/stages/ponte_naruto/kit/fim_tabuleiro.png",
+   "tipo": "objeto",
+   "imagem": [
+    191,
+    143
+   ],
+   "util_px": [
+    191,
+    143
+   ],
+   "altura_lutadores": 1.55,
+   "corte_reto": {
+    "esq": 0.91,
+    "dir": 0.01,
+    "topo": 0.3
+   },
+   "halo": {
+    "semitransparentes": 0,
+    "franja_clara_%": 0.3
+   },
+   "riscos_1px": 0,
+   "componentes": 1,
+   "sujeira": 0,
+   "fundo_grudado_%": 0.0,
+   "nevoa_clara_%": 0.0,
+   "fora_paleta_%": 20.0,
+   "dist_media_paleta": 17.1,
+   "contorno_escuro_%": 55.2,
+   "contorno_preto_%": 0.0,
+   "saturacao_media": 25.0,
+   "base_%": 1.0,
+   "alertas": [
+    "corte reto na borda (objeto pode estar fatiado)",
+    "quase sem base (pode parecer flutuando)"
+   ]
+  },
+  {
+   "arquivo": "assets/stages/ponte_naruto/kit/longe.png",
+   "tipo": "camada",
+   "imagem": [
+    1152,
+    104
+   ],
+   "util_px": [
+    1152,
+    104
+   ],
+   "altura_lutadores": 1.13,
+   "corte_reto": {
+    "esq": 1.0,
+    "dir": 1.0,
+    "topo": 1.0
+   },
+   "halo": {
+    "semitransparentes": 0,
+    "franja_clara_%": 0.0
+   },
+   "riscos_1px": 0,
+   "componentes": 1,
+   "sujeira": 0,
+   "fundo_grudado_%": 69.7,
+   "nevoa_clara_%": 14.8,
+   "fora_paleta_%": 0.0,
+   "dist_media_paleta": 2.1,
+   "contorno_escuro_%": 0.0,
+   "contorno_preto_%": 0.0,
+   "saturacao_media": 45.7,
+   "base_%": 100.0,
+   "alertas": []
+  },
+  {
+   "arquivo": "assets/stages/ponte_naruto/kit/madeira.png",
+   "tipo": "objeto",
+   "imagem": [
+    132,
+    60
+   ],
+   "util_px": [
+    132,
+    60
+   ],
+   "altura_lutadores": 0.65,
+   "corte_reto": {
+    "esq": 0.12,
+    "dir": 0.1,
+    "topo": 0.02
+   },
+   "halo": {
+    "semitransparentes": 0,
+    "franja_clara_%": 0.0
+   },
+   "riscos_1px": 0,
+   "componentes": 1,
+   "sujeira": 0,
+   "fundo_grudado_%": 0.0,
+   "nevoa_clara_%": 0.0,
+   "fora_paleta_%": 10.5,
+   "dist_media_paleta": 19.1,
+   "contorno_escuro_%": 98.7,
+   "contorno_preto_%": 0.0,
+   "saturacao_media": 32.2,
+   "base_%": 19.7,
+   "alertas": []
+  },
+  {
+   "arquivo": "assets/stages/ponte_naruto/kit/mureta.png",
+   "tipo": "camada",
+   "imagem": [
+    177,
+    32
+   ],
+   "util_px": [
+    177,
+    32
+   ],
+   "altura_lutadores": 0.35,
+   "corte_reto": {
+    "esq": 1.0,
+    "dir": 1.0,
+    "topo": 1.0
+   },
+   "halo": {
+    "semitransparentes": 0,
+    "franja_clara_%": 0.0
+   },
+   "riscos_1px": 0,
+   "componentes": 1,
+   "sujeira": 0,
+   "fundo_grudado_%": 7.4,
+   "nevoa_clara_%": 0.1,
+   "fora_paleta_%": 0.0,
+   "dist_media_paleta": 1.5,
+   "contorno_escuro_%": 0.0,
+   "contorno_preto_%": 0.0,
+   "saturacao_media": 26.1,
+   "base_%": 100.0,
+   "alertas": []
+  },
+  {
+   "arquivo": "assets/stages/ponte_naruto/kit/mureta_inacabada.png",
+   "tipo": "objeto",
+   "imagem": [
+    186,
+    57
+   ],
+   "util_px": [
+    186,
+    57
+   ],
+   "altura_lutadores": 0.62,
+   "corte_reto": {
+    "esq": 0.46,
+    "dir": 0.04,
+    "topo": 0.01
+   },
+   "halo": {
+    "semitransparentes": 0,
+    "franja_clara_%": 0.1
+   },
+   "riscos_1px": 0,
+   "componentes": 1,
+   "sujeira": 0,
+   "fundo_grudado_%": 6.8,
+   "nevoa_clara_%": 0.0,
+   "fora_paleta_%": 0.3,
+   "dist_media_paleta": 6.8,
+   "contorno_escuro_%": 30.7,
+   "contorno_preto_%": 0.0,
+   "saturacao_media": 37.6,
+   "base_%": 18.3,
+   "alertas": [
+    "corte reto na borda (objeto pode estar fatiado)",
+    "pixels com cor de mar/céu dentro do objeto (fundo grudado?)"
+   ]
+  },
+  {
+   "arquivo": "assets/stages/ponte_naruto/kit/portal.png",
+   "tipo": "objeto",
+   "imagem": [
+    206,
+    192
+   ],
+   "util_px": [
+    206,
+    192
+   ],
+   "altura_lutadores": 2.09,
+   "corte_reto": {
+    "esq": 0.02,
+    "dir": 0.02,
+    "topo": 0.05
+   },
+   "halo": {
+    "semitransparentes": 0,
+    "franja_clara_%": 0.0
+   },
+   "riscos_1px": 0,
+   "componentes": 1,
+   "sujeira": 0,
+   "fundo_grudado_%": 0.0,
+   "nevoa_clara_%": 0.3,
+   "fora_paleta_%": 26.9,
+   "dist_media_paleta": 20.0,
+   "contorno_escuro_%": 92.8,
+   "contorno_preto_%": 0.0,
+   "saturacao_media": 52.0,
+   "base_%": 35.0,
+   "alertas": []
+  },
+  {
+   "arquivo": "assets/stages/ponte_naruto/kit/portico.png",
+   "tipo": "objeto",
+   "imagem": [
+    142,
+    157
+   ],
+   "util_px": [
+    142,
+    157
+   ],
+   "altura_lutadores": 1.71,
+   "corte_reto": {
+    "esq": 0.04,
+    "dir": 0.04,
+    "topo": 0.02
+   },
+   "halo": {
+    "semitransparentes": 0,
+    "franja_clara_%": 0.0
+   },
+   "riscos_1px": 0,
+   "componentes": 1,
+   "sujeira": 0,
+   "fundo_grudado_%": 0.0,
+   "nevoa_clara_%": 0.0,
+   "fora_paleta_%": 9.0,
+   "dist_media_paleta": 14.6,
+   "contorno_escuro_%": 100.0,
+   "contorno_preto_%": 0.0,
+   "saturacao_media": 47.9,
+   "base_%": 71.8,
+   "alertas": []
+  },
+  {
+   "arquivo": "assets/stages/ponte_naruto/kit/poste.png",
+   "tipo": "objeto",
+   "imagem": [
+    60,
+    152
+   ],
+   "util_px": [
+    60,
+    152
+   ],
+   "altura_lutadores": 1.65,
+   "corte_reto": {
+    "esq": 0.04,
+    "dir": 0.04,
+    "topo": 0.05
+   },
+   "halo": {
+    "semitransparentes": 0,
+    "franja_clara_%": 0.6
+   },
+   "riscos_1px": 0,
+   "componentes": 1,
+   "sujeira": 0,
+   "fundo_grudado_%": 0.2,
+   "nevoa_clara_%": 0.0,
+   "fora_paleta_%": 6.6,
+   "dist_media_paleta": 18.6,
+   "contorno_escuro_%": 93.2,
+   "contorno_preto_%": 0.0,
+   "saturacao_media": 21.4,
+   "base_%": 26.7,
+   "alertas": []
+  },
+  {
+   "arquivo": "assets/stages/ponte_naruto/kit/redes.png",
+   "tipo": "objeto",
+   "imagem": [
+    77,
+    67
+   ],
+   "util_px": [
+    77,
+    67
+   ],
+   "altura_lutadores": 0.73,
+   "corte_reto": {
+    "esq": 0.31,
+    "dir": 0.04,
+    "topo": 0.04
+   },
+   "halo": {
+    "semitransparentes": 0,
+    "franja_clara_%": 6.0
+   },
+   "riscos_1px": 1,
+   "componentes": 1,
+   "sujeira": 0,
+   "fundo_grudado_%": 0.0,
+   "nevoa_clara_%": 0.0,
+   "fora_paleta_%": 1.4,
+   "dist_media_paleta": 17.7,
+   "contorno_escuro_%": 37.7,
+   "contorno_preto_%": 1.6,
+   "saturacao_media": 22.6,
+   "base_%": 11.7,
+   "alertas": [
+    "1 risco(s) de 1 px (maior 10 px)",
+    "quase sem base (pode parecer flutuando)"
+   ]
+  }
+ ]
+}

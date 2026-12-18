@@ -1,0 +1,60 @@
+{
+  "imagens": {
+    "ui:papel": "assets/ui/papel.png",
+    "ui:papel_claro": "assets/ui/papel_claro.png",
+    "ui:logo": "assets/ui/logo.png",
+    "ui:pincel_g": "assets/ui/pincel_g.png",
+    "ui:pincel_m": "assets/ui/pincel_m.png",
+    "ui:pincel_p": "assets/ui/pincel_p.png",
+    "ui:pincel_barra": "assets/ui/pincel_barra.png",
+    "ui:selo_p": "assets/ui/selo_p.png",
+    "ui:selo_g": "assets/ui/selo_g.png",
+    "ui:selo_anel": "assets/ui/selo_anel.png",
+    "ui:folha": "assets/ui/folha.png",
+    "ui:mancha": "assets/ui/mancha.png",
+    "ui:cortina": "assets/ui/cortina.png",
+    "ui:kunai": "assets/ui/kunai.png",
+    "ui:moeda": "assets/ui/moeda.png",
+    "ui:pergaminho": "assets/ui/pergaminho.png"
+  },
+  "folhas": {},
+  "audios": {
+    "ui:mover": "assets/ui/sons/mover.wav",
+    "ui:confirmar": "assets/ui/sons/confirmar.wav",
+    "ui:voltar": "assets/ui/sons/voltar.wav",
+    "ui:erro": "assets/ui/sons/erro.wav",
+    "ui:carimbo": "assets/ui/sons/carimbo.wav",
+    "ui:moeda": "assets/ui/sons/moeda.wav",
+    "ui:vai": "assets/ui/sons/vai.wav",
+    "ui:musica_menu": "assets/ui/musica/tema_menu.mp3",
+    "ui:mover_alt1": "assets/audio/ui/snd_menu1.mp3",
+    "ui:mover_alt2": "assets/audio/ui/snd_menu2.mp3",
+    "ui:confirmar_alt": "assets/audio/ui/snd_menu3.mp3",
+    "ui:voltar_alt": "assets/audio/ui/snd_menu4.mp3",
+    "ui:erro_alt": "assets/audio/ui/snd_error.mp3",
+    "ui:gameover": "assets/audio/ui/snd_gameover.mp3",
+    "ui:ko": "assets/audio/ui/snd_ko.mp3",
+    "ui:impacto_forte": "assets/audio/ui/snd_over_hit.mp3",
+    "ui:passo1": "assets/audio/ui/step1.mp3",
+    "ui:passo2": "assets/audio/ui/step2.mp3",
+    "ui:passo3": "assets/audio/ui/step3.mp3"
+  },
+  "fontes": {
+    "pixel": {
+      "imagem": "assets/ui/fontes/pixel.png",
+      "xml": "assets/ui/fontes/pixel.xml"
+    },
+    "pixel_borda": {
+      "imagem": "assets/ui/fontes/pixel_borda.png",
+      "xml": "assets/ui/fontes/pixel_borda.xml"
+    },
+    "pixel_negrito": {
+      "imagem": "assets/ui/fontes/pixel_negrito.png",
+      "xml": "assets/ui/fontes/pixel_negrito.xml"
+    },
+    "pixel_forte": {
+      "imagem": "assets/ui/fontes/pixel_forte.png",
+      "xml": "assets/ui/fontes/pixel_forte.xml"
+    }
+  }
+}

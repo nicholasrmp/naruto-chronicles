@@ -1,0 +1,45 @@
+{
+ "base": "assets/characters/haku/_referencia/base_guarda_176.png",
+ "saida": "assets/characters/haku/_referencia/quadros/lanca_0.png",
+ "apagar": [
+  [
+   101,
+   72,
+   118,
+   99
+  ],
+  [
+   58,
+   58,
+   80,
+   76
+  ]
+ ],
+ "colar": [
+  {
+   "de": "assets/characters/haku/_referencia/quadros/jutsu2_6.png",
+   "ret": [
+    104,
+    74,
+    136,
+    94
+   ],
+   "dx": -4,
+   "dy": 2
+  }
+ ],
+ "bordear": [
+  [
+   100,
+   92,
+   103,
+   100
+  ],
+  [
+   66,
+   74,
+   80,
+   78
+  ]
+ ]
+}

@@ -1,0 +1,491 @@
+{
+  "id": "iruka",
+  "atributos": {
+    "vida": 1180,
+    "ataque": 96,
+    "defesa": 32,
+    "velocidade": 90
+  },
+  "maos": {
+    "kunais_sequencia": [
+      [
+        14,
+        68
+      ],
+      [
+        -14,
+        82
+      ],
+      [
+        28,
+        72
+      ],
+      [
+        -14,
+        82
+      ],
+      [
+        28,
+        72
+      ],
+      [
+        -14,
+        82
+      ],
+      [
+        28,
+        72
+      ],
+      [
+        12,
+        66
+      ],
+      [
+        14,
+        68
+      ],
+      [
+        16,
+        66
+      ]
+    ],
+    "fuma_lancamento": [
+      [
+        14,
+        68
+      ],
+      [
+        -14,
+        82
+      ],
+      [
+        -14,
+        82
+      ],
+      [
+        28,
+        72
+      ],
+      [
+        28,
+        72
+      ],
+      [
+        12,
+        66
+      ],
+      [
+        -14,
+        82
+      ],
+      [
+        -14,
+        82
+      ],
+      [
+        28,
+        72
+      ],
+      [
+        28,
+        72
+      ],
+      [
+        14,
+        68
+      ],
+      [
+        16,
+        66
+      ]
+    ]
+  },
+  "passiva": {
+    "nome": "Instinto de Professor",
+    "vidaAliado": 0.3,
+    "buffs": {
+      "resistencia": 1.25,
+      "movimento": 1.15
+    },
+    "defesa": 1.3,
+    "antiInterrupcao": 0.2
+  },
+  "golpes": {
+    "ataque1": {
+      "nome": "Palma",
+      "anim": "ataque1",
+      "inicio": 3,
+      "ativo": 3,
+      "recuperacao": 6,
+      "dano": 24,
+      "empurrao": 6,
+      "caixa": {
+        "x": 8,
+        "largura": 34
+      },
+      "proximo": "ataque2"
+    },
+    "ataque2": {
+      "nome": "Corte de kunai",
+      "anim": "ataque2",
+      "inicio": 5,
+      "ativo": 4,
+      "recuperacao": 10,
+      "dano": 28,
+      "empurrao": 4,
+      "caixa": {
+        "x": 8,
+        "largura": 38
+      },
+      "proximo": "ataque3"
+    },
+    "ataque3": {
+      "nome": "Rasteira",
+      "anim": "ataque3",
+      "inicio": 4,
+      "ativo": 3,
+      "recuperacao": 10,
+      "dano": 45,
+      "empurrao": 10,
+      "derruba": true,
+      "caixa": {
+        "x": 4,
+        "largura": 42,
+        "alturaMax": 30
+      }
+    },
+    "especial": {
+      "cooldown": 5,
+      "nome": "Fūma Shuriken Dupla",
+      "anim": "fuma_lancamento",
+      "inicio": 27,
+      "ativo": 40,
+      "recuperacao": 19,
+      "dano": 45,
+      "custoChakra": 80,
+      "derruba": false,
+      "quebraDefesa": false,
+      "empurrao": 6,
+      "pausa": 6,
+      "tremor": 0.01,
+      "ganhoChakra": 0,
+      "projetil": {
+        "forma": "fuuma",
+        "sprite": "fx:fuuma",
+        "raio": 18,
+        "altura": 40,
+        "profundidade": 18,
+        "alturaMax": 50,
+        "atravessa": true,
+        "velocidade": 330,
+        "alcance": 300,
+        "rajada": {
+          "quantidade": 2,
+          "intervalo": 37,
+          "ultimo": {
+            "dano": 55,
+            "derruba": true,
+            "empurrao": 24,
+            "tremor": 0.014
+          }
+        }
+      }
+    },
+    "jutsu": {
+      "cooldown": 4,
+      "nome": "Substituição",
+      "anim": "substituicao",
+      "provisorio": true,
+      "inicio": 0,
+      "ativo": 30,
+      "recuperacao": 15,
+      "dano": 0,
+      "custoChakra": 30,
+      "derruba": false,
+      "quebraDefesa": false,
+      "ganhoChakra": 0,
+      "tremor": 0,
+      "caixa": null,
+      "contraPostura": {
+        "janela": 30,
+        "golpe": "contraSubstituicao",
+        "invencivel": 24
+      }
+    },
+    "contraSubstituicao": {
+      "nome": "Contra da Substituição",
+      "anim": "contra_substituicao",
+      "provisorio": true,
+      "inicio": 3,
+      "ativo": 8,
+      "recuperacao": 15,
+      "dano": 60,
+      "derruba": true,
+      "empurrao": 24,
+      "pausa": 6,
+      "tremor": 0.01,
+      "ganhoChakra": 0,
+      "caixa": {
+        "x": -4,
+        "largura": 60,
+        "profundidade": 24,
+        "alturaMax": 80
+      }
+    },
+    "sequencia": {
+      "cooldown": 3,
+      "nome": "Combo Chūnin",
+      "anim": "combo_chunin",
+      "provisorio": true,
+      "inicio": 6,
+      "ativo": 34,
+      "recuperacao": 12,
+      "dano": 34,
+      "custoChakra": 8,
+      "acertos": 5,
+      "intervaloAcerto": 7,
+      "derruba": true,
+      "empurrao": 18,
+      "empurraoParcial": 0,
+      "avanco": 30,
+      "investida": {
+        "recuperacaoErro": 12,
+        "desliza": 0
+      },
+      "pausa": 4,
+      "tremor": 0.008,
+      "ganhoChakra": 1,
+      "parcial": [
+        {
+          "dano": 16
+        },
+        {
+          "dano": 16
+        },
+        {
+          "dano": 18
+        },
+        {
+          "dano": 18
+        }
+      ],
+      "caixa": {
+        "x": 4,
+        "largura": 44,
+        "profundidade": 20,
+        "alturaMax": 70
+      }
+    },
+    "sequencia_cima": {
+      "cooldown": 3,
+      "nome": "Chuva de Shurikens",
+      "anim": "chuva_shurikens",
+      "provisorio": true,
+      "inicio": 22,
+      "ativo": 4,
+      "recuperacao": 19,
+      "dano": 16,
+      "custoChakra": 20,
+      "derruba": false,
+      "quebraDefesa": false,
+      "empurrao": 4,
+      "pausa": 3,
+      "tremor": 0,
+      "ganhoChakra": 1,
+      "salto": {
+        "vz": 540,
+        "vx": -15,
+        "vxFrente": 20
+      },
+      "projetil": {
+        "forma": "shuriken",
+        "velocidade": 300,
+        "alcance": 260,
+        "quantidade": 6,
+        "espalhamento": 20,
+        "vz": -330,
+        "raio": 6,
+        "altura": 20,
+        "profundidade": 16,
+        "alturaMax": 50,
+        "eventoProprio": true,
+        "sprite": "fx:shuriken",
+        "variantes": [
+          {
+            "indice": 0,
+            "velocidade": 200
+          },
+          {
+            "indice": 1,
+            "velocidade": 250
+          },
+          {
+            "indice": 2,
+            "velocidade": 300
+          },
+          {
+            "indice": 3,
+            "velocidade": 350
+          },
+          {
+            "indice": 4,
+            "velocidade": 400
+          },
+          {
+            "indice": 5,
+            "velocidade": 450
+          }
+        ]
+      }
+    },
+    "sequencia_baixo": {
+      "cooldown": 6,
+      "nome": "Kunais Explosivas em Sequência",
+      "anim": "kunais_sequencia",
+      "provisorio": true,
+      "inicio": 14,
+      "ativo": 22,
+      "recuperacao": 12,
+      "dano": 15,
+      "custoChakra": 25,
+      "derruba": false,
+      "quebraDefesa": false,
+      "empurrao": 4,
+      "pausa": 3,
+      "tremor": 0.006,
+      "ganhoChakra": 0,
+      "explode": {
+        "raio": 45,
+        "dano": 45,
+        "empurrao": 12
+      },
+      "projetil": {
+        "forma": "kunai",
+        "velocidade": 460,
+        "alcance": 220,
+        "quantidade": 1,
+        "raio": 5,
+        "altura": 30,
+        "profundidade": 16,
+        "rajada": {
+          "quantidade": 3,
+          "intervalo": 8
+        },
+        "sprite": "fx:kunai"
+      }
+    },
+    "sequencia_pulo": {
+      "cooldown": 3,
+      "nome": "Investida com Kunai",
+      "anim": "investida_kunai",
+      "provisorio": true,
+      "inicio": 12,
+      "ativo": 34,
+      "avancoAte": 12,
+      "recuperacao": 15,
+      "dano": 45,
+      "custoChakra": 20,
+      "acertos": 2,
+      "intervaloAcerto": 20,
+      "derruba": true,
+      "empurrao": 26,
+      "empurraoParcial": 0,
+      "avanco": 140,
+      "investida": {
+        "recuperacaoErro": 14,
+        "desliza": 0
+      },
+      "pausa": 5,
+      "tremor": 0.008,
+      "ganhoChakra": 0,
+      "parcial": [
+        {
+          "dano": 35
+        }
+      ],
+      "caixa": {
+        "x": 2,
+        "largura": 44,
+        "profundidade": 20,
+        "alturaMax": 70
+      }
+    },
+    "sequencia_cima_pulo": {
+      "cooldown": 7,
+      "nome": "Contenção",
+      "anim": "contencao",
+      "provisorio": true,
+      "inicio": 12,
+      "ativo": 8,
+      "recuperacao": 16,
+      "dano": 0,
+      "custoChakra": 30,
+      "derruba": false,
+      "empurrao": 0,
+      "atordoamento": 0,
+      "pausa": 0,
+      "ganhoChakra": 0,
+      "status": [
+        {
+          "tipo": "amarrado",
+          "duracao": 2.5
+        }
+      ],
+      "selo": {
+        "quadros": 40
+      },
+      "caixa": {
+        "x": 0,
+        "largura": 90,
+        "profundidade": 30,
+        "alturaMax": 80
+      }
+    },
+    "sequencia_baixo_pulo": {
+      "cooldown": 7,
+      "nome": "Barreira",
+      "anim": "barreira",
+      "provisorio": true,
+      "inicio": 12,
+      "ativo": 4,
+      "recuperacao": 14,
+      "dano": 0,
+      "custoChakra": 40,
+      "ganhoChakra": 0,
+      "barreira": {
+        "duracao": 5,
+        "raio": 70,
+        "reducao": 0.4,
+        "bloqueia": true,
+        "fx": {
+          "chave": "fx:barreira",
+          "segura": [
+            4,
+            5
+          ],
+          "x": 30,
+          "alpha": 0.85
+        }
+      }
+    },
+    "bote": {
+      "nome": "Bote",
+      "anim": "bote",
+      "inicio": 6,
+      "ativo": 7,
+      "recuperacao": 10,
+      "dano": 40,
+      "derruba": true,
+      "empurrao": 22,
+      "pausa": 6,
+      "tremor": 0.005,
+      "avanco": 46,
+      "caixa": {
+        "x": 6,
+        "largura": 48,
+        "profundidade": 16,
+        "alturaMax": 60
+      }
+    }
+  }
+}

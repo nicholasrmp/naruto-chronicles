@@ -1,0 +1,121 @@
+{
+  "_leia": "Lote 23 (docs/SPEC_equipe_som.md §5): dados de combate do trio da Chuva (Mubi, atirador), mesclados por cima de data/characters/mubi.json. Valores provisórios.",
+  "id": "mubi",
+  "atributos": {
+    "chakra": 100,
+    "regenChakra": 3
+  },
+  "golpes": {
+    "jutsu": {
+      "nome": "Senbons rápidos",
+      "anim": "senbons_rapidos",
+      "provisorio": true,
+      "cooldown": 3,
+      "inicio": 8,
+      "ativo": 2,
+      "recuperacao": 20,
+      "dano": 14,
+      "custoChakra": 15,
+      "ganhoChakra": 0,
+      "empurrao": 3,
+      "pausa": 3,
+      "tremor": 0.002,
+      "projetil": {
+        "forma": "senbon",
+        "velocidade": 800,
+        "alcance": 132,
+        "raio": 3,
+        "quantidade": 3,
+        "espalhamento": 10,
+        "altura": 40,
+        "profundidade": 12,
+        "alturaMax": 50,
+        "saidaX": 18,
+        "eventoProprio": true,
+        "invisivel": true
+      }
+    },
+    "especial": {
+      "nome": "Chuva de agulhas",
+      "anim": "chuva_agulhas",
+      "provisorio": true,
+      "maior": true,
+      "cooldown": 9,
+      "inicio": 44,
+      "ativo": 14,
+      "recuperacao": 6,
+      "dano": 10,
+      "custoChakra": 35,
+      "ganhoChakra": 0,
+      "acertos": 3,
+      "intervaloAcerto": 6,
+      "derruba": true,
+      "empurrao": 10,
+      "empurraoParcial": 0,
+      "pausa": 3,
+      "tremor": 0.006,
+      "naAlvo": true,
+      "aviso": {
+        "quadros": 36
+      },
+      "animAtraso": 12,
+      "caixa": {
+        "x": 0,
+        "largura": 90,
+        "profundidade": 40,
+        "alturaMax": 120
+      }
+    }
+  },
+  "ia": {
+    "_nota": "atirador; foge do colado; repertório como inimigo comum e como chefe",
+    "reacao": 450,
+    "distancia": 40,
+    "distanciaTiro": 170,
+    "tiroExtraMax": 10,
+    "tiroSoPronto": false,
+    "chanceDefesa": 0.1,
+    "chanceJutsu": 0,
+    "custoChakra": 0.5,
+    "fogeColado": {
+      "dist": 55,
+      "chance": 0.6,
+      "quadros": 40
+    },
+    "repertorio": [
+      {
+        "golpe": "especial",
+        "dist": [
+          100,
+          200
+        ],
+        "alinhado": 14,
+        "chance": 0.6,
+        "recarga": 9,
+        "reposiciona": 0
+      },
+      {
+        "golpe": "jutsu",
+        "dist": [
+          70,
+          190
+        ],
+        "alinhado": 12,
+        "chance": 0.8,
+        "recarga": 4,
+        "reposiciona": 0
+      }
+    ]
+  },
+  "comoChefe": {
+    "_nota": "Lote 23: mesclado por cima só quando opts.chefe (trio da Chuva, P6). Vida 350 (ficha).",
+    "atributos": {
+      "chakra": 150,
+      "regenChakra": 10
+    },
+    "ia": {
+      "cerebro": "equipe",
+      "equipe": "chuva"
+    }
+  }
+}

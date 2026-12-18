@@ -1,0 +1,14 @@
+{
+ "parado": "de pé em 3/4 com o arco erguido à frente e a corda puxada (laço de respiração)",
+ "andar": "anda para a direita mantendo o arco pronto (laço)",
+ "ataque1": "golpe de arco: gira o arco e bate com ele à frente como um bastão, segura e volta à guarda",
+ "ataque2": "chute: ergue o joelho e chuta à frente, recolhe e volta à guarda (derruba)",
+ "defesa": "ergue o arco na vertical à frente do corpo para se proteger (pose segurada)",
+ "dano": "leva um golpe: cabeça e tronco vão para trás, cambaleia e se recompõe",
+ "caido": "é derrubado: voa para trás e cai de costas no chão",
+ "ko": "deitado de costas no chão, desacordado",
+ "levantando": "senta segurando o arco, fica de joelho, ergue-se e volta à guarda",
+ "pulo": "no ar: sobe, encolhe os joelhos e estica as pernas para pousar (a altura vem do jogo)",
+ "pouso": "toca o chão agachado (1 quadro) antes de voltar à guarda",
+ "jutsu": "tiro de flecha: pega a flecha da aljava, encaixa, puxa a corda e solta (a flecha em voo é desenhada pelo jogo), volta à guarda"
+}

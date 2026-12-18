@@ -1,0 +1,900 @@
+{
+  "id": "kisame",
+  "_nota": "Frente 4, 2026-12-14 (nota kisame_para_frente4.md): combo da Samehada (rouba chakra a cada acerto), Suikōdan, Bakusui Shōha (da boca), Goshokuzame, Mizu Bunshin (clones de água que lutam 10 s), Samehada devora (rouba chakra e cura), forma Fusão (tubarao_*) e secreto Suirō Same Odori (escurece). Passiva: a Samehada come projétil de chakra na defesa (samehada.devora, TecnicasKisame.js).",
+  "atributos": {
+    "vida": 1250,
+    "ataque": 118,
+    "defesa": 26,
+    "velocidade": 96,
+    "chakra": 160,
+    "regenChakra": 4
+  },
+  "samehada": {
+    "devora": true,
+    "chakra": 12
+  },
+  "golpes": {
+    "ataque1": {
+      "nome": "Samehada: varrida",
+      "anim": "ataque1",
+      "inicio": 7,
+      "ativo": 8,
+      "recuperacao": 15,
+      "dano": 26,
+      "empurrao": 6,
+      "drenaChakra": 5,
+      "caixa": {
+        "x": 10,
+        "largura": 84,
+        "profundidade": 22,
+        "alturaMax": 100
+      },
+      "proximo": "ataque2",
+      "fxGolpe": [
+        {
+          "chave": "fx:kisame_corte",
+          "x": 62,
+          "y": 64
+        }
+      ],
+      "fxAcerto": "kisame_faisca"
+    },
+    "ataque2": {
+      "nome": "Samehada: pancada",
+      "anim": "ataque2",
+      "inicio": 13,
+      "ativo": 6,
+      "recuperacao": 15,
+      "dano": 30,
+      "empurrao": 8,
+      "drenaChakra": 5,
+      "tremor": 0.009,
+      "caixa": {
+        "x": 14,
+        "largura": 84,
+        "profundidade": 22,
+        "alturaMax": 100
+      },
+      "proximo": "ataque3",
+      "fxGolpe": [
+        {
+          "chave": "fx:kisame_impacto_chao",
+          "x": 72,
+          "y": 0,
+          "chao": true,
+          "quadro": 13
+        }
+      ],
+      "fxAcerto": "kisame_faisca"
+    },
+    "ataque3": {
+      "nome": "Samehada: estocada",
+      "anim": "ataque3",
+      "inicio": 15,
+      "ativo": 14,
+      "recuperacao": 13,
+      "dano": 40,
+      "derruba": true,
+      "empurrao": 34,
+      "drenaChakra": 8,
+      "pausa": 6,
+      "tremor": 0.008,
+      "caixa": {
+        "x": 10,
+        "largura": 96,
+        "profundidade": 22,
+        "alturaMax": 100
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:kisame_estocada",
+          "x": 92,
+          "y": 62,
+          "quadro": 16
+        }
+      ],
+      "fxAcerto": "kisame_faisca"
+    },
+    "corrida": {
+      "nome": "Samehada ascendente",
+      "anim": "corrida_ataque",
+      "inicio": 4,
+      "ativo": 9,
+      "recuperacao": 13,
+      "dano": 38,
+      "derruba": true,
+      "empurrao": 30,
+      "avanco": 30,
+      "drenaChakra": 6,
+      "pausa": 6,
+      "caixa": {
+        "x": 10,
+        "largura": 80,
+        "profundidade": 22,
+        "alturaMax": 110
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:kisame_corte_subida",
+          "x": 60,
+          "y": 70
+        }
+      ],
+      "fxAcerto": "kisame_faisca"
+    },
+    "aereo": {
+      "nome": "Samehada em queda",
+      "anim": "aereo",
+      "inicio": 8,
+      "ativo": 17,
+      "recuperacao": 9,
+      "dano": 34,
+      "drenaChakra": 5,
+      "caixa": {
+        "x": 8,
+        "largura": 80,
+        "profundidade": 22,
+        "alturaMax": 100
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:kisame_corte",
+          "x": 56,
+          "y": 40,
+          "angulo": 30,
+          "espelhaAngulo": true
+        }
+      ],
+      "fxAcerto": "kisame_faisca"
+    },
+    "especial": {
+      "nome": "Samehada devora",
+      "anim": "especial",
+      "inicio": 20,
+      "ativo": 22,
+      "recuperacao": 23,
+      "dano": 36,
+      "custoChakra": 10,
+      "cooldown": 5,
+      "acertos": 3,
+      "temposAcerto": [
+        20,
+        30,
+        40
+      ],
+      "parcial": {
+        "dano": 10,
+        "atordoamento": 20,
+        "empurrao": 0
+      },
+      "empurrao": 20,
+      "drenaChakra": 14,
+      "drenaVida": 0.5,
+      "pausa": 5,
+      "tremor": 0.006,
+      "caixa": {
+        "x": 10,
+        "largura": 84,
+        "profundidade": 22,
+        "alturaMax": 110
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:kisame_mordida",
+          "quando": "acerto",
+          "cadaAcerto": true,
+          "noAlvo": true,
+          "x": 0,
+          "y": 50
+        }
+      ],
+      "fxAcerto": "kisame_faisca"
+    },
+    "jutsu": {
+      "nome": "Suiton: Suikōdan no Jutsu",
+      "anim": "suikodan",
+      "inicio": 20,
+      "ativo": 4,
+      "recuperacao": 16,
+      "dano": 42,
+      "custoChakra": 20,
+      "cooldown": 3,
+      "derruba": true,
+      "empurrao": 36,
+      "pausa": 6,
+      "tremor": 0.008,
+      "fxAcerto": false,
+      "projetil": {
+        "forma": "bola",
+        "sprite": "fx:kisame_tubarao_agua",
+        "ancora": "base",
+        "velocidade": 320,
+        "alcance": 360,
+        "raio": 26,
+        "altura": 10,
+        "profundidade": 20,
+        "alturaMax": 70,
+        "saidaX": 50,
+        "fxImpacto": "fx:kisame_respingo",
+        "persegue": {
+          "giro": 160,
+          "alcanceBusca": 260,
+          "atraso": 8
+        },
+        "visual": {
+          "x": 0,
+          "y": 34,
+          "alcance": 50
+        }
+      }
+    },
+    "sequencia": {
+      "nome": "Suiton: Bakusui Shōha",
+      "anim": "bakusui_shoha",
+      "inicio": 24,
+      "ativo": 20,
+      "recuperacao": 12,
+      "dano": 34,
+      "custoChakra": 35,
+      "cooldown": 10,
+      "derruba": true,
+      "empurrao": 70,
+      "pausa": 7,
+      "tremor": 0.012,
+      "fxAcerto": false,
+      "projetil": {
+        "forma": "bola",
+        "sprite": "fx:kisame_onda",
+        "ancora": "base",
+        "velocidade": 240,
+        "alcance": 420,
+        "raio": 64,
+        "altura": 30,
+        "profundidade": 44,
+        "alturaMax": 120,
+        "saidaX": 70,
+        "atravessa": true,
+        "visual": {
+          "x": 73,
+          "y": 80,
+          "alcance": 70,
+          "crescer": {
+            "de": 0.2,
+            "px": 130
+          }
+        }
+      }
+    },
+    "sequencia_cima": {
+      "nome": "Suiton: Goshokuzame",
+      "anim": "goshokuzame",
+      "inicio": 25,
+      "ativo": 4,
+      "recuperacao": 11,
+      "dano": 0,
+      "custoChakra": 30,
+      "cooldown": 8,
+      "caixa": null,
+      "tubaroes": {
+        "quantidade": 5,
+        "raio": 80,
+        "raioY": 26,
+        "atrasoEntre": 3,
+        "vel": 280,
+        "vida": 36,
+        "alcanceBusca": 170,
+        "dano": 26,
+        "atordoamento": 24,
+        "empurrao": 22,
+        "drenaChakra": 4
+      }
+    },
+    "sequencia_baixo": {
+      "nome": "Mizu Bunshin no Jutsu",
+      "anim": "mizu_bunshin",
+      "inicio": 30,
+      "ativo": 2,
+      "recuperacao": 8,
+      "dano": 0,
+      "custoChakra": 30,
+      "cooldown": 12,
+      "caixa": null,
+      "clones": {
+        "modo": "lutar",
+        "quantidade": 2,
+        "investida": 0,
+        "duracao": 600,
+        "passo": 90,
+        "alcanceBusca": 300,
+        "maxVivos": 2,
+        "atingivel": true,
+        "saidaX": 40,
+        "afastamento": 18,
+        "intervalo": 4,
+        "golpeLuta": {
+          "dano": 20,
+          "atordoamento": 12
+        },
+        "tinta": 10471679,
+        "alpha": 0.9,
+        "fxSurge": "fx:kisame_respingo",
+        "fxEstouro": "fx:kisame_respingo"
+      }
+    }
+  },
+  "transformacoes": {
+    "tubarao": {
+      "nome": "Fusão com a Samehada",
+      "passos": [
+        "cima",
+        "cima",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {cima}, {cima}, {jutsu}",
+      "secreto": true,
+      "custoChakra": 50,
+      "duracao": 45,
+      "buffs": {
+        "danoFisico": 1.4,
+        "resistencia": 1.3,
+        "movimento": 1.15,
+        "velAtaque": 1.1,
+        "alcance": 1.1
+      },
+      "prefixo": "tubarao_",
+      "animEntrada": "transformar",
+      "quadrosEntrada": 60,
+      "invencivelEntrada": 60,
+      "animSaida": "tubarao_fim",
+      "quadrosSaida": 52,
+      "cor": "#4f7fb0",
+      "fx": null,
+      "chakraCheio": false,
+      "fxEntradaQuadros": [
+        {
+          "chave": "fx:kisame_respingo",
+          "quadro": 30,
+          "escala": 1.6
+        }
+      ],
+      "dicaFim": "A Samehada se soltou do Kisame",
+      "golpes": {
+        "ataque1": {
+          "nome": "Garra do tubarão",
+          "anim": "ataque1",
+          "inicio": 4,
+          "ativo": 8,
+          "recuperacao": 14,
+          "dano": 28,
+          "empurrao": 5,
+          "drenaChakra": 6,
+          "caixa": {
+            "x": 10,
+            "largura": 62,
+            "profundidade": 22,
+            "alturaMax": 100
+          },
+          "proximo": "ataque2",
+          "fxAcerto": "kisame_faisca"
+        },
+        "ataque2": {
+          "nome": "Mordida",
+          "anim": "ataque2",
+          "inicio": 15,
+          "ativo": 6,
+          "recuperacao": 13,
+          "dano": 34,
+          "empurrao": 8,
+          "drenaChakra": 8,
+          "drenaVida": 0.25,
+          "pausa": 5,
+          "caixa": {
+            "x": 14,
+            "largura": 62,
+            "profundidade": 22,
+            "alturaMax": 110
+          },
+          "proximo": "ataque3",
+          "fxAcerto": "kisame_faisca"
+        },
+        "ataque3": {
+          "nome": "Giro da cauda",
+          "anim": "ataque3",
+          "inicio": 5,
+          "ativo": 10,
+          "recuperacao": 10,
+          "dano": 40,
+          "derruba": false,
+          "empurrao": 8,
+          "drenaChakra": 6,
+          "pausa": 6,
+          "tremor": 0.008,
+          "caixa": {
+            "x": -30,
+            "largura": 120,
+            "profundidade": 24,
+            "alturaMax": 90
+          },
+          "fxAcerto": "kisame_faisca",
+          "proximo": "ataque4"
+        },
+        "corrida": {
+          "nome": "Trombada",
+          "anim": "corrida_ataque",
+          "inicio": 2,
+          "ativo": 18,
+          "recuperacao": 5,
+          "dano": 40,
+          "derruba": true,
+          "empurrao": 40,
+          "avanco": 60,
+          "drenaChakra": 6,
+          "pausa": 6,
+          "caixa": {
+            "x": 6,
+            "largura": 64,
+            "profundidade": 22,
+            "alturaMax": 100
+          },
+          "fxAcerto": "kisame_faisca"
+        },
+        "aereo": {
+          "nome": "Mergulho do tubarão",
+          "anim": "aereo",
+          "inicio": 4,
+          "ativo": 9,
+          "recuperacao": 4,
+          "dano": 32,
+          "drenaChakra": 5,
+          "caixa": {
+            "x": 8,
+            "largura": 62,
+            "profundidade": 22,
+            "alturaMax": 100
+          },
+          "fxAcerto": "kisame_faisca"
+        },
+        "especial": {
+          "nome": "Mordida dupla",
+          "anim": "especial",
+          "inicio": 20,
+          "ativo": 25,
+          "recuperacao": 15,
+          "dano": 46,
+          "custoChakra": 10,
+          "cooldown": 4,
+          "acertos": 2,
+          "temposAcerto": [
+            22,
+            38
+          ],
+          "parcial": {
+            "dano": 20,
+            "atordoamento": 20,
+            "empurrao": 0
+          },
+          "derruba": true,
+          "empurrao": 36,
+          "avanco": 70,
+          "drenaChakra": 10,
+          "drenaVida": 0.4,
+          "pausa": 7,
+          "tremor": 0.01,
+          "caixa": {
+            "x": 10,
+            "largura": 70,
+            "profundidade": 22,
+            "alturaMax": 110
+          },
+          "fxAcerto": "kisame_faisca",
+          "fxGolpe": [
+            {
+              "chave": "fx:kisame_mordida",
+              "quando": "acerto",
+              "cadaAcerto": true,
+              "noAlvo": true,
+              "x": 0,
+              "y": 50
+            }
+          ]
+        },
+        "jutsu": {
+          "nome": "Suikō: Mizu no Ya (jato d'água)",
+          "anim": "jutsu",
+          "inicio": 18,
+          "ativo": 36,
+          "recuperacao": 18,
+          "dano": 0,
+          "custoChakra": 20,
+          "cooldown": 3,
+          "caixa": null,
+          "superarmadura": false,
+          "seguraTira": {
+            "quadro": 3,
+            "de": 18,
+            "ate": 54
+          },
+          "jato": {
+            "duracao": 36,
+            "bocaX": 40,
+            "bocaY": 78,
+            "alturaPonta": 40,
+            "espessura": 32
+          }
+        },
+        "sequencia": {
+          "nome": "Daikōdan (grande tubarão-bala)",
+          "anim": "jutsu",
+          "inicio": 18,
+          "ativo": 4,
+          "recuperacao": 30,
+          "dano": 62,
+          "custoChakra": 40,
+          "cooldown": 10,
+          "derruba": true,
+          "empurrao": 90,
+          "pausa": 8,
+          "tremor": 0.012,
+          "drenaChakra": 10,
+          "fxAcerto": false,
+          "seguraTira": {
+            "quadro": 3,
+            "de": 18,
+            "ate": 36
+          },
+          "projetil": {
+            "forma": "bola",
+            "sprite": "fx:kisame_daikodan",
+            "reserva": "fx:kisame_tubarao_agua",
+            "escalaReserva": 2.6,
+            "ancora": "base",
+            "velocidade": 190,
+            "alcance": 620,
+            "raio": 70,
+            "altura": 40,
+            "profundidade": 46,
+            "alturaMax": 200,
+            "saidaX": 175,
+            "atravessa": true,
+            "fxImpacto": "fx:kisame_respingo",
+            "fxImpactoEscala": 2.2,
+            "escala": 1.3
+          }
+        },
+        "sequencia_cima": {
+          "nome": "Senshokuzame (mil tubarões famintos)",
+          "anim": "jutsu",
+          "inicio": 18,
+          "ativo": 30,
+          "recuperacao": 14,
+          "dano": 8,
+          "atordoamento": 10,
+          "empurrao": 6,
+          "custoChakra": 35,
+          "cooldown": 9,
+          "pausa": 2,
+          "fxAcerto": false,
+          "drenaChakra": 2,
+          "seguraTira": {
+            "quadro": 3,
+            "de": 18,
+            "ate": 46
+          },
+          "projetil": {
+            "forma": "bola",
+            "sprite": "fx:kisame_cardume",
+            "reserva": "fx:kisame_tubarao_agua",
+            "escalaReserva": 0.6,
+            "ancora": "base",
+            "velocidade": 260,
+            "alcance": 340,
+            "raio": 20,
+            "altura": 10,
+            "profundidade": 26,
+            "alturaMax": 70,
+            "saidaX": 50,
+            "fxImpacto": "fx:kisame_respingo",
+            "fxImpactoEscala": 0.5,
+            "persegue": {
+              "giro": 320,
+              "alcanceBusca": 300,
+              "atraso": 3
+            },
+            "rajada": {
+              "quantidade": 14,
+              "intervalo": 2,
+              "angulos": [
+                -36,
+                24,
+                -12,
+                36,
+                -24,
+                12,
+                0,
+                -30,
+                18,
+                -6,
+                30,
+                -18,
+                6,
+                -36
+              ]
+            },
+            "visual": {
+              "x": 0,
+              "y": 72,
+              "alcance": 120
+            }
+          }
+        },
+        "sequencia_baixo": {
+          "nome": "Investida submersa",
+          "anim": "corrida_ataque",
+          "inicio": 2,
+          "ativo": 18,
+          "recuperacao": 5,
+          "dano": 44,
+          "custoChakra": 15,
+          "cooldown": 5,
+          "derruba": true,
+          "empurrao": 44,
+          "avanco": 120,
+          "avancoExato": true,
+          "drenaChakra": 8,
+          "pausa": 7,
+          "tremor": 0.01,
+          "caixa": {
+            "x": 6,
+            "largura": 64,
+            "profundidade": 24,
+            "alturaMax": 100
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:kisame_respingo",
+              "quadro": 2,
+              "x": -20,
+              "y": 0,
+              "chao": true,
+              "escala": 0.8
+            }
+          ]
+        },
+        "ataque4": {
+          "nome": "Tubarão: mordida",
+          "anim": "tubarao_c4",
+          "inicio": 13,
+          "ativo": 8,
+          "recuperacao": 13,
+          "dano": 34,
+          "empurrao": 5,
+          "caixa": {
+            "x": 6,
+            "largura": 64,
+            "profundidade": 18,
+            "alturaMax": 100
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:kisame_mordida",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 56,
+              "escala": 0.8
+            }
+          ],
+          "proximo": "ataque5"
+        },
+        "ataque5": {
+          "nome": "Tubarão: garra",
+          "anim": "tubarao_c5",
+          "inicio": 9,
+          "ativo": 9,
+          "recuperacao": 8,
+          "dano": 32,
+          "empurrao": 5,
+          "caixa": {
+            "x": 6,
+            "largura": 64,
+            "profundidade": 18,
+            "alturaMax": 100
+          },
+          "proximo": "ataque6"
+        },
+        "ataque6": {
+          "nome": "Tubarão: revés de cauda",
+          "anim": "tubarao_c6",
+          "inicio": 9,
+          "ativo": 8,
+          "recuperacao": 9,
+          "dano": 34,
+          "empurrao": 6,
+          "caixa": {
+            "x": -30,
+            "largura": 100,
+            "profundidade": 20,
+            "alturaMax": 90
+          },
+          "proximo": "ataque7"
+        },
+        "ataque7": {
+          "nome": "Tubarão: martelo do salto",
+          "anim": "tubarao_c7",
+          "inicio": 20,
+          "ativo": 13,
+          "recuperacao": 5,
+          "dano": 72,
+          "derruba": true,
+          "empurrao": 50,
+          "pausa": 12,
+          "tremor": 0.026,
+          "caixa": {
+            "x": 0,
+            "largura": 90,
+            "profundidade": 24,
+            "alturaMax": 160
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:kisame_respingo",
+              "quando": "acerto",
+              "x": 40,
+              "chao": true
+            },
+            {
+              "chave": "fx:rachadura",
+              "quando": "acerto",
+              "x": 40,
+              "chao": true,
+              "escala": 0.8
+            }
+          ]
+        }
+      }
+    }
+  },
+  "secretos": {
+    "suiro_same": {
+      "nome": "Suirō Same Odori no Jutsu",
+      "passos": [
+        "baixo",
+        "cima",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {baixo}, {cima}, {jutsu}",
+      "secreto": true,
+      "tipo": "golpe",
+      "proibe": [
+        "tubarao"
+      ],
+      "custoChakra": 60,
+      "cooldown": 90,
+      "golpe": "suiro_same",
+      "golpes": {
+        "suiro_same": {
+          "nome": "Suirō Same Odori no Jutsu",
+          "anim": "secreto",
+          "inicio": 54,
+          "ativo": 150,
+          "recuperacao": 14,
+          "dano": 0,
+          "tipoDano": "jutsu",
+          "ganhoChakra": 0,
+          "naoCopiavel": true,
+          "superarmadura": true,
+          "caixa": null,
+          "seguraTira": {
+            "quadro": 10,
+            "de": 60,
+            "ate": 204
+          },
+          "suiroSame": {
+            "duracao": 150
+          }
+        }
+      },
+      "escurece": {
+        "alpha": 0.55
+      }
+    },
+    "dominio_tubarao": {
+      "nome": "Domínio do Tubarão",
+      "passos": [
+        "baixo",
+        "baixo",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {baixo}, {baixo}, {jutsu} (na Fusão)",
+      "secreto": true,
+      "tipo": "golpe",
+      "requer": [
+        "tubarao"
+      ],
+      "custoChakra": 60,
+      "cooldown": 90,
+      "golpe": "dominio_tubarao",
+      "golpes": {
+        "dominio_tubarao": {
+          "nome": "Domínio do Tubarão",
+          "anim": "secreto",
+          "inicio": 6,
+          "ativo": 300,
+          "recuperacao": 12,
+          "dano": 0,
+          "tipoDano": "jutsu",
+          "ganhoChakra": 0,
+          "naoCopiavel": true,
+          "superarmadura": true,
+          "caixa": null,
+          "dominio": {},
+          "seguraTira": {
+            "quadro": 4,
+            "de": 30,
+            "ate": 102
+          }
+        }
+      },
+      "escurece": {
+        "alpha": 0.55
+      }
+    }
+  },
+  "ia": {
+    "tipo": "agressivo",
+    "reacao": 480,
+    "distancia": 60,
+    "chanceJutsu": 0.2,
+    "chanceDefesa": 0.2,
+    "comboMax": 3,
+    "repertorio": [
+      {
+        "golpe": "jutsu",
+        "dist": [
+          120,
+          300
+        ],
+        "alinhado": 20,
+        "chance": 0.4,
+        "recarga": 4
+      },
+      {
+        "golpe": "especial",
+        "dist": [
+          0,
+          80
+        ],
+        "alinhado": 16,
+        "chance": 0.35,
+        "recarga": 6
+      },
+      {
+        "golpe": "sequencia",
+        "dist": [
+          60,
+          260
+        ],
+        "alinhado": 30,
+        "chance": 0.3,
+        "recarga": 12
+      },
+      {
+        "golpe": "sequencia_cima",
+        "dist": [
+          0,
+          110
+        ],
+        "chance": 0.35,
+        "recarga": 9
+      },
+      {
+        "golpe": "sequencia_baixo",
+        "dist": [
+          0,
+          400
+        ],
+        "chance": 0.25,
+        "recarga": 14
+      }
+    ]
+  }
+}

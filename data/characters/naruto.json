@@ -1,0 +1,3597 @@
+{
+  "id": "naruto",
+  "herda": "genin",
+  "nome": "Naruto Uzumaki",
+  "nomeCurto": "Naruto",
+  "cor": "#ff8c1a",
+  "descricao": "Genin hiperativo. Muito chakra e clones das sombras.",
+  "folhas": {
+    "k1_cauda": {
+      "imagem": "assets/characters/naruto/k1_cauda.png",
+      "larguraQuadro": 120,
+      "alturaQuadro": 120
+    },
+    "k1_parado": {
+      "imagem": "assets/characters/naruto/k1_parado.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "k1_andar": {
+      "imagem": "assets/characters/naruto/k1_andar.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "k1_correr": {
+      "imagem": "assets/characters/naruto/k1_correr.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "k1_ataque1": {
+      "imagem": "assets/characters/naruto/k1_ataque1.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "k1_ataque2": {
+      "imagem": "assets/characters/naruto/k1_ataque2.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "k1_ataque3": {
+      "imagem": "assets/characters/naruto/k1_ataque3.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 128
+    },
+    "k1_corrida_ataque": {
+      "imagem": "assets/characters/naruto/k1_corrida_ataque.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 128
+    },
+    "k1_aereo": {
+      "imagem": "assets/characters/naruto/k1_aereo.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 128
+    },
+    "k1_explosao_chakra": {
+      "imagem": "assets/characters/naruto/k1_explosao_chakra.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 128
+    },
+    "k1_furia_raposa": {
+      "imagem": "assets/characters/naruto/k1_furia_raposa.png",
+      "larguraQuadro": 448,
+      "alturaQuadro": 128
+    },
+    "k1_garra_chakra": {
+      "imagem": "assets/characters/naruto/k1_garra_chakra.png",
+      "larguraQuadro": 448,
+      "alturaQuadro": 128
+    },
+    "k1_rasengan": {
+      "imagem": "assets/characters/naruto/k1_rasengan.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "k1_rugido": {
+      "imagem": "assets/characters/naruto/k1_rugido.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 128
+    },
+    "parado": {
+      "imagem": "assets/characters/naruto/parado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "parado_ferido": {
+      "imagem": "assets/characters/naruto/parado_ferido.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "andar": {
+      "imagem": "assets/characters/naruto/andar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "correr": {
+      "imagem": "assets/characters/naruto/correr.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pulo": {
+      "imagem": "assets/characters/naruto/pulo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque1": {
+      "imagem": "assets/characters/naruto/ataque1.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque2": {
+      "imagem": "assets/characters/naruto/ataque2.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque3": {
+      "imagem": "assets/characters/naruto/ataque3.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "corrida_ataque": {
+      "imagem": "assets/characters/naruto/corrida_ataque.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "aereo": {
+      "imagem": "assets/characters/naruto/aereo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "defesa": {
+      "imagem": "assets/characters/naruto/defesa.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "dano": {
+      "imagem": "assets/characters/naruto/dano.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "caido": {
+      "imagem": "assets/characters/naruto/caido.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "levantando": {
+      "imagem": "assets/characters/naruto/levantando.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ko": {
+      "imagem": "assets/characters/naruto/ko.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "jutsu": {
+      "imagem": "assets/characters/naruto/jutsu.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "especial": {
+      "imagem": "assets/characters/naruto/especial.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 160
+    },
+    "rasengan": {
+      "imagem": "assets/characters/naruto/rasengan.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "carregar": {
+      "imagem": "assets/characters/naruto/carregar.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "recuperar": {
+      "imagem": "assets/characters/naruto/recuperar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pouso": {
+      "imagem": "assets/characters/naruto/pouso.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "defesa_quebrada": {
+      "imagem": "assets/characters/naruto/defesa_quebrada.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pulo_longo": {
+      "imagem": "assets/characters/naruto/pulo_longo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "frear": {
+      "imagem": "assets/characters/naruto/frear.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "dano_costas": {
+      "imagem": "assets/characters/naruto/dano_costas.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "caido_frente": {
+      "imagem": "assets/characters/naruto/caido_frente.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ko_frente": {
+      "imagem": "assets/characters/naruto/ko_frente.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "agarrar": {
+      "imagem": "assets/characters/naruto/agarrar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "agarrar_golpe": {
+      "imagem": "assets/characters/naruto/agarrar_golpe.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "arremessar": {
+      "imagem": "assets/characters/naruto/arremessar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "agarrado": {
+      "imagem": "assets/characters/naruto/agarrado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pegar": {
+      "imagem": "assets/characters/naruto/pegar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "carregar_item": {
+      "imagem": "assets/characters/naruto/carregar_item.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "arremessar_item": {
+      "imagem": "assets/characters/naruto/arremessar_item.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque_arma": {
+      "imagem": "assets/characters/naruto/ataque_arma.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "gancho": {
+      "imagem": "assets/characters/naruto/gancho.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 160
+    },
+    "cansado": {
+      "imagem": "assets/characters/naruto/cansado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "vitoria": {
+      "imagem": "assets/characters/naruto/vitoria.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "invocar": {
+      "imagem": "assets/characters/naruto/invocar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "tonto": {
+      "imagem": "assets/characters/naruto/tonto.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "levantando_frente": {
+      "imagem": "assets/characters/naruto/levantando_frente.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "arremessar_pesado": {
+      "imagem": "assets/characters/naruto/arremessar_pesado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque_arma_ar": {
+      "imagem": "assets/characters/naruto/ataque_arma_ar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "arremessar_ar": {
+      "imagem": "assets/characters/naruto/arremessar_ar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque_arma_corrida": {
+      "imagem": "assets/characters/naruto/ataque_arma_corrida.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pulo_parede": {
+      "imagem": "assets/characters/naruto/pulo_parede.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "montado": {
+      "imagem": "assets/characters/naruto/montado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "rasengan_ajuda": {
+      "imagem": "assets/characters/naruto/rasengan_ajuda.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "rasengan_correr": {
+      "imagem": "assets/characters/naruto/rasengan_correr.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ferido_entra": {
+      "imagem": "assets/characters/naruto/ferido_entra.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pulo_longo_ataque": {
+      "imagem": "assets/characters/naruto/pulo_longo_ataque.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "carregar_item_parado": {
+      "imagem": "assets/characters/naruto/carregar_item_parado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "jutsu_curto": {
+      "imagem": "assets/characters/naruto/jutsu_curto.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "aereo_soco": {
+      "imagem": "assets/characters/naruto/aereo_soco.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "giro_ar": {
+      "imagem": "assets/characters/naruto/giro_ar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "bote": {
+      "imagem": "assets/characters/naruto/bote.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "giro_baixo": {
+      "imagem": "assets/characters/naruto/giro_baixo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "fuuma": {
+      "imagem": "assets/characters/naruto/fuuma.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "montado_salto": {
+      "imagem": "assets/characters/naruto/montado_salto.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "defesa_ar": {
+      "imagem": "assets/characters/naruto/defesa_ar.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "arremessado": {
+      "imagem": "assets/characters/naruto/arremessado.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "arremessar_giro": {
+      "imagem": "assets/characters/naruto/arremessar_giro.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "henge": {
+      "imagem": "assets/characters/naruto/henge.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "arremessar_sai": {
+      "imagem": "assets/characters/naruto/arremessar_sai.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "arremessar_pesado_sai": {
+      "imagem": "assets/characters/naruto/arremessar_pesado_sai.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "pegar_sai": {
+      "imagem": "assets/characters/naruto/pegar_sai.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "cansado_sai": {
+      "imagem": "assets/characters/naruto/cansado_sai.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "jutsu_sai": {
+      "imagem": "assets/characters/naruto/jutsu_sai.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "rasengan_sai": {
+      "imagem": "assets/characters/naruto/rasengan_sai.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "especial_sai": {
+      "imagem": "assets/characters/naruto/especial_sai.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque_arma_corrida_sai": {
+      "imagem": "assets/characters/naruto/ataque_arma_corrida_sai.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque3_sai": {
+      "imagem": "assets/characters/naruto/ataque3_sai.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "tonto_sai": {
+      "imagem": "assets/characters/naruto/tonto_sai.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "defesa_quebrada_sai": {
+      "imagem": "assets/characters/naruto/defesa_quebrada_sai.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "jutsu_curto_sai": {
+      "imagem": "assets/characters/naruto/jutsu_curto_sai.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque1_sai": {
+      "imagem": "assets/characters/naruto/ataque1_sai.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "ataque2_sai": {
+      "imagem": "assets/characters/naruto/ataque2_sai.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "arremessar_giro_sai": {
+      "imagem": "assets/characters/naruto/arremessar_giro_sai.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "k1_pulo": {
+      "imagem": "assets/characters/naruto/k1_pulo.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "k1_defesa": {
+      "imagem": "assets/characters/naruto/k1_defesa.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "k1_dano": {
+      "imagem": "assets/characters/naruto/k1_dano.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "k1_vitoria": {
+      "imagem": "assets/characters/naruto/k1_vitoria.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "k1_rasengan_correr": {
+      "imagem": "assets/characters/naruto/k1_rasengan_correr.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "k1_garra_chao": {
+      "imagem": "assets/characters/naruto/k1_garra_chao.png",
+      "larguraQuadro": 320,
+      "alturaQuadro": 128
+    },
+    "k1_varredura_cauda": {
+      "imagem": "assets/characters/naruto/k1_varredura_cauda.png",
+      "larguraQuadro": 320,
+      "alturaQuadro": 128
+    },
+    "k1_investida": {
+      "imagem": "assets/characters/naruto/k1_investida.png",
+      "larguraQuadro": 320,
+      "alturaQuadro": 128
+    },
+    "k1_investida_deslize": {
+      "imagem": "assets/characters/naruto/k1_investida_deslize.png",
+      "larguraQuadro": 320,
+      "alturaQuadro": 128
+    },
+    "k1_ascensao": {
+      "imagem": "assets/characters/naruto/k1_ascensao.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 128
+    },
+    "arremessar_clone": {
+      "imagem": "assets/characters/naruto/arremessar_clone.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 128
+    },
+    "rendan_final": {
+      "imagem": "assets/characters/naruto/rendan_final.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "k1_transformar": {
+      "imagem": "assets/characters/naruto/k1_transformar.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "k1_destransformar": {
+      "imagem": "assets/characters/naruto/k1_destransformar.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "k1_queda": {
+      "imagem": "assets/characters/naruto/k1_queda.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "rendan_salto": {
+      "imagem": "assets/characters/naruto/rendan_salto.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "rendan_queda": {
+      "imagem": "assets/characters/naruto/rendan_queda.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "chute_cima": {
+      "imagem": "assets/characters/naruto/chute_cima.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "invocar_grande": {
+      "imagem": "assets/characters/naruto/invocar_grande.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 128
+    },
+    "kyubi_ativar": {
+      "imagem": "assets/characters/naruto/kyubi_ativar.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "ataque4": {
+      "imagem": "assets/characters/naruto/ataque4.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "k1_garra_subida": {
+      "imagem": "assets/characters/naruto/k1_garra_subida.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "k1_giro_cauda": {
+      "imagem": "assets/characters/naruto/k1_giro_cauda.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "k1_empurrao": {
+      "imagem": "assets/characters/naruto/k1_empurrao.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "k1_esmagar": {
+      "imagem": "assets/characters/naruto/k1_esmagar.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "kyubi_c1": {
+      "imagem": "assets/characters/naruto/kyubi_c1.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "kyubi_c2": {
+      "imagem": "assets/characters/naruto/kyubi_c2.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    },
+    "kyubi_c3": {
+      "imagem": "assets/characters/naruto/kyubi_c3.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160
+    },
+    "kyubi_c4": {
+      "imagem": "assets/characters/naruto/kyubi_c4.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 128
+    }
+  },
+  "animacoes": {
+    "k1_parado": {
+      "folha": "k1_parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": true
+    },
+    "k1_andar": {
+      "folha": "k1_andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "k1_correr": {
+      "folha": "k1_correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": true
+    },
+    "k1_ataque1": {
+      "folha": "k1_ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 17,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 67,
+        "8": 17,
+        "9": 17,
+        "10": 0,
+        "11": 17
+      }
+    },
+    "k1_ataque2": {
+      "folha": "k1_ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 17,
+        "1": 17,
+        "2": 33,
+        "3": 0,
+        "4": 167,
+        "5": 67
+      }
+    },
+    "k1_ataque3": {
+      "folha": "k1_ataque3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 17,
+        "1": 17,
+        "2": 17,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 67,
+        "7": 67,
+        "8": 134
+      }
+    },
+    "k1_corrida_ataque": {
+      "folha": "k1_corrida_ataque",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 17,
+        "1": 17,
+        "2": 17,
+        "3": 17,
+        "4": 33,
+        "5": 33,
+        "6": 50,
+        "7": 33,
+        "8": 17,
+        "9": 17,
+        "10": 17
+      }
+    },
+    "k1_aereo": {
+      "folha": "k1_aereo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 67,
+        "1": 17,
+        "2": 50,
+        "3": 33,
+        "4": 33,
+        "5": 17,
+        "6": 50,
+        "7": 17,
+        "8": 17
+      }
+    },
+    "k1_explosao_chakra": {
+      "folha": "k1_explosao_chakra",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 33,
+        "1": 167,
+        "2": 84,
+        "3": 84,
+        "4": 100,
+        "5": 100
+      }
+    },
+    "k1_furia_raposa": {
+      "folha": "k1_furia_raposa",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 17,
+        "1": 17,
+        "2": 67,
+        "3": 17,
+        "4": 50,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 84,
+        "9": 33,
+        "10": 17,
+        "11": 17,
+        "12": 17,
+        "13": 17,
+        "14": 17,
+        "15": 17,
+        "16": 17,
+        "17": 0
+      }
+    },
+    "k1_garra_chakra": {
+      "folha": "k1_garra_chakra",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 17,
+        "1": 17,
+        "2": 17,
+        "3": 17,
+        "4": 50,
+        "5": 33,
+        "6": 33,
+        "7": 17,
+        "8": 33,
+        "9": 33,
+        "10": 33,
+        "11": 33,
+        "12": 17,
+        "13": 17
+      }
+    },
+    "k1_rugido": {
+      "folha": "k1_rugido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 33,
+        "1": 33,
+        "2": 33,
+        "3": 33,
+        "4": 17,
+        "5": 184,
+        "6": 50,
+        "7": 50,
+        "8": 50,
+        "9": 50
+      }
+    },
+    "k1_rasengan": {
+      "folha": "k1_rasengan",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 17,
+        "1": 33,
+        "2": 83,
+        "3": 67,
+        "4": 33,
+        "5": 150,
+        "6": 117,
+        "7": 100
+      }
+    },
+    "k1_braco_chakra": {
+      "folha": "k1_garra_chakra",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 10.6,
+      "repetir": false
+    },
+    "parado": {
+      "folha": "parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": true
+    },
+    "parado_ferido": {
+      "folha": "parado_ferido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 7,
+      "repetir": true
+    },
+    "andar": {
+      "folha": "andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true
+    },
+    "correr": {
+      "folha": "correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 15,
+      "repetir": true
+    },
+    "pulo": {
+      "folha": "pulo",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "2": 83
+      }
+    },
+    "ataque1": {
+      "folha": "ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 30,
+      "repetir": false,
+      "segurar": {
+        "1": 67,
+        "2": 33,
+        "3": 17,
+        "4": 17
+      }
+    },
+    "ataque2": {
+      "folha": "ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 30,
+      "repetir": false,
+      "segurar": {
+        "0": 50,
+        "1": 17,
+        "2": 100,
+        "3": 33
+      }
+    },
+    "ataque3": {
+      "folha": "ataque3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 30,
+      "repetir": false,
+      "segurar": {
+        "0": 17,
+        "1": 67,
+        "2": 133,
+        "4": 17
+      }
+    },
+    "corrida_ataque": {
+      "folha": "corrida_ataque",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "2": 50,
+        "3": 33,
+        "4": 33,
+        "5": 34
+      }
+    },
+    "aereo": {
+      "folha": "aereo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 30,
+      "repetir": false,
+      "segurar": {
+        "2": 17
+      }
+    },
+    "defesa": {
+      "folha": "defesa",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 30,
+      "repetir": false
+    },
+    "dano": {
+      "folha": "dano",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 22,
+      "repetir": false,
+      "segurar": {
+        "0": 33
+      }
+    },
+    "caido": {
+      "folha": "caido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 13,
+      "repetir": false
+    },
+    "levantando": {
+      "folha": "levantando",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 26,
+      "repetir": false
+    },
+    "ko": {
+      "folha": "ko",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "jutsu": {
+      "folha": "jutsu",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "1": 333,
+        "2": 150
+      }
+    },
+    "especial": {
+      "folha": "especial",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "0": 55,
+        "6": 40,
+        "9": 55
+      }
+    },
+    "rasengan": {
+      "folha": "rasengan",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "4": 83,
+        "5": 100
+      }
+    },
+    "carregar": {
+      "folha": "carregar",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 67,
+        "1": 50
+      }
+    },
+    "recuperar": {
+      "folha": "recuperar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 28,
+      "repetir": false,
+      "segurar": {
+        "0": 21,
+        "1": 21,
+        "2": 21,
+        "3": 21,
+        "4": 21,
+        "5": 36
+      }
+    },
+    "pouso": {
+      "folha": "pouso",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 30,
+      "repetir": false,
+      "segurar": {
+        "1": 33
+      }
+    },
+    "defesa_quebrada": {
+      "folha": "defesa_quebrada",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "7": 71
+      }
+    },
+    "pulo_longo": {
+      "folha": "pulo_longo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "frear": {
+      "folha": "frear",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 18,
+      "repetir": false
+    },
+    "dano_costas": {
+      "folha": "dano_costas",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 20,
+      "repetir": false
+    },
+    "caido_frente": {
+      "folha": "caido_frente",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "ko_frente": {
+      "folha": "ko_frente",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "agarrar": {
+      "folha": "agarrar",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 30,
+      "repetir": false,
+      "segurar": {
+        "0": 33,
+        "1": 66,
+        "2": 101
+      }
+    },
+    "agarrar_golpe": {
+      "folha": "agarrar_golpe",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 19,
+      "repetir": false
+    },
+    "arremessar": {
+      "folha": "arremessar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 30,
+      "repetir": false,
+      "segurar": {
+        "0": 33,
+        "1": 34,
+        "2": 33,
+        "3": 117
+      }
+    },
+    "agarrado": {
+      "folha": "agarrado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": true
+    },
+    "pegar": {
+      "folha": "pegar",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "1": 33
+      }
+    },
+    "carregar_item": {
+      "folha": "carregar_item",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 9,
+      "repetir": true
+    },
+    "arremessar_item": {
+      "folha": "arremessar_item",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "2": 17
+      }
+    },
+    "ataque_arma": {
+      "folha": "ataque_arma",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 30,
+      "repetir": false,
+      "segurar": {
+        "0": 100,
+        "2": 33
+      }
+    },
+    "gancho": {
+      "folha": "gancho",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "3": 100
+      }
+    },
+    "cansado": {
+      "folha": "cansado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 15,
+      "repetir": false
+    },
+    "vitoria": {
+      "folha": "vitoria",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 8,
+      "repetir": false,
+      "segurar": {
+        "1": 60,
+        "4": 205,
+        "5": 125,
+        "6": 160
+      }
+    },
+    "invocar": {
+      "folha": "invocar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "13": 200
+      }
+    },
+    "tonto": {
+      "folha": "tonto",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": true
+    },
+    "levantando_frente": {
+      "folha": "levantando_frente",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 24,
+      "repetir": false
+    },
+    "arremessar_pesado": {
+      "folha": "arremessar_pesado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 25,
+      "repetir": false,
+      "segurar": {
+        "3": 40,
+        "5": 120
+      }
+    },
+    "ataque_arma_ar": {
+      "folha": "ataque_arma_ar",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "1": 17,
+        "2": 33
+      }
+    },
+    "arremessar_ar": {
+      "folha": "arremessar_ar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "2": 50
+      }
+    },
+    "ataque_arma_corrida": {
+      "folha": "ataque_arma_corrida",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 40,
+      "repetir": false,
+      "segurar": {
+        "4": 58,
+        "5": 75
+      }
+    },
+    "pulo_parede": {
+      "folha": "pulo_parede",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "montado": {
+      "folha": "montado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 6,
+      "repetir": true
+    },
+    "rasengan_ajuda": {
+      "folha": "rasengan_ajuda",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": true
+    },
+    "rasengan_correr": {
+      "folha": "rasengan_correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10.5,
+      "repetir": true
+    },
+    "ferido_entra": {
+      "folha": "ferido_entra",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 14,
+      "repetir": false
+    },
+    "pulo_longo_ataque": {
+      "folha": "pulo_longo_ataque",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "3": 160
+      }
+    },
+    "carregar_item_parado": {
+      "folha": "carregar_item_parado",
+      "quadros": [
+        0
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "jutsu_curto": {
+      "folha": "jutsu_curto",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 15,
+      "repetir": false,
+      "segurar": {
+        "2": 150
+      }
+    },
+    "aereo_soco": {
+      "folha": "aereo_soco",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 30,
+      "repetir": false,
+      "segurar": {
+        "0": 17,
+        "1": 17,
+        "2": 117,
+        "3": 17,
+        "4": 17
+      }
+    },
+    "giro_ar": {
+      "folha": "giro_ar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 30,
+      "repetir": true
+    },
+    "bote": {
+      "folha": "bote",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "fps": 28,
+      "repetir": false
+    },
+    "giro_baixo": {
+      "folha": "giro_baixo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 24,
+      "repetir": false
+    },
+    "fuuma": {
+      "folha": "fuuma",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 15,
+      "repetir": false,
+      "segurar": {
+        "4": 0,
+        "5": 0,
+        "6": 17,
+        "7": 33
+      }
+    },
+    "montado_salto": {
+      "folha": "montado_salto",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "3": 83
+      }
+    },
+    "defesa_ar": {
+      "folha": "defesa_ar",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 15,
+      "repetir": false
+    },
+    "arremessado": {
+      "folha": "arremessado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": true
+    },
+    "arremessar_giro": {
+      "folha": "arremessar_giro",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 30,
+      "repetir": false,
+      "segurar": {
+        "1": 33,
+        "4": 133
+      }
+    },
+    "henge": {
+      "folha": "henge",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "2": 120,
+        "5": 150,
+        "9": 150
+      }
+    },
+    "arremessar_sai": {
+      "folha": "arremessar_sai",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 22,
+      "repetir": false
+    },
+    "arremessar_pesado_sai": {
+      "folha": "arremessar_pesado_sai",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 22,
+      "repetir": false
+    },
+    "pegar_sai": {
+      "folha": "pegar_sai",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 22,
+      "repetir": false
+    },
+    "carregar_sai": {
+      "folha": "carregar",
+      "quadros": [
+        0
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 84
+      }
+    },
+    "cansado_sai": {
+      "folha": "cansado_sai",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 22,
+      "repetir": false
+    },
+    "jutsu_sai": {
+      "folha": "jutsu_sai",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 13,
+      "repetir": false
+    },
+    "rasengan_sai": {
+      "folha": "rasengan_sai",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 22,
+      "repetir": false
+    },
+    "especial_sai": {
+      "folha": "especial_sai",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 22,
+      "repetir": false
+    },
+    "ataque_arma_corrida_sai": {
+      "folha": "ataque_arma_corrida_sai",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 22,
+      "repetir": false
+    },
+    "ataque3_sai": {
+      "folha": "ataque3_sai",
+      "quadros": [
+        0
+      ],
+      "fps": 22,
+      "repetir": false
+    },
+    "tonto_sai": {
+      "folha": "tonto_sai",
+      "quadros": [
+        0,
+        1,
+        2
+      ],
+      "fps": 20,
+      "repetir": false
+    },
+    "defesa_quebrada_sai": {
+      "folha": "defesa_quebrada_sai",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 20,
+      "repetir": false
+    },
+    "jutsu_curto_sai": {
+      "folha": "jutsu_curto_sai",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 20,
+      "repetir": false
+    },
+    "ataque1_sai": {
+      "folha": "ataque1_sai",
+      "quadros": [
+        0
+      ],
+      "fps": 22,
+      "repetir": false
+    },
+    "ataque2_sai": {
+      "folha": "ataque2_sai",
+      "quadros": [
+        0
+      ],
+      "fps": 22,
+      "repetir": false
+    },
+    "arremessar_giro_sai": {
+      "folha": "arremessar_giro_sai",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 22,
+      "repetir": false
+    },
+    "k1_pulo": {
+      "folha": "k1_pulo",
+      "quadros": [
+        1,
+        2,
+        3
+      ],
+      "fps": 6,
+      "repetir": false
+    },
+    "k1_defesa": {
+      "folha": "k1_defesa",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 30,
+      "repetir": false
+    },
+    "k1_dano": {
+      "folha": "k1_dano",
+      "quadros": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "k1_caido": {
+      "folha": "k1_queda",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 9,
+      "repetir": false
+    },
+    "k1_levantando": {
+      "folha": "k1_queda",
+      "quadros": [
+        4,
+        5,
+        6,
+        18,
+        8,
+        9
+      ],
+      "fps": 18,
+      "repetir": false
+    },
+    "k1_vitoria": {
+      "folha": "k1_vitoria",
+      "quadros": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 6,
+      "repetir": true
+    },
+    "k1_pouso": {
+      "folha": "k1_pulo",
+      "quadros": [
+        0
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "k1_frear": {
+      "folha": "k1_pulo",
+      "quadros": [
+        0
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "k1_pulo_longo": {
+      "folha": "k1_pulo",
+      "quadros": [
+        1,
+        2,
+        3
+      ],
+      "fps": 6,
+      "repetir": false
+    },
+    "k1_ko": {
+      "folha": "k1_queda",
+      "quadros": [
+        4
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "k1_caido_frente": {
+      "folha": "k1_queda",
+      "quadros": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "k1_ko_frente": {
+      "folha": "k1_queda",
+      "quadros": [
+        15
+      ],
+      "fps": 1,
+      "repetir": false
+    },
+    "k1_levantando_frente": {
+      "folha": "k1_queda",
+      "quadros": [
+        15,
+        16,
+        17,
+        9
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "k1_dano_costas": {
+      "folha": "k1_dano",
+      "quadros": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "fps": 12,
+      "repetir": false
+    },
+    "k1_parado_ferido": {
+      "folha": "k1_parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 6,
+      "repetir": true
+    },
+    "k1_rasengan_correr": {
+      "folha": "k1_rasengan_correr",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": true
+    },
+    "k1_garra_chao": {
+      "folha": "k1_garra_chao",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 17,
+        "1": 17,
+        "2": 33,
+        "3": 50,
+        "4": 0,
+        "5": 284,
+        "6": 150
+      }
+    },
+    "k1_varredura_cauda": {
+      "folha": "k1_varredura_cauda",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 17,
+        "1": 17,
+        "2": 17,
+        "3": 0,
+        "4": 17,
+        "5": 17,
+        "6": 33,
+        "7": 17,
+        "8": 17,
+        "9": 50,
+        "10": 33,
+        "11": 17,
+        "12": 17,
+        "13": 33
+      }
+    },
+    "k1_investida": {
+      "folha": "k1_investida",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        3,
+        6,
+        8,
+        9,
+        10
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 84,
+        "1": 67,
+        "2": 67,
+        "3": 67,
+        "4": 67,
+        "5": 67,
+        "6": 67,
+        "7": 117,
+        "8": 50,
+        "9": 50,
+        "10": 50
+      }
+    },
+    "k1_investida_deslize": {
+      "folha": "k1_investida_deslize",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 50,
+        "1": 67,
+        "2": 67,
+        "3": 84,
+        "4": 250,
+        "5": 50,
+        "6": 67,
+        "7": 67
+      }
+    },
+    "k1_ascensao": {
+      "folha": "k1_ascensao",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 17,
+        "1": 17,
+        "2": 33,
+        "3": 17,
+        "4": 150,
+        "5": 150,
+        "6": 17,
+        "7": 117,
+        "8": 17,
+        "9": 17,
+        "10": 17,
+        "11": 17
+      }
+    },
+    "arremessar_clone": {
+      "folha": "arremessar_clone",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "fps": 24,
+      "repetir": false,
+      "segurar": {
+        "8": 80
+      }
+    },
+    "rendan_final": {
+      "folha": "rendan_final",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 33,
+        "1": 33,
+        "2": 33,
+        "3": 25,
+        "4": 25,
+        "5": 50,
+        "6": 50,
+        "7": 34,
+        "8": 150,
+        "9": 50,
+        "10": 67
+      }
+    },
+    "k1_transformar": {
+      "folha": "k1_transformar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 33,
+        "1": 50,
+        "2": 50,
+        "3": 50,
+        "4": 117,
+        "5": 67,
+        "6": 150,
+        "7": 50,
+        "8": 50,
+        "9": 33,
+        "10": 33
+      }
+    },
+    "k1_destransformar": {
+      "folha": "k1_destransformar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 50,
+        "1": 50,
+        "2": 50,
+        "3": 50,
+        "4": 50,
+        "5": 50,
+        "6": 67,
+        "7": 84,
+        "8": 67,
+        "9": 84
+      }
+    },
+    "carregar_laco": {
+      "folha": "carregar",
+      "quadros": [
+        1,
+        2,
+        3,
+        2
+      ],
+      "fps": 7,
+      "repetir": true
+    },
+    "carregar_laco_sai": {
+      "folha": "carregar",
+      "quadros": [
+        0
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 84
+      }
+    },
+    "k1_carregar": {
+      "folha": "k1_rugido",
+      "quadros": [
+        1,
+        3
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 67,
+        "1": 50
+      }
+    },
+    "k1_carregar_laco": {
+      "folha": "k1_rugido",
+      "quadros": [
+        3,
+        4,
+        2,
+        4
+      ],
+      "fps": 5,
+      "repetir": true
+    },
+    "k1_carregar_sai": {
+      "folha": "k1_rugido",
+      "quadros": [
+        1
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 84
+      }
+    },
+    "k1_carregar_laco_sai": {
+      "folha": "k1_rugido",
+      "quadros": [
+        1
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 84
+      }
+    },
+    "k1_recuperar": {
+      "folha": "k1_pulo",
+      "quadros": [
+        1,
+        2,
+        3
+      ],
+      "fps": 6,
+      "repetir": false,
+      "_substituto": "k1_pulo"
+    },
+    "k1_defesa_quebrada": {
+      "folha": "k1_dano",
+      "quadros": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "fps": 12,
+      "repetir": false,
+      "_substituto": "k1_dano"
+    },
+    "k1_tonto": {
+      "folha": "k1_dano",
+      "quadros": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "fps": 12,
+      "repetir": true,
+      "_substituto": "k1_dano"
+    },
+    "k1_agarrado": {
+      "folha": "k1_dano",
+      "quadros": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "fps": 12,
+      "repetir": true,
+      "_substituto": "k1_dano"
+    },
+    "k1_arremessado": {
+      "folha": "k1_queda",
+      "quadros": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "fps": 10,
+      "repetir": true,
+      "_substituto": "k1_caido"
+    },
+    "k1_agarrar": {
+      "folha": "k1_parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": true,
+      "_substituto": "k1_parado"
+    },
+    "k1_agarrar_golpe": {
+      "folha": "k1_ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 17,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 67,
+        "8": 17,
+        "9": 17,
+        "10": 0,
+        "11": 17
+      },
+      "_substituto": "k1_ataque1"
+    },
+    "k1_arremessar": {
+      "folha": "k1_ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 17,
+        "1": 17,
+        "2": 33,
+        "3": 0,
+        "4": 167,
+        "5": 67
+      },
+      "_substituto": "k1_ataque2"
+    },
+    "k1_arremessar_giro": {
+      "folha": "k1_ataque3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 17,
+        "1": 17,
+        "2": 17,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 67,
+        "7": 67,
+        "8": 134
+      },
+      "_substituto": "k1_ataque3"
+    },
+    "k1_pegar": {
+      "folha": "k1_defesa",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 30,
+      "repetir": false,
+      "_substituto": "k1_defesa"
+    },
+    "k1_carregar_item": {
+      "folha": "k1_andar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "repetir": true,
+      "_substituto": "k1_andar"
+    },
+    "k1_carregar_item_parado": {
+      "folha": "k1_parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": true,
+      "_substituto": "k1_parado"
+    },
+    "k1_arremessar_item": {
+      "folha": "k1_ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 17,
+        "1": 17,
+        "2": 33,
+        "3": 0,
+        "4": 167,
+        "5": 67
+      },
+      "_substituto": "k1_ataque2"
+    },
+    "k1_arremessar_pesado": {
+      "folha": "k1_ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 17,
+        "1": 17,
+        "2": 33,
+        "3": 0,
+        "4": 167,
+        "5": 67
+      },
+      "_substituto": "k1_ataque2"
+    },
+    "k1_arremessar_ar": {
+      "folha": "k1_aereo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 67,
+        "1": 17,
+        "2": 50,
+        "3": 33,
+        "4": 33,
+        "5": 17,
+        "6": 50,
+        "7": 17,
+        "8": 17
+      },
+      "_substituto": "k1_aereo"
+    },
+    "k1_ataque_arma": {
+      "folha": "k1_ataque1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 17,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 67,
+        "8": 17,
+        "9": 17,
+        "10": 0,
+        "11": 17
+      },
+      "_substituto": "k1_ataque1"
+    },
+    "k1_ataque_arma_corrida": {
+      "folha": "k1_corrida_ataque",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 17,
+        "1": 17,
+        "2": 17,
+        "3": 17,
+        "4": 33,
+        "5": 33,
+        "6": 50,
+        "7": 33,
+        "8": 17,
+        "9": 17,
+        "10": 17
+      },
+      "_substituto": "k1_corrida_ataque"
+    },
+    "k1_ataque_arma_ar": {
+      "folha": "k1_aereo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 67,
+        "1": 17,
+        "2": 50,
+        "3": 33,
+        "4": 33,
+        "5": 17,
+        "6": 50,
+        "7": 17,
+        "8": 17
+      },
+      "_substituto": "k1_aereo"
+    },
+    "k1_cansado": {
+      "folha": "k1_parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": true,
+      "_substituto": "k1_parado"
+    },
+    "k1_pulo_parede": {
+      "folha": "k1_pulo",
+      "quadros": [
+        1,
+        2,
+        3
+      ],
+      "fps": 6,
+      "repetir": false,
+      "_substituto": "k1_pulo"
+    },
+    "k1_montado": {
+      "folha": "k1_parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": true,
+      "_substituto": "k1_parado"
+    },
+    "k1_montado_salto": {
+      "folha": "k1_pulo",
+      "quadros": [
+        1,
+        2,
+        3
+      ],
+      "fps": 6,
+      "repetir": false,
+      "_substituto": "k1_pulo"
+    },
+    "k1_invocar": {
+      "folha": "k1_rugido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 33,
+        "1": 33,
+        "2": 33,
+        "3": 33,
+        "4": 17,
+        "5": 184,
+        "6": 50,
+        "7": 50,
+        "8": 50,
+        "9": 50
+      },
+      "_substituto": "k1_rugido"
+    },
+    "k1_ferido_entra": {
+      "folha": "k1_parado",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "repetir": true,
+      "_substituto": "k1_parado"
+    },
+    "k1_pulo_longo_ataque": {
+      "folha": "k1_aereo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 67,
+        "1": 17,
+        "2": 50,
+        "3": 33,
+        "4": 33,
+        "5": 17,
+        "6": 50,
+        "7": 17,
+        "8": 17
+      },
+      "_substituto": "k1_aereo"
+    },
+    "k1_jutsu": {
+      "folha": "k1_rugido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 33,
+        "1": 33,
+        "2": 33,
+        "3": 33,
+        "4": 17,
+        "5": 184,
+        "6": 50,
+        "7": 50,
+        "8": 50,
+        "9": 50
+      },
+      "_substituto": "k1_rugido"
+    },
+    "k1_jutsu_curto": {
+      "folha": "k1_rugido",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 33,
+        "1": 33,
+        "2": 33,
+        "3": 33,
+        "4": 17,
+        "5": 184,
+        "6": 50,
+        "7": 50,
+        "8": 50,
+        "9": 50
+      },
+      "_substituto": "k1_rugido"
+    },
+    "k1_aereo_soco": {
+      "folha": "k1_aereo",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 67,
+        "1": 17,
+        "2": 50,
+        "3": 33,
+        "4": 33,
+        "5": 17,
+        "6": 50,
+        "7": 17,
+        "8": 17
+      },
+      "_substituto": "k1_aereo"
+    },
+    "k1_giro_ar": {
+      "folha": "k1_pulo",
+      "quadros": [
+        1,
+        2,
+        3
+      ],
+      "fps": 6,
+      "repetir": true,
+      "_substituto": "k1_pulo"
+    },
+    "k1_defesa_ar": {
+      "folha": "k1_defesa",
+      "quadros": [
+        0,
+        1
+      ],
+      "fps": 30,
+      "repetir": false,
+      "_substituto": "k1_defesa"
+    },
+    "k1_bote": {
+      "folha": "k1_corrida_ataque",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 17,
+        "1": 17,
+        "2": 17,
+        "3": 17,
+        "4": 33,
+        "5": 33,
+        "6": 50,
+        "7": 33,
+        "8": 17,
+        "9": 17,
+        "10": 17
+      },
+      "_substituto": "k1_corrida_ataque"
+    },
+    "k1_giro_baixo": {
+      "folha": "k1_varredura_cauda",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 17,
+        "1": 17,
+        "2": 17,
+        "3": 0,
+        "4": 17,
+        "5": 17,
+        "6": 33,
+        "7": 17,
+        "8": 17,
+        "9": 50,
+        "10": 33,
+        "11": 17,
+        "12": 17,
+        "13": 33
+      },
+      "_substituto": "k1_varredura_cauda"
+    },
+    "k1_fuuma": {
+      "folha": "k1_ataque2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 60,
+      "repetir": false,
+      "segurar": {
+        "0": 17,
+        "1": 17,
+        "2": 33,
+        "3": 0,
+        "4": 167,
+        "5": 67
+      },
+      "_substituto": "k1_ataque2"
+    },
+    "rendan_salto": {
+      "folha": "rendan_salto",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "1": 120
+      }
+    },
+    "rendan_queda": {
+      "folha": "rendan_queda",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "3": 120,
+        "4": 150
+      }
+    },
+    "chute_cima": {
+      "folha": "chute_cima",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "fps": 20,
+      "repetir": false,
+      "segurar": {
+        "4": 120
+      }
+    },
+    "invocar_grande": {
+      "folha": "invocar_grande",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "7": 250,
+        "15": 500
+      }
+    },
+    "kyubi_ativar": {
+      "folha": "kyubi_ativar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "7": 150
+      }
+    },
+    "ataque4": {
+      "folha": "ataque4",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 18,
+      "repetir": false,
+      "segurar": {
+        "3": 90
+      }
+    },
+    "k1_garra_subida": {
+      "folha": "k1_garra_subida",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "2": 100
+      }
+    },
+    "k1_giro_cauda": {
+      "folha": "k1_giro_cauda",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 16,
+      "repetir": false
+    },
+    "k1_empurrao": {
+      "folha": "k1_empurrao",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "3": 100
+      }
+    },
+    "k1_esmagar": {
+      "folha": "k1_esmagar",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 12,
+      "repetir": false,
+      "segurar": {
+        "4": 60,
+        "5": 220
+      }
+    },
+    "kyubi_c1": {
+      "folha": "kyubi_c1",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "3": 70
+      }
+    },
+    "kyubi_c2": {
+      "folha": "kyubi_c2",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "3": 60
+      }
+    },
+    "kyubi_c3": {
+      "folha": "kyubi_c3",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 14,
+      "repetir": false,
+      "segurar": {
+        "2": 80
+      }
+    },
+    "kyubi_c4": {
+      "folha": "kyubi_c4",
+      "quadros": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 16,
+      "repetir": false,
+      "segurar": {
+        "1": 70
+      }
+    }
+  },
+  "desenho": {
+    "escala": 1,
+    "origemX": 0.5,
+    "origemY": 0.96875,
+    "olhaEsquerda": false,
+    "itemPesado": {
+      "padrao": [
+        0,
+        101
+      ],
+      "arremessar_pesado": [
+        [
+          -20,
+          90
+        ],
+        [
+          -23,
+          84
+        ],
+        [
+          -23,
+          84
+        ],
+        [
+          -20,
+          84
+        ],
+        [
+          45,
+          40
+        ]
+      ]
+    }
+  },
+  "retrato": "assets/characters/naruto/retrato.png",
+  "transformacoes": {
+    "k1": {
+      "prefixo": "k1_",
+      "cauda": {
+        "folha": "k1_cauda",
+        "pivo": [
+          100,
+          84
+        ],
+        "tamanho": 120,
+        "fps": 8,
+        "ancoras": {}
+      },
+      "cor": "#ff3a1a"
+    }
+  }
+}

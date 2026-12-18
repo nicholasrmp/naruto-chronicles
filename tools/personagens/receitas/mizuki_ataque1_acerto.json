@@ -1,0 +1,4 @@
+{"base": "assets/characters/mizuki/_referencia/base_guarda_176.png", "saida": "assets/characters/mizuki/_referencia/quadros/acerto1_0.png",
+ "apagar": [[96,71,100,80],[100,64,116,94],[101,81,104,85]],
+ "colar": [{"de": "assets/characters/mizuki/_referencia/quadros/ataque1c_4.png", "ret": [96,71,142,82], "dx": 0, "dy": 0}],
+ "bordear": [[100,82,102,114]]}

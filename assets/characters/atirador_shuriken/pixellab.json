@@ -1,0 +1,31 @@
+{
+ "fluxo": "2026-12-04 receita estilo Naruto: edit_image (adulto_q3->vestido, ref do ChatGPT) -> estimate_skeleton dos quadros antigos retargetados -> animate_with_skeleton_v3 por animacao (tela 192x160, esqueleto adulto) -> instalar/polir_estilo/montar_soltos. caido[4] e ko = quadro 0 de levantando (deitado), pois o ultimo quadro gerado de caido saiu corrompido.",
+ "ref": "efeitos personagens/ref_inimigo_atirador_shuriken.png",
+ "quadros_brutos": "_referencia/quadros/<animacao>_<i>.png (índice 0 = quadro inicial enviado)",
+ "edit_image_job": "0a31bf47-b703-4127-a2af-00df8f17cc86 (usado edit_1)",
+ "anims_skeleton_v3": {
+  "parado": "c80d2208-3c32-4870-a6c5-2468257ee5c6",
+  "andar": "a656646f-7507-4eff-994f-7d19bca94260",
+  "ataque1": "727d7a70-53b8-4953-811d-c5319bb0e4d5",
+  "ataque2": "b20b4333-1fe5-49ba-8ca4-133eb6d8d927",
+  "jutsu": "15fb1fa5-f6ec-485a-8d4f-3cf0bd088637",
+  "defesa": "8df9468e-fa85-4e98-96ce-0f8a7722bf84",
+  "dano": "934e333f-543e-4823-91fa-fc5be0269a46",
+  "caido": "03310563-b451-4415-aa1b-e413252c35fd",
+  "levantando": "6f57740b-190d-4d67-8c96-b66dc2d2cd04",
+  "pulo": "537d2ce2-d3f4-4197-9394-c0f9c0694763",
+  "pouso": "54c548b5-d34f-493d-bd24-e1840fed6649"
+ },
+ "anims_antigas_pixminimax": {
+  "parado": "16b000a8-19eb-4ee8-8965-fec727693030",
+  "andar": "7464950b-f693-4b84-bfc9-6ad1fdfaf47d",
+  "ataque1": "579d3c46-9b16-4ecb-af0b-f0c641c17d44",
+  "ataque2": "50d11974-2040-4246-8f64-eef7cb3ad6d7",
+  "especial": "bb99918d-efb5-4cb8-b7bd-35f64b72a584",
+  "defesa": "2887e46f-a92d-40c4-8817-34ef52db0a30",
+  "dano": "d5eaab37-d063-49b2-80c0-ce4f64562ce2",
+  "caido": "9282e9a6-2cc7-4622-a960-ae4f0a0020c8",
+  "pulo": "ab5122e3-b31a-47bc-8788-607ea3d033ef",
+  "levantando": "6db1482f-e76e-4ce2-a5e2-9c1489b607b2"
+ }
+}

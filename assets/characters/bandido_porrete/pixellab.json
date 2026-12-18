@@ -1,0 +1,52 @@
+{
+ "fluxo": "2026-12-04: refeito no estilo do Naruto: adulto_q0 (pad 16,32 em 160x160) -> edit_image (ref perfil) -> estimate_skeleton dos quadros antigos -> retargetar -> animate_with_skeleton_v3 (tela 192x192, pe 182, esqueleto adulto) -> instalar/mapa/polir/montar_soltos. Receita: tools/personagens/RECEITA_moveset_estilo_naruto.md",
+ "ref": "efeitos personagens/ref_inimigo_bandido_porrete.png",
+ "folha_px": "e7440127-2894-4ebb-afb1-e55d29a60479",
+ "guarda": "0c7e33a9-0257-4b17-8051-15ae3a4def01 (quadro 4)",
+ "anims": {
+  "parado": "6a668b21-e7e3-48ec-a12f-eaa28ed88165",
+  "andar": "70b1f616-572c-493c-8064-903b3ecc9f42",
+  "ataque1": "415a3639-48d3-425d-aa58-e4280ad8781d",
+  "ataque2": "8a7bfbc3-ff6c-476e-b77e-79bedb71dc91",
+  "defesa": "7ed718db-baa1-4ae6-9b47-8f789e4a7d63",
+  "dano": "8f5c5873-44ba-4e66-ba84-b3c61c779fc3",
+  "caido": "ebb4b463-b9f1-4e6e-b186-313d2848aa92",
+  "pulo": "48c070ca-573a-41fb-a332-894b2ecfaca2",
+  "levantando": "e3f35d65-9248-4e72-a79b-a56df71532f3"
+ },
+ "quadros_brutos": "_referencia/quadros/<animacao>_<i>.png (índice 0 = quadro inicial enviado)",
+ "antigo": {
+  "fluxo": "folha de 4 vistas (ChatGPT) → image_to_pixelart da folha inteira (198×132) → perfil direito (extrair_vista_px --colunas) → guarda 3/4 (pixminimax, quadro 4) → animações pixminimax (guarda no início e no fim quando fecha) → montar_soltos.py",
+  "folha_px": "e7440127-2894-4ebb-afb1-e55d29a60479",
+  "guarda": "0c7e33a9-0257-4b17-8051-15ae3a4def01 (quadro 4)",
+  "anims": {
+   "parado": "6a668b21-e7e3-48ec-a12f-eaa28ed88165",
+   "andar": "70b1f616-572c-493c-8064-903b3ecc9f42",
+   "ataque1": "415a3639-48d3-425d-aa58-e4280ad8781d",
+   "ataque2": "8a7bfbc3-ff6c-476e-b77e-79bedb71dc91",
+   "defesa": "7ed718db-baa1-4ae6-9b47-8f789e4a7d63",
+   "dano": "8f5c5873-44ba-4e66-ba84-b3c61c779fc3",
+   "caido": "ebb4b463-b9f1-4e6e-b186-313d2848aa92",
+   "pulo": "48c070ca-573a-41fb-a332-894b2ecfaca2",
+   "levantando": "e3f35d65-9248-4e72-a79b-a56df71532f3"
+  }
+ },
+ "edit_image": {
+  "seed11_escolhido": "3c8b5e3b-6eaa-44b2-a0f1-bea9c944f693",
+  "seed22": "b910819a-789f-45e4-a79a-fc81f563bef6"
+ },
+ "anims_skeleton_v3": {
+  "parado": "a4f45508-13c3-4158-aed0-6709560b769f",
+  "ataque1": "0f35a719-2fba-486b-bd63-9acdcf1fd2a9",
+  "ataque1_seed7_descartado": "8198108b-1897-4c39-8f9a-ea5fc3437dda",
+  "andar": "68f12a2d-b353-4f89-be9b-9b9596ce52b7",
+  "ataque2": "4f5589ab-f97f-47d0-b933-9227ea310a0d",
+  "jutsu": "e2d0bf6a-62c4-4c5d-9f17-02a6bea24479",
+  "dano": "7e8b859b-cbb5-44ad-a63a-1de027bb4379",
+  "defesa": "d4400032-ace6-4890-b398-997f03aad24d",
+  "pulo": "31873dd3-1fe4-4e8f-a634-c4ba9e024215",
+  "pouso": "a257c745-edb8-407f-a872-88737e8ada7a",
+  "caido": "ac167239-b545-4029-9417-87d91bdc16e4",
+  "levantando": "5204c5b4-91a9-4a59-8df3-65901e3eaf44"
+ }
+}

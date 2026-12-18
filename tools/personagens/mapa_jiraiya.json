@@ -1,0 +1,2606 @@
+{
+  "_quadro": {
+    "largura": 160,
+    "altura": 128,
+    "chao": 124,
+    "centroBruto": 62,
+    "peBruto": 124,
+    "_nota": "Jiraiya (Frente 1, 2026-12-14): guarda em 160x128 com os pés em x=62; quadros brutos <bruta>_0 = guarda, _1.._8 = PixMiniMax"
+  },
+  "parado": {
+    "quadros": [
+      [
+        "parado",
+        1
+      ],
+      [
+        "parado",
+        2
+      ],
+      [
+        "parado",
+        3
+      ],
+      [
+        "parado",
+        4
+      ],
+      [
+        "parado",
+        5
+      ],
+      [
+        "parado",
+        6
+      ],
+      [
+        "parado",
+        7
+      ],
+      [
+        "parado",
+        8
+      ]
+    ],
+    "fps": 8,
+    "repetir": true
+  },
+  "andar": {
+    "quadros": [
+      [
+        "andar",
+        1
+      ],
+      [
+        "andar",
+        2
+      ],
+      [
+        "andar",
+        3
+      ],
+      [
+        "andar",
+        4
+      ],
+      [
+        "andar",
+        5
+      ],
+      [
+        "andar",
+        6
+      ],
+      [
+        "andar",
+        7
+      ],
+      [
+        "andar",
+        8
+      ]
+    ],
+    "fps": 10,
+    "repetir": true
+  },
+  "correr": {
+    "quadros": [
+      [
+        "correr",
+        1
+      ],
+      [
+        "correr",
+        2
+      ],
+      [
+        "correr",
+        3
+      ],
+      [
+        "correr",
+        4
+      ],
+      [
+        "correr",
+        5
+      ],
+      [
+        "correr",
+        6
+      ],
+      [
+        "correr",
+        7
+      ],
+      [
+        "correr",
+        8
+      ]
+    ],
+    "fps": 14,
+    "repetir": true
+  },
+  "pulo": {
+    "quadros": [
+      [
+        "pulo",
+        3
+      ],
+      [
+        "pulo",
+        4
+      ],
+      [
+        "pulo",
+        5
+      ],
+      [
+        "pulo",
+        6
+      ],
+      [
+        "pulo",
+        7
+      ]
+    ],
+    "fps": 12,
+    "repetir": false,
+    "chao": "por_quadro"
+  },
+  "pouso": {
+    "quadros": [
+      [
+        "pulo",
+        1
+      ]
+    ],
+    "fps": 10,
+    "repetir": false
+  },
+  "aereo": {
+    "quadros": [
+      [
+        "aereo",
+        1
+      ],
+      [
+        "aereo",
+        2
+      ],
+      [
+        "aereo",
+        3
+      ],
+      [
+        "aereo",
+        4
+      ],
+      [
+        "aereo",
+        8
+      ]
+    ],
+    "fps": 14,
+    "repetir": false,
+    "chao": "por_quadro",
+    "segurar": {
+      "2": 60
+    }
+  },
+  "ataque1": {
+    "quadros": [
+      [
+        "ataque1",
+        0
+      ],
+      [
+        "ataque1",
+        1
+      ],
+      [
+        "ataque1",
+        2
+      ],
+      [
+        "ataque1",
+        3
+      ],
+      [
+        "ataque1",
+        4
+      ],
+      [
+        "ataque1",
+        5
+      ],
+      [
+        "ataque1",
+        6
+      ]
+    ],
+    "fps": 18,
+    "repetir": false,
+    "segurar": {
+      "1": 60
+    }
+  },
+  "ataque2": {
+    "quadros": [
+      [
+        "ataque2",
+        1
+      ],
+      [
+        "ataque2",
+        2
+      ],
+      [
+        "ataque2",
+        3
+      ],
+      [
+        "ataque2",
+        4
+      ],
+      [
+        "ataque2",
+        5
+      ],
+      [
+        "ataque2",
+        6
+      ],
+      [
+        "ataque2",
+        7
+      ],
+      [
+        "ataque2",
+        8
+      ]
+    ],
+    "fps": 18,
+    "repetir": false,
+    "segurar": {
+      "3": 50
+    }
+  },
+  "ataque3": {
+    "quadros": [
+      [
+        "ataque3",
+        2
+      ],
+      [
+        "ataque3",
+        3
+      ],
+      [
+        "ataque3",
+        4
+      ],
+      [
+        "ataque3",
+        5
+      ],
+      [
+        "ataque3",
+        6
+      ],
+      [
+        "ataque3",
+        7
+      ],
+      [
+        "ataque3",
+        8
+      ]
+    ],
+    "fps": 16,
+    "repetir": false,
+    "largura": 192,
+    "segurar": {
+      "2": 60
+    }
+  },
+  "corrida_ataque": {
+    "quadros": [
+      [
+        "corrida_ataqueB",
+        1
+      ],
+      [
+        "corrida_ataqueB",
+        2
+      ],
+      [
+        "corrida_ataqueB",
+        3
+      ],
+      [
+        "corrida_ataqueB",
+        4
+      ],
+      [
+        "corrida_ataqueB",
+        5
+      ],
+      [
+        "corrida_ataqueB",
+        6
+      ],
+      [
+        "corrida_ataqueB",
+        7
+      ],
+      [
+        "corrida_ataqueB",
+        8
+      ]
+    ],
+    "fps": 16,
+    "repetir": false,
+    "segurar": {
+      "2": 80
+    }
+  },
+  "jutsu": {
+    "quadros": [
+      [
+        "jutsu",
+        1
+      ],
+      [
+        "jutsu",
+        2
+      ],
+      [
+        "jutsu",
+        3
+      ],
+      [
+        "jutsu",
+        4
+      ],
+      [
+        "jutsu",
+        5
+      ],
+      [
+        "jutsu",
+        6
+      ],
+      [
+        "jutsu",
+        7
+      ],
+      [
+        "jutsu",
+        8
+      ]
+    ],
+    "fps": 13,
+    "repetir": false,
+    "segurar": {
+      "7": 150
+    }
+  },
+  "defesa": {
+    "quadros": [
+      [
+        "defesa",
+        4
+      ]
+    ],
+    "fps": 10,
+    "repetir": false
+  },
+  "dano": {
+    "quadros": [
+      [
+        "dano",
+        2
+      ]
+    ],
+    "fps": 10,
+    "repetir": false
+  },
+  "caido": {
+    "quadros": [
+      [
+        "caido",
+        2
+      ],
+      [
+        "caido",
+        3
+      ],
+      [
+        "caido",
+        4
+      ],
+      [
+        "caido",
+        5
+      ],
+      [
+        "caido",
+        6
+      ],
+      [
+        "caido",
+        7
+      ],
+      [
+        "caido",
+        8
+      ]
+    ],
+    "fps": 12,
+    "repetir": false,
+    "chao": "por_quadro",
+    "largura": 192
+  },
+  "levantando": {
+    "quadros": [
+      [
+        "caido",
+        8
+      ],
+      [
+        "levantando",
+        4
+      ],
+      [
+        "levantando",
+        5
+      ],
+      [
+        "levantando",
+        6
+      ],
+      [
+        "levantando",
+        7
+      ],
+      [
+        "levantando",
+        8
+      ]
+    ],
+    "fps": 12,
+    "repetir": false,
+    "chao": "por_quadro",
+    "largura": 192
+  },
+  "ko": {
+    "quadros": [
+      [
+        "ko",
+        8
+      ]
+    ],
+    "fps": 1,
+    "repetir": false,
+    "chao": "por_quadro",
+    "largura": 192
+  },
+  "carregar": {
+    "quadros": [
+      [
+        "carregar",
+        1
+      ],
+      [
+        "carregar",
+        2
+      ],
+      [
+        "carregar",
+        3
+      ],
+      [
+        "carregar",
+        4
+      ],
+      [
+        "carregar",
+        3
+      ],
+      [
+        "carregar",
+        2
+      ]
+    ],
+    "fps": 8,
+    "repetir": true
+  },
+  "vitoria": {
+    "quadros": [
+      [
+        "vitoria",
+        2
+      ],
+      [
+        "vitoria",
+        3
+      ],
+      [
+        "vitoria",
+        4
+      ],
+      [
+        "vitoria",
+        5
+      ],
+      [
+        "vitoria",
+        6
+      ],
+      [
+        "vitoria",
+        7
+      ],
+      [
+        "vitoria",
+        8
+      ]
+    ],
+    "fps": 8,
+    "repetir": false,
+    "segurar": {
+      "6": 300
+    }
+  },
+  "hari_jizo": {
+    "quadros": [
+      [
+        "hari2",
+        1
+      ],
+      [
+        "hari2",
+        2
+      ],
+      [
+        "hari2",
+        3
+      ],
+      [
+        "hari2",
+        4
+      ],
+      [
+        "hari2",
+        5
+      ],
+      [
+        "hari2",
+        6
+      ],
+      [
+        "hari2",
+        9
+      ],
+      [
+        "hari2",
+        12
+      ],
+      [
+        "hari2",
+        13
+      ],
+      [
+        "hari2",
+        14
+      ],
+      [
+        "hari2",
+        15
+      ],
+      [
+        "hari2",
+        16
+      ]
+    ],
+    "fps": 14,
+    "repetir": false,
+    "segurar": {
+      "5": 300
+    },
+    "largura": 192
+  },
+  "katon": {
+    "quadros": [
+      [
+        "katon2",
+        1
+      ],
+      [
+        "katon2",
+        3
+      ],
+      [
+        "katon2",
+        5
+      ],
+      [
+        "katon2",
+        6
+      ],
+      [
+        "katon2",
+        7
+      ],
+      [
+        "katon2",
+        8
+      ],
+      [
+        "katon2",
+        9
+      ],
+      [
+        "katon2",
+        10
+      ],
+      [
+        "katon2",
+        11
+      ],
+      [
+        "katon2",
+        12
+      ],
+      [
+        "katon2",
+        13
+      ],
+      [
+        "katon2",
+        14
+      ],
+      [
+        "katon2",
+        15
+      ],
+      [
+        "katon2",
+        16
+      ]
+    ],
+    "fps": 14,
+    "repetir": false,
+    "segurar": {
+      "9": 300
+    }
+  },
+  "ranjishigami": {
+    "quadros": [
+      [
+        "ranji2",
+        1
+      ],
+      [
+        "ranji2",
+        2
+      ],
+      [
+        "ranji2",
+        3
+      ],
+      [
+        "ranji2",
+        4
+      ],
+      [
+        "ranji2",
+        5
+      ],
+      [
+        "ranji2",
+        6
+      ],
+      [
+        "ranji2",
+        7
+      ],
+      [
+        "ranji2",
+        8
+      ],
+      [
+        "ranji2",
+        9
+      ],
+      [
+        "ranji2",
+        10
+      ],
+      [
+        "ranji2",
+        11
+      ],
+      [
+        "ranji2",
+        12
+      ],
+      [
+        "ranji2",
+        13
+      ],
+      [
+        "ranji2",
+        14
+      ],
+      [
+        "ranji2",
+        15
+      ],
+      [
+        "ranji2",
+        16
+      ]
+    ],
+    "fps": 14,
+    "repetir": false,
+    "largura": 192
+  },
+  "kuchiyose": {
+    "quadros": [
+      [
+        "kuchiyose",
+        1
+      ],
+      [
+        "kuchiyose",
+        2
+      ],
+      [
+        "kuchiyose",
+        3
+      ],
+      [
+        "kuchiyose",
+        4
+      ],
+      [
+        "kuchiyose",
+        5
+      ],
+      [
+        "kuchiyose",
+        6
+      ],
+      [
+        "kuchiyose",
+        7
+      ],
+      [
+        "kuchiyose",
+        8
+      ]
+    ],
+    "fps": 12,
+    "repetir": false,
+    "largura": 192,
+    "segurar": {
+      "5": 300
+    },
+    "apagar": {
+      "4": [
+        [
+          117,
+          94,
+          130,
+          119
+        ],
+        [
+          104,
+          120,
+          124,
+          121
+        ]
+      ]
+    }
+  },
+  "rasengan": {
+    "quadros": [
+      [
+        "rasengan2",
+        1
+      ],
+      [
+        "rasengan2",
+        2
+      ],
+      [
+        "rasengan2",
+        3
+      ],
+      [
+        "rasengan2",
+        4
+      ],
+      [
+        "rasengan2",
+        5
+      ],
+      [
+        "rasengan2",
+        6
+      ],
+      [
+        "rasengan2",
+        7
+      ],
+      [
+        "rasengan2",
+        8
+      ],
+      [
+        "rasengan2",
+        9
+      ],
+      [
+        "rasengan2",
+        10
+      ],
+      [
+        "rasengan2",
+        11
+      ],
+      [
+        "rasengan2",
+        12
+      ],
+      [
+        "rasengan2",
+        13
+      ],
+      [
+        "rasengan2",
+        14
+      ],
+      [
+        "rasengan2",
+        15
+      ],
+      [
+        "rasengan2",
+        16
+      ],
+      [
+        "rasengan2",
+        17
+      ],
+      [
+        "rasengan2",
+        18
+      ],
+      [
+        "rasengan2",
+        19
+      ],
+      [
+        "rasengan2",
+        20
+      ],
+      [
+        "rasengan2",
+        21
+      ],
+      [
+        "rasengan2",
+        22
+      ],
+      [
+        "rasengan2",
+        23
+      ],
+      [
+        "rasengan2",
+        24
+      ]
+    ],
+    "fps": 16,
+    "repetir": false,
+    "segurar": {
+      "15": 200
+    }
+  },
+  "sabio_transformar": {
+    "quadros": [
+      [
+        "sabio_transformar2",
+        1
+      ],
+      [
+        "sabio_transformar2",
+        2
+      ],
+      [
+        "sabio_transformar2",
+        3
+      ],
+      [
+        "sabio_transformar2",
+        4
+      ],
+      [
+        "sabio_transformar2",
+        5
+      ],
+      [
+        "sabio_transformar2",
+        6
+      ],
+      [
+        "sabio_transformar2",
+        7
+      ],
+      [
+        "sabio_transformar2",
+        8
+      ],
+      [
+        "sabio_transformar2",
+        9
+      ],
+      [
+        "sabio_transformar2",
+        10
+      ],
+      [
+        "sabio_transformar2",
+        11
+      ],
+      [
+        "sabio_transformar2",
+        12
+      ],
+      [
+        "sabio_transformar2",
+        13
+      ],
+      [
+        "sabio_transformar2",
+        14
+      ],
+      [
+        "sabio_transformar2",
+        15
+      ],
+      [
+        "sabio_transformar2",
+        16
+      ],
+      [
+        "sabio_transformar2",
+        17
+      ],
+      [
+        "sabio_transformar2",
+        18
+      ],
+      [
+        "sabio_transformar2",
+        19
+      ],
+      [
+        "sabio_transformar2",
+        20
+      ]
+    ],
+    "fps": 14,
+    "repetir": false
+  },
+  "sabio_parado": {
+    "quadros": [
+      [
+        "sabio_parado",
+        1
+      ],
+      [
+        "sabio_parado",
+        2
+      ],
+      [
+        "sabio_parado",
+        3
+      ],
+      [
+        "sabio_parado",
+        4
+      ],
+      [
+        "sabio_parado",
+        5
+      ],
+      [
+        "sabio_parado",
+        6
+      ],
+      [
+        "sabio_parado",
+        7
+      ],
+      [
+        "sabio_parado",
+        8
+      ]
+    ],
+    "fps": 8,
+    "repetir": true
+  },
+  "sabio_andar": {
+    "quadros": [
+      [
+        "sabio_andar",
+        1
+      ],
+      [
+        "sabio_andar",
+        2
+      ],
+      [
+        "sabio_andar",
+        3
+      ],
+      [
+        "sabio_andar",
+        4
+      ],
+      [
+        "sabio_andar",
+        5
+      ],
+      [
+        "sabio_andar",
+        6
+      ],
+      [
+        "sabio_andar",
+        7
+      ],
+      [
+        "sabio_andar",
+        8
+      ]
+    ],
+    "fps": 10,
+    "repetir": true
+  },
+  "sabio_correr": {
+    "quadros": [
+      [
+        "sabio_correr",
+        1
+      ],
+      [
+        "sabio_correr",
+        2
+      ],
+      [
+        "sabio_correr",
+        3
+      ],
+      [
+        "sabio_correr",
+        4
+      ],
+      [
+        "sabio_correr",
+        5
+      ],
+      [
+        "sabio_correr",
+        6
+      ],
+      [
+        "sabio_correr",
+        7
+      ],
+      [
+        "sabio_correr",
+        8
+      ]
+    ],
+    "fps": 14,
+    "repetir": true
+  },
+  "sabio_pulo": {
+    "quadros": [
+      [
+        "sabio_pulo",
+        3
+      ],
+      [
+        "sabio_pulo",
+        4
+      ],
+      [
+        "sabio_pulo",
+        5
+      ],
+      [
+        "sabio_pulo",
+        6
+      ],
+      [
+        "sabio_pulo",
+        7
+      ]
+    ],
+    "fps": 12,
+    "repetir": false,
+    "chao": "por_quadro"
+  },
+  "sabio_pouso": {
+    "quadros": [
+      [
+        "sabio_pulo",
+        1
+      ]
+    ],
+    "fps": 10,
+    "repetir": false
+  },
+  "sabio_aereo": {
+    "quadros": [
+      [
+        "sabio_aereo2",
+        1
+      ],
+      [
+        "sabio_aereo2",
+        2
+      ],
+      [
+        "sabio_aereo2",
+        3
+      ],
+      [
+        "sabio_aereo2",
+        4
+      ],
+      [
+        "sabio_aereo2",
+        5
+      ],
+      [
+        "sabio_aereo2",
+        6
+      ],
+      [
+        "sabio_aereo2",
+        7
+      ],
+      [
+        "sabio_aereo2",
+        8
+      ],
+      [
+        "sabio_aereo2",
+        9
+      ],
+      [
+        "sabio_aereo2",
+        10
+      ],
+      [
+        "sabio_aereo2",
+        11
+      ],
+      [
+        "sabio_aereo2",
+        12
+      ]
+    ],
+    "fps": 20,
+    "repetir": false
+  },
+  "sabio_ataque1": {
+    "quadros": [
+      [
+        "sabio_ataque1b",
+        1
+      ],
+      [
+        "sabio_ataque1b",
+        2
+      ],
+      [
+        "sabio_ataque1b",
+        3
+      ],
+      [
+        "sabio_ataque1b",
+        4
+      ],
+      [
+        "sabio_ataque1b",
+        5
+      ],
+      [
+        "sabio_ataque1b",
+        6
+      ],
+      [
+        "sabio_ataque1b",
+        7
+      ],
+      [
+        "sabio_ataque1b",
+        8
+      ],
+      [
+        "sabio_ataque1b",
+        9
+      ],
+      [
+        "sabio_ataque1b",
+        10
+      ],
+      [
+        "sabio_ataque1b",
+        11
+      ],
+      [
+        "sabio_ataque1b",
+        12
+      ]
+    ],
+    "fps": 24,
+    "repetir": false,
+    "largura": 192
+  },
+  "sabio_ataque2": {
+    "quadros": [
+      [
+        "sabio_ataque2b",
+        1
+      ],
+      [
+        "sabio_ataque2b",
+        2
+      ],
+      [
+        "sabio_ataque2b",
+        3
+      ],
+      [
+        "sabio_ataque2b",
+        4
+      ],
+      [
+        "sabio_ataque2b",
+        5
+      ],
+      [
+        "sabio_ataque2b",
+        6
+      ],
+      [
+        "sabio_ataque2b",
+        7
+      ],
+      [
+        "sabio_ataque2b",
+        8
+      ],
+      [
+        "sabio_ataque2b",
+        9
+      ],
+      [
+        "sabio_ataque2b",
+        10
+      ],
+      [
+        "sabio_ataque2b",
+        11
+      ],
+      [
+        "sabio_ataque2b",
+        12
+      ]
+    ],
+    "fps": 24,
+    "repetir": false
+  },
+  "sabio_ataque3": {
+    "quadros": [
+      [
+        "sabio_ataque3b",
+        1
+      ],
+      [
+        "sabio_ataque3b",
+        2
+      ],
+      [
+        "sabio_ataque3b",
+        3
+      ],
+      [
+        "sabio_ataque3b",
+        4
+      ],
+      [
+        "sabio_ataque3b",
+        5
+      ],
+      [
+        "sabio_ataque3b",
+        6
+      ],
+      [
+        "sabio_ataque3b",
+        7
+      ],
+      [
+        "sabio_ataque3b",
+        8
+      ],
+      [
+        "sabio_ataque3b",
+        9
+      ],
+      [
+        "sabio_ataque3b",
+        10
+      ],
+      [
+        "sabio_ataque3b",
+        11
+      ],
+      [
+        "sabio_ataque3b",
+        12
+      ]
+    ],
+    "fps": 22,
+    "repetir": false,
+    "largura": 192
+  },
+  "sabio_corrida_ataque": {
+    "quadros": [
+      [
+        "sabio_corrida2",
+        1
+      ],
+      [
+        "sabio_corrida2",
+        2
+      ],
+      [
+        "sabio_corrida2",
+        3
+      ],
+      [
+        "sabio_corrida2",
+        4
+      ],
+      [
+        "sabio_corrida2",
+        5
+      ],
+      [
+        "sabio_corrida2",
+        6
+      ],
+      [
+        "sabio_corrida2",
+        7
+      ],
+      [
+        "sabio_corrida2",
+        8
+      ],
+      [
+        "sabio_corrida2",
+        9
+      ],
+      [
+        "sabio_corrida2",
+        10
+      ],
+      [
+        "sabio_corrida2",
+        11
+      ],
+      [
+        "sabio_corrida2",
+        12
+      ],
+      [
+        "sabio_corrida2",
+        13
+      ],
+      [
+        "sabio_corrida2",
+        14
+      ],
+      [
+        "sabio_corrida2",
+        15
+      ],
+      [
+        "sabio_corrida2",
+        16
+      ]
+    ],
+    "fps": 20,
+    "repetir": false
+  },
+  "sabio_jutsu": {
+    "quadros": [
+      [
+        "sabio_jutsu",
+        1
+      ],
+      [
+        "sabio_jutsu",
+        2
+      ],
+      [
+        "sabio_jutsu",
+        3
+      ],
+      [
+        "sabio_jutsu",
+        4
+      ],
+      [
+        "sabio_jutsu",
+        5
+      ],
+      [
+        "sabio_jutsu",
+        6
+      ],
+      [
+        "sabio_jutsu",
+        7
+      ],
+      [
+        "sabio_jutsu",
+        8
+      ]
+    ],
+    "fps": 13,
+    "repetir": false,
+    "segurar": {
+      "7": 150
+    }
+  },
+  "sabio_defesa": {
+    "quadros": [
+      [
+        "sabio_defesa",
+        4
+      ]
+    ],
+    "fps": 10,
+    "repetir": false
+  },
+  "sabio_dano": {
+    "quadros": [
+      [
+        "sabio_dano",
+        2
+      ]
+    ],
+    "fps": 10,
+    "repetir": false
+  },
+  "sabio_caido": {
+    "quadros": [
+      [
+        "sabio_caido",
+        2
+      ],
+      [
+        "sabio_caido",
+        3
+      ],
+      [
+        "sabio_caido",
+        4
+      ],
+      [
+        "sabio_caido",
+        5
+      ],
+      [
+        "sabio_caido",
+        6
+      ],
+      [
+        "sabio_caido",
+        7
+      ],
+      [
+        "sabio_caido",
+        8
+      ]
+    ],
+    "fps": 12,
+    "repetir": false,
+    "chao": "por_quadro",
+    "largura": 192
+  },
+  "sabio_levantando": {
+    "quadros": [
+      [
+        "sabio_levantando",
+        3
+      ],
+      [
+        "sabio_levantando",
+        4
+      ],
+      [
+        "sabio_levantando",
+        5
+      ],
+      [
+        "sabio_levantando",
+        6
+      ],
+      [
+        "sabio_levantando",
+        7
+      ],
+      [
+        "sabio_levantando",
+        8
+      ]
+    ],
+    "fps": 12,
+    "repetir": false,
+    "chao": "por_quadro",
+    "largura": 192
+  },
+  "sabio_ko": {
+    "quadros": [
+      [
+        "sabio_ko",
+        8
+      ]
+    ],
+    "fps": 1,
+    "repetir": false,
+    "chao": "por_quadro",
+    "largura": 192
+  },
+  "sabio_katon": {
+    "quadros": [
+      [
+        "sabio_katon2",
+        1
+      ],
+      [
+        "sabio_katon2",
+        2
+      ],
+      [
+        "sabio_katon2",
+        3
+      ],
+      [
+        "sabio_katon2",
+        4
+      ],
+      [
+        "sabio_katon2",
+        5
+      ],
+      [
+        "sabio_katon2",
+        6
+      ],
+      [
+        "sabio_katon2",
+        7
+      ],
+      [
+        "sabio_katon2",
+        8
+      ],
+      [
+        "sabio_katon2",
+        9
+      ],
+      [
+        "sabio_katon2",
+        10
+      ],
+      [
+        "sabio_katon2",
+        11
+      ],
+      [
+        "sabio_katon2",
+        12
+      ],
+      [
+        "sabio_katon2",
+        13
+      ],
+      [
+        "sabio_katon2",
+        14
+      ],
+      [
+        "sabio_katon2",
+        15
+      ],
+      [
+        "sabio_katon2",
+        16
+      ]
+    ],
+    "fps": 14,
+    "repetir": false,
+    "segurar": {
+      "4": 250
+    }
+  },
+  "sabio_odama": {
+    "quadros": [
+      [
+        "sabio_odama2",
+        1
+      ],
+      [
+        "sabio_odama2",
+        2
+      ],
+      [
+        "sabio_odama2",
+        3
+      ],
+      [
+        "sabio_odama2",
+        4
+      ],
+      [
+        "sabio_odama2",
+        5
+      ],
+      [
+        "sabio_odama2",
+        6
+      ],
+      [
+        "sabio_odama2",
+        7
+      ],
+      [
+        "sabio_odama2",
+        8
+      ],
+      [
+        "sabio_odama2",
+        9
+      ],
+      [
+        "sabio_odama2",
+        10
+      ],
+      [
+        "sabio_odama2",
+        11
+      ],
+      [
+        "sabio_odama2",
+        12
+      ],
+      [
+        "sabio_odama2",
+        13
+      ],
+      [
+        "sabio_odama2",
+        14
+      ],
+      [
+        "sabio_odama2",
+        15
+      ],
+      [
+        "sabio_odama2",
+        16
+      ],
+      [
+        "sabio_odama2",
+        17
+      ],
+      [
+        "sabio_odama2",
+        18
+      ],
+      [
+        "sabio_odama2",
+        19
+      ],
+      [
+        "sabio_odama2",
+        20
+      ],
+      [
+        "sabio_odama2",
+        21
+      ],
+      [
+        "sabio_odama2",
+        22
+      ],
+      [
+        "sabio_odama2",
+        23
+      ],
+      [
+        "sabio_odama2",
+        24
+      ]
+    ],
+    "fps": 16,
+    "repetir": false,
+    "segurar": {
+      "17": 200
+    }
+  },
+  "oleo": {
+    "quadros": [
+      [
+        "oleo",
+        1
+      ],
+      [
+        "oleo",
+        2
+      ],
+      [
+        "oleo",
+        3
+      ],
+      [
+        "oleo",
+        4
+      ],
+      [
+        "oleo",
+        5
+      ],
+      [
+        "oleo",
+        6
+      ],
+      [
+        "oleo",
+        7
+      ],
+      [
+        "oleo",
+        8
+      ],
+      [
+        "oleo",
+        9
+      ],
+      [
+        "oleo",
+        10
+      ],
+      [
+        "oleo",
+        11
+      ],
+      [
+        "oleo",
+        12
+      ],
+      [
+        "oleo",
+        13
+      ],
+      [
+        "oleo",
+        14
+      ],
+      [
+        "oleo",
+        15
+      ],
+      [
+        "oleo",
+        16
+      ]
+    ],
+    "fps": 14,
+    "repetir": false,
+    "segurar": {
+      "9": 300
+    }
+  },
+  "combo_sannin": {
+    "quadros": [
+      [
+        "combo_sannin",
+        1
+      ],
+      [
+        "combo_sannin",
+        2
+      ],
+      [
+        "combo_sannin",
+        3
+      ],
+      [
+        "combo_sannin",
+        4
+      ],
+      [
+        "combo_sannin",
+        5
+      ],
+      [
+        "combo_sannin",
+        6
+      ],
+      [
+        "combo_sannin",
+        7
+      ],
+      [
+        "combo_sannin",
+        8
+      ],
+      [
+        "combo_sannin",
+        9
+      ],
+      [
+        "combo_sannin",
+        10
+      ],
+      [
+        "combo_sannin",
+        11
+      ],
+      [
+        "combo_sannin",
+        12
+      ],
+      [
+        "combo_sannin",
+        13
+      ],
+      [
+        "combo_sannin",
+        14
+      ],
+      [
+        "combo_sannin",
+        15
+      ],
+      [
+        "combo_sannin",
+        16
+      ],
+      [
+        "combo_sannin",
+        17
+      ],
+      [
+        "combo_sannin",
+        18
+      ],
+      [
+        "combo_sannin",
+        19
+      ],
+      [
+        "combo_sannin",
+        20
+      ]
+    ],
+    "fps": 16,
+    "repetir": false,
+    "largura": 192
+  },
+  "invocar": {
+    "quadros": [
+      [
+        "invocar",
+        1
+      ],
+      [
+        "invocar",
+        2
+      ],
+      [
+        "invocar",
+        3
+      ],
+      [
+        "invocar",
+        4
+      ],
+      [
+        "invocar",
+        5
+      ],
+      [
+        "invocar",
+        6
+      ],
+      [
+        "invocar",
+        7
+      ],
+      [
+        "invocar",
+        8
+      ],
+      [
+        "invocar",
+        9
+      ],
+      [
+        "invocar",
+        10
+      ],
+      [
+        "invocar",
+        11
+      ],
+      [
+        "invocar",
+        12
+      ],
+      [
+        "invocar",
+        13
+      ],
+      [
+        "invocar",
+        14
+      ],
+      [
+        "invocar",
+        15
+      ],
+      [
+        "invocar",
+        16
+      ]
+    ],
+    "fps": 12,
+    "repetir": false,
+    "segurar": {
+      "11": 250
+    }
+  },
+  "sabio_kawazu": {
+    "quadros": [
+      [
+        "sabio_kawazu",
+        1
+      ],
+      [
+        "sabio_kawazu",
+        2
+      ],
+      [
+        "sabio_kawazu",
+        3
+      ],
+      [
+        "sabio_kawazu",
+        4
+      ],
+      [
+        "sabio_kawazu",
+        5
+      ],
+      [
+        "sabio_kawazu",
+        6
+      ],
+      [
+        "sabio_kawazu",
+        7
+      ],
+      [
+        "sabio_kawazu",
+        8
+      ],
+      [
+        "sabio_kawazu",
+        9
+      ],
+      [
+        "sabio_kawazu",
+        10
+      ],
+      [
+        "sabio_kawazu",
+        11
+      ],
+      [
+        "sabio_kawazu",
+        12
+      ],
+      [
+        "sabio_kawazu",
+        13
+      ],
+      [
+        "sabio_kawazu",
+        14
+      ],
+      [
+        "sabio_kawazu",
+        15
+      ],
+      [
+        "sabio_kawazu",
+        16
+      ]
+    ],
+    "fps": 20,
+    "repetir": false,
+    "largura": 192
+  },
+  "sabio_combo": {
+    "quadros": [
+      [
+        "sabio_combo",
+        1
+      ],
+      [
+        "sabio_combo",
+        2
+      ],
+      [
+        "sabio_combo",
+        3
+      ],
+      [
+        "sabio_combo",
+        4
+      ],
+      [
+        "sabio_combo",
+        5
+      ],
+      [
+        "sabio_combo",
+        6
+      ],
+      [
+        "sabio_combo",
+        7
+      ],
+      [
+        "sabio_combo",
+        8
+      ],
+      [
+        "sabio_combo",
+        10
+      ],
+      [
+        "sabio_combo",
+        11
+      ],
+      [
+        "sabio_combo",
+        12
+      ],
+      [
+        "sabio_combo",
+        13
+      ],
+      [
+        "sabio_combo",
+        14
+      ],
+      [
+        "sabio_combo",
+        15
+      ],
+      [
+        "sabio_combo",
+        16
+      ],
+      [
+        "sabio_combo",
+        17
+      ],
+      [
+        "sabio_combo",
+        18
+      ],
+      [
+        "sabio_combo",
+        19
+      ],
+      [
+        "sabio_combo",
+        20
+      ],
+      [
+        "sabio_combo",
+        21
+      ],
+      [
+        "sabio_combo",
+        22
+      ],
+      [
+        "sabio_combo",
+        23
+      ],
+      [
+        "sabio_combo",
+        24
+      ]
+    ],
+    "fps": 20,
+    "repetir": false,
+    "largura": 192
+  },
+  "sabio_kebari": {
+    "quadros": [
+      [
+        "sabio_kebari",
+        1
+      ],
+      [
+        "sabio_kebari",
+        2
+      ],
+      [
+        "sabio_kebari",
+        3
+      ],
+      [
+        "sabio_kebari",
+        4
+      ],
+      [
+        "sabio_kebari",
+        7
+      ],
+      [
+        "sabio_kebari",
+        8
+      ],
+      [
+        "sabio_kebari",
+        9
+      ],
+      [
+        "sabio_kebari",
+        12
+      ],
+      [
+        "sabio_kebari",
+        13
+      ],
+      [
+        "sabio_kebari",
+        14
+      ],
+      [
+        "sabio_kebari",
+        15
+      ],
+      [
+        "sabio_kebari",
+        16
+      ]
+    ],
+    "fps": 14,
+    "repetir": false,
+    "segurar": {
+      "5": 250
+    }
+  },
+  "sabio_gamakumite": {
+    "quadros": [
+      [
+        "sabio_gamakumite",
+        1
+      ],
+      [
+        "sabio_gamakumite",
+        2
+      ],
+      [
+        "sabio_gamakumite",
+        3
+      ],
+      [
+        "sabio_gamakumite",
+        4
+      ],
+      [
+        "sabio_gamakumite",
+        5
+      ],
+      [
+        "sabio_gamakumite",
+        6
+      ],
+      [
+        "sabio_gamakumite",
+        7
+      ],
+      [
+        "sabio_gamakumite",
+        8
+      ],
+      [
+        "sabio_gamakumite",
+        9
+      ],
+      [
+        "sabio_gamakumite",
+        10
+      ],
+      [
+        "sabio_gamakumite",
+        11
+      ],
+      [
+        "sabio_gamakumite",
+        12
+      ],
+      [
+        "sabio_gamakumite",
+        13
+      ],
+      [
+        "sabio_gamakumite",
+        14
+      ],
+      [
+        "sabio_gamakumite",
+        15
+      ],
+      [
+        "sabio_gamakumite",
+        16
+      ]
+    ],
+    "fps": 18,
+    "repetir": false
+  },
+  "sabio_investida": {
+    "quadros": [
+      [
+        "sabio_investida",
+        1
+      ],
+      [
+        "sabio_investida",
+        2
+      ],
+      [
+        "sabio_investida",
+        3
+      ],
+      [
+        "sabio_investida",
+        4
+      ],
+      [
+        "sabio_investida",
+        5
+      ],
+      [
+        "sabio_investida",
+        6
+      ],
+      [
+        "sabio_investida",
+        7
+      ],
+      [
+        "sabio_investida",
+        8
+      ],
+      [
+        "sabio_investida",
+        9
+      ],
+      [
+        "sabio_investida",
+        10
+      ],
+      [
+        "sabio_investida",
+        11
+      ],
+      [
+        "sabio_investida",
+        12
+      ],
+      [
+        "sabio_investida",
+        13
+      ],
+      [
+        "sabio_investida",
+        14
+      ],
+      [
+        "sabio_investida",
+        15
+      ],
+      [
+        "sabio_investida",
+        16
+      ]
+    ],
+    "fps": 18,
+    "repetir": false,
+    "largura": 192
+  },
+  "sabio_goemon": {
+    "quadros": [
+      [
+        "sabio_goemon",
+        1
+      ],
+      [
+        "sabio_goemon",
+        2
+      ],
+      [
+        "sabio_goemon",
+        3
+      ],
+      [
+        "sabio_goemon",
+        4
+      ],
+      [
+        "sabio_goemon",
+        5
+      ],
+      [
+        "sabio_goemon",
+        6
+      ],
+      [
+        "sabio_goemon",
+        7
+      ],
+      [
+        "sabio_goemon",
+        8
+      ],
+      [
+        "sabio_goemon",
+        9
+      ],
+      [
+        "sabio_goemon",
+        10
+      ],
+      [
+        "sabio_goemon",
+        11
+      ],
+      [
+        "sabio_goemon",
+        12
+      ],
+      [
+        "sabio_goemon",
+        13
+      ],
+      [
+        "sabio_goemon",
+        14
+      ],
+      [
+        "sabio_goemon",
+        15
+      ],
+      [
+        "sabio_goemon",
+        16
+      ]
+    ],
+    "fps": 14,
+    "repetir": false,
+    "segurar": {
+      "9": 300
+    }
+  },
+  "sabio_gamarinsho": {
+    "quadros": [
+      [
+        "sabio_gamarinsho",
+        1
+      ],
+      [
+        "sabio_gamarinsho",
+        2
+      ],
+      [
+        "sabio_gamarinsho",
+        3
+      ],
+      [
+        "sabio_gamarinsho",
+        4
+      ],
+      [
+        "sabio_gamarinsho",
+        5
+      ],
+      [
+        "sabio_gamarinsho",
+        6
+      ],
+      [
+        "sabio_gamarinsho",
+        7
+      ],
+      [
+        "sabio_gamarinsho",
+        8
+      ],
+      [
+        "sabio_gamarinsho",
+        9
+      ],
+      [
+        "sabio_gamarinsho",
+        10
+      ],
+      [
+        "sabio_gamarinsho",
+        11
+      ],
+      [
+        "sabio_gamarinsho",
+        12
+      ],
+      [
+        "sabio_gamarinsho",
+        13
+      ],
+      [
+        "sabio_gamarinsho",
+        14
+      ],
+      [
+        "sabio_gamarinsho",
+        15
+      ],
+      [
+        "sabio_gamarinsho",
+        16
+      ]
+    ],
+    "fps": 12,
+    "repetir": false
+  },
+  "sabio_odama_gigante": {
+    "quadros": [
+      [
+        "sabio_odama_gigante",
+        1
+      ],
+      [
+        "sabio_odama_gigante",
+        2
+      ],
+      [
+        "sabio_odama_gigante",
+        3
+      ],
+      [
+        "sabio_odama_gigante",
+        4
+      ],
+      [
+        "sabio_odama_gigante",
+        5
+      ],
+      [
+        "sabio_odama_gigante",
+        6
+      ],
+      [
+        "sabio_odama_gigante",
+        7
+      ],
+      [
+        "sabio_odama_gigante",
+        8
+      ],
+      [
+        "sabio_odama_gigante",
+        9
+      ],
+      [
+        "sabio_odama_gigante",
+        10
+      ],
+      [
+        "sabio_odama_gigante",
+        11
+      ],
+      [
+        "sabio_odama_gigante",
+        12
+      ],
+      [
+        "sabio_odama_gigante",
+        13
+      ],
+      [
+        "sabio_odama_gigante",
+        14
+      ],
+      [
+        "sabio_odama_gigante",
+        15
+      ],
+      [
+        "sabio_odama_gigante",
+        16
+      ],
+      [
+        "sabio_odama_gigante",
+        17
+      ],
+      [
+        "sabio_odama_gigante",
+        18
+      ],
+      [
+        "sabio_odama_gigante",
+        19
+      ],
+      [
+        "sabio_odama_gigante",
+        20
+      ],
+      [
+        "sabio_odama_gigante",
+        21
+      ],
+      [
+        "sabio_odama_gigante",
+        22
+      ],
+      [
+        "sabio_odama_gigante",
+        23
+      ],
+      [
+        "sabio_odama_gigante",
+        24
+      ]
+    ],
+    "fps": 14,
+    "repetir": false,
+    "segurar": {
+      "13": 400
+    }
+  }
+}

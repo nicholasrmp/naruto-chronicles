@@ -1,0 +1,63 @@
+{
+  "_leia": "Lote 22 (docs/SPEC_ia_floresta.md): dados de combate da Floresta da Morte, mesclados por cima de data/characters/tigre_selvagem.json. Valores provisórios. 2026-12-12 (Frente 2 apontou): ataque2 toca a tira própria `ataque2` (início 23 = quadro da mordida/golpe na tira); sem `animAtraso` (as tiras de golpe já têm a preparação desenhada, o atraso jogava a batida para depois do acerto). ataque1.proximo = ataque2: o combo de 2 golpes da IA agora sai ataque1 → ataque2.",
+  "id": "tigre_selvagem",
+  "golpes": {
+    "especial": {
+      "nome": "Bote",
+      "anim": "bote_fera",
+      "provisorio": true,
+      "cooldown": 5,
+      "inicio": 24,
+      "ativo": 10,
+      "recuperacao": 16,
+      "dano": 34,
+      "derruba": true,
+      "empurrao": 22,
+      "pausa": 5,
+      "tremor": 0.008,
+      "custoChakra": 0,
+      "ganhoChakra": 0,
+      "avanco": 160,
+      "investida": {
+        "desliza": 0,
+        "recuperacaoErro": 40
+      },
+      "aviso": {
+        "quadros": 24,
+        "pisca": true,
+        "caixa": {
+          "x": 0,
+          "largura": 170,
+          "profundidade": 16
+        }
+      },
+      "caixa": {
+        "x": 10,
+        "largura": 44,
+        "profundidade": 16,
+        "alturaMax": 60
+      }
+    },
+    "ataque2": {
+      "anim": "ataque2",
+      "inicio": 23
+    },
+    "ataque1": {
+      "proximo": "ataque2"
+    }
+  },
+  "ia": {
+    "repertorio": [
+      {
+        "golpe": "especial",
+        "dist": [
+          90,
+          220
+        ],
+        "alinhado": 12,
+        "chance": 0.6,
+        "recarga": 5
+      }
+    ]
+  }
+}

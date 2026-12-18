@@ -1,0 +1,8 @@
+{
+  "_leia": "Lote 22 (docs/SPEC_ia_floresta.md): dados de combate da Floresta da Morte, mesclados por cima de data/characters/chuva_combatente.json. Valores provisórios.",
+  "id": "chuva_combatente",
+  "ia": {
+    "comboMax": 2,
+    "chanceDefesa": 0.15
+  }
+}

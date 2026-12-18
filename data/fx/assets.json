@@ -1,0 +1,4186 @@
+{
+  "imagens": {},
+  "folhas": {
+    "fx:cen_respingo": {
+      "imagem": "assets/fx/cen_respingo.png",
+      "larguraQuadro": 56,
+      "alturaQuadro": 56,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:cen_onda_mureta": {
+      "imagem": "assets/fx/cen_onda_mureta.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 48,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:cen_fogueira": {
+      "imagem": "assets/fx/cen_fogueira.png",
+      "larguraQuadro": 44,
+      "alturaQuadro": 52,
+      "quadros": 8,
+      "fps": 10,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:cen_fumaca_sobe": {
+      "imagem": "assets/fx/cen_fumaca_sobe.png",
+      "larguraQuadro": 32,
+      "alturaQuadro": 80,
+      "quadros": 8,
+      "fps": 8,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:cen_lascas": {
+      "imagem": "assets/fx/cen_lascas.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 56,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:cen_cacos": {
+      "imagem": "assets/fx/cen_cacos.png",
+      "larguraQuadro": 56,
+      "alturaQuadro": 40,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:cen_brilho": {
+      "imagem": "assets/fx/cen_brilho.png",
+      "larguraQuadro": 28,
+      "alturaQuadro": 28,
+      "quadros": 6,
+      "fps": 10,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:cen_agua_vao": {
+      "imagem": "assets/fx/cen_agua_vao.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 48,
+      "quadros": 4,
+      "fps": 4,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:cen_espuma_base": {
+      "imagem": "assets/fx/cen_espuma_base.png",
+      "larguraQuadro": 48,
+      "alturaQuadro": 16,
+      "quadros": 6,
+      "fps": 8,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:cen_lanterna": {
+      "imagem": "assets/fx/cen_lanterna.png",
+      "larguraQuadro": 12,
+      "alturaQuadro": 16,
+      "quadros": 4,
+      "fps": 8,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:cen_pano": {
+      "imagem": "assets/fx/cen_pano.png",
+      "larguraQuadro": 24,
+      "alturaQuadro": 36,
+      "quadros": 6,
+      "fps": 8,
+      "laco": true,
+      "ancora": "celula"
+    },
+    "fx:carga_anel": {
+      "imagem": "assets/fx/carga_anel.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 96,
+      "quadros": 4,
+      "fps": 15,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:carga_kyuubi": {
+      "imagem": "assets/fx/carga_kyuubi.png",
+      "larguraQuadro": 144,
+      "alturaQuadro": 150,
+      "quadros": 12,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:rasengan": {
+      "imagem": "assets/fx/rasengan.png",
+      "larguraQuadro": 48,
+      "alturaQuadro": 48,
+      "quadros": 6,
+      "fps": 18,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:rasengan_impacto": {
+      "imagem": "assets/fx/rasengan_impacto.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 112,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:fumaca": {
+      "imagem": "assets/fx/fumaca.png",
+      "larguraQuadro": 80,
+      "alturaQuadro": 80,
+      "quadros": 7,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:tronco": {
+      "imagem": "assets/fx/tronco.png",
+      "larguraQuadro": 32,
+      "alturaQuadro": 48,
+      "quadros": 1,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:impacto": {
+      "imagem": "assets/fx/impacto.png",
+      "larguraQuadro": 48,
+      "alturaQuadro": 48,
+      "quadros": 5,
+      "fps": 20,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:impacto_forte": {
+      "imagem": "assets/fx/impacto_forte.png",
+      "larguraQuadro": 80,
+      "alturaQuadro": 80,
+      "quadros": 6,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:bloqueio": {
+      "imagem": "assets/fx/bloqueio.png",
+      "larguraQuadro": 56,
+      "alturaQuadro": 56,
+      "quadros": 4,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:guarda_quebrada": {
+      "imagem": "assets/fx/guarda_quebrada.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 72,
+      "quadros": 5,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:poeira": {
+      "imagem": "assets/fx/poeira.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 32,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:corte": {
+      "imagem": "assets/fx/corte.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 72,
+      "quadros": 4,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:fuuma": {
+      "imagem": "assets/fx/fuuma.png",
+      "larguraQuadro": 64,
+      "alturaQuadro": 64,
+      "quadros": 4,
+      "fps": 16,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:terra": {
+      "imagem": "assets/fx/terra.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 72,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:onda_choque": {
+      "imagem": "assets/fx/onda_choque.png",
+      "larguraQuadro": 128,
+      "alturaQuadro": 48,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:shuriken": {
+      "imagem": "assets/fx/shuriken.png",
+      "larguraQuadro": 20,
+      "alturaQuadro": 20,
+      "quadros": 4,
+      "fps": 20,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:kunai": {
+      "imagem": "assets/fx/kunai.png",
+      "larguraQuadro": 40,
+      "alturaQuadro": 14,
+      "quadros": 1,
+      "fps": 12,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:bola_fogo": {
+      "imagem": "assets/fx/bola_fogo.png",
+      "larguraQuadro": 144,
+      "alturaQuadro": 104,
+      "quadros": 6,
+      "fps": 14,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:explosao": {
+      "imagem": "assets/fx/explosao.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 112,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:queimando": {
+      "imagem": "assets/fx/queimando.png",
+      "larguraQuadro": 48,
+      "alturaQuadro": 64,
+      "quadros": 4,
+      "fps": 10,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:chakra_pes": {
+      "imagem": "assets/fx/chakra_pes.png",
+      "larguraQuadro": 88,
+      "alturaQuadro": 24,
+      "quadros": 6,
+      "fps": 12,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:clone_estouro": {
+      "imagem": "assets/fx/clone_estouro.png",
+      "larguraQuadro": 64,
+      "alturaQuadro": 64,
+      "quadros": 5,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:fumaca_grande": {
+      "imagem": "assets/fx/fumaca_grande.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 160,
+      "quadros": 8,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:estrelas": {
+      "imagem": "assets/fx/estrelas.png",
+      "larguraQuadro": 48,
+      "alturaQuadro": 32,
+      "quadros": 6,
+      "fps": 10,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:rachadura": {
+      "imagem": "assets/fx/rachadura.png",
+      "larguraQuadro": 128,
+      "alturaQuadro": 56,
+      "quadros": 5,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:riscos": {
+      "imagem": "assets/fx/riscos.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 48,
+      "quadros": 4,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:cen_riacho": {
+      "imagem": "assets/fx/cen_riacho.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 32,
+      "quadros": 4,
+      "fps": 6,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:cen_cachoeira": {
+      "imagem": "assets/fx/cen_cachoeira.png",
+      "larguraQuadro": 32,
+      "alturaQuadro": 64,
+      "quadros": 6,
+      "fps": 10,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:cen_passaros": {
+      "imagem": "assets/fx/cen_passaros.png",
+      "larguraQuadro": 24,
+      "alturaQuadro": 16,
+      "quadros": 4,
+      "fps": 8,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:cen_peixe": {
+      "imagem": "assets/fx/peixe.png",
+      "larguraQuadro": 28,
+      "alturaQuadro": 20,
+      "quadros": 6,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:cen_folhas": {
+      "imagem": "assets/fx/folhas.png",
+      "larguraQuadro": 51,
+      "alturaQuadro": 48,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:cen_palha": {
+      "imagem": "assets/fx/palha.png",
+      "larguraQuadro": 48,
+      "alturaQuadro": 48,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:cen_morcego": {
+      "imagem": "assets/fx/cen_morcego.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 56,
+      "quadros": 6,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:chidori": {
+      "imagem": "assets/fx/chidori.png",
+      "larguraQuadro": 56,
+      "alturaQuadro": 56,
+      "quadros": 6,
+      "fps": 18,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:chidori_rastro": {
+      "imagem": "assets/fx/chidori_rastro.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 32,
+      "quadros": 4,
+      "fps": 16,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:chidori_impacto": {
+      "imagem": "assets/fx/chidori_impacto.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 96,
+      "quadros": 6,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:sopro_fogo": {
+      "imagem": "assets/fx/sopro_fogo.png",
+      "larguraQuadro": 252,
+      "alturaQuadro": 112,
+      "quadros": 5,
+      "fps": 14,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:punho_chakra": {
+      "imagem": "assets/fx/punho_chakra.png",
+      "larguraQuadro": 48,
+      "alturaQuadro": 32,
+      "quadros": 4,
+      "fps": 14,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:shannaro_impacto": {
+      "imagem": "assets/fx/shannaro_impacto.png",
+      "larguraQuadro": 104,
+      "alturaQuadro": 104,
+      "quadros": 6,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:papel_bomba": {
+      "imagem": "assets/fx/papel_bomba.png",
+      "larguraQuadro": 56,
+      "alturaQuadro": 24,
+      "quadros": 4,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:kunai_cravada": {
+      "imagem": "assets/fx/kunai_cravada.png",
+      "larguraQuadro": 40,
+      "alturaQuadro": 48,
+      "quadros": 4,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:cen_ondulacao": {
+      "imagem": "assets/stages/estrada_ondas/kit/ondulacao.png",
+      "larguraQuadro": 39,
+      "alturaQuadro": 14,
+      "quadros": 6,
+      "fps": 10,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:coracao": {
+      "imagem": "assets/fx/coracao.png",
+      "larguraQuadro": 24,
+      "alturaQuadro": 40,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:rasengan_mao": {
+      "imagem": "assets/fx/rasengan_mao.png",
+      "larguraQuadro": 16,
+      "alturaQuadro": 16,
+      "quadros": 6,
+      "fps": 18,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:rasengan_kyuubi": {
+      "imagem": "assets/fx/rasengan_kyuubi.png",
+      "larguraQuadro": 32,
+      "alturaQuadro": 32,
+      "quadros": 6,
+      "fps": 18,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:rasengan_kyuubi_impacto": {
+      "imagem": "assets/fx/rasengan_kyuubi_impacto.png",
+      "larguraQuadro": 144,
+      "alturaQuadro": 144,
+      "quadros": 8,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:garra_subterranea": {
+      "imagem": "assets/fx/garra_subterranea.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 128,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:garra_kyuubi_corte": {
+      "imagem": "assets/fx/garra_kyuubi_corte.png",
+      "larguraQuadro": 64,
+      "alturaQuadro": 64,
+      "quadros": 6,
+      "fps": 20,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:manto_corte_crescente": {
+      "imagem": "assets/fx/manto_corte_crescente.png",
+      "larguraQuadro": 88,
+      "alturaQuadro": 80,
+      "quadros": 6,
+      "fps": 20,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:manto_corte_x": {
+      "imagem": "assets/fx/manto_corte_x.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 96,
+      "quadros": 6,
+      "fps": 20,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:manto_impacto_chao": {
+      "imagem": "assets/fx/manto_impacto_chao.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 72,
+      "quadros": 6,
+      "fps": 18,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:manto_rastro_cometa": {
+      "imagem": "assets/fx/manto_rastro_cometa.png",
+      "larguraQuadro": 120,
+      "alturaQuadro": 40,
+      "quadros": 4,
+      "fps": 14,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:manto_garra_gigante": {
+      "imagem": "assets/fx/manto_garra_gigante.png",
+      "larguraQuadro": 140,
+      "alturaQuadro": 84,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:manto_braco_chakra": {
+      "imagem": "assets/fx/manto_braco_chakra.png",
+      "larguraQuadro": 130,
+      "alturaQuadro": 64,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:manto_anel_choque": {
+      "imagem": "assets/fx/manto_anel_choque.png",
+      "larguraQuadro": 128,
+      "alturaQuadro": 128,
+      "quadros": 6,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:manto_soco_chao": {
+      "imagem": "assets/fx/manto_soco_chao.png",
+      "larguraQuadro": 180,
+      "alturaQuadro": 56,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:manto_anel_rasteiro": {
+      "imagem": "assets/fx/manto_anel_rasteiro.png",
+      "larguraQuadro": 131,
+      "alturaQuadro": 36,
+      "quadros": 6,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:manto_estouro_cabecada": {
+      "imagem": "assets/fx/manto_estouro_cabecada.png",
+      "larguraQuadro": 80,
+      "alturaQuadro": 80,
+      "quadros": 6,
+      "fps": 20,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:manto_arco_subida": {
+      "imagem": "assets/fx/manto_arco_subida.png",
+      "larguraQuadro": 65,
+      "alturaQuadro": 102,
+      "quadros": 6,
+      "fps": 18,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:manto_explosao_chao": {
+      "imagem": "assets/fx/manto_explosao_chao.png",
+      "larguraQuadro": 120,
+      "alturaQuadro": 64,
+      "quadros": 6,
+      "fps": 18,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:oiroke": {
+      "imagem": "assets/fx/oiroke.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 96,
+      "quadros": 6,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:manto_ativar": {
+      "imagem": "assets/fx/manto_ativar.png",
+      "larguraQuadro": 144,
+      "alturaQuadro": 150,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:manto_fim": {
+      "imagem": "assets/fx/manto_fim.png",
+      "larguraQuadro": 100,
+      "alturaQuadro": 116,
+      "quadros": 6,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:cen_penas": {
+      "imagem": "assets/fx/cen_penas.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 96,
+      "quadros": 5,
+      "fps": 6,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:cen_areia_redemoinho": {
+      "imagem": "assets/fx/cen_areia_redemoinho.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 96,
+      "quadros": 6,
+      "fps": 10,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:cen_explosao_longe": {
+      "imagem": "assets/fx/cen_explosao_longe.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 96,
+      "quadros": 6,
+      "fps": 9,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:cen_fumaca_invasao": {
+      "imagem": "assets/fx/cen_fumaca_invasao.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 112,
+      "quadros": 6,
+      "fps": 6,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:chakra_pes_kyuubi": {
+      "imagem": "assets/fx/chakra_pes_kyuubi.png",
+      "larguraQuadro": 88,
+      "alturaQuadro": 24,
+      "quadros": 6,
+      "fps": 12,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:cen_enxame": {
+      "imagem": "assets/fx/cen_enxame.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 96,
+      "quadros": 6,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:cen_esporos": {
+      "imagem": "assets/fx/cen_esporos.png",
+      "larguraQuadro": 64,
+      "alturaQuadro": 80,
+      "quadros": 6,
+      "fps": 8,
+      "laco": true,
+      "ancora": "celula"
+    },
+    "fx:orochimaru_serpente": {
+      "imagem": "assets/fx/orochimaru_serpente.png",
+      "larguraQuadro": 150,
+      "alturaQuadro": 84,
+      "quadros": 6,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:orochimaru_serpentes_chao": {
+      "imagem": "assets/fx/orochimaru_serpentes_chao.png",
+      "larguraQuadro": 150,
+      "alturaQuadro": 130,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:orochimaru_corte_espada": {
+      "imagem": "assets/fx/orochimaru_corte_espada.png",
+      "larguraQuadro": 130,
+      "alturaQuadro": 105,
+      "quadros": 6,
+      "fps": 20,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:orochimaru_mordida": {
+      "imagem": "assets/fx/orochimaru_mordida.png",
+      "larguraQuadro": 80,
+      "alturaQuadro": 80,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:orochimaru_regeneracao": {
+      "imagem": "assets/fx/orochimaru_regeneracao.png",
+      "larguraQuadro": 128,
+      "alturaQuadro": 128,
+      "quadros": 6,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:orochimaru_daitoppa": {
+      "imagem": "assets/fx/orochimaru_daitoppa.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 96,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:orochimaru_gigante_morder": {
+      "imagem": "assets/fx/orochimaru_gigante_morder.png",
+      "larguraQuadro": 228,
+      "alturaQuadro": 150,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:orochimaru_gigante_varredura": {
+      "imagem": "assets/fx/orochimaru_gigante_varredura.png",
+      "larguraQuadro": 230,
+      "alturaQuadro": 190,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:orochimaru_gigante_pancada": {
+      "imagem": "assets/fx/orochimaru_gigante_pancada.png",
+      "larguraQuadro": 240,
+      "alturaQuadro": 170,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:hosenka": {
+      "imagem": "assets/fx/hosenka.png",
+      "larguraQuadro": 28,
+      "alturaQuadro": 20,
+      "quadros": 4,
+      "fps": 14,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:fio": {
+      "imagem": "assets/fx/fio.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 12,
+      "quadros": 4,
+      "fps": 12,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:ryuka": {
+      "imagem": "assets/fx/ryuka.png",
+      "larguraQuadro": 240,
+      "alturaQuadro": 60,
+      "quadros": 6,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:sharingan_contra": {
+      "imagem": "assets/fx/sharingan_contra.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 72,
+      "quadros": 4,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:selo_aura": {
+      "imagem": "assets/fx/selo_aura.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 120,
+      "quadros": 6,
+      "fps": 10,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:chama_maldita": {
+      "imagem": "assets/fx/chama_maldita.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 72,
+      "quadros": 6,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:kunai_explosiva": {
+      "imagem": "assets/fx/kunai_explosiva.png",
+      "larguraQuadro": 64,
+      "alturaQuadro": 64,
+      "quadros": 6,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:lamina_vento": {
+      "imagem": "assets/fx/lamina_vento.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 48,
+      "quadros": 4,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:chidori_negro": {
+      "imagem": "assets/fx/chidori_negro.png",
+      "larguraQuadro": 56,
+      "alturaQuadro": 56,
+      "quadros": 6,
+      "fps": 16,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:descarga": {
+      "imagem": "assets/fx/descarga.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 96,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:eclipse_impacto": {
+      "imagem": "assets/fx/eclipse_impacto.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 144,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:teia": {
+      "imagem": "assets/fx/teia.png",
+      "larguraQuadro": 56,
+      "alturaQuadro": 56,
+      "quadros": 2,
+      "fps": 8,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:lobo_raio": {
+      "imagem": "assets/fx/lobo_raio.png",
+      "larguraQuadro": 120,
+      "alturaQuadro": 56,
+      "quadros": 6,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:olho_sharingan": {
+      "imagem": "assets/fx/olho_sharingan.png",
+      "larguraQuadro": 7,
+      "alturaQuadro": 5,
+      "quadros": 4,
+      "fps": 8,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:olho_mangekyo": {
+      "imagem": "assets/fx/olho_mangekyo.png",
+      "larguraQuadro": 7,
+      "alturaQuadro": 5,
+      "quadros": 4,
+      "fps": 8,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:dragao_agua": {
+      "imagem": "assets/fx/dragao_agua.png",
+      "larguraQuadro": 176,
+      "alturaQuadro": 110,
+      "quadros": 6,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:cabo_raio": {
+      "imagem": "assets/fx/cabo_raio.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 16,
+      "quadros": 4,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:ninken": {
+      "imagem": "assets/fx/ninken.png",
+      "larguraQuadro": 56,
+      "alturaQuadro": 48,
+      "quadros": 6,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:raikiri": {
+      "imagem": "assets/fx/raikiri.png",
+      "larguraQuadro": 64,
+      "alturaQuadro": 64,
+      "quadros": 6,
+      "fps": 14,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:kamui": {
+      "imagem": "assets/fx/kamui.png",
+      "larguraQuadro": 144,
+      "alturaQuadro": 144,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:selo_kuchiyose": {
+      "imagem": "assets/fx/selo_kuchiyose.png",
+      "larguraQuadro": 128,
+      "alturaQuadro": 40,
+      "quadros": 6,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:explosao_fogo": {
+      "imagem": "assets/fx/explosao_fogo.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 160,
+      "quadros": 7,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:inner_sakura": {
+      "imagem": "assets/fx/inner_sakura.png",
+      "larguraQuadro": 128,
+      "alturaQuadro": 96,
+      "quadros": 6,
+      "fps": 12,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:petalas": {
+      "imagem": "assets/fx/petalas.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 91,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:kai": {
+      "imagem": "assets/fx/kai.png",
+      "larguraQuadro": 320,
+      "alturaQuadro": 103,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:areia_onda": {
+      "imagem": "assets/fx/areia_onda.png",
+      "larguraQuadro": 120,
+      "alturaQuadro": 150,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:areia_mao": {
+      "imagem": "assets/fx/areia_mao.png",
+      "larguraQuadro": 100,
+      "alturaQuadro": 144,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:areia_pilar": {
+      "imagem": "assets/fx/areia_pilar.png",
+      "larguraQuadro": 104,
+      "alturaQuadro": 156,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:areia_caixao": {
+      "imagem": "assets/fx/areia_caixao.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 124,
+      "quadros": 8,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:areia_cupula": {
+      "imagem": "assets/fx/areia_cupula.png",
+      "larguraQuadro": 124,
+      "alturaQuadro": 124,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:amaterasu": {
+      "imagem": "assets/fx/amaterasu.png",
+      "larguraQuadro": 64,
+      "alturaQuadro": 80,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:corvos": {
+      "imagem": "assets/fx/corvos.png",
+      "larguraQuadro": 80,
+      "alturaQuadro": 56,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:corvos_explosao": {
+      "imagem": "assets/fx/corvos_explosao.png",
+      "larguraQuadro": 104,
+      "alturaQuadro": 112,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:selo_contencao": {
+      "imagem": "assets/fx/selo_contencao.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 96,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:barreira": {
+      "imagem": "assets/fx/barreira.png",
+      "larguraQuadro": 48,
+      "alturaQuadro": 96,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:areia_chicote": {
+      "imagem": "assets/fx/areia_chicote.png",
+      "larguraQuadro": 128,
+      "alturaQuadro": 44,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:corvo_voo": {
+      "imagem": "assets/fx/corvo_voo.png",
+      "larguraQuadro": 56,
+      "alturaQuadro": 40,
+      "quadros": 6,
+      "fps": 14,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:corvos_redemoinho": {
+      "imagem": "assets/fx/corvos_redemoinho.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 120,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:gelo_chao": {
+      "imagem": "assets/fx/gelo_chao.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 48,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:lanca_gelo": {
+      "imagem": "assets/fx/lanca_gelo.png",
+      "larguraQuadro": 56,
+      "alturaQuadro": 96,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:andorinha_gelo": {
+      "imagem": "assets/fx/andorinha_gelo.png",
+      "larguraQuadro": 40,
+      "alturaQuadro": 24,
+      "quadros": 4,
+      "fps": 14,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:espelho_gelo": {
+      "imagem": "assets/fx/espelho_gelo.png",
+      "larguraQuadro": 64,
+      "alturaQuadro": 104,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:agulha_agua": {
+      "imagem": "assets/fx/agulha_agua.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 96,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:espada_girando": {
+      "imagem": "assets/fx/espada_girando.png",
+      "larguraQuadro": 80,
+      "alturaQuadro": 80,
+      "quadros": 4,
+      "fps": 16,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:daibakufu": {
+      "imagem": "assets/fx/daibakufu.png",
+      "larguraQuadro": 144,
+      "alturaQuadro": 112,
+      "quadros": 6,
+      "fps": 12,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:clone_agua": {
+      "imagem": "assets/fx/clone_agua.png",
+      "larguraQuadro": 64,
+      "alturaQuadro": 104,
+      "quadros": 6,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:prisao_agua": {
+      "imagem": "assets/fx/prisao_agua.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 148,
+      "quadros": 6,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:nevoa": {
+      "imagem": "assets/fx/nevoa.png",
+      "larguraQuadro": 144,
+      "alturaQuadro": 104,
+      "quadros": 6,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:makibishi": {
+      "imagem": "assets/fx/makibishi.png",
+      "larguraQuadro": 288,
+      "alturaQuadro": 69,
+      "quadros": 4,
+      "fps": 8,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:rastro_soco": {
+      "imagem": "assets/fx/rastro_soco.png",
+      "larguraQuadro": 64,
+      "alturaQuadro": 48,
+      "quadros": 4,
+      "fps": 20,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:rastro_chute": {
+      "imagem": "assets/fx/rastro_chute.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 64,
+      "quadros": 4,
+      "fps": 20,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:rastro_giro": {
+      "imagem": "assets/fx/rastro_giro.png",
+      "larguraQuadro": 128,
+      "alturaQuadro": 48,
+      "quadros": 6,
+      "fps": 16,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:rastro_subida": {
+      "imagem": "assets/fx/rastro_subida.png",
+      "larguraQuadro": 56,
+      "alturaQuadro": 96,
+      "quadros": 4,
+      "fps": 20,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:cratera": {
+      "imagem": "assets/fx/cratera.png",
+      "larguraQuadro": 144,
+      "alturaQuadro": 64,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:folhas_konoha": {
+      "imagem": "assets/fx/folhas_konoha.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 64,
+      "quadros": 6,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:onda_som": {
+      "imagem": "assets/fx/onda_som.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 96,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:ar_corrente": {
+      "imagem": "assets/fx/ar_corrente.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 48,
+      "quadros": 4,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:explosao_ar": {
+      "imagem": "assets/fx/explosao_ar.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 96,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:sinos": {
+      "imagem": "assets/fx/sinos.png",
+      "larguraQuadro": 64,
+      "alturaQuadro": 64,
+      "quadros": 6,
+      "fps": 10,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:anel_agulhas": {
+      "imagem": "assets/fx/anel_agulhas.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 48,
+      "quadros": 4,
+      "fps": 10,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:corte_espada_grande": {
+      "imagem": "assets/fx/corte_espada_grande.png",
+      "larguraQuadro": 144,
+      "alturaQuadro": 96,
+      "quadros": 5,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:corvos_shuriken": {
+      "imagem": "assets/fx/corvos_shuriken.png",
+      "larguraQuadro": 48,
+      "alturaQuadro": 48,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:sharingan_giro": {
+      "imagem": "assets/fx/sharingan_giro.png",
+      "larguraQuadro": 128,
+      "alturaQuadro": 64,
+      "quadros": 4,
+      "fps": 10,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:mangekyo_itachi": {
+      "imagem": "assets/fx/mangekyo_itachi.png",
+      "larguraQuadro": 128,
+      "alturaQuadro": 64,
+      "quadros": 4,
+      "fps": 10,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:genjutsu_espiral": {
+      "imagem": "assets/fx/genjutsu_espiral.png",
+      "larguraQuadro": 64,
+      "alturaQuadro": 128,
+      "quadros": 6,
+      "fps": 12,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:amaterasu_queima": {
+      "imagem": "assets/fx/amaterasu_queima.png",
+      "larguraQuadro": 48,
+      "alturaQuadro": 56,
+      "quadros": 4,
+      "fps": 12,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:tsukuyomi_mundo": {
+      "imagem": "assets/fx/tsukuyomi_mundo.png",
+      "larguraQuadro": 640,
+      "alturaQuadro": 360,
+      "quadros": 1,
+      "fps": 1,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:magatama": {
+      "imagem": "assets/fx/magatama.png",
+      "larguraQuadro": 54,
+      "alturaQuadro": 54,
+      "quadros": 6,
+      "fps": 18,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:magatama_impacto": {
+      "imagem": "assets/fx/magatama_impacto.png",
+      "larguraQuadro": 78,
+      "alturaQuadro": 78,
+      "quadros": 6,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:mangekyo_aura": {
+      "imagem": "assets/fx/mangekyo_aura.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 116,
+      "quadros": 6,
+      "fps": 10,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:hosenka_bola": {
+      "imagem": "assets/fx/hosenka_bola.png",
+      "larguraQuadro": 40,
+      "alturaQuadro": 28,
+      "quadros": 4,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:agua_surgir": {
+      "imagem": "assets/fx/agua_surgir.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 100,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:agua_dissolver": {
+      "imagem": "assets/fx/agua_dissolver.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 96,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:veneno": {
+      "imagem": "assets/fx/veneno.png",
+      "larguraQuadro": 36,
+      "alturaQuadro": 80,
+      "quadros": 6,
+      "fps": 10,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:gelo": {
+      "imagem": "assets/fx/gelo.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 44,
+      "quadros": 4,
+      "fps": 6,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:zzz": {
+      "imagem": "assets/fx/zzz.png",
+      "larguraQuadro": 48,
+      "alturaQuadro": 124,
+      "quadros": 6,
+      "fps": 6,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:paralisia": {
+      "imagem": "assets/fx/paralisia.png",
+      "larguraQuadro": 64,
+      "alturaQuadro": 92,
+      "quadros": 4,
+      "fps": 10,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:molhado": {
+      "imagem": "assets/fx/molhado.png",
+      "larguraQuadro": 56,
+      "alturaQuadro": 93,
+      "quadros": 6,
+      "fps": 10,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:distracao": {
+      "imagem": "assets/fx/distracao.png",
+      "larguraQuadro": 36,
+      "alturaQuadro": 118,
+      "quadros": 6,
+      "fps": 8,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:surdez": {
+      "imagem": "assets/fx/surdez.png",
+      "larguraQuadro": 64,
+      "alturaQuadro": 92,
+      "quadros": 4,
+      "fps": 10,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:areia_chicote2": {
+      "imagem": "assets/fx/areia_chicote2.png",
+      "larguraQuadro": 120,
+      "alturaQuadro": 72,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:areia_punho": {
+      "imagem": "assets/fx/areia_punho.png",
+      "larguraQuadro": 128,
+      "alturaQuadro": 52,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:areia_garra": {
+      "imagem": "assets/fx/areia_garra.png",
+      "larguraQuadro": 100,
+      "alturaQuadro": 100,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:areia_estouro": {
+      "imagem": "assets/fx/areia_estouro.png",
+      "larguraQuadro": 128,
+      "alturaQuadro": 76,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:areia_rasteira": {
+      "imagem": "assets/fx/areia_rasteira.png",
+      "larguraQuadro": 136,
+      "alturaQuadro": 52,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:areia_lanca": {
+      "imagem": "assets/fx/areia_lanca.png",
+      "larguraQuadro": 88,
+      "alturaQuadro": 88,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:areia_rajada": {
+      "imagem": "assets/fx/areia_rajada.png",
+      "larguraQuadro": 132,
+      "alturaQuadro": 104,
+      "quadros": 6,
+      "fps": 12,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:areia_funeral": {
+      "imagem": "assets/fx/areia_funeral.png",
+      "larguraQuadro": 132,
+      "alturaQuadro": 150,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:areia_aviso": {
+      "imagem": "assets/fx/areia_aviso.png",
+      "larguraQuadro": 140,
+      "alturaQuadro": 64,
+      "quadros": 4,
+      "fps": 10,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:areia_surfe": {
+      "imagem": "assets/fx/areia_surfe.png",
+      "larguraQuadro": 128,
+      "alturaQuadro": 42,
+      "quadros": 6,
+      "fps": 12,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:areia_redemoinho": {
+      "imagem": "assets/fx/areia_redemoinho.png",
+      "larguraQuadro": 84,
+      "alturaQuadro": 124,
+      "quadros": 6,
+      "fps": 10,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:lee_rastro_soco": {
+      "imagem": "assets/fx/lee_rastro_soco.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 40,
+      "quadros": 6,
+      "fps": 20,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:lee_rastro_chute": {
+      "imagem": "assets/fx/lee_rastro_chute.png",
+      "larguraQuadro": 100,
+      "alturaQuadro": 68,
+      "quadros": 6,
+      "fps": 20,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:lee_rastro_giro": {
+      "imagem": "assets/fx/lee_rastro_giro.png",
+      "larguraQuadro": 132,
+      "alturaQuadro": 52,
+      "quadros": 6,
+      "fps": 16,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:lee_rastro_subida": {
+      "imagem": "assets/fx/lee_rastro_subida.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 116,
+      "quadros": 6,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:lee_folhas_redemoinho": {
+      "imagem": "assets/fx/lee_folhas_redemoinho.png",
+      "larguraQuadro": 100,
+      "alturaQuadro": 116,
+      "quadros": 6,
+      "fps": 14,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:lee_tornado": {
+      "imagem": "assets/fx/lee_tornado.png",
+      "larguraQuadro": 136,
+      "alturaQuadro": 140,
+      "quadros": 8,
+      "fps": 16,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:lee_velocidade": {
+      "imagem": "assets/fx/lee_velocidade.png",
+      "larguraQuadro": 100,
+      "alturaQuadro": 72,
+      "quadros": 4,
+      "fps": 16,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:lee_poeira_carga": {
+      "imagem": "assets/fx/lee_poeira_carga.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 28,
+      "quadros": 4,
+      "fps": 10,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:lee_faixas": {
+      "imagem": "assets/fx/lee_faixas.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 104,
+      "quadros": 6,
+      "fps": 14,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:lee_impacto_chao": {
+      "imagem": "assets/fx/lee_impacto_chao.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 96,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:lee_portoes_ativar": {
+      "imagem": "assets/fx/lee_portoes_ativar.png",
+      "larguraQuadro": 120,
+      "alturaQuadro": 76,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:lee_teleporte_saida": {
+      "imagem": "assets/fx/lee_teleporte_saida.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 48,
+      "quadros": 6,
+      "fps": 18,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:lee_teleporte_chegada": {
+      "imagem": "assets/fx/lee_teleporte_chegada.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 64,
+      "quadros": 6,
+      "fps": 18,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:lee_impacto_p5": {
+      "imagem": "assets/fx/lee_impacto_p5.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 96,
+      "quadros": 6,
+      "fps": 20,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:lee_corte_juventude": {
+      "imagem": "assets/fx/lee_corte_juventude.png",
+      "larguraQuadro": 320,
+      "alturaQuadro": 104,
+      "quadros": 3,
+      "fps": 10,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:zaku_sopro_palma": {
+      "imagem": "assets/fx/zaku_sopro_palma.png",
+      "larguraQuadro": 84,
+      "alturaQuadro": 48,
+      "quadros": 6,
+      "fps": 20,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:zaku_zankuha": {
+      "imagem": "assets/fx/zaku_zankuha.png",
+      "larguraQuadro": 150,
+      "alturaQuadro": 48,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:zaku_zankukyokuha": {
+      "imagem": "assets/fx/zaku_zankukyokuha.png",
+      "larguraQuadro": 124,
+      "alturaQuadro": 96,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:zaku_explosao_chao": {
+      "imagem": "assets/fx/zaku_explosao_chao.png",
+      "larguraQuadro": 242,
+      "alturaQuadro": 58,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:zaku_bala_ar": {
+      "imagem": "assets/fx/zaku_bala_ar.png",
+      "larguraQuadro": 44,
+      "alturaQuadro": 26,
+      "quadros": 4,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:zaku_impacto_ar": {
+      "imagem": "assets/fx/zaku_impacto_ar.png",
+      "larguraQuadro": 64,
+      "alturaQuadro": 56,
+      "quadros": 6,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:zaku_corrente": {
+      "imagem": "assets/fx/zaku_corrente.png",
+      "larguraQuadro": 260,
+      "alturaQuadro": 56,
+      "quadros": 4,
+      "fps": 10,
+      "laco": true,
+      "ancora": "celula"
+    },
+    "fx:zaku_estouro": {
+      "imagem": "assets/fx/zaku_estouro.png",
+      "larguraQuadro": 150,
+      "alturaQuadro": 120,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:zaku_carga_chao": {
+      "imagem": "assets/fx/zaku_carga_chao.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 28,
+      "quadros": 4,
+      "fps": 10,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:dosu_pulso_som": {
+      "imagem": "assets/fx/dosu_pulso_som.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 48,
+      "quadros": 6,
+      "fps": 18,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:dosu_kyomeisen": {
+      "imagem": "assets/fx/dosu_kyomeisen.png",
+      "larguraQuadro": 120,
+      "alturaQuadro": 80,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:dosu_aneis": {
+      "imagem": "assets/fx/dosu_aneis.png",
+      "larguraQuadro": 220,
+      "alturaQuadro": 112,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:dosu_projetil_som": {
+      "imagem": "assets/fx/dosu_projetil_som.png",
+      "larguraQuadro": 40,
+      "alturaQuadro": 40,
+      "quadros": 4,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:dosu_impacto_som": {
+      "imagem": "assets/fx/dosu_impacto_som.png",
+      "larguraQuadro": 60,
+      "alturaQuadro": 56,
+      "quadros": 6,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:dosu_estouro": {
+      "imagem": "assets/fx/dosu_estouro.png",
+      "larguraQuadro": 260,
+      "alturaQuadro": 130,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:dosu_carga_chao": {
+      "imagem": "assets/fx/dosu_carga_chao.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 28,
+      "quadros": 4,
+      "fps": 8,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:dosu_rm_aura": {
+      "imagem": "assets/fx/dosu_rm_aura.png",
+      "larguraQuadro": 108,
+      "alturaQuadro": 144,
+      "quadros": 6,
+      "fps": 12,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:dosu_rm_domo": {
+      "imagem": "assets/fx/dosu_rm_domo.png",
+      "larguraQuadro": 248,
+      "alturaQuadro": 184,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:dosu_rm_canhao": {
+      "imagem": "assets/fx/dosu_rm_canhao.png",
+      "larguraQuadro": 300,
+      "alturaQuadro": 96,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:zaku_pa_corrente": {
+      "imagem": "assets/fx/zaku_pa_corrente.png",
+      "larguraQuadro": 300,
+      "alturaQuadro": 64,
+      "quadros": 4,
+      "fps": 12,
+      "laco": true,
+      "ancora": "celula"
+    },
+    "fx:zaku_pa_aura": {
+      "imagem": "assets/fx/zaku_pa_aura.png",
+      "larguraQuadro": 104,
+      "alturaQuadro": 150,
+      "quadros": 6,
+      "fps": 12,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:zaku_pa_canhao": {
+      "imagem": "assets/fx/zaku_pa_canhao.png",
+      "larguraQuadro": 330,
+      "alturaQuadro": 120,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:predicao_olhos": {
+      "imagem": "assets/fx/predicao_olhos.png",
+      "larguraQuadro": 180,
+      "alturaQuadro": 72,
+      "quadros": 4,
+      "fps": 8,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:predicao_onda": {
+      "imagem": "assets/fx/predicao_onda.png",
+      "larguraQuadro": 144,
+      "alturaQuadro": 144,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:ryuka_sopro": {
+      "imagem": "assets/fx/ryuka_sopro.png",
+      "larguraQuadro": 128,
+      "alturaQuadro": 112,
+      "quadros": 5,
+      "fps": 14,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:kyubi_rugido": {
+      "imagem": "assets/fx/kyubi_rugido.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 144,
+      "quadros": 6,
+      "fps": 12,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:kyubi_explosao_suprema": {
+      "imagem": "assets/fx/kyubi_explosao_suprema.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 200,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:controle_ativa": {
+      "imagem": "assets/fx/controle_ativa.png",
+      "larguraQuadro": 144,
+      "alturaQuadro": 144,
+      "quadros": 6,
+      "fps": 7,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:controle_aura_chao": {
+      "imagem": "assets/fx/controle_aura_chao.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 40,
+      "quadros": 4,
+      "fps": 10,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:gokakyu_supremo": {
+      "imagem": "assets/fx/gokakyu_supremo.png",
+      "larguraQuadro": 200,
+      "alturaQuadro": 176,
+      "quadros": 6,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:gokakyu_supremo_explosao": {
+      "imagem": "assets/fx/gokakyu_supremo_explosao.png",
+      "larguraQuadro": 288,
+      "alturaQuadro": 224,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:makyo_cupula": {
+      "imagem": "assets/fx/makyo_cupula.png",
+      "larguraQuadro": 320,
+      "alturaQuadro": 208,
+      "quadros": 8,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:fuuma_gigante": {
+      "imagem": "assets/fx/fuuma_gigante.png",
+      "larguraQuadro": 176,
+      "alturaQuadro": 176,
+      "quadros": 4,
+      "fps": 16,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:nevoa_densa": {
+      "imagem": "assets/fx/nevoa_densa.png",
+      "larguraQuadro": 640,
+      "alturaQuadro": 88,
+      "quadros": 4,
+      "fps": 4,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:senbon_cravadas": {
+      "imagem": "assets/fx/senbon_cravadas.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 48,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:corte_assassino": {
+      "imagem": "assets/fx/corte_assassino.png",
+      "larguraQuadro": 384,
+      "alturaQuadro": 264,
+      "quadros": 8,
+      "fps": 16,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:makyo_laco": {
+      "imagem": "assets/fx/makyo_laco.png",
+      "larguraQuadro": 320,
+      "alturaQuadro": 208,
+      "quadros": 4,
+      "fps": 6,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:corte_cruzado_fuuma": {
+      "imagem": "assets/fx/corte_cruzado_fuuma.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 192,
+      "quadros": 8,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:impacto_gelo": {
+      "imagem": "assets/fx/impacto_gelo.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 96,
+      "quadros": 6,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:makyo_quebra": {
+      "imagem": "assets/fx/makyo_quebra.png",
+      "larguraQuadro": 446,
+      "alturaQuadro": 270,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:fuuma_rastro": {
+      "imagem": "assets/fx/fuuma_rastro.png",
+      "larguraQuadro": 240,
+      "alturaQuadro": 56,
+      "quadros": 4,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:sensatsu": {
+      "imagem": "assets/fx/sensatsu.png",
+      "larguraQuadro": 176,
+      "alturaQuadro": 150,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:chao_congelado": {
+      "imagem": "assets/fx/chao_congelado.png",
+      "larguraQuadro": 416,
+      "alturaQuadro": 31,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:poca": {
+      "imagem": "assets/fx/poca.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 24,
+      "quadros": 4,
+      "fps": 8,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:poca_surgir": {
+      "imagem": "assets/fx/poca_surgir.png",
+      "larguraQuadro": 88,
+      "alturaQuadro": 104,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:garra_veneno": {
+      "imagem": "assets/fx/garra_veneno.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 72,
+      "quadros": 5,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:corrente_lascas": {
+      "imagem": "assets/fx/corrente_lascas.png",
+      "larguraQuadro": 64,
+      "alturaQuadro": 64,
+      "quadros": 5,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:corrente_redemoinho": {
+      "imagem": "assets/fx/corrente_redemoinho.png",
+      "larguraQuadro": 132,
+      "alturaQuadro": 44,
+      "quadros": 6,
+      "fps": 14,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:garra_cruzada": {
+      "imagem": "assets/fx/garra_cruzada.png",
+      "larguraQuadro": 140,
+      "alturaQuadro": 140,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:corrente_tornado": {
+      "imagem": "assets/fx/corrente_tornado.png",
+      "larguraQuadro": 240,
+      "alturaQuadro": 104,
+      "quadros": 6,
+      "fps": 14,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:retalho_demonio": {
+      "imagem": "assets/fx/retalho_demonio.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 224,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:bala_agua": {
+      "imagem": "assets/fx/bala_agua.png",
+      "larguraQuadro": 40,
+      "alturaQuadro": 28,
+      "quadros": 4,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:lancas_terra": {
+      "imagem": "assets/fx/lancas_terra.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 72,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:chuva_senbon": {
+      "imagem": "assets/fx/chuva_senbon.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 80,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:etiqueta_explosiva": {
+      "imagem": "assets/fx/etiqueta_explosiva.png",
+      "larguraQuadro": 40,
+      "alturaQuadro": 30,
+      "quadros": 4,
+      "fps": 8,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:guarda_chuva_giro": {
+      "imagem": "assets/fx/guarda_chuva_giro.png",
+      "larguraQuadro": 56,
+      "alturaQuadro": 40,
+      "quadros": 4,
+      "fps": 16,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:jato_agua": {
+      "imagem": "assets/fx/jato_agua.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 72,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:nevoa_sumir": {
+      "imagem": "assets/fx/nevoa_sumir.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 96,
+      "quadros": 6,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:chicote_agua": {
+      "imagem": "assets/fx/chicote_agua.png",
+      "larguraQuadro": 180,
+      "alturaQuadro": 88,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:senbon_voo": {
+      "imagem": "assets/fx/senbon_voo.png",
+      "larguraQuadro": 40,
+      "alturaQuadro": 10,
+      "quadros": 4,
+      "fps": 16,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:bolha_agua_grande": {
+      "imagem": "assets/fx/bolha_agua_grande.png",
+      "larguraQuadro": 44,
+      "alturaQuadro": 32,
+      "quadros": 4,
+      "fps": 10,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:bolha_estouro": {
+      "imagem": "assets/fx/bolha_estouro.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 56,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:parede_agua": {
+      "imagem": "assets/fx/parede_agua.png",
+      "larguraQuadro": 64,
+      "alturaQuadro": 112,
+      "quadros": 6,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:arpao": {
+      "imagem": "assets/fx/arpao.png",
+      "larguraQuadro": 48,
+      "alturaQuadro": 18,
+      "quadros": 4,
+      "fps": 14,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:geiser_agua": {
+      "imagem": "assets/fx/geiser_agua.png",
+      "larguraQuadro": 48,
+      "alturaQuadro": 120,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:kamui_portal": {
+      "imagem": "assets/fx/kamui_portal.png",
+      "larguraQuadro": 76,
+      "alturaQuadro": 76,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:raikiri_lamina": {
+      "imagem": "assets/fx/raikiri_lamina.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 56,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:daibakufu_subida": {
+      "imagem": "assets/fx/daibakufu_subida.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 200,
+      "quadros": 6,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:daibakufu_onda": {
+      "imagem": "assets/fx/daibakufu_onda.png",
+      "larguraQuadro": 240,
+      "alturaQuadro": 180,
+      "quadros": 4,
+      "fps": 10,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:areia_mar": {
+      "imagem": "assets/fx/areia_mar.png",
+      "larguraQuadro": 320,
+      "alturaQuadro": 64,
+      "quadros": 4,
+      "fps": 8,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:areia_tsunami": {
+      "imagem": "assets/fx/areia_tsunami.png",
+      "larguraQuadro": 200,
+      "alturaQuadro": 200,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:shukaku_areia": {
+      "imagem": "assets/fx/shukaku_areia.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 200,
+      "quadros": 8,
+      "fps": 8,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:areia_bala_vento": {
+      "imagem": "assets/fx/areia_bala_vento.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 96,
+      "quadros": 4,
+      "fps": 14,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:shukaku_surgir": {
+      "imagem": "assets/fx/shukaku_surgir.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 200,
+      "quadros": 6,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:shukaku_sopro": {
+      "imagem": "assets/fx/shukaku_sopro.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 200,
+      "quadros": 2,
+      "fps": 8,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:edo_caixao": {
+      "imagem": "assets/fx/edo_caixao.png",
+      "larguraQuadro": 128,
+      "alturaQuadro": 117,
+      "quadros": 6,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:mokuton_raizes": {
+      "imagem": "assets/fx/mokuton_raizes.png",
+      "larguraQuadro": 144,
+      "alturaQuadro": 92,
+      "quadros": 6,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:tobirama_onda": {
+      "imagem": "assets/fx/tobirama_onda.png",
+      "larguraQuadro": 144,
+      "alturaQuadro": 96,
+      "quadros": 6,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:edo_desfazer": {
+      "imagem": "assets/fx/edo_desfazer.png",
+      "larguraQuadro": 100,
+      "alturaQuadro": 124,
+      "quadros": 6,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:kakashi_rastro_soco": {
+      "imagem": "assets/fx/kakashi_rastro_soco.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 40,
+      "quadros": 6,
+      "fps": 20,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:kakashi_rastro_chute": {
+      "imagem": "assets/fx/kakashi_rastro_chute.png",
+      "larguraQuadro": 100,
+      "alturaQuadro": 68,
+      "quadros": 6,
+      "fps": 20,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:kakashi_clone_raio": {
+      "imagem": "assets/fx/kakashi_clone_raio.png",
+      "larguraQuadro": 84,
+      "alturaQuadro": 116,
+      "quadros": 6,
+      "fps": 14,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:kakashi_rastro_giro": {
+      "imagem": "assets/fx/kakashi_rastro_giro.png",
+      "larguraQuadro": 132,
+      "alturaQuadro": 52,
+      "quadros": 6,
+      "fps": 16,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:kakashi_raio_explosao": {
+      "imagem": "assets/fx/kakashi_raio_explosao.png",
+      "larguraQuadro": 136,
+      "alturaQuadro": 136,
+      "quadros": 8,
+      "fps": 16,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:kakashi_sharingan_olhos": {
+      "imagem": "assets/fx/kakashi_sharingan_olhos.png",
+      "larguraQuadro": 180,
+      "alturaQuadro": 72,
+      "quadros": 4,
+      "fps": 8,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:kakashi_carga": {
+      "imagem": "assets/fx/kakashi_carga.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 28,
+      "quadros": 4,
+      "fps": 10,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:kakashi_mangekyo_olhos": {
+      "imagem": "assets/fx/kakashi_mangekyo_olhos.png",
+      "larguraQuadro": 180,
+      "alturaQuadro": 72,
+      "quadros": 4,
+      "fps": 8,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:kaiten": {
+      "imagem": "assets/fx/kaiten.png",
+      "larguraQuadro": 188,
+      "alturaQuadro": 142,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:kusho": {
+      "imagem": "assets/fx/kusho.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 80,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:campo_trigramas": {
+      "imagem": "assets/fx/campo_trigramas.png",
+      "larguraQuadro": 176,
+      "alturaQuadro": 48,
+      "quadros": 6,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:palma_ascendente": {
+      "imagem": "assets/fx/palma_ascendente.png",
+      "larguraQuadro": 56,
+      "alturaQuadro": 150,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:ruptura": {
+      "imagem": "assets/fx/ruptura.png",
+      "larguraQuadro": 128,
+      "alturaQuadro": 64,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:investida_trigramas": {
+      "imagem": "assets/fx/investida_trigramas.png",
+      "larguraQuadro": 120,
+      "alturaQuadro": 88,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:palma_impacto": {
+      "imagem": "assets/fx/palma_impacto.png",
+      "larguraQuadro": 56,
+      "alturaQuadro": 56,
+      "quadros": 5,
+      "fps": 20,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:palmas_final": {
+      "imagem": "assets/fx/palmas_final.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 150,
+      "quadros": 8,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:campo_trigramas_grande": {
+      "imagem": "assets/fx/campo_trigramas_grande.png",
+      "larguraQuadro": 360,
+      "alturaQuadro": 100,
+      "quadros": 6,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:kaiten_gigante": {
+      "imagem": "assets/fx/kaiten_gigante.png",
+      "larguraQuadro": 330,
+      "alturaQuadro": 176,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:byakugan_corte": {
+      "imagem": "assets/fx/byakugan_corte.png",
+      "larguraQuadro": 640,
+      "alturaQuadro": 106,
+      "quadros": 1,
+      "fps": 1,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:enxame": {
+      "imagem": "assets/fx/enxame.png",
+      "larguraQuadro": 104,
+      "alturaQuadro": 40,
+      "quadros": 6,
+      "fps": 14,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:explosao_insetos": {
+      "imagem": "assets/fx/explosao_insetos.png",
+      "larguraQuadro": 156,
+      "alturaQuadro": 144,
+      "quadros": 8,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:coluna_insetos": {
+      "imagem": "assets/fx/coluna_insetos.png",
+      "larguraQuadro": 100,
+      "alturaQuadro": 150,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:armadilha_insetos": {
+      "imagem": "assets/fx/armadilha_insetos.png",
+      "larguraQuadro": 120,
+      "alturaQuadro": 30,
+      "quadros": 4,
+      "fps": 10,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:nuvem_insetos": {
+      "imagem": "assets/fx/nuvem_insetos.png",
+      "larguraQuadro": 128,
+      "alturaQuadro": 88,
+      "quadros": 6,
+      "fps": 10,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:mushi_dama": {
+      "imagem": "assets/fx/mushi_dama.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 72,
+      "quadros": 6,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:bunshin_insetos": {
+      "imagem": "assets/fx/bunshin_insetos.png",
+      "larguraQuadro": 80,
+      "alturaQuadro": 100,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:infestacao": {
+      "imagem": "assets/fx/infestacao.png",
+      "larguraQuadro": 176,
+      "alturaQuadro": 216,
+      "quadros": 8,
+      "fps": 14,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:drena_chakra": {
+      "imagem": "assets/fx/drena_chakra.png",
+      "larguraQuadro": 52,
+      "alturaQuadro": 44,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:agulha_veneno": {
+      "imagem": "assets/fx/agulha_veneno.png",
+      "larguraQuadro": 56,
+      "alturaQuadro": 32,
+      "quadros": 4,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:nuvem_veneno": {
+      "imagem": "assets/fx/nuvem_veneno.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 80,
+      "quadros": 6,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:kiki_ippatsu": {
+      "imagem": "assets/fx/kiki_ippatsu.png",
+      "larguraQuadro": 200,
+      "alturaQuadro": 200,
+      "quadros": 6,
+      "fps": 12,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:hinata_rokujuyon": {
+      "imagem": "assets/fx/hinata_rokujuyon.png",
+      "larguraQuadro": 136,
+      "alturaQuadro": 112,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:hinata_palma_impacto": {
+      "imagem": "assets/fx/hinata_palma_impacto.png",
+      "larguraQuadro": 56,
+      "alturaQuadro": 56,
+      "quadros": 5,
+      "fps": 20,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:hinata_onda_palmas": {
+      "imagem": "assets/fx/hinata_onda_palmas.png",
+      "larguraQuadro": 128,
+      "alturaQuadro": 56,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:hinata_palma_ascendente": {
+      "imagem": "assets/fx/hinata_palma_ascendente.png",
+      "larguraQuadro": 56,
+      "alturaQuadro": 112,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:hinata_tenketsu": {
+      "imagem": "assets/fx/hinata_tenketsu.png",
+      "larguraQuadro": 52,
+      "alturaQuadro": 72,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:hinata_investida": {
+      "imagem": "assets/fx/hinata_investida.png",
+      "larguraQuadro": 104,
+      "alturaQuadro": 40,
+      "quadros": 6,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:hinata_defesa_circular": {
+      "imagem": "assets/fx/hinata_defesa_circular.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 64,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:hinata_byakugan": {
+      "imagem": "assets/fx/hinata_byakugan.png",
+      "larguraQuadro": 64,
+      "alturaQuadro": 44,
+      "quadros": 5,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:hinata_leao": {
+      "imagem": "assets/fx/hinata_leao.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 48,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:hinata_leoes_forma": {
+      "imagem": "assets/fx/hinata_leoes_forma.png",
+      "larguraQuadro": 64,
+      "alturaQuadro": 48,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:hinata_leoes_impacto": {
+      "imagem": "assets/fx/hinata_leoes_impacto.png",
+      "larguraQuadro": 152,
+      "alturaQuadro": 112,
+      "quadros": 8,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:kiba_tsuga": {
+      "imagem": "assets/fx/kiba_tsuga.png",
+      "larguraQuadro": 76,
+      "alturaQuadro": 104,
+      "quadros": 6,
+      "fps": 16,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:kiba_garra": {
+      "imagem": "assets/fx/kiba_garra.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 72,
+      "quadros": 5,
+      "fps": 18,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:kiba_marca": {
+      "imagem": "assets/fx/kiba_marca.png",
+      "larguraQuadro": 30,
+      "alturaQuadro": 30,
+      "quadros": 6,
+      "fps": 8,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:kiba_broca": {
+      "imagem": "assets/fx/kiba_broca.png",
+      "larguraQuadro": 128,
+      "alturaQuadro": 60,
+      "quadros": 6,
+      "fps": 18,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:kiba_garoga": {
+      "imagem": "assets/fx/kiba_garoga.png",
+      "larguraQuadro": 240,
+      "alturaQuadro": 136,
+      "quadros": 6,
+      "fps": 16,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:shikamaru_sombra_linha": {
+      "imagem": "assets/fx/shikamaru_sombra_linha.png",
+      "larguraQuadro": 192,
+      "alturaQuadro": 16,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base",
+      "_nota": "Frente 1: desenho encostado à esquerda e embaixo em cada quadro: use origem (0, 1) no pé do Shikamaru; a ponta cresce para a frente (quadro 6 = 190 px). Para alcançar mais longe, estique em X o último quadro."
+    },
+    "fx:shikamaru_kubi_shibari": {
+      "imagem": "assets/fx/shikamaru_kubi_shibari.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 84,
+      "quadros": 6,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:shikamaru_sombra_ramos": {
+      "imagem": "assets/fx/shikamaru_sombra_ramos.png",
+      "larguraQuadro": 200,
+      "alturaQuadro": 64,
+      "quadros": 6,
+      "fps": 12,
+      "laco": false,
+      "ancora": "centro",
+      "_nota": "Frente 1: o tronco da sombra está encostado à esquerda, na meia altura do quadro: use origem (0, 0.5) no pé do Shikamaru; os 5 ramos se abrem para a frente em profundidades diferentes (até ~±30 px em y)."
+    },
+    "fx:shikamaru_sombra_poca": {
+      "imagem": "assets/fx/shikamaru_sombra_poca.png",
+      "larguraQuadro": 74,
+      "alturaQuadro": 11,
+      "quadros": 4,
+      "fps": 4,
+      "laco": true,
+      "ancora": "base",
+      "_nota": "Frente 1: poça de sombra da armadilha (BJ) e marca de alvo preso pelo Kagemane; feita da poça do Kubi Shibari."
+    },
+    "fx:shikamaru_xeque_mate": {
+      "imagem": "assets/fx/shikamaru_xeque_mate.png",
+      "larguraQuadro": 320,
+      "alturaQuadro": 170,
+      "quadros": 12,
+      "fps": 8,
+      "laco": false,
+      "ancora": "base",
+      "_nota": "Frente 1 (v2, 2026-12-13): 12 quadros 320×170, âncora base no centro da área. q0 poça, q1 estrela, q2 teia, q3 teia cheia, q4 brotos, q5 mãos sobem, q6/q7 laço: 8 mãos de sombra SEGURANDO papéis-bomba (balançam), q8 se curvam para o centro, q9 enfiam os papéis no centro (brilho laranja), q10 voltam para a teia com rachaduras azuis e faíscas, q11 fragmentos. A v1 está em assets/fx/_antigo/."
+    },
+    "fx:kunai_explosiva_voo": {
+      "imagem": "assets/fx/kunai_explosiva_voo.png",
+      "larguraQuadro": 49,
+      "alturaQuadro": 16,
+      "quadros": 4,
+      "fps": 14,
+      "laco": true,
+      "ancora": "centro",
+      "_nota": "Frente 1: kunai com etiqueta explosiva VOANDO reta (ponta para a direita, espelhar com quem olha); só a etiqueta balança; sem giro. Para projéteis (Kunais Explosivas do Shikamaru). A explosão continua em fx:explosao."
+    },
+    "fx:shikamaru_paraquedas": {
+      "imagem": "assets/fx/shikamaru_paraquedas.png",
+      "larguraQuadro": 56,
+      "alturaQuadro": 56,
+      "quadros": 8,
+      "fps": 8,
+      "laco": false,
+      "ancora": "centro",
+      "_nota": "Frente 1: Armadilha de Sombra como no anime (final do Exame Chūnin): a blusa do Shikamaru amarrada numa kunai, flutuando como paraquedas. q0 sobe dobrada, q1 abre, q2 aberta; q3–q7 laço flutuando (tocar 0–2 uma vez e repetir 3–7). Pendurar ~60 px acima da poça fx:shikamaru_sombra_poca (a sombra dela no chão é a armadilha)."
+    },
+    "fx:choji_asas_borboleta": {
+      "imagem": "assets/fx/choji_asas_borboleta.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 104,
+      "quadros": 6,
+      "fps": 8,
+      "laco": true,
+      "ancora": "centro",
+      "_nota": "Frente 1: asas de chakra da forma Borboleta do Chōji, já viradas para trás (o jogo espelha com flipX junto do lutador). A raiz das asas fica parada em (66, 66) do quadro: use origem (0.917, 0.635) e prenda em x = lutador − 4, 56 px acima dos pés; profundidade ATRÁS do corpo; laço de batida lenta durante toda a forma."
+    },
+    "fx:choji_punho_gigante": {
+      "imagem": "assets/fx/choji_punho_gigante.png",
+      "larguraQuadro": 124,
+      "alturaQuadro": 102,
+      "quadros": 5,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro",
+      "_nota": "Frente 1: Bubun Baika (expansão parcial) do Chōji: punho e antebraço enfaixado crescendo para a frente. O corte do antebraço fica na borda esquerda, em y = 58 do quadro: use origem (0, 0.57) presa na mão estendida do quadro de golpe (choji:punho_estendido); q0 normal, q1 3×, q2–q3 gigante (golpe ativo), q4 voltando. Na frente do corpo; flipX com o lutador."
+    },
+    "fx:choji_pilula_verde": {
+      "imagem": "assets/fx/choji_pilula_verde.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 40,
+      "quadros": 4,
+      "fps": 10,
+      "laco": true,
+      "ancora": "base",
+      "_nota": "Frente 1: aura de chão da pílula verde do Chōji (Akimichi), só nos pés (regra da carga simples). Feita da fx:controle_aura_chao sem as pétalas, recolorida. Base nos pés, atrás do corpo, enquanto o efeito da pílula durar."
+    },
+    "fx:choji_pilula_amarela": {
+      "imagem": "assets/fx/choji_pilula_amarela.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 40,
+      "quadros": 4,
+      "fps": 10,
+      "laco": true,
+      "ancora": "base",
+      "_nota": "Frente 1: aura de chão da pílula amarela do Chōji (Akimichi), só nos pés (regra da carga simples). Feita da fx:controle_aura_chao sem as pétalas, recolorida. Base nos pés, atrás do corpo, enquanto o efeito da pílula durar."
+    },
+    "fx:choji_pilula_vermelha": {
+      "imagem": "assets/fx/choji_pilula_vermelha.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 40,
+      "quadros": 4,
+      "fps": 10,
+      "laco": true,
+      "ancora": "base",
+      "_nota": "Frente 1: aura de chão da pílula vermelha do Chōji (Akimichi), só nos pés (regra da carga simples). Feita da fx:controle_aura_chao sem as pétalas, recolorida. Base nos pés, atrás do corpo, enquanto o efeito da pílula durar."
+    },
+    "fx:choji_braco_varre": {
+      "imagem": "assets/fx/choji_braco_varre.png",
+      "larguraQuadro": 101,
+      "alturaQuadro": 135,
+      "quadros": 5,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro",
+      "_nota": "Frente 1: braço gigante do Chōji varrendo (CK, expansão parcial): mão aberta enorme girando como ponteiro de relógio. O ombro (corte do antebraço) fica na borda esquerda, em y = 77 do quadro: origem (0, 0.57) presa no ombro/mão do quadro choji:combo_akimichi ou jutsu; q0 alto, q1 reto, q2 baixo (ativo), q3 segura, q4 encolhe. Na frente do corpo; flipX com o lutador."
+    },
+    "fx:choji_borboleta_braco_chakra": {
+      "imagem": "assets/fx/choji_borboleta_braco_chakra.png",
+      "larguraQuadro": 101,
+      "alturaQuadro": 135,
+      "quadros": 5,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro",
+      "_nota": "Frente 1: CK da forma Borboleta, braços de chakra expandidos: a mesma varredura da fx:choji_braco_varre pintada de chakra azul como no anime (mesmo quadro, origem e pivô); a laranja ficou em assets/fx/_antigo."
+    },
+    "fx:choji_borboleta_punho_chakra": {
+      "imagem": "assets/fx/choji_borboleta_punho_chakra.png",
+      "larguraQuadro": 124,
+      "alturaQuadro": 102,
+      "quadros": 5,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro",
+      "_nota": "Frente 1: L da forma Borboleta, Punho da Borboleta: o punho gigante da fx:choji_punho_gigante pintado de chakra azul como no anime (mesmo quadro e origem); prender na mão do quadro choji:borboleta_punho."
+    },
+    "fx:choji_chodan_impacto": {
+      "imagem": "assets/fx/choji_chodan_impacto.png",
+      "larguraQuadro": 176,
+      "alturaQuadro": 150,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base",
+      "_nota": "Frente 1: BK da forma Borboleta (Chōdan Bakugeki): explosão em asas de chama de chakra no ponto do soco no chão, com anel de choque e cratera; base no chão (ponto de impacto embaixo, no centro). q2 é o pico. Também serve, menor (escala ~0.6), para o U Explosão de Chakra."
+    },
+    "fx:choji_borboleta_explosao_chao": {
+      "imagem": "assets/fx/choji_borboleta_explosao_chao.png",
+      "larguraQuadro": 120,
+      "alturaQuadro": 64,
+      "quadros": 6,
+      "fps": 18,
+      "laco": false,
+      "ancora": "base",
+      "_nota": "Frente 1: explosão de chakra AZUL no chão para a entrada da Borboleta do Chōji (o chakra da transformação é azul no anime). Tocar nos pés no quadro em que ele arqueia o corpo (borboleta_transformar q5) e de novo no q11 (braços abertos); não fica em laço: depois da entrada não há mais fogo/aura embaixo dele."
+    },
+    "fx:kabuto_bisturi": {
+      "imagem": "assets/fx/kabuto_bisturi.png",
+      "larguraQuadro": 30,
+      "alturaQuadro": 22,
+      "quadros": 4,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro",
+      "_nota": "Frente 1 (v2, 2026-12-14, pedido do usuário: \"bisturi todo bugado\"): Bisturi de Chakra = brilho azul que ENVOLVE a mão da frente, com gume curto além dos dedos (não é mais a chama comprida). Centro da mão no px (11, 11) do quadro: origem (0.37, 0.5), espelhada com o lutador; preso em maos.<anim>; na frente do corpo. Versão antiga em assets/fx/_antigo/."
+    },
+    "fx:kabuto_corte": {
+      "imagem": "assets/fx/kabuto_corte.png",
+      "larguraQuadro": 60,
+      "alturaQuadro": 60,
+      "quadros": 5,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro",
+      "_nota": "Frente 1: corte de bisturi (L, ataques básicos com bisturi ativo): arco ciano de cima-esquerda para baixo-direita; nasce→pico(q1)→some; centro no ponto do contato. Folha GPT 392."
+    },
+    "fx:kabuto_corte_x": {
+      "imagem": "assets/fx/kabuto_corte_x.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 72,
+      "quadros": 6,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro",
+      "_nota": "Frente 1: U Corte Cirúrgico cruzado: X de dois cortes com clarão no cruzamento (pico q1); centro no alvo. Folha GPT 393."
+    },
+    "fx:kabuto_corte_subida_mao": {
+      "imagem": "assets/fx/kabuto_corte_subida_mao.png",
+      "larguraQuadro": 44,
+      "alturaQuadro": 100,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "base",
+      "_nota": "Frente 1 (2026-12-14, 2a rodada): rastro fino do Corte Ascendente que segue a mão: âncora base: o pé do desenho encosta no chão (a folha antiga usava célula = centro no chão, por isso afundava); o pé do arco fica a +9 px e o topo a -9 px do centro, igual ao caminho da mão (x 28 no chão -> x 10 a 95 px de altura). Use x 19, chao true."
+    },
+    "fx:kabuto_corte_subida": {
+      "imagem": "assets/fx/kabuto_corte_subida.png",
+      "larguraQuadro": 56,
+      "alturaQuadro": 100,
+      "quadros": 5,
+      "fps": 16,
+      "laco": false,
+      "ancora": "celula",
+      "_nota": "Frente 1: CJ Corte Ascendente: arco vertical que sobe do chão; âncora célula com a base no chão (origem 0.5, 1) à frente do Kabuto. Folha GPT 394."
+    },
+    "fx:kabuto_shosen": {
+      "imagem": "assets/fx/kabuto_shosen.png",
+      "larguraQuadro": 40,
+      "alturaQuadro": 40,
+      "quadros": 6,
+      "fps": 10,
+      "laco": true,
+      "ancora": "centro",
+      "_nota": "Frente 1: CK Shōsen: bola verde de cura em laço nas mãos (kabuto:shosen, segura q5); na frente do corpo. Folha GPT 395."
+    },
+    "fx:kabuto_cura_chao": {
+      "imagem": "assets/fx/kabuto_cura_chao.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 44,
+      "quadros": 6,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base",
+      "_nota": "Frente 1: CK Shōsen, círculo de cura no chão sob o Kabuto e sob cada aliado curado; base nos pés (origem 0.5, 1); atrás do corpo. Folha GPT 396."
+    },
+    "fx:kabuto_penas": {
+      "imagem": "assets/fx/kabuto_penas.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 110,
+      "quadros": 6,
+      "fps": 8,
+      "laco": true,
+      "ancora": "celula",
+      "_nota": "Frente 1: BK Nehan Shōja: penas caindo em laço sobre a área do sono (1–2 cópias lado a lado cobrem a tela); na frente; usar com fx:zzz sobre quem dormir. Folha GPT 397."
+    },
+    "fx:kabuto_ruptura": {
+      "imagem": "assets/fx/kabuto_ruptura.png",
+      "larguraQuadro": 56,
+      "alturaQuadro": 56,
+      "quadros": 5,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro",
+      "_nota": "Frente 1: BJ Ruptura Muscular: estalo de rachaduras de chakra no ponto do golpe (pico q1); centro no alvo. Folha GPT 398."
+    },
+    "fx:kabuto_ranshinsho_choque": {
+      "imagem": "assets/fx/kabuto_ranshinsho_choque.png",
+      "larguraQuadro": 144,
+      "alturaQuadro": 144,
+      "quadros": 8,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro",
+      "_nota": "Frente 1 (2026-12-14): SECRETO Ranshinshō (Kabuto): choque nos nervos do alvo, raios azul-violeta ramificados que estouram do ponto da palmada (nasce q0, pico q1-q2, anel q2-q4, some q5-q7). Centro no peito do alvo no quadro da palmada (ranshinsho q11); na frente do alvo. Desenhado por código (tools: scratchpad ranshinsho_fx.py)."
+    },
+    "fx:kabuto_ranshinsho_nervos": {
+      "imagem": "assets/fx/kabuto_ranshinsho_nervos.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 104,
+      "quadros": 4,
+      "fps": 10,
+      "laco": true,
+      "ancora": "base",
+      "_nota": "Frente 1 (2026-12-14): SECRETO Ranshinshō: nervos do alvo faiscando em laço enquanto ele fica atordoado/confuso depois do choque; base nos pés do alvo (origem 0.5, 1); na frente do alvo."
+    },
+    "fx:kabuto_ranshinsho_mao": {
+      "imagem": "assets/fx/kabuto_ranshinsho_mao.png",
+      "larguraQuadro": 40,
+      "alturaQuadro": 40,
+      "quadros": 4,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro",
+      "_nota": "Frente 1 (2026-12-14): SECRETO Ranshinshō: palma do Kabuto carregada de chakra elétrico, em laço presa a maos.ranshinsho do selo (q3) até a palmada (q12); na frente do corpo."
+    },
+    "fx:jiraiya_endan": {
+      "imagem": "assets/fx/jiraiya_endan.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 40,
+      "quadros": 4,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro",
+      "_nota": "Frente 1 (2026-12-14), folha do ChatGPT (399, importada com tools/fx/importar_efeito.py; a versão em código ficou em assets/fx/_antigo/jiraiya_endan_codigo.png): Katon Endan: bala de fogo com cauda, cabeça à direita; nasce na boca (quadro 5 da tira katon) e voa reto; na frente. Também serve ao Senpō Endan do Sábio (escala 1.4)."
+    },
+    "fx:jiraiya_oleo": {
+      "imagem": "assets/fx/jiraiya_oleo.png",
+      "larguraQuadro": 44,
+      "alturaQuadro": 26,
+      "quadros": 4,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro",
+      "_nota": "Frente 1 (2026-12-14), folha do ChatGPT (403, linha de cima, importada com tools/fx/importar_efeito.py; a versão em código ficou em assets/fx/_antigo/jiraiya_oleo_codigo.png): Teppōdama de óleo de sapo: bala de óleo dourado com cauda pingando, cabeça à direita; nasce na boca e voa reto."
+    },
+    "fx:jiraiya_oleo_poca": {
+      "imagem": "assets/fx/jiraiya_oleo_poca.png",
+      "larguraQuadro": 84,
+      "alturaQuadro": 20,
+      "quadros": 5,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base",
+      "_nota": "Frente 1 (2026-12-14), folha do ChatGPT (403, linha de baixo, importada com tools/fx/importar_efeito.py; a versão em código ficou em assets/fx/_antigo/jiraiya_oleo_poca_codigo.png): poça de óleo que se espalha no chão onde a bala cai; abaixo dos pés."
+    },
+    "fx:jiraiya_pantano": {
+      "imagem": "assets/fx/jiraiya_pantano.png",
+      "larguraQuadro": 140,
+      "alturaQuadro": 30,
+      "quadros": 6,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base",
+      "_nota": "Frente 1 (2026-12-14), folha do ChatGPT (406, importada com tools/fx/importar_efeito.py; a versão em código ficou em assets/fx/_antigo/jiraiya_pantano_codigo.png): Yomi Numa: pântano de lama que se abre no chão; quadros 3-5 borbulham (segura [3,5]); abaixo dos pés."
+    },
+    "fx:jiraiya_rasengan": {
+      "imagem": "assets/fx/jiraiya_rasengan.png",
+      "larguraQuadro": 32,
+      "alturaQuadro": 32,
+      "quadros": 6,
+      "fps": 18,
+      "laco": true,
+      "ancora": "centro",
+      "_nota": "Frente 1 (2026-12-14), folha do ChatGPT (404 reduzida, importada com tools/fx/importar_efeito.py; a versão em código ficou em assets/fx/_antigo/jiraiya_rasengan_codigo.png): Rasengan na palma (mesma arte do Ōdama, pequena); laço; na frente da mão."
+    },
+    "fx:jiraiya_odama": {
+      "imagem": "assets/fx/jiraiya_odama.png",
+      "larguraQuadro": 84,
+      "alturaQuadro": 84,
+      "quadros": 6,
+      "fps": 16,
+      "laco": true,
+      "ancora": "centro",
+      "_nota": "Frente 1 (2026-12-14), folha do ChatGPT (404, importada com tools/fx/importar_efeito.py; a versão em código ficou em assets/fx/_antigo/jiraiya_odama_codigo.png): Ōdama Rasengan do Sábio: esfera gigante de chakra em laço, o centro não anda; na mão erguida."
+    },
+    "fx:jiraiya_odama_impacto": {
+      "imagem": "assets/fx/jiraiya_odama_impacto.png",
+      "larguraQuadro": 136,
+      "alturaQuadro": 72,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base",
+      "_nota": "Frente 1 (2026-12-14), folha do ChatGPT (401, importada com tools/fx/importar_efeito.py; a versão em código ficou em assets/fx/_antigo/jiraiya_odama_impacto_codigo.png): impacto do Ōdama no chão: domo azul com terra e pedras; nasce→pico no 3º quadro→some."
+    },
+    "fx:jiraiya_agulha": {
+      "imagem": "assets/fx/jiraiya_agulha.png",
+      "larguraQuadro": 24,
+      "alturaQuadro": 7,
+      "quadros": 2,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro",
+      "_nota": "Frente 1 (2026-12-14), desenhado por código (tools/personagens/fx_jiraiya.py): U Hari Jizō (agulhas que saem da bola de cabelo, várias em leque) e Sábio CJ Kebari Senbon (rajada de agulhas para a frente); ponta à direita."
+    },
+    "fx:jiraiya_gamaken": {
+      "imagem": "assets/fx/jiraiya_gamaken.png",
+      "larguraQuadro": 132,
+      "alturaQuadro": 100,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "base",
+      "_nota": "Frente 1 (2026-12-14), folha do ChatGPT (407, importada com tools/fx/importar_efeito.py; a versão em código ficou em assets/fx/_antigo/jiraiya_gamaken_codigo.png): corte da espada do Gamaken: arco grande do alto à esquerda até o chão à direita; pico no 3º quadro. Tira descida 7 px para o pé do arco tocar a base."
+    },
+    "fx:jiraiya_gamayu_endan": {
+      "imagem": "assets/fx/jiraiya_gamayu_endan.png",
+      "larguraQuadro": 232,
+      "alturaQuadro": 112,
+      "quadros": 8,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base",
+      "_nota": "Frente 1 (2026-12-14), folha do ChatGPT (405, esticada 2× na vertical antes de importar, importada com tools/fx/importar_efeito.py; a versão em código ficou em assets/fx/_antigo/jiraiya_gamayu_endan_codigo.png): Gamayu Endan: rio de fogo no chão, encostado à esquerda (borda na boca do Gamabunta, origemX 0) e embaixo. 8 quadros a partir de 6: 0,1,2,3,2,3,4,5, para que os quadros 4-5 (segura [4,5]) sejam o pico em laço."
+    },
+    "fx:jiraiya_goemon": {
+      "imagem": "assets/fx/jiraiya_goemon.png",
+      "larguraQuadro": 168,
+      "alturaQuadro": 84,
+      "quadros": 6,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base",
+      "_nota": "Frente 1 (2026-12-14), folha do ChatGPT (400, importada com tools/fx/importar_efeito.py; a versão em código ficou em assets/fx/_antigo/jiraiya_goemon_codigo.png): Senpō Goemon: onda de fogo e óleo que cresce no chão a partir da esquerda (cada quadro encostado à esquerda e embaixo; usar origemX 0); fumaça na saída."
+    },
+    "fx:jiraiya_kawazu": {
+      "imagem": "assets/fx/jiraiya_kawazu.png",
+      "larguraQuadro": 44,
+      "alturaQuadro": 44,
+      "quadros": 4,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro",
+      "_nota": "Frente 1 (2026-12-14), folha do ChatGPT (408, importada com tools/fx/importar_efeito.py; a versão em código ficou em assets/fx/_antigo/jiraiya_kawazu_codigo.png): Kawazu Kumite: faísca de soco com energia natural (laranja/dourado); pico no 2º quadro; no ponto do acerto."
+    },
+    "fx:jiraiya_gamarinsho": {
+      "imagem": "assets/fx/jiraiya_gamarinsho.png",
+      "larguraQuadro": 120,
+      "alturaQuadro": 76,
+      "quadros": 4,
+      "fps": 8,
+      "laco": true,
+      "ancora": "centro",
+      "_nota": "Frente 1 (2026-12-14), folha do ChatGPT (409, importada com tools/fx/importar_efeito.py; a versão em código ficou em assets/fx/_antigo/jiraiya_gamarinsho_codigo.png): Gamarinshō: ondas de som verdes e douradas com notas, para a direita; cada quadro encostado à esquerda (usar origemX 0), centrado na vertical; laço."
+    },
+    "fx:jiraiya_agulhas": {
+      "imagem": "assets/fx/jiraiya_agulhas.png",
+      "larguraQuadro": 176,
+      "alturaQuadro": 176,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro",
+      "_nota": "Frente 1 (2026-12-14, 2ª rodada), folha do ChatGPT (410): Hari Jizō: agulhas de cabelo saindo em TODAS as direções do centro (oco do tamanho do corpo); pico no 3º quadro; na frente, centrado no peito do Jiraiya no quadro da bola de cabelo (tira hari_jizo, quadro 5)."
+    },
+    "fx:jiraiya_rasengan_carga": {
+      "imagem": "assets/fx/jiraiya_rasengan_carga.png",
+      "larguraQuadro": 56,
+      "alturaQuadro": 56,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro",
+      "_nota": "Frente 1 (2026-12-14, 2ª rodada), folha do ChatGPT (412): carga do Rasengan na palma: faíscas → espiral → esfera; q5-7 já é a esfera pronta (pode segurar [5,7]); na frente da mão durante os quadros 0-15 da tira rasengan; depois troca para fx:jiraiya_rasengan."
+    },
+    "fx:jiraiya_invocacao": {
+      "imagem": "assets/fx/jiraiya_invocacao.png",
+      "larguraQuadro": 176,
+      "alturaQuadro": 120,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base",
+      "_nota": "Frente 1 (2026-12-14, 2ª rodada), folha do ChatGPT (413): selo de invocação no chão + fumaça grande (pico no 4º quadro); base sob a palma do Jiraiya nos quadros 9-13 da tira invocar; antes do Gamabunta/Gamaken/Gamayu."
+    },
+    "fx:jiraiya_gamarinsho_grande": {
+      "imagem": "assets/fx/jiraiya_gamarinsho_grande.png",
+      "larguraQuadro": 200,
+      "alturaQuadro": 180,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base",
+      "_nota": "Frente 1 (2026-12-14, 2ª rodada), folha do ChatGPT (414): Gamarinshō grande: anéis de som se fecham em volta do alvo e uma coluna de luz amarela sobe (pico q4, q5-6 pulsam, segura [4,6]); base no chão, centrado no alvo."
+    },
+    "fx:jiraiya_odama_gigante": {
+      "imagem": "assets/fx/jiraiya_odama_gigante.png",
+      "larguraQuadro": 200,
+      "alturaQuadro": 200,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro",
+      "_nota": "Frente 1 (2026-12-14, 2ª rodada), folha do ChatGPT (415): esfera do Ōdama gigante (secreto novo): cresce q0-3, q4-7 em laço sem mexer o centro; acima da mão erguida (tira sabio_odama_gigante, quadros 1-14)."
+    },
+    "fx:jiraiya_odama_gigante_impacto": {
+      "imagem": "assets/fx/jiraiya_odama_gigante_impacto.png",
+      "larguraQuadro": 320,
+      "alturaQuadro": 150,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base",
+      "_nota": "Frente 1 (2026-12-14, 2ª rodada), folha do ChatGPT (416): impacto do Ōdama gigante no chão: disco → domo enorme (pico q2) com pedras → vento e poeira; base no chão, à frente do Jiraiya quando ele bate a esfera (quadro 15 da tira)."
+    },
+    "fx:jiraiya_impacto_sabio": {
+      "imagem": "assets/fx/jiraiya_impacto_sabio.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 72,
+      "quadros": 6,
+      "fps": 20,
+      "laco": false,
+      "ancora": "centro",
+      "_nota": "Frente 1 (2026-12-14, 2ª rodada), folha do ChatGPT (417): faísca de acerto dos golpes do Modo Sábio: estrela laranja com anel de choque, pico no 2º quadro; na frente, no ponto do contato."
+    },
+    "fx:jiraiya_gamaken_sapo": {
+      "imagem": "assets/fx/jiraiya_gamaken_sapo.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 212,
+      "quadros": 8,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base",
+      "_nota": "Frente 1 (2026-12-14, 2ª rodada), folha do ChatGPT (411, fundo verde): Gamaken, o sapo espadachim, aparece na fumaça (q1-2), guarda (q3), ergue o jitte (q4), golpe com arco (q5, quadro do acerto), recolhe (q6) e some em fumaça (q7-8); olha para a direita; base no chão, à frente do Jiraiya."
+    },
+    "fx:som_grito": {
+      "imagem": "assets/fx/som_grito.png",
+      "larguraQuadro": 64,
+      "alturaQuadro": 48,
+      "quadros": 6,
+      "fps": 18,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:areia_vento_rajada": {
+      "imagem": "assets/fx/areia_vento_rajada.png",
+      "larguraQuadro": 128,
+      "alturaQuadro": 64,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:areia_punhado": {
+      "imagem": "assets/fx/areia_punhado.png",
+      "larguraQuadro": 80,
+      "alturaQuadro": 48,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:areia_cegueira": {
+      "imagem": "assets/fx/areia_cegueira.png",
+      "larguraQuadro": 32,
+      "alturaQuadro": 36,
+      "quadros": 4,
+      "fps": 8,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:kisame_tubarao_agua": {
+      "imagem": "assets/fx/kisame_tubarao_agua.png",
+      "larguraQuadro": 88,
+      "alturaQuadro": 44,
+      "quadros": 6,
+      "fps": 12,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:kisame_onda": {
+      "imagem": "assets/fx/kisame_onda.png",
+      "larguraQuadro": 240,
+      "alturaQuadro": 110,
+      "quadros": 6,
+      "fps": 10,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:kisame_esfera": {
+      "imagem": "assets/fx/kisame_esfera.png",
+      "larguraQuadro": 130,
+      "alturaQuadro": 130,
+      "quadros": 6,
+      "fps": 8,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:kisame_respingo": {
+      "imagem": "assets/fx/kisame_respingo.png",
+      "larguraQuadro": 100,
+      "alturaQuadro": 110,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:kisame_chakra_roubado": {
+      "imagem": "assets/fx/kisame_chakra_roubado.png",
+      "larguraQuadro": 100,
+      "alturaQuadro": 50,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:kisame_corte": {
+      "imagem": "assets/fx/kisame_corte.png",
+      "larguraQuadro": 120,
+      "alturaQuadro": 120,
+      "quadros": 5,
+      "fps": 20,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:kisame_corte_subida": {
+      "imagem": "assets/fx/kisame_corte_subida.png",
+      "larguraQuadro": 120,
+      "alturaQuadro": 120,
+      "quadros": 5,
+      "fps": 20,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:kisame_impacto_chao": {
+      "imagem": "assets/fx/kisame_impacto_chao.png",
+      "larguraQuadro": 170,
+      "alturaQuadro": 100,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:kisame_estocada": {
+      "imagem": "assets/fx/kisame_estocada.png",
+      "larguraQuadro": 130,
+      "alturaQuadro": 70,
+      "quadros": 5,
+      "fps": 20,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:kisame_faisca": {
+      "imagem": "assets/fx/kisame_faisca.png",
+      "larguraQuadro": 64,
+      "alturaQuadro": 64,
+      "quadros": 5,
+      "fps": 20,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:kisame_mordida": {
+      "imagem": "assets/fx/kisame_mordida.png",
+      "larguraQuadro": 90,
+      "alturaQuadro": 90,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:kisame_jato": {
+      "imagem": "assets/fx/kisame_jato.png",
+      "larguraQuadro": 220,
+      "alturaQuadro": 40,
+      "quadros": 4,
+      "fps": 14,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:kisame_daikodan": {
+      "imagem": "assets/fx/kisame_daikodan.png",
+      "larguraQuadro": 200,
+      "alturaQuadro": 110,
+      "quadros": 4,
+      "fps": 10,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:kisame_cardume": {
+      "imagem": "assets/fx/kisame_cardume.png",
+      "larguraQuadro": 40,
+      "alturaQuadro": 20,
+      "quadros": 4,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:kisame_jorro": {
+      "imagem": "assets/fx/kisame_jorro.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 110,
+      "quadros": 4,
+      "fps": 12,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:kisame_superficie": {
+      "imagem": "assets/fx/kisame_superficie.png",
+      "larguraQuadro": 320,
+      "alturaQuadro": 40,
+      "quadros": 4,
+      "fps": 8,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:kisame_bolhas": {
+      "imagem": "assets/fx/kisame_bolhas.png",
+      "larguraQuadro": 40,
+      "alturaQuadro": 72,
+      "quadros": 6,
+      "fps": 10,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:kisame_rastro": {
+      "imagem": "assets/fx/kisame_rastro.png",
+      "larguraQuadro": 260,
+      "alturaQuadro": 32,
+      "quadros": 5,
+      "fps": 16,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:tsunade_okasho": {
+      "imagem": "assets/fx/tsunade_okasho.png",
+      "larguraQuadro": 128,
+      "alturaQuadro": 96,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:tsunade_fenda": {
+      "imagem": "assets/fx/tsunade_fenda.png",
+      "larguraQuadro": 160,
+      "alturaQuadro": 48,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:tsunade_cura": {
+      "imagem": "assets/fx/tsunade_cura.png",
+      "larguraQuadro": 48,
+      "alturaQuadro": 48,
+      "quadros": 4,
+      "fps": 10,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:tsunade_katsuyu": {
+      "imagem": "assets/fx/tsunade_katsuyu.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 64,
+      "quadros": 8,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:tsunade_acido": {
+      "imagem": "assets/fx/tsunade_acido.png",
+      "larguraQuadro": 64,
+      "alturaQuadro": 48,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:tsunade_katsuyu_gigante": {
+      "imagem": "assets/fx/tsunade_katsuyu_gigante.png",
+      "larguraQuadro": 300,
+      "alturaQuadro": 200,
+      "quadros": 6,
+      "fps": 8,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:tsunade_katsuyu_invocacao": {
+      "imagem": "assets/fx/tsunade_katsuyu_invocacao.png",
+      "larguraQuadro": 300,
+      "alturaQuadro": 200,
+      "quadros": 8,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:tsunade_impacto_colossal": {
+      "imagem": "assets/fx/tsunade_impacto_colossal.png",
+      "larguraQuadro": 220,
+      "alturaQuadro": 170,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:tsunade_onda_rochas": {
+      "imagem": "assets/fx/tsunade_onda_rochas.png",
+      "larguraQuadro": 300,
+      "alturaQuadro": 130,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:tsunade_byakugo_poder": {
+      "imagem": "assets/fx/tsunade_byakugo_poder.png",
+      "larguraQuadro": 180,
+      "alturaQuadro": 90,
+      "quadros": 6,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:naruto_aura_kyubi": {
+      "imagem": "assets/fx/naruto_aura_kyubi.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 124,
+      "quadros": 6,
+      "fps": 10,
+      "laco": true,
+      "ancora": "base"
+    },
+    "fx:naruto_rasteira": {
+      "imagem": "assets/fx/naruto_rasteira.png",
+      "larguraQuadro": 128,
+      "alturaQuadro": 40,
+      "quadros": 7,
+      "fps": 16,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:susanoo_braco_soco": {
+      "imagem": "assets/fx/susanoo_braco_soco.png",
+      "larguraQuadro": 176,
+      "alturaQuadro": 176,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:susanoo_braco_garra": {
+      "imagem": "assets/fx/susanoo_braco_garra.png",
+      "larguraQuadro": 176,
+      "alturaQuadro": 176,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:susanoo_braco_agarrar": {
+      "imagem": "assets/fx/susanoo_braco_agarrar.png",
+      "larguraQuadro": 176,
+      "alturaQuadro": 176,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:susanoo_braco_martelo": {
+      "imagem": "assets/fx/susanoo_braco_martelo.png",
+      "larguraQuadro": 176,
+      "alturaQuadro": 176,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:susanoo_braco_gancho": {
+      "imagem": "assets/fx/susanoo_braco_gancho.png",
+      "larguraQuadro": 176,
+      "alturaQuadro": 176,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:s2_garra_corte": {
+      "imagem": "assets/fx/s2_garra_corte.png",
+      "larguraQuadro": 144,
+      "alturaQuadro": 104,
+      "quadros": 6,
+      "fps": 18,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:s2_palma_impacto": {
+      "imagem": "assets/fx/s2_palma_impacto.png",
+      "larguraQuadro": 128,
+      "alturaQuadro": 96,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:s2_giro_garras": {
+      "imagem": "assets/fx/s2_giro_garras.png",
+      "larguraQuadro": 176,
+      "alturaQuadro": 120,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:s2_impacto_maldito": {
+      "imagem": "assets/fx/s2_impacto_maldito.png",
+      "larguraQuadro": 80,
+      "alturaQuadro": 80,
+      "quadros": 5,
+      "fps": 20,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:s2_garra_subida": {
+      "imagem": "assets/fx/s2_garra_subida.png",
+      "larguraQuadro": 104,
+      "alturaQuadro": 144,
+      "quadros": 6,
+      "fps": 18,
+      "laco": false,
+      "ancora": "celula"
+    },
+    "fx:s2_esmagamento": {
+      "imagem": "assets/fx/s2_esmagamento.png",
+      "larguraQuadro": 224,
+      "alturaQuadro": 112,
+      "quadros": 8,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:kimi_bala": {
+      "imagem": "assets/fx/kimi_bala.png",
+      "larguraQuadro": 32,
+      "alturaQuadro": 20,
+      "quadros": 4,
+      "fps": 14,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:kimi_corte": {
+      "imagem": "assets/fx/kimi_corte.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 96,
+      "quadros": 6,
+      "fps": 20,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:kimi_ossos_chao": {
+      "imagem": "assets/fx/kimi_ossos_chao.png",
+      "larguraQuadro": 144,
+      "alturaQuadro": 112,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:kimi_floresta": {
+      "imagem": "assets/fx/kimi_floresta.png",
+      "larguraQuadro": 300,
+      "alturaQuadro": 200,
+      "quadros": 8,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:kimi_espinhos": {
+      "imagem": "assets/fx/kimi_espinhos.png",
+      "larguraQuadro": 128,
+      "alturaQuadro": 150,
+      "quadros": 5,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:kimi_broca": {
+      "imagem": "assets/fx/kimi_broca.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 72,
+      "quadros": 4,
+      "fps": 16,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:jiro_cupula": {
+      "imagem": "assets/fx/jiro_cupula.png",
+      "larguraQuadro": 340,
+      "alturaQuadro": 210,
+      "quadros": 7,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:jiro_muralha": {
+      "imagem": "assets/fx/jiro_muralha.png",
+      "larguraQuadro": 420,
+      "alturaQuadro": 250,
+      "quadros": 8,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:jiro_golem": {
+      "imagem": "assets/fx/jiro_golem.png",
+      "larguraQuadro": 200,
+      "alturaQuadro": 180,
+      "quadros": 8,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:jiro_bloco": {
+      "imagem": "assets/fx/jiro_bloco.png",
+      "larguraQuadro": 124,
+      "alturaQuadro": 124,
+      "quadros": 8,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:jiro_pisao": {
+      "imagem": "assets/fx/jiro_pisao.png",
+      "larguraQuadro": 200,
+      "alturaQuadro": 56,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:jiro_drenar": {
+      "imagem": "assets/fx/jiro_drenar.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 40,
+      "quadros": 6,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:kido_teia": {
+      "imagem": "assets/fx/kido_teia.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 112,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:kido_kunai_ouro": {
+      "imagem": "assets/fx/kido_kunai_ouro.png",
+      "larguraQuadro": 44,
+      "alturaQuadro": 16,
+      "quadros": 4,
+      "fps": 14,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:kido_flecha": {
+      "imagem": "assets/fx/kido_flecha.png",
+      "larguraQuadro": 96,
+      "alturaQuadro": 24,
+      "quadros": 4,
+      "fps": 14,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:kido_explosao_ouro": {
+      "imagem": "assets/fx/kido_explosao_ouro.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 112,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:sakon_rashomon": {
+      "imagem": "assets/fx/sakon_rashomon.png",
+      "larguraQuadro": 220,
+      "alturaQuadro": 280,
+      "quadros": 7,
+      "fps": 10,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:tayu_notas": {
+      "imagem": "assets/fx/tayu_notas.png",
+      "larguraQuadro": 64,
+      "alturaQuadro": 32,
+      "quadros": 4,
+      "fps": 10,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:tayu_correntes": {
+      "imagem": "assets/fx/tayu_correntes.png",
+      "larguraQuadro": 80,
+      "alturaQuadro": 112,
+      "quadros": 6,
+      "fps": 12,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:tayu_vermes": {
+      "imagem": "assets/fx/tayu_vermes.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 72,
+      "quadros": 6,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:tayu_doki": {
+      "imagem": "assets/fx/tayu_doki.png",
+      "larguraQuadro": 140,
+      "alturaQuadro": 132,
+      "quadros": 8,
+      "fps": 8,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:sakon_tarenken": {
+      "imagem": "assets/fx/sakon_tarenken.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 80,
+      "quadros": 6,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:kimi_yanagi": {
+      "imagem": "assets/fx/kimi_yanagi.png",
+      "larguraQuadro": 120,
+      "alturaQuadro": 44,
+      "quadros": 6,
+      "fps": 16,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:jiro_laje_quebra": {
+      "imagem": "assets/fx/jiro_laje_quebra.png",
+      "larguraQuadro": 220,
+      "alturaQuadro": 120,
+      "quadros": 7,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:jiro_pedra_gigante": {
+      "imagem": "assets/fx/jiro_pedra_gigante.png",
+      "larguraQuadro": 560,
+      "alturaQuadro": 300,
+      "quadros": 1,
+      "fps": 12,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:jiro_tremor": {
+      "imagem": "assets/fx/jiro_tremor.png",
+      "larguraQuadro": 256,
+      "alturaQuadro": 128,
+      "quadros": 7,
+      "fps": 14,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:jiro_impacto": {
+      "imagem": "assets/fx/jiro_impacto.png",
+      "larguraQuadro": 104,
+      "alturaQuadro": 104,
+      "quadros": 6,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:jiro_rakan": {
+      "imagem": "assets/fx/jiro_rakan.png",
+      "larguraQuadro": 176,
+      "alturaQuadro": 128,
+      "quadros": 6,
+      "fps": 14,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:sakon_acerto": {
+      "imagem": "assets/fx/sakon_acerto.png",
+      "larguraQuadro": 88,
+      "alturaQuadro": 88,
+      "quadros": 5,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:tayu_doki1": {
+      "imagem": "assets/fx/tayu_doki1.png",
+      "larguraQuadro": 150,
+      "alturaQuadro": 150,
+      "quadros": 8,
+      "fps": 8,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:tayu_doki2": {
+      "imagem": "assets/fx/tayu_doki2.png",
+      "larguraQuadro": 150,
+      "alturaQuadro": 150,
+      "quadros": 8,
+      "fps": 8,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:tayu_doki3": {
+      "imagem": "assets/fx/tayu_doki3.png",
+      "larguraQuadro": 150,
+      "alturaQuadro": 150,
+      "quadros": 8,
+      "fps": 8,
+      "laco": false,
+      "ancora": "base"
+    },
+    "fx:tayu_impacto": {
+      "imagem": "assets/fx/tayu_impacto.png",
+      "larguraQuadro": 80,
+      "alturaQuadro": 80,
+      "quadros": 5,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:kido_impacto": {
+      "imagem": "assets/fx/kido_impacto.png",
+      "larguraQuadro": 88,
+      "alturaQuadro": 88,
+      "quadros": 5,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:kido_flecha_gigante": {
+      "imagem": "assets/fx/kido_flecha_gigante.png",
+      "larguraQuadro": 300,
+      "alturaQuadro": 80,
+      "quadros": 4,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:kido_carga": {
+      "imagem": "assets/fx/kido_carga.png",
+      "larguraQuadro": 112,
+      "alturaQuadro": 112,
+      "quadros": 6,
+      "fps": 12,
+      "laco": true,
+      "ancora": "centro"
+    },
+    "fx:kido_cuspe_ouro": {
+      "imagem": "assets/fx/kido_cuspe_ouro.png",
+      "larguraQuadro": 56,
+      "alturaQuadro": 32,
+      "quadros": 5,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:kido_disparo": {
+      "imagem": "assets/fx/kido_disparo.png",
+      "larguraQuadro": 120,
+      "alturaQuadro": 96,
+      "quadros": 5,
+      "fps": 16,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:kido_rastro": {
+      "imagem": "assets/fx/kido_rastro.png",
+      "larguraQuadro": 80,
+      "alturaQuadro": 80,
+      "quadros": 6,
+      "fps": 20,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:kido_acerto": {
+      "imagem": "assets/fx/kido_acerto.png",
+      "larguraQuadro": 72,
+      "alturaQuadro": 72,
+      "quadros": 5,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:sakon_rastro": {
+      "imagem": "assets/fx/sakon_rastro.png",
+      "larguraQuadro": 80,
+      "alturaQuadro": 80,
+      "quadros": 6,
+      "fps": 20,
+      "laco": false,
+      "ancora": "centro"
+    },
+    "fx:sakon_acerto2": {
+      "imagem": "assets/fx/sakon_acerto2.png",
+      "larguraQuadro": 80,
+      "alturaQuadro": 80,
+      "quadros": 5,
+      "fps": 18,
+      "laco": false,
+      "ancora": "centro"
+    }
+  },
+  "audios": {}
+}

@@ -1,0 +1,111 @@
+{
+ "_quadro": {
+  "largura": 352,
+  "altura": 160,
+  "chao": 155,
+  "peBruto": 150,
+  "centroBruto": 60,
+  "semVermelho": false,
+  "semAmarelo": false
+ },
+ "senbons_rapidos": {
+  "quadros": [
+   [
+    "senbons_rapidos",
+    1
+   ],
+   [
+    "senbons_rapidos",
+    2
+   ],
+   [
+    "senbons_rapidos",
+    3
+   ],
+   [
+    "senbons_rapidos",
+    4
+   ],
+   [
+    "senbons_rapidos",
+    5
+   ],
+   [
+    "senbons_rapidos",
+    6
+   ],
+   [
+    "senbons_rapidos",
+    7
+   ],
+   [
+    "senbons_rapidos",
+    8
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 352,
+  "altura": 160,
+  "semLimpeza": true
+ },
+ "chuva_agulhas": {
+  "quadros": [
+   [
+    "chuva_agulhas",
+    1
+   ],
+   [
+    "chuva_agulhas",
+    2
+   ],
+   [
+    "chuva_agulhas",
+    3
+   ],
+   [
+    "chuva_agulhas",
+    4
+   ],
+   [
+    "chuva_agulhas",
+    5
+   ],
+   [
+    "chuva_agulhas",
+    6
+   ],
+   [
+    "chuva_agulhas",
+    7
+   ],
+   [
+    "chuva_agulhas",
+    8
+   ],
+   [
+    "chuva_agulhas",
+    9
+   ],
+   [
+    "chuva_agulhas",
+    10
+   ],
+   [
+    "chuva_agulhas",
+    11
+   ],
+   [
+    "chuva_agulhas",
+    12
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "chao": "fixo",
+  "largura": 352,
+  "altura": 160,
+  "semLimpeza": true
+ }
+}

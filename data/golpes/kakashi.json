@@ -1,0 +1,1058 @@
+{
+  "id": "kakashi",
+  "atributos": {
+    "vida": 1200,
+    "ataque": 118,
+    "defesa": 30,
+    "velocidade": 110,
+    "chakra": 130,
+    "regenChakra": 5
+  },
+  "passiva": {
+    "nome": "Ninja Copiador",
+    "copia": {
+      "acrescimoCusto": 0.2
+    }
+  },
+  "golpes": {
+    "ataque1": {
+      "nome": "Corte de kunai",
+      "anim": "ataque1",
+      "inicio": 6,
+      "ativo": 9,
+      "recuperacao": 6,
+      "dano": 26,
+      "empurrao": 4,
+      "caixa": {
+        "x": 8,
+        "largura": 44
+      },
+      "proximo": "ataque2"
+    },
+    "ataque2": {
+      "nome": "Corte de volta",
+      "anim": "ataque2",
+      "inicio": 6,
+      "ativo": 9,
+      "recuperacao": 4,
+      "dano": 28,
+      "empurrao": 5,
+      "caixa": {
+        "x": 8,
+        "largura": 46
+      },
+      "proximo": "ataque3"
+    },
+    "ataque3": {
+      "nome": "Chute giratório de costas",
+      "anim": "ataque3",
+      "inicio": 8,
+      "ativo": 18,
+      "recuperacao": 12,
+      "dano": 50,
+      "empurrao": 70,
+      "derruba": false,
+      "tremor": 0.006,
+      "caixa": {
+        "x": 6,
+        "largura": 50
+      }
+    },
+    "especial": {
+      "cooldown": 5,
+      "nome": "Raijū Tsuiga",
+      "anim": "raiju_tsuiga",
+      "inicio": 17,
+      "ativo": 4,
+      "recuperacao": 22,
+      "dano": 55,
+      "custoChakra": 50,
+      "elemento": "raio",
+      "derruba": true,
+      "empurrao": 14,
+      "pausa": 7,
+      "tremor": 0.012,
+      "ganhoChakra": 0,
+      "status": [
+        {
+          "tipo": "paralisia",
+          "duracao": 1
+        }
+      ],
+      "projetil": {
+        "forma": "lobo",
+        "sprite": "fx:lobo_raio",
+        "saidaX": 70,
+        "velocidade": 300,
+        "alcance": 420,
+        "raio": 12,
+        "altura": 30,
+        "profundidade": 14,
+        "alturaMax": 50,
+        "persegue": {
+          "giro": 240,
+          "alcanceBusca": 320,
+          "atraso": 6
+        }
+      }
+    },
+    "jutsu": {
+      "cooldown": 4,
+      "nome": "Katon: Gōkakyū",
+      "anim": "katon",
+      "custoChakra": 25,
+      "caixa": {
+        "x": 20,
+        "largura": 90,
+        "profundidade": 18
+      },
+      "pausa": 7,
+      "tremor": 0.01,
+      "projetil": {
+        "forma": "bola",
+        "velocidade": 300,
+        "alcance": 260,
+        "quantidade": 1,
+        "raio": 40,
+        "altura": 50,
+        "cor": "#ff7a1a",
+        "profundidade": 18,
+        "sprite": "fx:bola_fogo",
+        "saidaX": 40,
+        "visual": {
+          "x": 56,
+          "y": 8,
+          "alcance": 60,
+          "crescer": {
+            "de": 0.25,
+            "px": 70
+          }
+        }
+      },
+      "explode": {
+        "raio": 64,
+        "x": 40,
+        "dano": 20,
+        "empurrao": 18,
+        "fx": "fx:explosao_fogo",
+        "fxY": -8
+      },
+      "fxTira": [
+        {
+          "chave": "fx:sopro_fogo",
+          "de": 7,
+          "ate": 11,
+          "x": 46,
+          "y": 58,
+          "origemX": 0.02
+        }
+      ],
+      "efeito": "fogo",
+      "status": [
+        {
+          "tipo": "queimadura",
+          "valor": 4,
+          "duracao": 3
+        }
+      ],
+      "inicio": 30,
+      "ativo": 6,
+      "recuperacao": 15,
+      "dano": 45
+    },
+    "sequencia": {
+      "cooldown": 6,
+      "nome": "Suiton: Suiryūdan",
+      "anim": "suiryudan",
+      "inicio": 34,
+      "ativo": 4,
+      "recuperacao": 15,
+      "dano": 50,
+      "custoChakra": 35,
+      "derruba": true,
+      "empurrao": 14,
+      "pausa": 6,
+      "tremor": 0.01,
+      "ganhoChakra": 0,
+      "status": [
+        {
+          "tipo": "molhado",
+          "duracao": 5
+        }
+      ],
+      "projetil": {
+        "forma": "dragao_agua",
+        "sprite": "fx:dragao_agua",
+        "saidaX": 52,
+        "velocidade": 360,
+        "alcance": 320,
+        "raio": 22,
+        "altura": 30,
+        "profundidade": 30,
+        "alturaMax": 60,
+        "atravessa": true
+      }
+    },
+    "sequencia_cima": {
+      "cooldown": 4,
+      "nome": "Raiden",
+      "anim": "raiden",
+      "inicio": 5,
+      "ativo": 35,
+      "recuperacao": 5,
+      "dano": 18,
+      "custoChakra": 25,
+      "acertos": 3,
+      "elemento": "raio",
+      "derruba": true,
+      "empurrao": 16,
+      "pausa": 4,
+      "tremor": 0.01,
+      "ganhoChakra": 1,
+      "avanco": 300,
+      "avancoExato": true,
+      "cruzamento": {
+        "profundidade": 24,
+        "margem": 28,
+        "alturaMax": 70
+      },
+      "cabo": {
+        "pontos": {
+          "raiden": [
+            [
+              74,
+              87
+            ],
+            [
+              75,
+              80
+            ],
+            [
+              78,
+              86
+            ],
+            [
+              79,
+              81
+            ],
+            [
+              74,
+              87
+            ],
+            [
+              75,
+              80
+            ],
+            [
+              68,
+              67
+            ]
+          ]
+        }
+      }
+    },
+    "sequencia_baixo": {
+      "cooldown": 6,
+      "nome": "Shinjū Zanshu",
+      "anim": "shinju_zanshu",
+      "inicio": 6,
+      "ativo": 4,
+      "recuperacao": 29,
+      "dano": 35,
+      "custoChakra": 30,
+      "derruba": false,
+      "empurrao": 0,
+      "pausa": 6,
+      "tremor": 0.01,
+      "ganhoChakra": 0,
+      "status": [
+        {
+          "tipo": "enterrado",
+          "duracao": 4
+        }
+      ],
+      "contraChefe": {
+        "status": [],
+        "derruba": true,
+        "lanca": 380,
+        "empurrao": 0
+      },
+      "clones": {
+        "modo": "cerco",
+        "embaixo": true,
+        "semClone": true,
+        "quantidade": 1,
+        "atraso": 0,
+        "acertoEm": 13,
+        "duracao": 24,
+        "alcance": 34,
+        "profundidade": 20,
+        "alcanceBusca": 200
+      }
+    },
+    "sequencia_pulo": {
+      "cooldown": 3,
+      "nome": "Raiton Kage Bunshin",
+      "anim": "raiton_bunshin",
+      "inicio": 2,
+      "ativo": 12,
+      "recuperacao": 20,
+      "dano": 0,
+      "custoChakra": 25,
+      "elemento": "raio",
+      "avanco": 110,
+      "avancoDir": -1,
+      "avancoExato": true,
+      "invencivelAte": 10,
+      "empurrao": 0,
+      "pausa": 0,
+      "ganhoChakra": 0,
+      "cloneExplosivo": {
+        "atraso": 24,
+        "explode": {
+          "raio": 60,
+          "dano": 50,
+          "empurrao": 30,
+          "status": [
+            {
+              "tipo": "paralisia",
+              "duracao": 1
+            }
+          ]
+        }
+      }
+    },
+    "sequencia_cima_pulo": {
+      "cooldown": 7,
+      "nome": "Ninken",
+      "anim": "ninken",
+      "inicio": 6,
+      "ativo": 4,
+      "recuperacao": 32,
+      "dano": 15,
+      "custoChakra": 40,
+      "derruba": false,
+      "empurrao": 0,
+      "pausa": 4,
+      "tremor": 0.008,
+      "ganhoChakra": 0,
+      "status": [
+        {
+          "tipo": "amarrado",
+          "duracao": 5
+        }
+      ],
+      "prisao": {
+        "alcance": 260,
+        "max": 4,
+        "visual": "ninken"
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:selo_kuchiyose",
+          "reserva": "fx:fumaca",
+          "quadro": 1,
+          "x": 24,
+          "y": 0,
+          "chao": true,
+          "atras": true
+        }
+      ]
+    },
+    "sequencia_baixo_pulo": {
+      "cooldown": 7,
+      "nome": "Raikiri",
+      "anim": "raikiri",
+      "inicio": 20,
+      "ativo": 14,
+      "recuperacao": 7,
+      "dano": 60,
+      "acertos": 2,
+      "intervaloAcerto": 7,
+      "custoChakra": 45,
+      "quebraDefesa": true,
+      "derruba": true,
+      "elemento": "raio",
+      "empurrao": 22,
+      "avanco": 40,
+      "pausa": 8,
+      "tremor": 0.014,
+      "ganhoChakra": 0,
+      "status": [
+        {
+          "tipo": "paralisia",
+          "duracao": 1.5
+        }
+      ],
+      "caixa": {
+        "x": 20,
+        "largura": 42,
+        "profundidade": 16
+      },
+      "brilho": {
+        "tipo": "chidori",
+        "raio": 7,
+        "x": 40,
+        "y": 56,
+        "sprite": "fx:raikiri",
+        "pontos": {
+          "_": "centro da palma por quadro na tira 192x136 (Frente 1, Raikiri r3): carga [26,47], agachado [27,47], estocada [50,63] em frente/altura",
+          "raikiri_carga": [
+            [
+              122,
+              85
+            ],
+            [
+              122,
+              85
+            ],
+            [
+              122,
+              85
+            ],
+            [
+              122,
+              85
+            ]
+          ],
+          "raikiri": [
+            [
+              123,
+              85
+            ],
+            [
+              123,
+              85
+            ],
+            [
+              123,
+              85
+            ],
+            [
+              123,
+              85
+            ],
+            [
+              146,
+              69
+            ],
+            [
+              146,
+              69
+            ]
+          ]
+        }
+      },
+      "corrida": {
+        "anim": "raikiri_correr",
+        "maxQuadros": 75,
+        "alcanceGatilho": 60,
+        "ponto": [
+          47,
+          64
+        ],
+        "estocadaDe": 5
+      },
+      "carga": {
+        "anim": "raikiri_carga",
+        "retoma": 4,
+        "de": 12,
+        "max": 90,
+        "limite": 240,
+        "danoMax": 1.6,
+        "empurraoMax": 1.5,
+        "raioMax": 1.5
+      }
+    }
+  },
+  "amplificacoes": {
+    "sharingan": {
+      "nome": "Sharingan",
+      "passos": [],
+      "comando": "{defesa}+{chakra}",
+      "custoChakra": 10,
+      "drenoChakra": 1,
+      "duracao": 45,
+      "cooldown": 10,
+      "marcas": [
+        "sharingan"
+      ],
+      "fx": null,
+      "labaredas": false,
+      "buffs": {
+        "danoJutsu": 1.15,
+        "danoFisico": 1.2,
+        "movimento": 1.1,
+        "janelaDefesa": 1.5
+      },
+      "golpes": {
+        "ataque1": {
+          "nome": "Um-dois do Sharingan",
+          "anim": "sharingan_c1",
+          "inicio": 7,
+          "ativo": 9,
+          "recuperacao": 11,
+          "dano": 20,
+          "acertos": 2,
+          "intervaloAcerto": 7,
+          "empurrao": 4,
+          "caixa": {
+            "x": 8,
+            "largura": 44,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "proximo": "ataque2"
+        },
+        "ataque2": {
+          "nome": "Rasteira baixa",
+          "anim": "sharingan_c2",
+          "inicio": 5,
+          "ativo": 8,
+          "recuperacao": 14,
+          "dano": 30,
+          "empurrao": 5,
+          "caixa": {
+            "x": 6,
+            "largura": 50,
+            "profundidade": 18,
+            "alturaMax": 40
+          },
+          "proximo": "ataque3"
+        },
+        "ataque3": {
+          "nome": "Corte de kunai do Sharingan",
+          "anim": "sharingan_c3",
+          "inicio": 15,
+          "ativo": 6,
+          "recuperacao": 6,
+          "dano": 34,
+          "empurrao": 6,
+          "avanco": 6,
+          "caixa": {
+            "x": 8,
+            "largura": 50,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "proximo": "ataque4"
+        },
+        "ataque4": {
+          "nome": "Joelhada e cotovelo",
+          "anim": "sharingan_c4",
+          "inicio": 8,
+          "ativo": 10,
+          "recuperacao": 12,
+          "dano": 22,
+          "acertos": 2,
+          "intervaloAcerto": 7,
+          "empurrao": 6,
+          "avanco": 8,
+          "caixa": {
+            "x": 6,
+            "largura": 44,
+            "profundidade": 16,
+            "alturaMax": 90
+          },
+          "proximo": "ataque5"
+        },
+        "ataque5": {
+          "nome": "Chidori",
+          "anim": "sharingan_c5",
+          "inicio": 28,
+          "ativo": 14,
+          "recuperacao": 18,
+          "dano": 70,
+          "derruba": true,
+          "empurrao": 60,
+          "elemento": "raio",
+          "avanco": 30,
+          "pausa": 10,
+          "tremor": 0.016,
+          "rastro": false,
+          "caixa": {
+            "x": 14,
+            "largura": 56,
+            "profundidade": 18,
+            "alturaMax": 90
+          },
+          "brilho": {
+            "tipo": "chidori",
+            "raio": 6,
+            "x": 40,
+            "y": 54,
+            "sprite": "fx:chidori",
+            "pontos": {
+              "_": "palma por quadro na tira 192x136 (sharingan_c5): carga na cintura, estocada à frente",
+              "sharingan_c5": [
+                [
+                  80,
+                  86
+                ],
+                [
+                  74,
+                  88
+                ],
+                [
+                  73,
+                  88
+                ],
+                [
+                  160,
+                  75
+                ],
+                [
+                  160,
+                  75
+                ],
+                [
+                  146,
+                  77
+                ]
+              ]
+            }
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:chidori_rastro",
+              "quadro": 28,
+              "x": 20,
+              "y": 48
+            },
+            {
+              "chave": "fx:chidori_impacto",
+              "quando": "acerto",
+              "noAlvo": true,
+              "y": 46
+            }
+          ]
+        }
+      }
+    },
+    "mangekyo": {
+      "nome": "Mangekyō Sharingan",
+      "passos": [
+        "baixo"
+      ],
+      "comando": "{defesa}+{chakra}, {baixo}",
+      "custoChakra": 20,
+      "drenoChakra": 2,
+      "duracao": 30,
+      "cooldown": 20,
+      "marcas": [
+        "sharingan",
+        "mangekyo"
+      ],
+      "fx": null,
+      "labaredas": false,
+      "proibe": [
+        "sharingan"
+      ],
+      "buffs": {
+        "danoJutsu": 1.25,
+        "danoFisico": 1.3,
+        "movimento": 1.15,
+        "janelaDefesa": 1.75
+      },
+      "golpes": {
+        "ataque1": {
+          "nome": "Palma do Mangekyō",
+          "anim": "mangekyo_c1",
+          "inicio": 8,
+          "ativo": 8,
+          "recuperacao": 14,
+          "dano": 28,
+          "empurrao": 5,
+          "caixa": {
+            "x": 8,
+            "largura": 44,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "proximo": "ataque2"
+        },
+        "ataque2": {
+          "nome": "Chute alto do Mangekyō",
+          "anim": "mangekyo_c2",
+          "inicio": 8,
+          "ativo": 6,
+          "recuperacao": 13,
+          "dano": 32,
+          "empurrao": 6,
+          "caixa": {
+            "x": 6,
+            "largura": 50,
+            "profundidade": 16,
+            "alturaMax": 95
+          },
+          "proximo": "ataque3"
+        },
+        "ataque3": {
+          "nome": "Atravessar pelo Kamui",
+          "anim": "mangekyo_c3",
+          "inicio": 9,
+          "ativo": 9,
+          "recuperacao": 12,
+          "dano": 36,
+          "empurrao": 0,
+          "invencivelAte": 9,
+          "rastro": false,
+          "deslizeInicial": {
+            "ate": 8,
+            "distancia": 110,
+            "parar": -70
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:kamui_portal",
+              "quadro": 0,
+              "x": 0,
+              "y": 46,
+              "escala": 0.6,
+              "alpha": 0.8
+            }
+          ],
+          "caixa": {
+            "x": -70,
+            "largura": 100,
+            "profundidade": 18,
+            "alturaMax": 80
+          },
+          "proximo": "ataque4"
+        },
+        "ataque4": {
+          "nome": "Kunais em X",
+          "anim": "mangekyo_c4",
+          "inicio": 9,
+          "ativo": 7,
+          "recuperacao": 14,
+          "dano": 36,
+          "empurrao": 6,
+          "avanco": 6,
+          "caixa": {
+            "x": 8,
+            "largura": 50,
+            "profundidade": 16,
+            "alturaMax": 80
+          },
+          "proximo": "ataque5",
+          "viraParaAlvo": true
+        },
+        "ataque5": {
+          "nome": "Chute giratório no ar",
+          "anim": "mangekyo_c5",
+          "inicio": 13,
+          "ativo": 6,
+          "recuperacao": 11,
+          "dano": 38,
+          "empurrao": 8,
+          "avanco": 8,
+          "caixa": {
+            "x": 4,
+            "largura": 52,
+            "profundidade": 18,
+            "alturaMax": 110
+          },
+          "proximo": "ataque6"
+        },
+        "ataque6": {
+          "nome": "Kamui",
+          "anim": "mangekyo_c6",
+          "inicio": 12,
+          "ativo": 33,
+          "recuperacao": 18,
+          "dano": 26,
+          "acertos": 3,
+          "intervaloAcerto": 10,
+          "derruba": true,
+          "empurrao": -6,
+          "pausa": 6,
+          "tremor": 0.012,
+          "rastro": false,
+          "caixa": {
+            "x": -8,
+            "largura": 150,
+            "profundidade": 24,
+            "alturaMax": 130
+          },
+          "fxGolpe": [
+            {
+              "chave": "fx:kamui_portal",
+              "quando": "acerto",
+              "acerto": 1,
+              "noAlvo": true,
+              "y": 46
+            },
+            {
+              "chave": "fx:kamui",
+              "quando": "acerto",
+              "acerto": 3,
+              "noAlvo": true,
+              "y": 46
+            }
+          ]
+        }
+      }
+    }
+  },
+  "secretos": {
+    "kamui": {
+      "nome": "Kamui",
+      "passos": [
+        "tras",
+        "frente",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {tras}, {frente}, {jutsu}",
+      "secreto": true,
+      "tipo": "golpe",
+      "requer": [
+        "mangekyo"
+      ],
+      "encerra": [
+        "mangekyo"
+      ],
+      "custoChakra": 40,
+      "cooldown": 90,
+      "golpe": "kamui",
+      "golpes": {
+        "kamui": {
+          "nome": "Kamui",
+          "anim": "kamui",
+          "inicio": 15,
+          "ativo": 100,
+          "recuperacao": 5,
+          "dano": 0,
+          "superarmadura": true,
+          "ganhoChakra": 0,
+          "pausa": 0,
+          "tremor": 0.006,
+          "kamui": {
+            "alcance": 300,
+            "raio": 90,
+            "quadros": 100,
+            "puxa": 140,
+            "acertos": 6,
+            "dano": 22
+          }
+        }
+      }
+    },
+    "kamui_raikiri": {
+      "nome": "Kamui Raikiri",
+      "passos": [
+        "frente",
+        "frente",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {frente}, {frente}, {jutsu}",
+      "secreto": true,
+      "tipo": "golpe",
+      "requer": [
+        "mangekyo"
+      ],
+      "encerra": [
+        "mangekyo"
+      ],
+      "custoChakra": 45,
+      "cooldown": 90,
+      "golpe": "kr_carga",
+      "golpes": {
+        "kr_carga": {
+          "nome": "Kamui Raikiri",
+          "anim": "raikiri_carga",
+          "inicio": 20,
+          "ativo": 1,
+          "recuperacao": 0,
+          "dano": 0,
+          "caixa": null,
+          "superarmadura": true,
+          "ganhoChakra": 0,
+          "naoCopiavel": true,
+          "brilho": {
+            "tipo": "chidori",
+            "raio": 7,
+            "x": 40,
+            "y": 56,
+            "sprite": "fx:raikiri",
+            "pontos": {
+              "_": "centro da palma por quadro na tira 192x136 (Frente 1, Raikiri r3): carga [26,47], agachado [27,47], estocada [50,63] em frente/altura",
+              "raikiri_carga": [
+                [
+                  122,
+                  85
+                ],
+                [
+                  122,
+                  85
+                ],
+                [
+                  122,
+                  85
+                ],
+                [
+                  122,
+                  85
+                ]
+              ],
+              "raikiri": [
+                [
+                  123,
+                  85
+                ],
+                [
+                  123,
+                  85
+                ],
+                [
+                  123,
+                  85
+                ],
+                [
+                  123,
+                  85
+                ],
+                [
+                  146,
+                  69
+                ],
+                [
+                  146,
+                  69
+                ]
+              ]
+            }
+          },
+          "encadeia": "kr"
+        },
+        "kr": {
+          "nome": "Kamui Raikiri",
+          "anim": "raikiri",
+          "inicio": 12,
+          "ativo": 52,
+          "recuperacao": 16,
+          "dano": 0,
+          "caixa": null,
+          "superarmadura": true,
+          "ganhoChakra": 0,
+          "naoCopiavel": true,
+          "elemento": "raio",
+          "brilho": {
+            "tipo": "chidori",
+            "raio": 7,
+            "x": 40,
+            "y": 56,
+            "sprite": "fx:raikiri",
+            "pontos": {
+              "_": "centro da palma por quadro na tira 192x136 (Frente 1, Raikiri r3): carga [26,47], agachado [27,47], estocada [50,63] em frente/altura",
+              "raikiri_carga": [
+                [
+                  122,
+                  85
+                ],
+                [
+                  122,
+                  85
+                ],
+                [
+                  122,
+                  85
+                ],
+                [
+                  122,
+                  85
+                ]
+              ],
+              "raikiri": [
+                [
+                  123,
+                  85
+                ],
+                [
+                  123,
+                  85
+                ],
+                [
+                  123,
+                  85
+                ],
+                [
+                  123,
+                  85
+                ],
+                [
+                  146,
+                  69
+                ],
+                [
+                  146,
+                  69
+                ]
+              ]
+            }
+          },
+          "tremor": 0.008,
+          "kamuiRaikiri": {
+            "alcance": 320,
+            "golpes": 4,
+            "intervalo": 12,
+            "abre": 5,
+            "dano": 35,
+            "atordoamento": 30,
+            "danoFinal": 60,
+            "lancaFinal": 320,
+            "distPortal": 46,
+            "fxPortal": "fx:kamui_portal",
+            "fxLamina": "fx:raikiri_lamina",
+            "pico": 7
+          }
+        }
+      }
+    },
+    "daibakufu": {
+      "nome": "Suiton: Daibakufu",
+      "passos": [
+        "baixo",
+        "frente",
+        "jutsu"
+      ],
+      "comando": "{defesa}+{chakra}, {baixo}, {frente}, {jutsu}",
+      "secreto": true,
+      "tipo": "golpe",
+      "custoChakra": 45,
+      "cooldown": 90,
+      "golpe": "daibakufu",
+      "golpes": {
+        "daibakufu": {
+          "nome": "Suiton: Daibakufu",
+          "anim": "suiryudan",
+          "inicio": 24,
+          "ativo": 40,
+          "recuperacao": 16,
+          "dano": 0,
+          "caixa": null,
+          "superarmadura": true,
+          "ganhoChakra": 0,
+          "naoCopiavel": true,
+          "elemento": "agua",
+          "tremor": 0.01,
+          "cachoeira": {
+            "subida": 16,
+            "velocidade": 380,
+            "arrasto": 260,
+            "arrastoChefe": 80,
+            "acertos": 3,
+            "intervalo": 8,
+            "dano": 20,
+            "molhado": 5,
+            "fxSubida": "fx:daibakufu_subida",
+            "fxOnda": "fx:daibakufu_onda",
+            "fxEspuma": "fx:daibakufu_espuma",
+            "coluna": 100,
+            "costas": 10
+          }
+        }
+      }
+    }
+  }
+}

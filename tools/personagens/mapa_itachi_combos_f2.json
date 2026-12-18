@@ -1,0 +1,194 @@
+{
+ "_quadro": {
+  "largura": 192,
+  "altura": 136,
+  "chao": 132,
+  "centroBruto": 96,
+  "peBruto": 152,
+  "semAmarelo": false,
+  "semVermelho": false
+ },
+ "sharingan_c1": {
+  "quadros": [
+   [
+    "cfis1",
+    1
+   ],
+   [
+    "cfis1",
+    2
+   ],
+   [
+    "cfis1",
+    3
+   ],
+   [
+    "cfis1",
+    4
+   ],
+   [
+    "cfis1",
+    5
+   ],
+   [
+    "cfis1",
+    6
+   ],
+   [
+    "cfis1",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "3": 60
+  }
+ },
+ "sharingan_c2": {
+  "quadros": [
+   [
+    "cfis2",
+    1
+   ],
+   [
+    "cfis2",
+    2
+   ],
+   [
+    "cfis2",
+    3
+   ],
+   [
+    "cfis2",
+    4
+   ],
+   [
+    "cfis2",
+    5
+   ],
+   [
+    "cfis2",
+    6
+   ],
+   [
+    "cfis2",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "3": 70
+  }
+ },
+ "sharingan_c3": {
+  "quadros": [
+   [
+    "cfis3",
+    1
+   ],
+   [
+    "cfis3",
+    2
+   ],
+   [
+    "cfis3",
+    4
+   ],
+   [
+    "cfis3",
+    5
+   ],
+   [
+    "cfis3",
+    6
+   ],
+   [
+    "cfis3",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "2": 60
+  }
+ },
+ "sharingan_c4": {
+  "quadros": [
+   [
+    "cfis4",
+    1
+   ],
+   [
+    "cfis4",
+    2
+   ],
+   [
+    "cfis4",
+    3
+   ],
+   [
+    "cfis4",
+    4
+   ],
+   [
+    "cfis4",
+    5
+   ],
+   [
+    "cfis4",
+    6
+   ],
+   [
+    "cfis4",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "3": 60
+  }
+ },
+ "sharingan_c5": {
+  "quadros": [
+   [
+    "cfis5",
+    1
+   ],
+   [
+    "cfis5L",
+    3
+   ],
+   [
+    "cfis5",
+    4
+   ],
+   [
+    "cfis5",
+    5
+   ],
+   [
+    "cfis5",
+    6
+   ],
+   [
+    "cfis5",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "1": 80
+  },
+  "altura": 160
+ }
+}

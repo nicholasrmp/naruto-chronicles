@@ -1,0 +1,11 @@
+{
+ "personagem": "4bf64122-e983-4496-a9b6-2a74c2365945",
+ "nome": "Choji clássico",
+ "origem": "efeitos personagens/51b. ref_choji_v2.png -> image_to_pixelart (job 3418994b-0515-4c07-ba62-dc651b605c52) -> 4 vistas importadas",
+ "animacoes": {
+  "parado": {
+   "grupo": "c91318df-a02b-4131-9e64-9c57ad3dd3b7",
+   "modo": "skeleton-v3 move guard (east), energy 1.0"
+  }
+ }
+}

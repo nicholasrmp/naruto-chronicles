@@ -1,0 +1,100 @@
+{
+  "_leia": "Equilíbrio dos inimigos comuns (2026-12-06): a correção do relógio da IA fez todas as ondas atacarem; aqui o ritmo e a pressão voltam ao patamar jogável. Dano, vida e comportamentos iguais ao modelo, exceto o que está listado.",
+  "_leia2": "Névoa (2026-12-12, nota inimigos_nevoa_desenho.md): jutsu = Onda d'água (cone curto da BOCA que empurra e molha, fx:jato_agua); especial = Sumir na névoa (some, reaparece às costas do alvo e corta com a espada curta; o corte de antes do jutsu). Tiras próprias por vir (Frente 2): sopro_agua e sumir_nevoa; até lá caem na tira jutsu (FALLBACK_ANIM). Âncoras (boca, fx) provisórias até a Frente 1 mandar as medidas.",
+  "id": "ninja_nevoa",
+  "golpes": {
+    "ataque1": {
+      "recuperacao": 28,
+      "dano": 18
+    },
+    "ataque2": {
+      "recuperacao": 36,
+      "dano": 22
+    },
+    "jutsu": {
+      "nome": "Onda d'água",
+      "anim": "sopro_agua",
+      "inicio": 20,
+      "ativo": 12,
+      "recuperacao": 18,
+      "dano": 20,
+      "empurrao": 48,
+      "atordoamento": 20,
+      "custoChakra": 20,
+      "caixa": {
+        "x": 14,
+        "largura": 100,
+        "alturaMax": 70
+      },
+      "status": [
+        {
+          "tipo": "molhado",
+          "duracao": 4
+        }
+      ],
+      "fxGolpe": [
+        {
+          "chave": "fx:jato_agua",
+          "quadro": 12,
+          "x": 14,
+          "y": 74,
+          "origemX": 0.0125,
+          "segue": true
+        }
+      ]
+    },
+    "especial": {
+      "nome": "Sumir na névoa",
+      "anim": "sumir_nevoa",
+      "animAtraso": 12,
+      "inicio": 24,
+      "ativo": 6,
+      "recuperacao": 22,
+      "dano": 30,
+      "empurrao": 16,
+      "atordoamento": 22,
+      "custoChakra": 0,
+      "ocultoEntre": [
+        8,
+        24
+      ],
+      "teleporte": {
+        "alcance": 260,
+        "distancia": 34,
+        "fx": "fx:nevoa_sumir"
+      },
+      "caixa": {
+        "x": 6,
+        "largura": 56,
+        "alturaMax": 60
+      },
+      "fxGolpe": [
+        {
+          "chave": "fx:nevoa_sumir",
+          "quadro": 4,
+          "x": 0,
+          "y": 0,
+          "chao": true
+        }
+      ]
+    }
+  },
+  "ia": {
+    "reacao": 700,
+    "chanceJutsu": 0.08,
+    "recargaAtaque": 5000,
+    "repertorio": [
+      {
+        "golpe": "especial",
+        "dist": [
+          70,
+          240
+        ],
+        "alinhado": 30,
+        "chance": 0.35,
+        "recarga": 10,
+        "reposiciona": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+ "fluxo": "folha de 4 vistas (ChatGPT, gerada pela Frente 2 em 2026-12-04) → image_to_pixelart da folha → perfil direito em quadro 176 → guarda 3/4 → animate_image_pixminimax (quadro inicial = guarda; levantando = caído alinhado → guarda) → tools/personagens/montar_soltos.py com tools/personagens/mapa_lanceiro_gato.json",
+ "ref": "efeitos personagens/ref_inimigo_lanceiro_gato.png",
+ "anims": {
+  "parado": "125f1ccf-f655-4d55-b6ec-55d69c2e1dc9",
+  "andar": "96cae259-fe8c-439a-8f68-8a35dcefefe3",
+  "ataque1": "d0542b47-f520-4f00-ac8a-f51d96630559",
+  "ataque2": "f374d79b-8263-4835-8782-b5c2a8d82c34",
+  "especial": "26b74057-3a3e-431f-adcc-5ea1dd8452d7",
+  "defesa": "3f44098f-9886-495c-a17d-92097ba6ec05",
+  "dano": "a74a3ec3-4659-4738-b250-47531e6c908e",
+  "caido": "7ccf9bb3-e575-4c34-a246-27baab1ec4dc",
+  "pulo": "be3d4313-9ec8-4fb8-b85c-7c0f349dc391",
+  "levantando": "dbb9830e-b126-4bfa-b335-3bc53a940621"
+ },
+ "quadros_brutos": "_referencia/quadros/<animacao>_<i>.png (índice 0 = quadro inicial enviado)",
+ "estilo_naruto_2026-12-04": {
+  "fluxo": "adulto_q0 (tela 192x144, pad 32,16) -> edit_image com perfil da ref -> base; esqueletos estimados das tiras antigas (inclusive parado_*, guarda com arma) -> animate_with_skeleton_v3 (tela 256x176, cx 100, pe 166). tools/personagens/RECEITA_moveset_estilo_naruto.py",
+  "edit_base_job": "3ba32bd3-58dc-4af3-8639-7e7863e3e397",
+  "anims": {
+   "parado": "16a7e9cd-f46f-478c-a012-9ba56cac86d4",
+   "andar": "a838380c-6c2d-45c7-9f8c-8f7bfb8a7d0f",
+   "ataque1": "3244c40e-7aca-414e-856f-18bd50672597",
+   "ataque2": "ba2bd856-ee68-473e-919d-331d56084489",
+   "jutsu": "bf202619-0039-41da-8a56-b7fa4c632a6f",
+   "defesa": "0bceb528-e3de-4b6e-83a3-619ce8dd0f0e",
+   "dano": "5e371097-2d5e-45c4-ae6e-ff43a6147283",
+   "caido": "a57eeb71-2c9b-4890-9fc2-60dd0e6b9c9e",
+   "levantando": "f6ab25a5-1a19-4749-a9af-606a167022b6",
+   "pulo (em uso, seed 7)": "194e1dfb-98f4-4ebb-84df-4a65fd216cdd",
+   "pulo (descartada)": "1b7706dc-19c4-4c29-89ca-a76f7404cb06",
+   "pouso": "afa83e6a-2dad-46a9-b675-12e3c4abd213"
+  },
+  "antigo": "_antigo/estilo_antigo/"
+ },
+ "r18_jobs": {
+  "ataque2_seed1801": "0bac5255-7de9-48c5-8962-9d84d70505b0",
+  "ataque2_seed1802_usado": "ea78a0bf-44f4-42b1-8f80-7da7d6f79b45",
+  "defesa": "6bfee10a-032c-4fd1-af69-19ea9d506ed6",
+  "andar": "243b8014-8f7e-42f0-bfb2-dc21d57591b0",
+  "dano": "5cec92f5-b580-4980-9c5e-bdabcfcb8642",
+  "caido": "0c3dac55-1419-40b0-be14-b6ac18a0ec43",
+  "levantando": "8e4b6581-b535-4445-8838-d04624d8862d",
+  "pulo": "b005c5d9-496e-46a3-af87-ad88877c59a8"
+ }
+}

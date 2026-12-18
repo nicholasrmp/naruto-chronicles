@@ -1,0 +1,11 @@
+{
+ "personagem": "8ae54d17-f462-4bb8-977c-c1275b669f21",
+ "nome": "Kankuro clássico",
+ "origem": "efeitos personagens/52. ref_kankuro.png -> image_to_pixelart (job f2bc3300-20f7-475b-a7b4-a870b6ade051) -> 4 vistas importadas",
+ "animacoes": {
+  "parado": {
+   "grupo": "d6794a34-4076-49e7-acf3-6cae383288e2",
+   "modo": "skeleton-v3 move guard (east), energy 1.0"
+  }
+ }
+}

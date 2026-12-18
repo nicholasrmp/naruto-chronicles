@@ -1,0 +1,11 @@
+{
+ "fluxo": "folha de 4 vistas (ChatGPT) → image_to_pixelart da folha inteira (contorno escuro, como o Naruto) → perfil direito recortado em quadro 176 → animate_image_pixminimax (1 geração por animação; quadro inicial = guarda, final = guarda quando fecha) → tools/personagens/montar_soltos.py com tools/personagens/mapa_boneco_treino.json",
+ "ref": "efeitos personagens/ref_inimigo_boneco_treino.png",
+ "folha_px": "63e52693-e560-48c6-a239-4b7c742efe6e",
+ "anims": {
+  "dano": "0d236a8c-0617-4a29-b50e-d365c5797105",
+  "caido": "7acbc2f0-871e-40da-99b0-7b942a1b32fe"
+ },
+ "montagem": "python tools/personagens/montar_boneco.py --json (rotação rígida do quadro dano_0; as tiras feitas com os quadros do gerador estão em _antigo/2026-12-03_quadros_do_gerador)",
+ "quadros_brutos": "_referencia/quadros/<animacao>_<i>.png (índice 0 = quadro inicial enviado)"
+}

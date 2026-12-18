@@ -1,0 +1,412 @@
+{
+ "_quadro": {
+  "largura": 160,
+  "altura": 128,
+  "chao": 124,
+  "centroBruto": 96,
+  "peBruto": 152,
+  "semAmarelo": false,
+  "semVermelho": false
+ },
+ "pesos_c1": {
+  "quadros": [
+   [
+    "cflp1",
+    1
+   ],
+   [
+    "cflp1",
+    2
+   ],
+   [
+    "cflp1",
+    3
+   ],
+   [
+    "cflp1",
+    4
+   ],
+   [
+    "cflp1",
+    5
+   ],
+   [
+    "cflp1",
+    6
+   ],
+   [
+    "cflp1",
+    7
+   ]
+  ],
+  "fps": 18,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "4": 50
+  }
+ },
+ "pesos_c2": {
+  "quadros": [
+   [
+    "cflp2",
+    1
+   ],
+   [
+    "cflp2",
+    2
+   ],
+   [
+    "cflp2",
+    3
+   ],
+   [
+    "cflp2",
+    5
+   ],
+   [
+    "cflp2",
+    6
+   ],
+   [
+    "cflp2",
+    7
+   ]
+  ],
+  "fps": 18,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "3": 50
+  }
+ },
+ "pesos_c3": {
+  "quadros": [
+   [
+    "cflp3",
+    1
+   ],
+   [
+    "cflp3",
+    2
+   ],
+   [
+    "cflp3",
+    3
+   ],
+   [
+    "cflp3",
+    4
+   ],
+   [
+    "cflp3",
+    5
+   ],
+   [
+    "cflp3",
+    6
+   ],
+   [
+    "cflp3",
+    7
+   ]
+  ],
+  "fps": 18,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "3": 50
+  }
+ },
+ "pesos_c4": {
+  "quadros": [
+   [
+    "cflp4",
+    1
+   ],
+   [
+    "cflp4",
+    2
+   ],
+   [
+    "cflp4",
+    3
+   ],
+   [
+    "cflp4",
+    4
+   ],
+   [
+    "cflp4",
+    5
+   ],
+   [
+    "cflp4",
+    6
+   ],
+   [
+    "cflp4",
+    7
+   ]
+  ],
+  "fps": 18,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "4": 50
+  }
+ },
+ "pesos_c5": {
+  "quadros": [
+   [
+    "cflp5",
+    1
+   ],
+   [
+    "cflp5",
+    2
+   ],
+   [
+    "cflp5",
+    3
+   ],
+   [
+    "cflp5L",
+    5
+   ],
+   [
+    "cflp5",
+    6
+   ],
+   [
+    "cflp5",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "3": 70
+  }
+ },
+ "portao1_c1": {
+  "quadros": [
+   [
+    "cflg1",
+    1
+   ],
+   [
+    "cflg1",
+    2
+   ],
+   [
+    "cflg1",
+    3
+   ],
+   [
+    "cflg1",
+    4
+   ],
+   [
+    "cflg1",
+    5
+   ],
+   [
+    "cflg1",
+    6
+   ],
+   [
+    "cflg1",
+    7
+   ]
+  ],
+  "fps": 18,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "5": 50
+  }
+ },
+ "portao1_c2": {
+  "quadros": [
+   [
+    "cflg2L",
+    2
+   ],
+   [
+    "cflg2L",
+    3
+   ],
+   [
+    "cflg2L",
+    4
+   ],
+   [
+    "cflg2L",
+    5
+   ],
+   [
+    "cflg2L",
+    6
+   ],
+   [
+    "cflg2L",
+    7
+   ]
+  ],
+  "fps": 18,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "2": 50
+  }
+ },
+ "portao1_c3": {
+  "quadros": [
+   [
+    "cflg3L",
+    1
+   ],
+   [
+    "cflg3L",
+    2
+   ],
+   [
+    "cflg3L",
+    3
+   ],
+   [
+    "cflg3L",
+    4
+   ],
+   [
+    "cflg3L",
+    5
+   ],
+   [
+    "cflg3L",
+    6
+   ],
+   [
+    "cflg3L",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "4": 60
+  },
+  "altura": 160
+ },
+ "portao1_c4": {
+  "quadros": [
+   [
+    "cflg4",
+    1
+   ],
+   [
+    "cflg4",
+    2
+   ],
+   [
+    "cflg4",
+    3
+   ],
+   [
+    "cflg4",
+    4
+   ],
+   [
+    "cflg4",
+    5
+   ],
+   [
+    "cflg4",
+    6
+   ],
+   [
+    "cflg4",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "4": 60
+  },
+  "altura": 160
+ },
+ "portao1_c5": {
+  "quadros": [
+   [
+    "cflg5",
+    1
+   ],
+   [
+    "cflg5",
+    2
+   ],
+   [
+    "cflg5",
+    4
+   ],
+   [
+    "cflg5",
+    5
+   ],
+   [
+    "cflg5",
+    6
+   ],
+   [
+    "cflg5",
+    7
+   ]
+  ],
+  "fps": 16,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "3": 60
+  }
+ },
+ "portao1_c6": {
+  "quadros": [
+   [
+    "cflg6",
+    1
+   ],
+   [
+    "cflg6",
+    2
+   ],
+   [
+    "cflg6",
+    3
+   ],
+   [
+    "cflg6",
+    4
+   ],
+   [
+    "cflg6",
+    6
+   ],
+   [
+    "cflg6",
+    7
+   ]
+  ],
+  "fps": 14,
+  "repetir": false,
+  "largura": 192,
+  "segurar": {
+   "4": 100
+  },
+  "altura": 160
+ }
+}
