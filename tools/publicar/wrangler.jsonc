@@ -26,8 +26,8 @@
     {
       "binding": "CONTAS",
       "database_name": "nc-contas",
-      // Trocar pelo id que `npx wrangler d1 create nc-contas` mostrar (o id não é segredo).
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      // Id do banco criado em 18/12/2026 com `npx wrangler d1 create nc-contas` (o id não é segredo).
+      "database_id": "419bf4ed-bf1d-4ce1-a8b9-2dc0e6885670",
       "migrations_dir": "../../servidor/migracoes"
     }
   ],
